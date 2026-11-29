@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T00:00:33Z",
+ "generated_at": "2026-11-29T01:30:32Z",
  "season": "2026-27",
  "games": [
   {
@@ -24,7 +24,7 @@
     "over_px": -112,
     "under_px": -108
    },
-   "status": "Live",
+   "status": "Final",
    "rest": {
     "away": 3,
     "home": 3
@@ -33,9 +33,11 @@
    "total_edge": 4.7,
    "note": "Model WAS -2, total 224.2; leans WAS vs the market spread.",
    "score": {
-    "away": 97,
-    "home": 71
-   }
+    "away": 116,
+    "home": 91
+   },
+   "actual_margin": -25,
+   "actual_total": 207
   },
   {
    "id": "BKN@CHA",
@@ -68,8 +70,8 @@
    "total_edge": 9.7,
    "note": "Model CHA -2.1, total 222.2; leans BKN vs the market spread.",
    "score": {
-    "away": 64,
-    "home": 40
+    "away": 118,
+    "home": 112
    }
   },
   {
@@ -94,14 +96,18 @@
     "over_px": -110,
     "under_px": -110
    },
-   "status": "Upcoming",
+   "status": "Live",
    "rest": {
     "away": 0,
     "home": 2
    },
    "spread_edge": 3.2,
    "total_edge": -0.9,
-   "note": "Model CHI -1.7, total 230.6; leans CHI vs the market spread."
+   "note": "Model CHI -1.7, total 230.6; leans CHI vs the market spread.",
+   "score": {
+    "away": 28,
+    "home": 18
+   }
   },
   {
    "id": "OKC@MIL",
@@ -125,14 +131,18 @@
     "over_px": -113,
     "under_px": -107
    },
-   "status": "Upcoming",
+   "status": "Live",
    "rest": {
     "away": 2,
     "home": 0
    },
    "spread_edge": 9.8,
    "total_edge": 3.4,
-   "note": "Model MIL +2.7, total 225.9; leans MIL vs the market spread."
+   "note": "Model MIL +2.7, total 225.9; leans MIL vs the market spread.",
+   "score": {
+    "away": 20,
+    "home": 20
+   }
   },
   {
    "id": "PHI@HOU",
@@ -259,19 +269,19 @@
     "ml_away": 0.5
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+5.5",
+    "total": 224.5,
+    "ml_away": "-218",
+    "ml_home": "+181"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 5.5,
+   "total_edge": 1.4,
+   "note": "Model UTA 0, total 225.9; leans UTA vs the market spread."
   },
   {
    "id": "ORL@DET",
@@ -280,10 +290,10 @@
    "away": "ORL",
    "home": "DET",
    "model": {
-    "spread": -6.1,
-    "total": 221.6,
-    "ml_home": 0.69,
-    "ml_away": 0.31
+    "spread": -5.6,
+    "total": 221.3,
+    "ml_home": 0.68,
+    "ml_away": 0.32
    },
    "dk": {
     "spread": "N/A",
@@ -293,7 +303,7 @@
    },
    "status": "Upcoming",
    "rest": {
-    "away": 4,
+    "away": 0,
     "home": 1
    },
    "spread_edge": 0,
@@ -340,19 +350,19 @@
     "ml_away": 0.42
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+3.5",
+    "total": 223.5,
+    "ml_away": "-169",
+    "ml_home": "+142"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 5.8,
+   "total_edge": 3.3,
+   "note": "Model TOR -2.3, total 226.8; leans TOR vs the market spread."
   },
   {
    "id": "NOP@POR",
@@ -367,19 +377,19 @@
     "ml_away": 0.27
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-9.5",
+    "total": 230.5,
+    "ml_away": "+300",
+    "ml_home": "-378"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -2.0,
+   "total_edge": -1.0,
+   "note": "Model POR -7.5, total 229.5; leans NOP vs the market spread."
   },
   {
    "id": "LAC@GSW",
@@ -468,7 +478,7 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
@@ -476,12 +486,12 @@
      10
     ],
     "l15": [
-     10,
+     9,
      15
     ]
    },
-   "conf": 79.9,
-   "win_raw": 69.3,
+   "conf": 76.2,
+   "win_raw": 66.6,
    "win_chance": 51.3,
    "edge": 1.8,
    "side": "Over",
@@ -489,7 +499,7 @@
     "tonight": "tough",
     "tough": [
      5,
-     7
+     8
     ],
     "mid": [
      4,
@@ -532,21 +542,21 @@
    ],
    "hits": {
     "l5": [
-     2,
+     1,
      5
     ],
     "l10": [
-     5,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 60.2,
-   "win_raw": 61.2,
-   "win_chance": 51.3,
+   "conf": 53.8,
+   "win_raw": 58.5,
+   "win_chance": 51.2,
    "edge": 1.4,
    "side": "Over",
    "tiers": {
@@ -557,7 +567,7 @@
     ],
     "mid": [
      3,
-     7
+     8
     ],
     "soft": [
      3,
@@ -592,21 +602,21 @@
    ],
    "hits": {
     "l5": [
-     1,
+     2,
      5
     ],
     "l10": [
-     4,
-     9
+     5,
+     10
     ],
     "l15": [
-     4,
-     9
+     5,
+     10
     ]
    },
-   "conf": 49.1,
-   "win_raw": 53.4,
-   "win_chance": 49.1,
+   "conf": 54.1,
+   "win_raw": 55.6,
+   "win_chance": 50.2,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -620,8 +630,8 @@
      4
     ],
     "soft": [
-     0,
-     2
+     1,
+     3
     ]
    }
   },
@@ -660,17 +670,17 @@
      5
     ],
     "l10": [
-     7,
+     8,
      10
     ],
     "l15": [
-     8,
+     9,
      15
     ]
    },
-   "conf": 45.6,
-   "win_raw": 55.5,
-   "win_chance": 50.3,
+   "conf": 49.3,
+   "win_raw": 58.2,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -684,8 +694,8 @@
      5
     ],
     "soft": [
-     4,
-     7
+     5,
+     8
     ]
    }
   },
@@ -745,7 +755,7 @@
     ],
     "soft": [
      2,
-     5
+     6
     ]
    }
   },
@@ -784,17 +794,17 @@
      5
     ],
     "l10": [
-     4,
+     5,
      10
     ],
     "l15": [
-     6,
+     7,
      15
     ]
    },
-   "conf": 60.8,
-   "win_raw": 52.3,
-   "win_chance": 48.5,
+   "conf": 64.4,
+   "win_raw": 55.0,
+   "win_chance": 49.9,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -808,8 +818,8 @@
      6
     ],
     "soft": [
-     4,
-     6
+     5,
+     7
     ]
    }
   },
@@ -844,7 +854,7 @@
    ],
    "hits": {
     "l5": [
-     4,
+     5,
      5
     ],
     "l10": [
@@ -856,9 +866,9 @@
      15
     ]
    },
-   "conf": 79.8,
+   "conf": 82.6,
    "win_raw": 57.0,
-   "win_chance": 51.0,
+   "win_chance": 50.9,
    "edge": 0.5,
    "side": "Over",
    "tiers": {
@@ -868,12 +878,12 @@
      7
     ],
     "mid": [
-     2,
-     6
+     3,
+     5
     ],
     "soft": [
      2,
-     4
+     6
     ]
    }
   },
@@ -922,21 +932,21 @@
    },
    "conf": 57.0,
    "win_raw": 61.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
-    "tonight": "soft",
+    "tonight": "mid",
     "tough": [
      2,
      6
     ],
     "mid": [
      3,
-     5
+     6
     ],
     "soft": [
-     4,
+     5,
      7
     ]
    }
@@ -982,7 +992,7 @@
    },
    "conf": 50.3,
    "win_raw": 57.7,
-   "win_chance": 51.3,
+   "win_chance": 51.1,
    "edge": 3.1,
    "side": "Over",
    "tiers": {
@@ -997,7 +1007,7 @@
     ],
     "soft": [
      5,
-     7
+     8
     ]
    }
   },
@@ -1024,7 +1034,7 @@
    "under": -116,
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -1036,7 +1046,7 @@
      15
     ]
    },
-   "conf": 37.2,
+   "conf": 34.4,
    "win_raw": 52.9,
    "win_chance": 48.8,
    "edge": 1.0,
@@ -1045,7 +1055,7 @@
     "tonight": "tough",
     "tough": [
      2,
-     8
+     9
     ],
     "mid": [
      4,
@@ -1084,7 +1094,7 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
@@ -1096,9 +1106,9 @@
      15
     ]
    },
-   "conf": 52.4,
+   "conf": 49.7,
    "win_raw": 56.1,
-   "win_chance": 50.6,
+   "win_chance": 50.5,
    "edge": 2.4,
    "side": "Over",
    "tiers": {
@@ -1113,7 +1123,7 @@
     ],
     "soft": [
      2,
-     4
+     5
     ]
    }
   },
@@ -1140,7 +1150,7 @@
    "under": -102,
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
@@ -1152,7 +1162,7 @@
      15
     ]
    },
-   "conf": 77.1,
+   "conf": 74.3,
    "win_raw": 66.0,
    "win_chance": 51.3,
    "edge": 4.7,
@@ -1169,7 +1179,7 @@
     ],
     "soft": [
      5,
-     7
+     8
     ]
    }
   },
@@ -1200,28 +1210,28 @@
    ],
    "hits": {
     "l5": [
-     5,
+     4,
      5
     ],
     "l10": [
-     8,
+     7,
      10
     ],
     "l15": [
-     10,
+     9,
      15
     ]
    },
-   "conf": 54.2,
-   "win_raw": 59.2,
-   "win_chance": 51.3,
+   "conf": 47.8,
+   "win_raw": 56.5,
+   "win_chance": 50.7,
    "edge": -0.9,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
      4,
-     8
+     9
     ],
     "mid": [
      4,
@@ -1264,7 +1274,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -1276,9 +1286,9 @@
      15
     ]
    },
-   "conf": 65.2,
+   "conf": 68.0,
    "win_raw": 63.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.9,
    "side": "Over",
    "tiers": {
@@ -1292,8 +1302,8 @@
      5
     ],
     "soft": [
-     2,
-     6
+     3,
+     7
     ]
    }
   },
@@ -1324,7 +1334,7 @@
      5
     ],
     "l10": [
-     7,
+     8,
      10
     ],
     "l15": [
@@ -1332,16 +1342,16 @@
      15
     ]
    },
-   "conf": 49.8,
+   "conf": 52.5,
    "win_raw": 60.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     5,
-     6
+     6,
+     7
     ],
     "mid": [
      3,
@@ -1380,28 +1390,28 @@
    ],
    "hits": {
     "l5": [
-     3,
+     4,
      5
     ],
     "l10": [
-     6,
-     9
+     7,
+     10
     ],
     "l15": [
-     6,
-     9
+     7,
+     10
     ]
    },
-   "conf": 56.1,
-   "win_raw": 62.7,
-   "win_chance": 51.3,
+   "conf": 60.2,
+   "win_raw": 64.0,
+   "win_chance": 51.2,
    "edge": -1.3,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
-     6
+     4,
+     7
     ],
     "mid": [
      3,
@@ -1440,7 +1450,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     2,
      5
     ],
     "l10": [
@@ -1448,13 +1458,13 @@
      10
     ],
     "l15": [
-     5,
+     6,
      15
     ]
    },
-   "conf": 51.2,
-   "win_raw": 51.2,
-   "win_chance": 48.4,
+   "conf": 54.9,
+   "win_raw": 53.9,
+   "win_chance": 49.3,
    "edge": 2.1,
    "side": "Over",
    "tiers": {
@@ -1468,8 +1478,8 @@
      6
     ],
     "soft": [
-     3,
-     7
+     4,
+     8
     ]
    }
   },
@@ -1508,20 +1518,20 @@
      10
     ],
     "l15": [
-     9,
+     8,
      15
     ]
    },
-   "conf": 40.2,
-   "win_raw": 57.1,
-   "win_chance": 51.1,
+   "conf": 39.3,
+   "win_raw": 54.4,
+   "win_chance": 49.6,
    "edge": -0.6,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
      4,
-     7
+     8
     ],
     "mid": [
      4,
@@ -1574,7 +1584,7 @@
    },
    "conf": 49.9,
    "win_raw": 58.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 4.0,
    "side": "Over",
    "tiers": {
@@ -1589,7 +1599,7 @@
     ],
     "soft": [
      4,
-     6
+     7
     ]
    }
   },
@@ -1634,14 +1644,14 @@
    },
    "conf": 42.8,
    "win_raw": 57.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
-     8
+     5,
+     9
     ],
     "mid": [
      5,
@@ -1680,7 +1690,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     1,
      5
     ],
     "l10": [
@@ -1692,9 +1702,9 @@
      15
     ]
    },
-   "conf": 26.2,
+   "conf": 23.5,
    "win_raw": 44.9,
-   "win_chance": 50.0,
+   "win_chance": 50.1,
    "edge": 1.2,
    "side": "Over",
    "tiers": {
@@ -1709,7 +1719,7 @@
     ],
     "soft": [
      0,
-     4
+     5
     ]
    }
   },
@@ -1744,7 +1754,7 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
@@ -1756,7 +1766,7 @@
      15
     ]
    },
-   "conf": 47.1,
+   "conf": 44.4,
    "win_raw": 50.6,
    "win_chance": 49.2,
    "edge": 2.8,
@@ -1773,7 +1783,7 @@
     ],
     "soft": [
      1,
-     3
+     4
     ]
    }
   },
@@ -1818,7 +1828,7 @@
    },
    "conf": 58.5,
    "win_raw": 61.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 4.1,
    "side": "Over",
    "tiers": {
@@ -1833,7 +1843,7 @@
     ],
     "soft": [
      3,
-     5
+     6
     ]
    }
   },
@@ -1868,21 +1878,21 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
      7,
-     9
+     10
     ],
     "l15": [
      7,
-     9
+     10
     ]
    },
-   "conf": 55.1,
-   "win_raw": 66.0,
-   "win_chance": 51.3,
+   "conf": 49.1,
+   "win_raw": 62.9,
+   "win_chance": 51.2,
    "edge": -1.1,
    "side": "Under",
    "tiers": {
@@ -1897,7 +1907,7 @@
     ],
     "soft": [
      2,
-     2
+     3
     ]
    }
   },
@@ -1932,7 +1942,7 @@
      5
     ],
     "l10": [
-     6,
+     7,
      10
     ],
     "l15": [
@@ -1940,20 +1950,20 @@
      15
     ]
    },
-   "conf": 38.2,
+   "conf": 41.0,
    "win_raw": 54.5,
-   "win_chance": 49.7,
+   "win_chance": 49.6,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
-    "tonight": "soft",
+    "tonight": "mid",
     "tough": [
      3,
      4
     ],
     "mid": [
-     5,
-     9
+     6,
+     10
     ],
     "soft": [
      4,
@@ -1992,7 +2002,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     2,
      5
     ],
     "l10": [
@@ -2000,13 +2010,13 @@
      10
     ],
     "l15": [
-     4,
+     5,
      15
     ]
    },
-   "conf": 42.7,
-   "win_raw": 48.5,
-   "win_chance": 51.9,
+   "conf": 46.3,
+   "win_raw": 51.2,
+   "win_chance": 48.4,
    "edge": 2.1,
    "side": "Over",
    "tiers": {
@@ -2016,12 +2026,12 @@
      6
     ],
     "mid": [
-     1,
-     7
+     2,
+     6
     ],
     "soft": [
      3,
-     4
+     6
     ]
    }
   },
@@ -2060,13 +2070,13 @@
      10
     ],
     "l15": [
-     7,
+     6,
      15
     ]
    },
-   "conf": 51.1,
-   "win_raw": 59.0,
-   "win_chance": 51.3,
+   "conf": 50.2,
+   "win_raw": 56.4,
+   "win_chance": 50.6,
    "edge": 4.1,
    "side": "Over",
    "tiers": {
@@ -2081,7 +2091,7 @@
     ],
     "soft": [
      2,
-     7
+     8
     ]
    }
   },
@@ -2145,7 +2155,7 @@
     ],
     "soft": [
      2,
-     6
+     7
     ]
    }
   },
@@ -2176,7 +2186,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     0,
      5
     ],
     "l10": [
@@ -2188,9 +2198,9 @@
      15
     ]
    },
-   "conf": 23.7,
+   "conf": 20.9,
    "win_raw": 47.4,
-   "win_chance": 51.3,
+   "win_chance": 51.4,
    "edge": 1.1,
    "side": "Over",
    "tiers": {
@@ -2201,7 +2211,7 @@
     ],
     "mid": [
      1,
-     5
+     6
     ],
     "soft": [
      2,
@@ -2236,7 +2246,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -2248,9 +2258,9 @@
      15
     ]
    },
-   "conf": 60.1,
+   "conf": 57.4,
    "win_raw": 61.0,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 4.5,
    "side": "Over",
    "tiers": {
@@ -2265,7 +2275,7 @@
     ],
     "soft": [
      3,
-     7
+     8
     ]
    }
   },
@@ -2300,7 +2310,7 @@
      5
     ],
     "l10": [
-     7,
+     8,
      10
     ],
     "l15": [
@@ -2308,20 +2318,20 @@
      15
     ]
    },
-   "conf": 42.2,
+   "conf": 44.9,
    "win_raw": 56.7,
-   "win_chance": 50.9,
+   "win_chance": 50.7,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
      6,
-     8
+     7
     ],
     "mid": [
-     2,
-     3
+     3,
+     5
     ],
     "soft": [
      5,
@@ -2356,21 +2366,21 @@
    ],
    "hits": {
     "l5": [
-     5,
+     4,
      5
     ],
     "l10": [
-     8,
+     7,
      10
     ],
     "l15": [
-     11,
+     10,
      15
     ]
    },
-   "conf": 58.1,
-   "win_raw": 63.2,
-   "win_chance": 51.3,
+   "conf": 51.7,
+   "win_raw": 60.6,
+   "win_chance": 51.2,
    "edge": -1.4,
    "side": "Under",
    "tiers": {
@@ -2381,7 +2391,7 @@
     ],
     "mid": [
      5,
-     7
+     8
     ],
     "soft": [
      2,
@@ -2420,7 +2430,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -2428,28 +2438,28 @@
      10
     ],
     "l15": [
-     6,
+     7,
      15
     ]
    },
-   "conf": 60.7,
-   "win_raw": 58.2,
-   "win_chance": 51.3,
+   "conf": 64.4,
+   "win_raw": 60.8,
+   "win_chance": 51.2,
    "edge": 3.9,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
-     5
-    ],
-    "mid": [
-     2,
+     1,
      4
     ],
+    "mid": [
+     3,
+     5
+    ],
     "soft": [
-     4,
-     8
+     5,
+     9
     ]
    }
   },
@@ -2488,12 +2498,12 @@
      10
     ],
     "l15": [
-     9,
+     10,
      15
     ]
    },
-   "conf": 72.8,
-   "win_raw": 65.7,
+   "conf": 73.7,
+   "win_raw": 68.4,
    "win_chance": 51.3,
    "edge": 3.6,
    "side": "Over",
@@ -2508,8 +2518,8 @@
      4
     ],
     "soft": [
-     5,
-     7
+     6,
+     8
     ]
    }
   },
@@ -2549,16 +2559,16 @@
     ],
     "l10": [
      6,
-     9
+     10
     ],
     "l15": [
      6,
-     9
+     10
     ]
    },
-   "conf": 40.1,
-   "win_raw": 58.1,
-   "win_chance": 51.3,
+   "conf": 37.4,
+   "win_raw": 55.4,
+   "win_chance": 50.1,
    "edge": -0.4,
    "side": "Under",
    "tiers": {
@@ -2569,7 +2579,7 @@
     ],
     "mid": [
      2,
-     2
+     3
     ],
     "soft": [
      1,
@@ -2616,13 +2626,13 @@
      10
     ],
     "l15": [
-     5,
+     6,
      15
     ]
    },
-   "conf": 44.0,
-   "win_raw": 51.6,
-   "win_chance": 48.2,
+   "conf": 44.9,
+   "win_raw": 54.3,
+   "win_chance": 49.5,
    "edge": 1.4,
    "side": "Over",
    "tiers": {
@@ -2632,8 +2642,8 @@
      7
     ],
     "mid": [
-     2,
-     7
+     3,
+     8
     ],
     "soft": [
      2,
@@ -2676,13 +2686,13 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 51.6,
-   "win_raw": 61.5,
-   "win_chance": 51.3,
+   "conf": 50.6,
+   "win_raw": 58.9,
+   "win_chance": 51.2,
    "edge": 5.0,
    "side": "Over",
    "tiers": {
@@ -2697,7 +2707,7 @@
     ],
     "soft": [
      3,
-     8
+     9
     ]
    }
   },
@@ -2746,7 +2756,7 @@
    },
    "conf": 41.0,
    "win_raw": 48.0,
-   "win_chance": 51.6,
+   "win_chance": 51.7,
    "edge": 3.8,
    "side": "Over",
    "tiers": {
@@ -2761,7 +2771,7 @@
     ],
     "soft": [
      2,
-     7
+     8
     ]
    }
   },
@@ -2792,28 +2802,28 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
-     8,
+     7,
      10
     ],
     "l15": [
-     11,
+     10,
      15
     ]
    },
-   "conf": 43.7,
-   "win_raw": 59.6,
-   "win_chance": 51.3,
+   "conf": 37.3,
+   "win_raw": 56.9,
+   "win_chance": 50.9,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
      7,
-     9
+     10
     ],
     "mid": [
      3,
@@ -2852,7 +2862,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     0,
      5
     ],
     "l10": [
@@ -2864,9 +2874,9 @@
      15
     ]
    },
-   "conf": 23.8,
+   "conf": 21.0,
    "win_raw": 47.5,
-   "win_chance": 51.3,
+   "win_chance": 51.4,
    "edge": 1.3,
    "side": "Over",
    "tiers": {
@@ -2881,7 +2891,7 @@
     ],
     "soft": [
      0,
-     5
+     6
     ]
    }
   },
@@ -2926,7 +2936,7 @@
    },
    "conf": 50.7,
    "win_raw": 59.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 4.8,
    "side": "Over",
    "tiers": {
@@ -2941,7 +2951,7 @@
     ],
     "soft": [
      4,
-     9
+     10
     ]
    }
   },
@@ -2976,7 +2986,7 @@
      5
     ],
     "l10": [
-     7,
+     8,
      10
     ],
     "l15": [
@@ -2984,9 +2994,9 @@
      15
     ]
    },
-   "conf": 49.4,
+   "conf": 52.1,
    "win_raw": 58.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.9,
    "side": "Under",
    "tiers": {
@@ -2996,8 +3006,8 @@
      6
     ],
     "mid": [
-     5,
-     7
+     6,
+     8
     ],
     "soft": [
      3,
@@ -3041,16 +3051,16 @@
     ],
     "l10": [
      6,
-     9
+     10
     ],
     "l15": [
      6,
-     9
+     10
     ]
    },
-   "conf": 37.4,
-   "win_raw": 57.3,
-   "win_chance": 51.2,
+   "conf": 34.7,
+   "win_raw": 54.7,
+   "win_chance": 49.7,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -3065,7 +3075,7 @@
     ],
     "soft": [
      2,
-     2
+     3
     ]
    }
   },
@@ -3100,7 +3110,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -3108,13 +3118,13 @@
      10
     ],
     "l15": [
-     5,
+     6,
      15
     ]
    },
-   "conf": 54.6,
-   "win_raw": 55.8,
-   "win_chance": 50.4,
+   "conf": 58.2,
+   "win_raw": 58.5,
+   "win_chance": 51.2,
    "edge": 4.0,
    "side": "Over",
    "tiers": {
@@ -3128,8 +3138,8 @@
      5
     ],
     "soft": [
-     3,
-     6
+     4,
+     7
     ]
    }
   },
@@ -3164,16 +3174,16 @@
      5
     ],
     "l10": [
-     7,
+     6,
      10
     ],
     "l15": [
-     11,
+     10,
      15
     ]
    },
-   "conf": 82.6,
-   "win_raw": 75.0,
+   "conf": 78.9,
+   "win_raw": 72.3,
    "win_chance": 51.3,
    "edge": 2.3,
    "side": "Over",
@@ -3181,15 +3191,15 @@
     "tonight": "soft",
     "tough": [
      4,
-     6
+     5
     ],
     "mid": [
      2,
-     3
+     4
     ],
     "soft": [
      6,
-     8
+     9
     ]
    }
   },
@@ -3228,7 +3238,7 @@
      5
     ],
     "l10": [
-     4,
+     5,
      10
     ],
     "l15": [
@@ -3236,20 +3246,20 @@
      15
     ]
    },
-   "conf": 27.5,
+   "conf": 30.3,
    "win_raw": 47.5,
    "win_chance": 51.4,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
-    "tonight": "mid",
+    "tonight": "tough",
     "tough": [
-     3,
+     4,
      8
     ],
     "mid": [
      2,
-     3
+     4
     ],
     "soft": [
      3,
@@ -3298,14 +3308,14 @@
    },
    "conf": 69.9,
    "win_raw": 59.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.5,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
      2,
-     5
+     6
     ],
     "mid": [
      2,
@@ -3344,21 +3354,21 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
-     8,
+     7,
      10
     ],
     "l15": [
-     9,
+     8,
      15
     ]
    },
-   "conf": 82.8,
-   "win_raw": 65.2,
-   "win_chance": 51.3,
+   "conf": 76.4,
+   "win_raw": 62.6,
+   "win_chance": 51.2,
    "edge": 1.5,
    "side": "Over",
    "tiers": {
@@ -3373,7 +3383,7 @@
     ],
     "soft": [
      5,
-     7
+     8
     ]
    }
   },
@@ -3416,20 +3426,20 @@
      10
     ],
     "l15": [
-     5,
+     6,
      15
     ]
    },
-   "conf": 71.6,
-   "win_raw": 54.6,
-   "win_chance": 49.7,
+   "conf": 72.5,
+   "win_raw": 57.2,
+   "win_chance": 51.0,
    "edge": 1.3,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     0,
-     7
+     1,
+     8
     ],
     "mid": [
      4,
@@ -3476,16 +3486,16 @@
      5
     ],
     "l10": [
-     5,
-     9
+     6,
+     10
     ],
     "l15": [
-     5,
-     9
+     6,
+     10
     ]
    },
-   "conf": 76.2,
-   "win_raw": 64.3,
+   "conf": 78.0,
+   "win_raw": 66.1,
    "win_chance": 51.3,
    "edge": 1.4,
    "side": "Over",
@@ -3500,8 +3510,8 @@
      2
     ],
     "soft": [
-     2,
-     4
+     3,
+     5
     ]
    }
   },
@@ -3532,21 +3542,21 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     7,
+     6,
      10
     ],
     "l15": [
-     9,
+     8,
      15
     ]
    },
-   "conf": 80.8,
-   "win_raw": 67.7,
-   "win_chance": 51.3,
+   "conf": 74.3,
+   "win_raw": 65.0,
+   "win_chance": 51.2,
    "edge": 1.6,
    "side": "Over",
    "tiers": {
@@ -3561,7 +3571,7 @@
     ],
     "soft": [
      2,
-     5
+     6
     ]
    }
   },
@@ -3604,13 +3614,13 @@
      10
     ],
     "l15": [
-     5,
+     6,
      15
     ]
    },
-   "conf": 66.1,
-   "win_raw": 52.8,
-   "win_chance": 48.8,
+   "conf": 67.0,
+   "win_raw": 55.5,
+   "win_chance": 50.1,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
@@ -3624,8 +3634,8 @@
      3
     ],
     "soft": [
-     4,
-     7
+     5,
+     8
     ]
    }
   },
@@ -3656,7 +3666,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     0,
      5
     ],
     "l10": [
@@ -3668,7 +3678,7 @@
      15
     ]
    },
-   "conf": 50.1,
+   "conf": 47.4,
    "win_raw": 51.2,
    "win_chance": 48.4,
    "edge": 0.6,
@@ -3685,7 +3695,7 @@
     ],
     "soft": [
      2,
-     6
+     7
     ]
    }
   },
@@ -3720,7 +3730,7 @@
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
@@ -3732,9 +3742,9 @@
      15
     ]
    },
-   "conf": 38.5,
+   "conf": 35.8,
    "win_raw": 56.6,
-   "win_chance": 50.8,
+   "win_chance": 50.7,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -3749,7 +3759,7 @@
     ],
     "soft": [
      1,
-     5
+     6
     ]
    }
   },
@@ -3780,36 +3790,36 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     6,
+     5,
      10
     ],
     "l15": [
-     9,
+     8,
      15
     ]
    },
-   "conf": 62.8,
-   "win_raw": 65.9,
-   "win_chance": 51.3,
+   "conf": 56.4,
+   "win_raw": 63.3,
+   "win_chance": 51.2,
    "edge": 2.4,
    "side": "Over",
    "tiers": {
-    "tonight": "mid",
+    "tonight": "soft",
     "tough": [
      2,
      6
     ],
     "mid": [
      2,
-     6
+     4
     ],
     "soft": [
      5,
-     5
+     8
     ]
    }
   },
@@ -3858,7 +3868,7 @@
    },
    "conf": 60.0,
    "win_raw": 57.2,
-   "win_chance": 51.1,
+   "win_chance": 51.0,
    "edge": 1.9,
    "side": "Over",
    "tiers": {
@@ -3873,7 +3883,7 @@
     ],
     "soft": [
      4,
-     8
+     9
     ]
    }
   },
@@ -3904,7 +3914,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -3912,13 +3922,13 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 48.9,
-   "win_raw": 60.9,
-   "win_chance": 51.3,
+   "conf": 45.2,
+   "win_raw": 58.2,
+   "win_chance": 51.2,
    "edge": 1.3,
    "side": "Over",
    "tiers": {
@@ -3929,7 +3939,7 @@
     ],
     "mid": [
      5,
-     7
+     8
     ],
     "soft": [
      3,
@@ -3964,7 +3974,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     4,
      5
     ],
     "l10": [
@@ -3976,7 +3986,7 @@
      15
     ]
    },
-   "conf": 81.7,
+   "conf": 84.4,
    "win_raw": 74.1,
    "win_chance": 51.3,
    "edge": 2.4,
@@ -3988,8 +3998,8 @@
      7
     ],
     "mid": [
-     3,
-     6
+     4,
+     7
     ],
     "soft": [
      2,
@@ -4032,7 +4042,7 @@
      5
     ],
     "l10": [
-     6,
+     7,
      10
     ],
     "l15": [
@@ -4040,24 +4050,24 @@
      15
     ]
    },
-   "conf": 52.8,
+   "conf": 55.6,
    "win_raw": 60.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.9,
    "side": "Under",
    "tiers": {
-    "tonight": "soft",
+    "tonight": "mid",
     "tough": [
      4,
      5
     ],
     "mid": [
-     5,
-     7
+     6,
+     9
     ],
     "soft": [
      2,
-     6
+     5
     ]
    }
   },
@@ -4096,17 +4106,17 @@
      5
     ],
     "l10": [
-     4,
-     9
+     5,
+     10
     ],
     "l15": [
-     4,
-     9
+     5,
+     10
     ]
    },
-   "conf": 52.3,
-   "win_raw": 60.2,
-   "win_chance": 51.3,
+   "conf": 54.5,
+   "win_raw": 62.4,
+   "win_chance": 51.2,
    "edge": 1.5,
    "side": "Over",
    "tiers": {
@@ -4120,8 +4130,8 @@
      2
     ],
     "soft": [
-     1,
-     3
+     2,
+     4
     ]
    }
   },
@@ -4156,17 +4166,17 @@
      5
     ],
     "l10": [
-     4,
+     3,
      10
     ],
     "l15": [
-     7,
+     6,
      15
     ]
    },
-   "conf": 34.3,
-   "win_raw": 53.4,
-   "win_chance": 49.1,
+   "conf": 30.6,
+   "win_raw": 50.7,
+   "win_chance": 49.0,
    "edge": 0.6,
    "side": "Over",
    "tiers": {
@@ -4181,7 +4191,7 @@
     ],
     "soft": [
      4,
-     10
+     11
     ]
    }
   },
@@ -4216,17 +4226,17 @@
      5
     ],
     "l10": [
-     3,
+     4,
      10
     ],
     "l15": [
-     6,
+     7,
      15
     ]
    },
-   "conf": 35.7,
-   "win_raw": 52.9,
-   "win_chance": 48.8,
+   "conf": 39.4,
+   "win_raw": 55.6,
+   "win_chance": 50.2,
    "edge": 0.8,
    "side": "Over",
    "tiers": {
@@ -4240,8 +4250,8 @@
      7
     ],
     "soft": [
-     1,
-     5
+     2,
+     6
     ]
    }
   },
@@ -4280,7 +4290,7 @@
      5
     ],
     "l10": [
-     7,
+     6,
      10
     ],
     "l15": [
@@ -4288,7 +4298,7 @@
      15
     ]
    },
-   "conf": 81.7,
+   "conf": 78.9,
    "win_raw": 68.1,
    "win_chance": 51.3,
    "edge": 1.2,
@@ -4297,7 +4307,7 @@
     "tonight": "tough",
     "tough": [
      4,
-     7
+     8
     ],
     "mid": [
      3,
@@ -4369,7 +4379,7 @@
     ],
     "soft": [
      6,
-     9
+     10
     ]
    }
   },
@@ -4428,8 +4438,8 @@
      3
     ],
     "soft": [
-     5,
-     8
+     6,
+     9
     ]
    }
   },
@@ -4460,21 +4470,21 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     5,
+     4,
      10
     ],
     "l15": [
-     9,
+     8,
      15
     ]
    },
-   "conf": 37.5,
-   "win_raw": 58.2,
-   "win_chance": 51.3,
+   "conf": 31.0,
+   "win_raw": 55.5,
+   "win_chance": 50.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -4489,7 +4499,7 @@
     ],
     "soft": [
      5,
-     7
+     8
     ]
    }
   },
@@ -4529,23 +4539,23 @@
     ],
     "l10": [
      6,
-     9
+     10
     ],
     "l15": [
      6,
-     9
+     10
     ]
    },
-   "conf": 57.0,
-   "win_raw": 64.3,
-   "win_chance": 51.3,
+   "conf": 54.2,
+   "win_raw": 61.6,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
      4,
-     5
+     6
     ],
     "mid": [
      1,
@@ -4598,7 +4608,7 @@
    },
    "conf": 60.7,
    "win_raw": 64.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -4612,8 +4622,8 @@
      5
     ],
     "soft": [
-     4,
-     8
+     5,
+     9
     ]
    }
   },
@@ -4658,7 +4668,7 @@
    },
    "conf": 57.1,
    "win_raw": 45.6,
-   "win_chance": 50.3,
+   "win_chance": 50.4,
    "edge": 0.3,
    "side": "Over",
    "tiers": {
@@ -4669,7 +4679,7 @@
     ],
     "mid": [
      1,
-     2
+     3
     ],
     "soft": [
      2,
@@ -4708,20 +4718,20 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     7,
+     6,
      10
     ],
     "l15": [
-     12,
+     11,
      15
     ]
    },
-   "conf": 74.5,
-   "win_raw": 71.8,
+   "conf": 68.1,
+   "win_raw": 69.1,
    "win_chance": 51.3,
    "edge": -0.3,
    "side": "Under",
@@ -4737,7 +4747,7 @@
     ],
     "soft": [
      6,
-     7
+     8
     ]
    }
   },
@@ -4848,7 +4858,7 @@
    },
    "conf": 30.3,
    "win_raw": 55.9,
-   "win_chance": 50.5,
+   "win_chance": 50.4,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -5039,7 +5049,7 @@
    },
    "conf": 37.8,
    "win_raw": 58.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -5233,11 +5243,11 @@
     ],
     "mid": [
      1,
-     4
+     3
     ],
     "soft": [
      4,
-     6
+     7
     ]
    }
   },
@@ -5287,7 +5297,7 @@
    },
    "conf": 42.4,
    "win_raw": 55.7,
-   "win_chance": 50.4,
+   "win_chance": 50.3,
    "edge": -0.8,
    "side": "Under",
    "tiers": {
@@ -5417,7 +5427,7 @@
    },
    "conf": 43.6,
    "win_raw": 54.5,
-   "win_chance": 49.7,
+   "win_chance": 49.6,
    "edge": -0.9,
    "side": "Under",
    "tiers": {
@@ -5478,7 +5488,7 @@
    },
    "conf": 54.2,
    "win_raw": 56.4,
-   "win_chance": 50.7,
+   "win_chance": 50.6,
    "edge": 3.4,
    "side": "Over",
    "tiers": {
@@ -5600,7 +5610,7 @@
    },
    "conf": 83.1,
    "win_raw": 65.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.3,
    "side": "Over",
    "tiers": {
@@ -5665,7 +5675,7 @@
    },
    "conf": 79.8,
    "win_raw": 65.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.9,
    "side": "Over",
    "tiers": {
@@ -5726,7 +5736,7 @@
    },
    "conf": 73.9,
    "win_raw": 59.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.0,
    "side": "Over",
    "tiers": {
@@ -5848,7 +5858,7 @@
    },
    "conf": 69.8,
    "win_raw": 56.0,
-   "win_chance": 50.5,
+   "win_chance": 50.4,
    "edge": 2.4,
    "side": "Over",
    "tiers": {
@@ -5913,7 +5923,7 @@
    },
    "conf": 56.9,
    "win_raw": 60.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.1,
    "side": "Over",
    "tiers": {
@@ -5978,7 +5988,7 @@
    },
    "conf": 67.0,
    "win_raw": 60.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.3,
    "side": "Over",
    "tiers": {
@@ -6039,7 +6049,7 @@
    },
    "conf": 46.3,
    "win_raw": 57.2,
-   "win_chance": 51.1,
+   "win_chance": 51.0,
    "edge": -1.5,
    "side": "Under",
    "tiers": {
@@ -6165,7 +6175,7 @@
    },
    "conf": 28.1,
    "win_raw": 47.4,
-   "win_chance": 51.3,
+   "win_chance": 51.4,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -6230,7 +6240,7 @@
    },
    "conf": 50.4,
    "win_raw": 55.6,
-   "win_chance": 50.3,
+   "win_chance": 50.2,
    "edge": 3.5,
    "side": "Over",
    "tiers": {
@@ -6241,11 +6251,11 @@
     ],
     "mid": [
      4,
-     7
+     6
     ],
     "soft": [
      0,
-     5
+     6
     ]
    }
   },
@@ -6295,7 +6305,7 @@
    },
    "conf": 41.7,
    "win_raw": 55.1,
-   "win_chance": 50.0,
+   "win_chance": 49.9,
    "edge": -1.1,
    "side": "Under",
    "tiers": {
@@ -6360,7 +6370,7 @@
    },
    "conf": 64.9,
    "win_raw": 60.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.8,
    "side": "Over",
    "tiers": {
@@ -6421,7 +6431,7 @@
    },
    "conf": 74.5,
    "win_raw": 61.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.9,
    "side": "Over",
    "tiers": {
@@ -6482,7 +6492,7 @@
    },
    "conf": 72.4,
    "win_raw": 61.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.8,
    "side": "Over",
    "tiers": {
@@ -6492,11 +6502,11 @@
      4
     ],
     "mid": [
-     2,
+     3,
      7
     ],
     "soft": [
-     5,
+     4,
      7
     ]
    }
@@ -6543,7 +6553,7 @@
    },
    "conf": 76.2,
    "win_raw": 63.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.3,
    "side": "Over",
    "tiers": {
@@ -6665,18 +6675,18 @@
    },
    "conf": 49.2,
    "win_raw": 58.0,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 4.0,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     2,
-     5
+     3,
+     4
     ],
     "mid": [
-     3,
-     6
+     2,
+     7
     ],
     "soft": [
      2,
@@ -6730,7 +6740,7 @@
    },
    "conf": 43.6,
    "win_raw": 55.3,
-   "win_chance": 50.1,
+   "win_chance": 50.0,
    "edge": -2.1,
    "side": "Under",
    "tiers": {
@@ -6791,7 +6801,7 @@
    },
    "conf": 47.2,
    "win_raw": 56.3,
-   "win_chance": 50.6,
+   "win_chance": 50.5,
    "edge": 3.3,
    "side": "Over",
    "tiers": {
@@ -6856,7 +6866,7 @@
    },
    "conf": 46.8,
    "win_raw": 55.8,
-   "win_chance": 50.4,
+   "win_chance": 50.3,
    "edge": -1.7,
    "side": "Under",
    "tiers": {
@@ -6917,7 +6927,7 @@
    },
    "conf": 27.5,
    "win_raw": 47.1,
-   "win_chance": 51.1,
+   "win_chance": 51.2,
    "edge": 0.3,
    "side": "Over",
    "tiers": {
@@ -7039,18 +7049,18 @@
    },
    "conf": 48.0,
    "win_raw": 52.4,
-   "win_chance": 48.6,
+   "win_chance": 48.5,
    "edge": 2.0,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
-     8
+     3,
+     7
     ],
     "mid": [
-     0,
-     3
+     1,
+     4
     ],
     "soft": [
      3,
@@ -7096,7 +7106,7 @@
    },
    "conf": 80.3,
    "win_raw": 65.0,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.4,
    "side": "Over",
    "tiers": {
@@ -7222,7 +7232,7 @@
    },
    "conf": 54.2,
    "win_raw": 61.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.1,
    "side": "Over",
    "tiers": {
@@ -7283,7 +7293,7 @@
    },
    "conf": 64.4,
    "win_raw": 57.4,
-   "win_chance": 51.3,
+   "win_chance": 51.1,
    "edge": 2.3,
    "side": "Over",
    "tiers": {
@@ -7470,7 +7480,7 @@
    },
    "conf": 40.3,
    "win_raw": 54.6,
-   "win_chance": 49.8,
+   "win_chance": 49.7,
    "edge": -1.8,
    "side": "Under",
    "tiers": {
@@ -7531,7 +7541,7 @@
    },
    "conf": 47.0,
    "win_raw": 57.2,
-   "win_chance": 51.1,
+   "win_chance": 51.0,
    "edge": 4.1,
    "side": "Over",
    "tiers": {
@@ -7596,7 +7606,7 @@
    },
    "conf": 47.9,
    "win_raw": 56.4,
-   "win_chance": 50.7,
+   "win_chance": 50.6,
    "edge": -2.0,
    "side": "Under",
    "tiers": {
@@ -7661,7 +7671,7 @@
    },
    "conf": 23.8,
    "win_raw": 44.7,
-   "win_chance": 49.9,
+   "win_chance": 50.0,
    "edge": 0.8,
    "side": "Over",
    "tiers": {
@@ -7783,7 +7793,7 @@
    },
    "conf": 59.8,
    "win_raw": 57.7,
-   "win_chance": 51.3,
+   "win_chance": 51.1,
    "edge": 3.4,
    "side": "Over",
    "tiers": {
@@ -7844,7 +7854,7 @@
    },
    "conf": 61.6,
    "win_raw": 59.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.8,
    "side": "Over",
    "tiers": {
@@ -7905,7 +7915,7 @@
    },
    "conf": 54.4,
    "win_raw": 55.6,
-   "win_chance": 50.3,
+   "win_chance": 50.2,
    "edge": 2.2,
    "side": "Over",
    "tiers": {
@@ -8096,18 +8106,18 @@
    },
    "conf": 57.0,
    "win_raw": 60.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
-     6
+     2,
+     4
     ],
     "mid": [
-     3,
-     5
+     4,
+     7
     ],
     "soft": [
      4,
@@ -8161,7 +8171,7 @@
    },
    "conf": 30.3,
    "win_raw": 55.5,
-   "win_chance": 50.2,
+   "win_chance": 50.1,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -8226,7 +8236,7 @@
    },
    "conf": 43.1,
    "win_raw": 55.8,
-   "win_chance": 50.4,
+   "win_chance": 50.3,
    "edge": -0.3,
    "side": "Under",
    "tiers": {
@@ -8287,7 +8297,7 @@
    },
    "conf": 38.6,
    "win_raw": 55.1,
-   "win_chance": 50.0,
+   "win_chance": 49.9,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -8608,7 +8618,7 @@
    },
    "conf": 80.8,
    "win_raw": 63.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.9,
    "side": "Over",
    "tiers": {
@@ -8748,12 +8758,12 @@
      5
     ],
     "mid": [
-     4,
-     6
+     2,
+     4
     ],
     "soft": [
-     1,
-     4
+     3,
+     6
     ]
    }
   },
@@ -8799,7 +8809,7 @@
    },
    "conf": 73.2,
    "win_raw": 62.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.4,
    "side": "Over",
    "tiers": {
@@ -8809,11 +8819,11 @@
      4
     ],
     "mid": [
-     4,
+     5,
      6
     ],
     "soft": [
-     5,
+     4,
      8
     ]
    }
@@ -8864,7 +8874,7 @@
    },
    "conf": 44.5,
    "win_raw": 56.8,
-   "win_chance": 50.9,
+   "win_chance": 50.8,
    "edge": 1.1,
    "side": "Over",
    "tiers": {
@@ -8925,7 +8935,7 @@
    },
    "conf": 46.8,
    "win_raw": 56.6,
-   "win_chance": 50.8,
+   "win_chance": 50.7,
    "edge": -0.7,
    "side": "Under",
    "tiers": {
@@ -8935,12 +8945,12 @@
      8
     ],
     "mid": [
-     1,
-     4
+     2,
+     5
     ],
     "soft": [
-     2,
-     6
+     1,
+     5
     ]
    }
   },
@@ -8990,7 +9000,7 @@
    },
    "conf": 36.3,
    "win_raw": 51.6,
-   "win_chance": 48.2,
+   "win_chance": 48.1,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
@@ -9001,11 +9011,11 @@
     ],
     "mid": [
      2,
-     4
+     5
     ],
     "soft": [
      2,
-     6
+     5
     ]
    }
   },
@@ -9061,12 +9071,12 @@
      5
     ],
     "mid": [
-     4,
-     5
+     3,
+     3
     ],
     "soft": [
-     3,
-     5
+     4,
+     7
     ]
    }
   },
@@ -9360,7 +9370,7 @@
    },
    "conf": 35.4,
    "win_raw": 45.1,
-   "win_chance": 50.1,
+   "win_chance": 50.2,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -9859,7 +9869,7 @@
    },
    "conf": 74.6,
    "win_raw": 65.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -1.4,
    "side": "Under",
    "tiers": {
@@ -10180,7 +10190,7 @@
    },
    "conf": 74.9,
    "win_raw": 60.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -10304,7 +10314,7 @@
    },
    "conf": 22.3,
    "win_raw": 34.5,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -10370,7 +10380,7 @@
    },
    "conf": 76.2,
    "win_raw": 57.1,
-   "win_chance": 51.1,
+   "win_chance": 51.0,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -10737,7 +10747,7 @@
    },
    "conf": 67.9,
    "win_raw": 52.4,
-   "win_chance": 48.6,
+   "win_chance": 48.5,
    "edge": 5.3,
    "side": "Over",
    "tiers": {
@@ -10801,7 +10811,7 @@
    },
    "conf": 38.9,
    "win_raw": 55.4,
-   "win_chance": 50.2,
+   "win_chance": 50.1,
    "edge": -0.4,
    "side": "Under",
    "tiers": {
@@ -10863,7 +10873,7 @@
    },
    "conf": 18.7,
    "win_raw": 35.5,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 0.3,
    "side": "Over",
    "tiers": {
@@ -11053,7 +11063,7 @@
    },
    "conf": 61.4,
    "win_raw": 55.5,
-   "win_chance": 50.2,
+   "win_chance": 50.1,
    "edge": -1.7,
    "side": "Under",
    "tiers": {
@@ -11113,7 +11123,7 @@
    },
    "conf": 69.8,
    "win_raw": 62.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -2.0,
    "side": "Under",
    "tiers": {
@@ -11237,7 +11247,7 @@
    },
    "conf": 73.9,
    "win_raw": 61.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.5,
    "side": "Over",
    "tiers": {
@@ -11550,7 +11560,7 @@
    },
    "conf": 55.1,
    "win_raw": 44.1,
-   "win_chance": 49.6,
+   "win_chance": 49.7,
    "edge": 5.0,
    "side": "Over",
    "tiers": {
@@ -11616,7 +11626,7 @@
    },
    "conf": 82.6,
    "win_raw": 59.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 4.2,
    "side": "Over",
    "tiers": {
@@ -11676,7 +11686,7 @@
    },
    "conf": 43.6,
    "win_raw": 57.4,
-   "win_chance": 51.2,
+   "win_chance": 51.1,
    "edge": -0.3,
    "side": "Under",
    "tiers": {
@@ -11862,7 +11872,7 @@
    },
    "conf": 72.8,
    "win_raw": 56.0,
-   "win_chance": 50.5,
+   "win_chance": 50.4,
    "edge": 2.7,
    "side": "Over",
    "tiers": {
@@ -11924,7 +11934,7 @@
    },
    "conf": 66.0,
    "win_raw": 55.0,
-   "win_chance": 50.0,
+   "win_chance": 49.9,
    "edge": 3.1,
    "side": "Over",
    "tiers": {
@@ -11984,7 +11994,7 @@
    },
    "conf": 47.6,
    "win_raw": 56.9,
-   "win_chance": 51.0,
+   "win_chance": 50.8,
    "edge": -2.0,
    "side": "Under",
    "tiers": {
@@ -12048,7 +12058,7 @@
    },
    "conf": 22.1,
    "win_raw": 46.5,
-   "win_chance": 50.8,
+   "win_chance": 50.9,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -12114,7 +12124,7 @@
    },
    "conf": 63.2,
    "win_raw": 52.4,
-   "win_chance": 48.6,
+   "win_chance": 48.5,
    "edge": 4.3,
    "side": "Over",
    "tiers": {
@@ -12176,7 +12186,7 @@
    },
    "conf": 74.3,
    "win_raw": 61.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 5.4,
    "side": "Over",
    "tiers": {
@@ -12232,7 +12242,7 @@
    },
    "conf": 48.6,
    "win_raw": 53.4,
-   "win_chance": 49.1,
+   "win_chance": 49.0,
    "edge": -0.4,
    "side": "Under",
    "tiers": {
@@ -12293,7 +12303,7 @@
    },
    "conf": 67.9,
    "win_raw": 51.6,
-   "win_chance": 48.2,
+   "win_chance": 48.1,
    "edge": 6.3,
    "side": "Over",
    "tiers": {
@@ -12479,7 +12489,7 @@
    },
    "conf": 61.8,
    "win_raw": 56.5,
-   "win_chance": 50.7,
+   "win_chance": 50.6,
    "edge": -2.4,
    "side": "Under",
    "tiers": {
@@ -12545,18 +12555,18 @@
    },
    "conf": 66.0,
    "win_raw": 55.6,
-   "win_chance": 50.3,
+   "win_chance": 50.2,
    "edge": 4.1,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
      1,
-     3
+     2
     ],
     "mid": [
      1,
-     2
+     3
     ],
     "soft": [
      1,
@@ -12663,7 +12673,7 @@
    },
    "conf": 54.2,
    "win_raw": 59.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -2.3,
    "side": "Under",
    "tiers": {
@@ -12723,7 +12733,7 @@
    },
    "conf": 49.8,
    "win_raw": 53.0,
-   "win_chance": 48.9,
+   "win_chance": 48.8,
    "edge": -1.3,
    "side": "Under",
    "tiers": {
@@ -12787,7 +12797,7 @@
    },
    "conf": 22.1,
    "win_raw": 46.9,
-   "win_chance": 51.0,
+   "win_chance": 51.1,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -12849,7 +12859,7 @@
    },
    "conf": 59.9,
    "win_raw": 51.2,
-   "win_chance": 48.4,
+   "win_chance": 48.3,
    "edge": 4.2,
    "side": "Over",
    "tiers": {
@@ -12915,7 +12925,7 @@
    },
    "conf": 67.4,
    "win_raw": 56.3,
-   "win_chance": 50.7,
+   "win_chance": 50.6,
    "edge": 5.3,
    "side": "Over",
    "tiers": {
@@ -13042,7 +13052,7 @@
    },
    "conf": 61.5,
    "win_raw": 46.5,
-   "win_chance": 50.8,
+   "win_chance": 50.9,
    "edge": 5.8,
    "side": "Over",
    "tiers": {
@@ -13102,7 +13112,7 @@
    },
    "conf": 53.3,
    "win_raw": 61.0,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.8,
    "side": "Over",
    "tiers": {
@@ -13224,7 +13234,7 @@
    },
    "conf": 61.3,
    "win_raw": 53.8,
-   "win_chance": 49.3,
+   "win_chance": 49.2,
    "edge": 3.7,
    "side": "Over",
    "tiers": {
@@ -13346,7 +13356,7 @@
    },
    "conf": 49.7,
    "win_raw": 61.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
@@ -13548,12 +13558,12 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
-     4
+     1,
+     3
     ],
     "mid": [
-     0,
-     1
+     1,
+     2
     ],
     "soft": [
      2,
@@ -13604,7 +13614,7 @@
    },
    "conf": 46.5,
    "win_raw": 39.3,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
@@ -13664,7 +13674,7 @@
    },
    "conf": 69.9,
    "win_raw": 59.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.9,
    "side": "Under",
    "tiers": {
@@ -13728,7 +13738,7 @@
    },
    "conf": 24.2,
    "win_raw": 43.2,
-   "win_chance": 49.1,
+   "win_chance": 49.2,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -13789,7 +13799,7 @@
    },
    "conf": 78.0,
    "win_raw": 56.4,
-   "win_chance": 50.7,
+   "win_chance": 50.6,
    "edge": 1.5,
    "side": "Over",
    "tiers": {
@@ -13849,7 +13859,7 @@
    },
    "conf": 71.6,
    "win_raw": 55.7,
-   "win_chance": 50.3,
+   "win_chance": 50.2,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
@@ -14093,7 +14103,7 @@
    },
    "conf": 42.7,
    "win_raw": 58.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -14103,12 +14113,12 @@
      3
     ],
     "mid": [
-     3,
-     6
+     2,
+     4
     ],
     "soft": [
-     3,
-     5
+     4,
+     7
     ]
    }
   },
@@ -14217,7 +14227,7 @@
    },
    "conf": 73.7,
    "win_raw": 64.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -2.0,
    "side": "Under",
    "tiers": {
@@ -14227,11 +14237,11 @@
      5
     ],
     "mid": [
-     5,
+     6,
      8
     ],
     "soft": [
-     3,
+     2,
      5
     ]
    }
@@ -14283,7 +14293,7 @@
    },
    "conf": 77.1,
    "win_raw": 58.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.7,
    "side": "Over",
    "tiers": {
@@ -14294,11 +14304,11 @@
     ],
     "mid": [
      1,
-     5
+     4
     ],
     "soft": [
      2,
-     3
+     4
     ]
    }
   },
@@ -14415,7 +14425,7 @@
    },
    "conf": 32.6,
    "win_raw": 41.9,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 0.6,
    "side": "Over",
    "tiers": {
@@ -14492,11 +14502,11 @@
     ],
     "mid": [
      4,
-     6
+     4
     ],
     "soft": [
      1,
-     3
+     5
     ]
    }
   },
@@ -14546,7 +14556,7 @@
    },
    "conf": 57.8,
    "win_raw": 42.8,
-   "win_chance": 48.9,
+   "win_chance": 49.0,
    "edge": 1.7,
    "side": "Over",
    "tiers": {
@@ -14610,7 +14620,7 @@
    },
    "conf": 72.5,
    "win_raw": 59.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.7,
    "side": "Over",
    "tiers": {
@@ -14666,7 +14676,7 @@
    },
    "conf": 41.4,
    "win_raw": 58.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -14728,7 +14738,7 @@
    },
    "conf": 75.2,
    "win_raw": 56.9,
-   "win_chance": 51.0,
+   "win_chance": 50.9,
    "edge": 2.3,
    "side": "Over",
    "tiers": {
@@ -14738,12 +14748,12 @@
      9
     ],
     "mid": [
-     2,
-     6
+     1,
+     4
     ],
     "soft": [
-     0,
-     3
+     1,
+     5
     ]
    }
   },
@@ -14851,7 +14861,7 @@
    },
    "conf": 79.8,
    "win_raw": 56.0,
-   "win_chance": 50.5,
+   "win_chance": 50.4,
    "edge": 0.8,
    "side": "Over",
    "tiers": {
@@ -15037,7 +15047,7 @@
    },
    "conf": 82.6,
    "win_raw": 65.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.6,
    "side": "Under",
    "tiers": {
@@ -15101,7 +15111,7 @@
    },
    "conf": 86.2,
    "win_raw": 58.0,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -15165,7 +15175,7 @@
    },
    "conf": 31.2,
    "win_raw": 58.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -15227,7 +15237,7 @@
    },
    "conf": 71.6,
    "win_raw": 45.6,
-   "win_chance": 50.3,
+   "win_chance": 50.4,
    "edge": 0.5,
    "side": "Over",
    "tiers": {
@@ -15416,7 +15426,7 @@
    },
    "conf": 43.2,
    "win_raw": 60.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -15477,7 +15487,7 @@
    },
    "conf": 73.4,
    "win_raw": 63.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.7,
    "side": "Over",
    "tiers": {
@@ -15543,7 +15553,7 @@
    },
    "conf": 47.2,
    "win_raw": 54.2,
-   "win_chance": 49.5,
+   "win_chance": 49.4,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -15610,7 +15620,7 @@
    },
    "conf": 57.2,
    "win_raw": 64.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.4,
    "side": "Under",
    "tiers": {
@@ -15675,7 +15685,7 @@
    },
    "conf": 43.9,
    "win_raw": 60.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -15934,7 +15944,7 @@
    },
    "conf": 71.9,
    "win_raw": 65.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 6.0,
    "side": "Over",
    "tiers": {
@@ -16126,7 +16136,7 @@
    },
    "conf": 41.1,
    "win_raw": 60.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.3,
    "side": "Under",
    "tiers": {
@@ -16188,7 +16198,7 @@
    },
    "conf": 69.6,
    "win_raw": 61.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.1,
    "side": "Over",
    "tiers": {
@@ -16698,7 +16708,7 @@
    },
    "conf": 54.8,
    "win_raw": 60.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 5.5,
    "side": "Over",
    "tiers": {
@@ -16890,7 +16900,7 @@
    },
    "conf": 48.7,
    "win_raw": 63.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -1.2,
    "side": "Under",
    "tiers": {
@@ -16956,7 +16966,7 @@
    },
    "conf": 62.8,
    "win_raw": 60.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.9,
    "side": "Over",
    "tiers": {
@@ -17017,7 +17027,7 @@
    },
    "conf": 65.2,
    "win_raw": 55.3,
-   "win_chance": 50.1,
+   "win_chance": 50.0,
    "edge": 4.5,
    "side": "Over",
    "tiers": {
@@ -17259,7 +17269,7 @@
    },
    "conf": 64.1,
    "win_raw": 62.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 6.5,
    "side": "Over",
    "tiers": {
@@ -17382,7 +17392,7 @@
    },
    "conf": 36.8,
    "win_raw": 58.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.7,
    "side": "Under",
    "tiers": {
@@ -17572,17 +17582,17 @@
    },
    "conf": 72.5,
    "win_raw": 62.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 6.2,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
+     1,
      5
     ],
     "mid": [
-     4,
+     5,
      6
     ],
     "soft": [
@@ -17634,7 +17644,7 @@
    },
    "conf": 74.6,
    "win_raw": 65.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.6,
    "side": "Over",
    "tiers": {
@@ -17822,7 +17832,7 @@
    },
    "conf": 55.7,
    "win_raw": 59.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.9,
    "side": "Over",
    "tiers": {
@@ -17949,7 +17959,7 @@
    },
    "conf": 60.0,
    "win_raw": 64.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.5,
    "side": "Over",
    "tiers": {
@@ -18011,7 +18021,7 @@
    },
    "conf": 50.3,
    "win_raw": 57.5,
-   "win_chance": 51.3,
+   "win_chance": 51.1,
    "edge": 5.9,
    "side": "Over",
    "tiers": {
@@ -18203,7 +18213,7 @@
    },
    "conf": 36.1,
    "win_raw": 58.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.7,
    "side": "Under",
    "tiers": {
@@ -18330,7 +18340,7 @@
    },
    "conf": 62.6,
    "win_raw": 61.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.4,
    "side": "Over",
    "tiers": {
@@ -18389,7 +18399,7 @@
    },
    "conf": 26.6,
    "win_raw": 45.9,
-   "win_chance": 50.5,
+   "win_chance": 50.6,
    "edge": 0.9,
    "side": "Over",
    "tiers": {
@@ -18519,7 +18529,7 @@
    },
    "conf": 33.5,
    "win_raw": 57.4,
-   "win_chance": 51.2,
+   "win_chance": 51.1,
    "edge": -0.2,
    "side": "Under",
    "tiers": {
@@ -18652,12 +18662,12 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
-     5
+     1,
+     4
     ],
     "mid": [
-     2,
-     6
+     3,
+     7
     ],
     "soft": [
      5,
@@ -18714,17 +18724,17 @@
    },
    "conf": 53.7,
    "win_raw": 64.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
+     5,
      7
     ],
     "mid": [
-     6,
+     5,
      7
     ],
     "soft": [
@@ -18836,7 +18846,7 @@
    },
    "conf": 32.1,
    "win_raw": 53.0,
-   "win_chance": 48.9,
+   "win_chance": 48.8,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -18964,7 +18974,7 @@
    },
    "conf": 62.0,
    "win_raw": 54.5,
-   "win_chance": 49.7,
+   "win_chance": 49.6,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
@@ -19090,7 +19100,7 @@
    },
    "conf": 37.6,
    "win_raw": 61.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -19218,7 +19228,7 @@
    },
    "conf": 42.8,
    "win_raw": 55.0,
-   "win_chance": 50.0,
+   "win_chance": 49.9,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -19349,7 +19359,7 @@
    },
    "conf": 38.1,
    "win_raw": 39.9,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 0.3,
    "side": "Over",
    "tiers": {
@@ -19420,12 +19430,12 @@
      3
     ],
     "mid": [
-     4,
-     7
+     3,
+     6
     ],
     "soft": [
-     3,
-     9
+     4,
+     10
     ]
    }
   },
@@ -19473,7 +19483,7 @@
    },
    "conf": 55.1,
    "win_raw": 64.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.7,
    "side": "Under",
    "tiers": {
@@ -19598,7 +19608,7 @@
    },
    "conf": 21.1,
    "win_raw": 46.7,
-   "win_chance": 50.9,
+   "win_chance": 51.0,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -19664,7 +19674,7 @@
    },
    "conf": 20.4,
    "win_raw": 45.6,
-   "win_chance": 50.3,
+   "win_chance": 50.4,
    "edge": 0.2,
    "side": "Over",
    "tiers": {
@@ -19729,7 +19739,7 @@
    },
    "conf": 52.7,
    "win_raw": 62.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.4,
    "side": "Under",
    "tiers": {
@@ -19791,7 +19801,7 @@
    },
    "conf": 47.3,
    "win_raw": 57.7,
-   "win_chance": 51.3,
+   "win_chance": 51.1,
    "edge": 0.8,
    "side": "Over",
    "tiers": {
@@ -19856,7 +19866,7 @@
    },
    "conf": 44.5,
    "win_raw": 43.5,
-   "win_chance": 49.2,
+   "win_chance": 49.3,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -19918,7 +19928,7 @@
    },
    "conf": 59.2,
    "win_raw": 62.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -20111,7 +20121,7 @@
    },
    "conf": 78.9,
    "win_raw": 65.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -20174,7 +20184,7 @@
    },
    "conf": 31.3,
    "win_raw": 44.5,
-   "win_chance": 49.8,
+   "win_chance": 49.9,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -20237,7 +20247,7 @@
    },
    "conf": 55.1,
    "win_raw": 64.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -20365,7 +20375,7 @@
    },
    "conf": 74.3,
    "win_raw": 55.3,
-   "win_chance": 50.1,
+   "win_chance": 50.0,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -20429,7 +20439,7 @@
    },
    "conf": 77.1,
    "win_raw": 65.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
@@ -20625,7 +20635,7 @@
    },
    "conf": 31.2,
    "win_raw": 60.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -20652,7 +20662,7 @@
    "stat": "AST",
    "model": 7.2,
    "base": 7.0,
-   "matchup": 5.5,
+   "matchup": 5.6,
    "injury": 5.1,
    "inj_out": [
     "Steven Adams"
@@ -20690,7 +20700,7 @@
    },
    "conf": 54.2,
    "win_raw": 64.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -20700,12 +20710,12 @@
      3
     ],
     "mid": [
-     4,
-     7
+     3,
+     6
     ],
     "soft": [
-     6,
-     7
+     7,
+     8
     ]
    }
   },
@@ -20759,7 +20769,7 @@
    },
    "conf": 58.3,
    "win_raw": 57.4,
-   "win_chance": 51.2,
+   "win_chance": 51.1,
    "edge": 0.8,
    "side": "Over",
    "tiers": {
@@ -20820,7 +20830,7 @@
    },
    "conf": 53.9,
    "win_raw": 60.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.5,
    "side": "Over",
    "tiers": {
@@ -20847,7 +20857,7 @@
    "stat": "AST",
    "model": 6.4,
    "base": 6.3,
-   "matchup": -4.3,
+   "matchup": -4.2,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -20916,7 +20926,7 @@
    "stat": "AST",
    "model": 3.9,
    "base": 4.0,
-   "matchup": -5.9,
+   "matchup": -6.0,
    "injury": 2.5,
    "inj_out": [
     "Steven Adams"
@@ -20954,7 +20964,7 @@
    },
    "conf": 49.9,
    "win_raw": 54.2,
-   "win_chance": 49.5,
+   "win_chance": 49.4,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -21015,7 +21025,7 @@
    },
    "conf": 56.9,
    "win_raw": 65.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
@@ -21079,7 +21089,7 @@
    },
    "conf": 43.9,
    "win_raw": 60.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -21106,7 +21116,7 @@
    "stat": "AST",
    "model": 1.5,
    "base": 1.5,
-   "matchup": -4.3,
+   "matchup": -4.2,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -21212,7 +21222,7 @@
    },
    "conf": 42.3,
    "win_raw": 55.5,
-   "win_chance": 50.2,
+   "win_chance": 50.1,
    "edge": -1.1,
    "side": "Under",
    "tiers": {
@@ -21239,7 +21249,7 @@
    "stat": "PTS",
    "model": 22.9,
    "base": 22.6,
-   "matchup": 3.2,
+   "matchup": 3.1,
    "injury": 2.5,
    "inj_out": [
     "Steven Adams"
@@ -21273,7 +21283,7 @@
    },
    "conf": 56.8,
    "win_raw": 63.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.4,
    "side": "Over",
    "tiers": {
@@ -21334,7 +21344,7 @@
    },
    "conf": 51.4,
    "win_raw": 56.6,
-   "win_chance": 50.8,
+   "win_chance": 50.7,
    "edge": 1.8,
    "side": "Over",
    "tiers": {
@@ -21361,7 +21371,7 @@
    "stat": "PTS",
    "model": 16.0,
    "base": 16.2,
-   "matchup": 0.8,
+   "matchup": 0.9,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -21467,7 +21477,7 @@
    },
    "conf": 41.9,
    "win_raw": 56.0,
-   "win_chance": 50.5,
+   "win_chance": 50.4,
    "edge": -1.4,
    "side": "Under",
    "tiers": {
@@ -21494,7 +21504,7 @@
    "stat": "PTS",
    "model": 16.4,
    "base": 16.0,
-   "matchup": -3.1,
+   "matchup": -3.0,
    "injury": 2.8,
    "inj_out": [
     "Steven Adams"
@@ -21532,7 +21542,7 @@
    },
    "conf": 44.4,
    "win_raw": 52.7,
-   "win_chance": 48.8,
+   "win_chance": 48.7,
    "edge": 0.9,
    "side": "Over",
    "tiers": {
@@ -21559,7 +21569,7 @@
    "stat": "PTS",
    "model": 13.4,
    "base": 13.3,
-   "matchup": 3.2,
+   "matchup": 3.1,
    "injury": 2.6,
    "inj_out": [
     "Steven Adams"
@@ -21658,7 +21668,7 @@
    },
    "conf": 64.0,
    "win_raw": 64.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.9,
    "side": "Over",
    "tiers": {
@@ -21750,7 +21760,7 @@
    "stat": "PTS",
    "model": 10.3,
    "base": 10.5,
-   "matchup": 3.1,
+   "matchup": 3.0,
    "injury": 2.6,
    "inj_out": [
     "Steven Adams"
@@ -21878,7 +21888,7 @@
    "stat": "PTS",
    "model": 7.6,
    "base": 7.7,
-   "matchup": -3.6,
+   "matchup": -3.5,
    "injury": 2.5,
    "inj_out": [
     "Steven Adams"
@@ -22046,7 +22056,7 @@
    },
    "conf": 33.8,
    "win_raw": 53.7,
-   "win_chance": 49.3,
+   "win_chance": 49.2,
    "edge": -0.8,
    "side": "Under",
    "tiers": {
@@ -22073,7 +22083,7 @@
    "stat": "PA",
    "model": 28.4,
    "base": 28.2,
-   "matchup": -1.0,
+   "matchup": -0.9,
    "injury": 5.1,
    "inj_out": [
     "Steven Adams"
@@ -22111,7 +22121,7 @@
    },
    "conf": 49.6,
    "win_raw": 61.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.9,
    "side": "Over",
    "tiers": {
@@ -22121,12 +22131,12 @@
      5
     ],
     "mid": [
-     3,
-     4
+     2,
+     3
     ],
     "soft": [
-     5,
-     8
+     6,
+     9
     ]
    }
   },
@@ -22136,9 +22146,9 @@
    "opp": "PHI",
    "game": "PHI@HOU",
    "stat": "PA",
-   "model": 26.9,
-   "base": 26.7,
-   "matchup": 1.7,
+   "model": 26.8,
+   "base": 26.6,
+   "matchup": 1.6,
    "injury": 2.5,
    "inj_out": [
     "Steven Adams"
@@ -22170,10 +22180,10 @@
      15
     ]
    },
-   "conf": 46.0,
+   "conf": 45.3,
    "win_raw": 57.0,
-   "win_chance": 51.0,
-   "edge": 2.4,
+   "win_chance": 50.9,
+   "edge": 2.3,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -22237,7 +22247,7 @@
    },
    "conf": 38.4,
    "win_raw": 59.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -22264,7 +22274,7 @@
    "stat": "PA",
    "model": 19.4,
    "base": 18.9,
-   "matchup": -3.0,
+   "matchup": -2.9,
    "injury": 2.8,
    "inj_out": [
     "Steven Adams"
@@ -22366,7 +22376,7 @@
    },
    "conf": 48.7,
    "win_raw": 59.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -1.9,
    "side": "Under",
    "tiers": {
@@ -22431,7 +22441,7 @@
    },
    "conf": 56.2,
    "win_raw": 63.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.9,
    "side": "Over",
    "tiers": {
@@ -22458,7 +22468,7 @@
    "stat": "PA",
    "model": 15.1,
    "base": 15.0,
-   "matchup": 2.0,
+   "matchup": 1.9,
    "injury": 2.6,
    "inj_out": [
     "Steven Adams"
@@ -22496,7 +22506,7 @@
    },
    "conf": 36.7,
    "win_raw": 52.8,
-   "win_chance": 48.8,
+   "win_chance": 48.7,
    "edge": -0.4,
    "side": "Under",
    "tiers": {
@@ -22617,7 +22627,7 @@
    },
    "conf": 45.3,
    "win_raw": 57.7,
-   "win_chance": 51.3,
+   "win_chance": 51.1,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -22686,7 +22696,7 @@
    },
    "conf": 53.3,
    "win_raw": 62.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -2.5,
    "side": "Under",
    "tiers": {
@@ -22751,18 +22761,18 @@
    },
    "conf": 39.4,
    "win_raw": 54.5,
-   "win_chance": 49.7,
+   "win_chance": 49.6,
    "edge": 1.2,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
      3,
-     5
+     4
     ],
     "mid": [
      4,
-     6
+     7
     ],
     "soft": [
      3,
@@ -22778,7 +22788,7 @@
    "stat": "PR",
    "model": 29.2,
    "base": 28.7,
-   "matchup": 2.6,
+   "matchup": 2.5,
    "injury": 2.8,
    "inj_out": [
     "Steven Adams"
@@ -22812,7 +22822,7 @@
    },
    "conf": 51.8,
    "win_raw": 60.3,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.7,
    "side": "Over",
    "tiers": {
@@ -22942,7 +22952,7 @@
    },
    "conf": 57.1,
    "win_raw": 59.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.1,
    "side": "Over",
    "tiers": {
@@ -23007,7 +23017,7 @@
    },
    "conf": 34.3,
    "win_raw": 50.9,
-   "win_chance": 48.8,
+   "win_chance": 48.7,
    "edge": -1.4,
    "side": "Under",
    "tiers": {
@@ -23034,7 +23044,7 @@
    "stat": "PR",
    "model": 16.7,
    "base": 16.8,
-   "matchup": 0.2,
+   "matchup": 0.3,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -23071,7 +23081,7 @@
    },
    "conf": 50.5,
    "win_raw": 59.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -1.8,
    "side": "Under",
    "tiers": {
@@ -23098,7 +23108,7 @@
    "stat": "PR",
    "model": 16.1,
    "base": 16.4,
-   "matchup": -3.2,
+   "matchup": -3.1,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -23201,7 +23211,7 @@
    },
    "conf": 54.1,
    "win_raw": 62.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.5,
    "side": "Over",
    "tiers": {
@@ -23333,7 +23343,7 @@
    },
    "conf": 39.0,
    "win_raw": 59.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.5,
    "side": "Under",
    "tiers": {
@@ -23394,7 +23404,7 @@
    },
    "conf": 18.2,
    "win_raw": 43.8,
-   "win_chance": 49.4,
+   "win_chance": 49.5,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -23421,7 +23431,7 @@
    "stat": "PRA",
    "model": 37.8,
    "base": 37.6,
-   "matchup": -1.6,
+   "matchup": -1.5,
    "injury": 5.4,
    "inj_out": [
     "Steven Adams"
@@ -23459,7 +23469,7 @@
    },
    "conf": 33.0,
    "win_raw": 54.3,
-   "win_chance": 49.6,
+   "win_chance": 49.5,
    "edge": 1.3,
    "side": "Over",
    "tiers": {
@@ -23528,7 +23538,7 @@
    },
    "conf": 47.1,
    "win_raw": 60.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -2.3,
    "side": "Under",
    "tiers": {
@@ -23589,7 +23599,7 @@
    },
    "conf": 50.4,
    "win_raw": 58.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 3.6,
    "side": "Over",
    "tiers": {
@@ -23654,7 +23664,7 @@
    },
    "conf": 18.0,
    "win_raw": 41.0,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -23784,7 +23794,7 @@
    },
    "conf": 39.3,
    "win_raw": 54.1,
-   "win_chance": 49.5,
+   "win_chance": 49.4,
    "edge": -1.7,
    "side": "Under",
    "tiers": {
@@ -23811,7 +23821,7 @@
    "stat": "PRA",
    "model": 18.5,
    "base": 18.3,
-   "matchup": -0.2,
+   "matchup": -0.1,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -23913,7 +23923,7 @@
    },
    "conf": 49.0,
    "win_raw": 61.7,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.4,
    "side": "Over",
    "tiers": {
@@ -23940,7 +23950,7 @@
    "stat": "PRA",
    "model": 18.0,
    "base": 18.0,
-   "matchup": 1.2,
+   "matchup": 1.1,
    "injury": 2.9,
    "inj_out": [
     "Steven Adams"
@@ -23977,7 +23987,7 @@
    },
    "conf": 62.0,
    "win_raw": 62.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 2.5,
    "side": "Over",
    "tiers": {
@@ -24163,7 +24173,7 @@
    },
    "conf": 23.4,
    "win_raw": 45.1,
-   "win_chance": 50.1,
+   "win_chance": 50.2,
    "edge": 0.8,
    "side": "Over",
    "tiers": {
@@ -24234,12 +24244,12 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     4,
-     6
+     3,
+     4
     ],
     "mid": [
-     2,
-     4
+     3,
+     6
     ],
     "soft": [
      3,
@@ -24255,7 +24265,7 @@
    "stat": "REB",
    "model": 8.2,
    "base": 8.1,
-   "matchup": 5.4,
+   "matchup": 5.3,
    "injury": 4.2,
    "inj_out": [
     "Steven Adams"
@@ -24293,7 +24303,7 @@
    },
    "conf": 82.6,
    "win_raw": 63.9,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.7,
    "side": "Over",
    "tiers": {
@@ -24362,7 +24372,7 @@
    },
    "conf": 26.3,
    "win_raw": 43.5,
-   "win_chance": 49.2,
+   "win_chance": 49.4,
    "edge": 0.3,
    "side": "Over",
    "tiers": {
@@ -24387,8 +24397,8 @@
    "opp": "PHI",
    "game": "PHI@HOU",
    "stat": "REB",
-   "model": 5.7,
-   "base": 5.9,
+   "model": 5.8,
+   "base": 6.0,
    "matchup": 0.4,
    "injury": 3.9,
    "inj_out": [
@@ -24425,10 +24435,10 @@
      15
     ]
    },
-   "conf": 57.9,
+   "conf": 55.1,
    "win_raw": 63.2,
-   "win_chance": 51.3,
-   "edge": -0.8,
+   "win_chance": 51.2,
+   "edge": -0.7,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -24492,7 +24502,7 @@
    },
    "conf": 41.3,
    "win_raw": 58.4,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.3,
    "side": "Under",
    "tiers": {
@@ -24580,7 +24590,7 @@
    "stat": "REB",
    "model": 5.5,
    "base": 5.7,
-   "matchup": -0.3,
+   "matchup": -0.2,
    "injury": 3.8,
    "inj_out": [
     "Steven Adams"
@@ -24617,7 +24627,7 @@
    },
    "conf": 70.2,
    "win_raw": 62.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.0,
    "side": "Over",
    "tiers": {
@@ -24681,7 +24691,7 @@
    },
    "conf": 22.6,
    "win_raw": 39.8,
-   "win_chance": 48.7,
+   "win_chance": 48.8,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -24746,7 +24756,7 @@
    },
    "conf": 76.2,
    "win_raw": 62.8,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.9,
    "side": "Under",
    "tiers": {
@@ -24936,7 +24946,7 @@
    },
    "conf": 36.2,
    "win_raw": 45.7,
-   "win_chance": 50.4,
+   "win_chance": 50.5,
    "edge": 0.2,
    "side": "Over",
    "tiers": {
@@ -25001,7 +25011,7 @@
    },
    "conf": 44.9,
    "win_raw": 65.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 1.1,
    "side": "Over",
    "tiers": {
@@ -25012,11 +25022,11 @@
     ],
     "mid": [
      4,
-     5
+     4
     ],
     "soft": [
      5,
-     8
+     9
     ]
    }
   },
@@ -25093,7 +25103,7 @@
    "stat": "RA",
    "model": 11.2,
    "base": 11.0,
-   "matchup": 3.2,
+   "matchup": 3.1,
    "injury": 3.8,
    "inj_out": [
     "Steven Adams"
@@ -25127,7 +25137,7 @@
    },
    "conf": 42.2,
    "win_raw": 51.2,
-   "win_chance": 48.4,
+   "win_chance": 48.3,
    "edge": 0.7,
    "side": "Over",
    "tiers": {
@@ -25188,7 +25198,7 @@
    },
    "conf": 31.5,
    "win_raw": 44.3,
-   "win_chance": 49.6,
+   "win_chance": 49.7,
    "edge": 0.6,
    "side": "Over",
    "tiers": {
@@ -25199,11 +25209,11 @@
     ],
     "mid": [
      4,
-     9
+     8
     ],
     "soft": [
      0,
-     5
+     6
     ]
    }
   },
@@ -25253,7 +25263,7 @@
    },
    "conf": 43.5,
    "win_raw": 61.1,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.7,
    "side": "Under",
    "tiers": {
@@ -25325,11 +25335,11 @@
     ],
     "mid": [
      5,
-     9
+     8
     ],
     "soft": [
      1,
-     5
+     6
     ]
    }
   },
@@ -25379,7 +25389,7 @@
    },
    "conf": 21.1,
    "win_raw": 43.3,
-   "win_chance": 49.1,
+   "win_chance": 49.3,
    "edge": 0.0,
    "side": "Under",
    "tiers": {
@@ -25443,7 +25453,7 @@
    },
    "conf": 27.8,
    "win_raw": 44.0,
-   "win_chance": 49.5,
+   "win_chance": 49.6,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -25636,7 +25646,7 @@
    },
    "conf": 71.6,
    "win_raw": 54.6,
-   "win_chance": 49.8,
+   "win_chance": 49.7,
    "edge": 0.6,
    "side": "Over",
    "tiers": {
@@ -25701,7 +25711,7 @@
    },
    "conf": 69.1,
    "win_raw": 62.6,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -25797,7 +25807,7 @@
    "stat": "3PM",
    "model": 1.6,
    "base": 1.6,
-   "matchup": -2.2,
+   "matchup": -2.4,
    "injury": 2.6,
    "inj_out": [
     "Steven Adams"
@@ -25831,7 +25841,7 @@
    },
    "conf": 43.2,
    "win_raw": 55.2,
-   "win_chance": 50.1,
+   "win_chance": 50.0,
    "edge": 0.1,
    "side": "Over",
    "tiers": {
@@ -25858,7 +25868,7 @@
    "stat": "3PM",
    "model": 1.9,
    "base": 1.9,
-   "matchup": -6.5,
+   "matchup": -6.6,
    "injury": 2.5,
    "inj_out": [
     "Steven Adams"
@@ -25892,7 +25902,7 @@
    },
    "conf": 69.8,
    "win_raw": 58.0,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": 0.4,
    "side": "Over",
    "tiers": {
@@ -25961,7 +25971,7 @@
    },
    "conf": 47.8,
    "win_raw": 59.5,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -25988,7 +25998,7 @@
    "stat": "3PM",
    "model": 1.8,
    "base": 1.7,
-   "matchup": -2.1,
+   "matchup": -2.3,
    "injury": 2.5,
    "inj_out": [
     "Steven Adams"
@@ -26049,7 +26059,7 @@
    "stat": "3PM",
    "model": 1.8,
    "base": 1.8,
-   "matchup": -1.9,
+   "matchup": -2.0,
    "injury": 20.0,
    "inj_out": [
     "Dean Wade",
@@ -26090,7 +26100,7 @@
    },
    "conf": 66.3,
    "win_raw": 48.2,
-   "win_chance": 51.7,
+   "win_chance": 51.8,
    "edge": 0.3,
    "side": "Over",
    "tiers": {
@@ -26151,7 +26161,7 @@
    },
    "conf": 51.8,
    "win_raw": 63.2,
-   "win_chance": 51.3,
+   "win_chance": 51.2,
    "edge": -0.1,
    "side": "Under",
    "tiers": {
@@ -26178,7 +26188,7 @@
    "stat": "3PM",
    "model": 1.2,
    "base": 1.2,
-   "matchup": -2.0,
+   "matchup": -2.3,
    "injury": 2.6,
    "inj_out": [
     "Steven Adams"
@@ -26299,7 +26309,7 @@
    "stat": "3PM",
    "model": 0.4,
    "base": 0.4,
-   "matchup": -5.9,
+   "matchup": -6.0,
    "injury": 2.8,
    "inj_out": [
     "Steven Adams"
@@ -26506,17 +26516,17 @@
    "game": "MIA@CLE"
   },
   {
-   "player": "Cade Cunningham",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "reason": "Knee",
-   "game": "ORL@DET"
-  },
-  {
    "player": "Duncan Robinson",
    "team": "DET",
    "status": "Out",
    "reason": "Left Quadriceps",
+   "game": "ORL@DET"
+  },
+  {
+   "player": "Cade Cunningham",
+   "team": "DET",
+   "status": "Out",
+   "reason": "Knee",
    "game": "ORL@DET"
   },
   {
@@ -26544,7 +26554,7 @@
    "player": "Gui Santos",
    "team": "GSW",
    "status": "Day-To-Day",
-   "reason": "Knee",
+   "reason": "Left Knee",
    "game": "LAC@GSW"
   },
   {
@@ -26709,9 +26719,16 @@
    "game": "OKC@MIL"
   },
   {
-   "player": "LaMelo Ball",
+   "player": "Rudy Gobert",
    "team": "MIN",
    "status": "Day-To-Day",
+   "reason": "Right Foot",
+   "game": "MIN@SAC"
+  },
+  {
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "status": "Out",
    "reason": "Left Ankle",
    "game": "MIN@SAC"
   },
@@ -26842,17 +26859,17 @@
    "game": "OKC@MIL"
   },
   {
-   "player": "Anthony Black",
+   "player": "Kevin Porter Jr.",
    "team": "ORL",
-   "status": "Out",
-   "reason": "Back",
+   "status": "Day-To-Day",
+   "reason": "Not Injury Related",
    "game": "ORL@DET"
   },
   {
-   "player": "Kevin Porter Jr.",
+   "player": "Anthony Black",
    "team": "ORL",
-   "status": "Out",
-   "reason": "Not Injury Related",
+   "status": "Day-To-Day",
+   "reason": "Back",
    "game": "ORL@DET"
   },
   {
@@ -26888,13 +26905,6 @@
    "team": "PHI",
    "status": "Out",
    "reason": "Hamstring",
-   "game": "PHI@HOU"
-  },
-  {
-   "player": "Kentavious Caldwell-Pope",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "reason": "Left Hand",
    "game": "PHI@HOU"
   },
   {
@@ -26940,9 +26950,23 @@
    "game": "PHX@UTA"
   },
   {
+   "player": "Ja Morant",
+   "team": "POR",
+   "status": "Out",
+   "reason": "Left Hamstring",
+   "game": "NOP@POR"
+  },
+  {
+   "player": "Yang Hansen",
+   "team": "POR",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "NOP@POR"
+  },
+  {
    "player": "Damian Lillard",
    "team": "POR",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Right Calf",
    "game": "NOP@POR"
   },
@@ -26958,13 +26982,6 @@
    "team": "POR",
    "status": "Out",
    "reason": "Left Ankle",
-   "game": "NOP@POR"
-  },
-  {
-   "player": "Ja Morant",
-   "team": "POR",
-   "status": "Out",
-   "reason": "Left Hamstring",
    "game": "NOP@POR"
   },
   {
@@ -27017,6 +27034,20 @@
    "game": "BOS@SAS"
   },
   {
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "reason": "Right Foot",
+   "game": "DEN@TOR"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "reason": "Left Knee",
+   "game": "DEN@TOR"
+  },
+  {
    "player": "Ja'Kobe Walter",
    "team": "TOR",
    "status": "Day-To-Day",
@@ -27038,17 +27069,17 @@
    "game": "DEN@TOR"
   },
   {
-   "player": "Svi Mykhailiuk",
-   "team": "UTA",
-   "status": "Day-To-Day",
-   "reason": "Left Calf",
-   "game": "PHX@UTA"
-  },
-  {
    "player": "Mo Bamba",
    "team": "UTA",
    "status": "Day-To-Day",
    "reason": "Illness",
+   "game": "PHX@UTA"
+  },
+  {
+   "player": "Svi Mykhailiuk",
+   "team": "UTA",
+   "status": "Day-To-Day",
+   "reason": "Left Calf",
    "game": "PHX@UTA"
   },
   {
@@ -27064,44 +27095,9 @@
    "status": "Out",
    "reason": "Right Knee",
    "game": "PHX@UTA"
-  },
-  {
-   "player": "Anthony Davis",
-   "team": "WAS",
-   "status": "Out",
-   "reason": "Illness",
-   "game": "ORL@WAS"
-  },
-  {
-   "player": "Tristan Vukcevic",
-   "team": "WAS",
-   "status": "Out",
-   "reason": "Left Hip",
-   "game": "ORL@WAS"
-  },
-  {
-   "player": "Reece Beekman",
-   "team": "WAS",
-   "status": "Out",
-   "reason": "Shoulder",
-   "game": "ORL@WAS"
-  },
-  {
-   "player": "Justin Champagnie",
-   "team": "WAS",
-   "status": "Out",
-   "reason": "Right Foot",
-   "game": "ORL@WAS"
-  },
-  {
-   "player": "Jamir Watkins",
-   "team": "WAS",
-   "status": "Out",
-   "reason": "Left Knee",
-   "game": "ORL@WAS"
   }
  ],
- "injuries_updated": "11/28 07:00 PM ET",
+ "injuries_updated": "11/28 08:30 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -27204,75 +27200,75 @@
    "Joel Embiid|3PM": 0.34,
    "Javonte Green|3PM": 0.22,
    "LeBron James|3PM": 0.92,
-   "Trae Young|AST": 1.79,
+   "Trae Young|AST": 0.62,
    "Dyson Daniels|AST": -0.68,
-   "Kyshawn George|AST": -0.83,
+   "Kyshawn George|AST": -0.7,
    "CJ McCollum|AST": -1.34,
    "Nickeil Alexander-Walker|AST": -0.15,
    "Onyeka Okongwu|AST": -0.75,
-   "AJ Dybantsa|AST": 2.32,
+   "AJ Dybantsa|AST": 1.29,
    "Anthony Davis|AST": -0.37,
-   "Alex Sarr|AST": -0.07,
+   "Alex Sarr|AST": -0.14,
    "Anthony Davis|BLK": 0.6,
    "Alex Sarr|BLK": 0.0,
    "Anthony Davis|PTS": 2.14,
    "Nickeil Alexander-Walker|PTS": -3.2,
-   "Trae Young|PTS": -1.43,
-   "AJ Dybantsa|PTS": 2.39,
+   "Trae Young|PTS": -0.34,
+   "AJ Dybantsa|PTS": -0.01,
    "CJ McCollum|PTS": 2.71,
-   "Kyshawn George|PTS": 1.59,
+   "Kyshawn George|PTS": -1.59,
    "Onyeka Okongwu|PTS": -6.24,
    "Aaron Wiggins|PTS": -3.06,
    "Dyson Daniels|PTS": -2.37,
-   "Alex Sarr|PTS": -2.73,
+   "Alex Sarr|PTS": -3.23,
    "Luguentz Dort|PTS": 0.64,
    "Tre Johnson|PTS": -2.29,
-   "Bilal Coulibaly|PTS": 1.98,
-   "Trae Young|PA": 0.42,
+   "Bilal Coulibaly|PTS": 3.61,
+   "Trae Young|PA": 0.32,
    "Anthony Davis|PA": 1.78,
    "Nickeil Alexander-Walker|PA": -3.33,
    "CJ McCollum|PA": -0.15,
-   "AJ Dybantsa|PA": 4.71,
-   "Kyshawn George|PA": 0.74,
+   "AJ Dybantsa|PA": 1.29,
+   "Kyshawn George|PA": -2.33,
    "Onyeka Okongwu|PA": -6.99,
    "Dyson Daniels|PA": -3.05,
-   "Alex Sarr|PA": -2.23,
+   "Alex Sarr|PA": -2.94,
    "Anthony Davis|PR": 2.29,
    "Nickeil Alexander-Walker|PR": -3.55,
-   "AJ Dybantsa|PR": 4.56,
+   "AJ Dybantsa|PR": 0.7,
    "Onyeka Okongwu|PR": -7.96,
-   "Trae Young|PR": -2.21,
-   "Kyshawn George|PR": 2.85,
+   "Trae Young|PR": -0.77,
+   "Kyshawn George|PR": -0.89,
    "CJ McCollum|PR": 0.64,
    "Dyson Daniels|PR": -3.17,
-   "Alex Sarr|PR": -5.22,
-   "Bilal Coulibaly|PR": 1.73,
+   "Alex Sarr|PR": -6.11,
+   "Bilal Coulibaly|PR": 2.8,
    "Anthony Davis|PRA": 1.91,
-   "Trae Young|PRA": -0.43,
+   "Trae Young|PRA": -0.15,
    "Nickeil Alexander-Walker|PRA": -3.64,
    "Onyeka Okongwu|PRA": -8.71,
-   "AJ Dybantsa|PRA": 6.89,
-   "Kyshawn George|PRA": 2.01,
+   "AJ Dybantsa|PRA": 2.03,
+   "Kyshawn George|PRA": -1.59,
    "CJ McCollum|PRA": -0.72,
    "Dyson Daniels|PRA": -3.82,
-   "Alex Sarr|PRA": -5.54,
+   "Alex Sarr|PRA": -6.4,
    "Anthony Davis|REB": 0.14,
    "Onyeka Okongwu|REB": -1.72,
-   "Alex Sarr|REB": -2.49,
+   "Alex Sarr|REB": -2.88,
    "Dyson Daniels|REB": -0.82,
-   "AJ Dybantsa|REB": 2.16,
-   "Kyshawn George|REB": 1.29,
-   "Bilal Coulibaly|REB": -0.22,
+   "AJ Dybantsa|REB": 0.7,
+   "Kyshawn George|REB": 0.72,
+   "Bilal Coulibaly|REB": -0.78,
    "Nickeil Alexander-Walker|REB": -0.35,
    "CJ McCollum|REB": -0.53,
-   "Trae Young|REB": -0.82,
+   "Trae Young|REB": -0.45,
    "Anthony Davis|RA": -0.2,
-   "Trae Young|RA": 1.0,
+   "Trae Young|RA": 0.19,
    "Dyson Daniels|RA": -1.49,
    "Onyeka Okongwu|RA": -2.49,
-   "Kyshawn George|RA": 0.41,
-   "Alex Sarr|RA": -3.46,
-   "AJ Dybantsa|RA": 4.46,
+   "Kyshawn George|RA": -0.01,
+   "Alex Sarr|RA": -3.65,
+   "AJ Dybantsa|RA": 1.98,
    "Nickeil Alexander-Walker|RA": -0.46,
    "CJ McCollum|RA": -1.85,
    "Dyson Daniels|STL": -0.93,
@@ -27281,15 +27277,15 @@
    "Trae Young|STL": 0.3,
    "AJ Dybantsa|STL": -0.42,
    "Nickeil Alexander-Walker|3PM": -1.01,
-   "Trae Young|3PM": -0.0,
+   "Trae Young|3PM": 0.48,
    "Aaron Wiggins|3PM": -0.54,
    "CJ McCollum|3PM": -0.27,
-   "Kyshawn George|3PM": 0.65,
+   "Kyshawn George|3PM": -0.63,
    "Luguentz Dort|3PM": -0.36,
-   "AJ Dybantsa|3PM": 0.26,
+   "AJ Dybantsa|3PM": 0.42,
    "Onyeka Okongwu|3PM": -0.81,
    "Tre Johnson|3PM": -0.24,
-   "Alex Sarr|3PM": 0.16,
+   "Alex Sarr|3PM": -0.13,
    "Anthony Davis|3PM": -0.24,
    "Derrick White|AST": -1.68,
    "Payton Pritchard|AST": -1.12,
@@ -28272,60 +28268,60 @@
    "Bobby Portis|3PM": 0.07,
    "Bam Adebayo|3PM": 0.21,
    "Kris Dunn|3PM": -0.39,
-   "Franz Wagner|AST": -1.43,
+   "Franz Wagner|AST": -1.93,
    "Anthony Black|AST": -1.95,
-   "Desmond Bane|AST": 1.2,
+   "Desmond Bane|AST": 1.14,
    "Oso Ighodaro|AST": 0.87,
    "Jase Richardson|AST": -0.66,
    "Tristan da Silva|AST": -0.23,
-   "Wendell Carter Jr.|AST": 0.53,
-   "Franz Wagner|PTS": -2.02,
-   "Desmond Bane|PTS": 0.56,
+   "Wendell Carter Jr.|AST": 1.0,
+   "Franz Wagner|PTS": -3.18,
+   "Desmond Bane|PTS": -3.93,
    "Anthony Black|PTS": -5.29,
-   "Tristan da Silva|PTS": -0.43,
-   "Wendell Carter Jr.|PTS": -2.31,
+   "Tristan da Silva|PTS": 1.35,
+   "Wendell Carter Jr.|PTS": -0.69,
    "Jase Richardson|PTS": -1.49,
    "Jamal Cain|PTS": -3.77,
    "Oso Ighodaro|PTS": 0.54,
-   "Franz Wagner|PA": -3.43,
-   "Desmond Bane|PA": 1.78,
+   "Franz Wagner|PA": -5.1,
+   "Desmond Bane|PA": -2.8,
    "Anthony Black|PA": -7.22,
    "Tristan da Silva|PA": -2.26,
-   "Wendell Carter Jr.|PA": -1.44,
+   "Wendell Carter Jr.|PA": 0.55,
    "Jase Richardson|PA": -2.13,
    "Oso Ighodaro|PA": 1.39,
-   "Franz Wagner|PR": -1.13,
-   "Desmond Bane|PR": -0.95,
-   "Wendell Carter Jr.|PR": -2.25,
+   "Franz Wagner|PR": -3.73,
+   "Desmond Bane|PR": -5.38,
+   "Wendell Carter Jr.|PR": -1.48,
    "Anthony Black|PR": -6.38,
-   "Tristan da Silva|PR": -1.56,
+   "Tristan da Silva|PR": 0.32,
    "Oso Ighodaro|PR": -0.07,
    "Jase Richardson|PR": -1.64,
-   "Franz Wagner|PRA": -2.53,
-   "Desmond Bane|PRA": 0.28,
+   "Franz Wagner|PRA": -5.61,
+   "Desmond Bane|PRA": -4.24,
    "Anthony Black|PRA": -8.32,
-   "Wendell Carter Jr.|PRA": -1.37,
+   "Wendell Carter Jr.|PRA": -0.27,
    "Tristan da Silva|PRA": -3.37,
    "Oso Ighodaro|PRA": 0.78,
    "Jase Richardson|PRA": -2.29,
-   "Wendell Carter Jr.|REB": 0.08,
-   "Franz Wagner|REB": 0.89,
+   "Wendell Carter Jr.|REB": -0.78,
+   "Franz Wagner|REB": -0.55,
    "Oso Ighodaro|REB": -0.63,
    "Anthony Black|REB": -1.11,
-   "Desmond Bane|REB": -1.53,
-   "Tristan da Silva|REB": -1.12,
+   "Desmond Bane|REB": -1.46,
+   "Tristan da Silva|REB": -0.99,
    "Jase Richardson|REB": -0.16,
-   "Franz Wagner|RA": -0.56,
-   "Wendell Carter Jr.|RA": 0.95,
+   "Franz Wagner|RA": -2.49,
+   "Wendell Carter Jr.|RA": 0.42,
    "Anthony Black|RA": -3.03,
    "Oso Ighodaro|RA": 0.23,
    "Desmond Bane|RA": -0.29,
    "Tristan da Silva|RA": -1.35,
    "Jase Richardson|RA": -0.81,
-   "Desmond Bane|3PM": 0.08,
-   "Tristan da Silva|3PM": 0.18,
+   "Desmond Bane|3PM": -1.05,
+   "Tristan da Silva|3PM": 0.82,
    "Anthony Black|3PM": -0.56,
-   "Franz Wagner|3PM": -0.62,
+   "Franz Wagner|3PM": -0.55,
    "Jase Richardson|3PM": -0.39,
    "Jamal Cain|3PM": -0.06,
    "Wendell Carter Jr.|3PM": -0.08,
@@ -28928,14 +28924,14 @@
    "Quenton Jackson|PTS": -3.53,
    "Quenton Jackson|PR": -4.69,
    "Quenton Jackson|REB": -1.18,
-   "Jalen Suggs|AST": -0.87,
-   "Jalen Suggs|PTS": -0.46,
-   "Jalen Suggs|PA": -1.33,
-   "Jalen Suggs|PR": -0.7,
-   "Jalen Suggs|PRA": -1.57,
-   "Jalen Suggs|REB": -0.24,
-   "Jalen Suggs|RA": -1.13,
-   "Jalen Suggs|3PM": -0.03,
+   "Jalen Suggs|AST": 1.1,
+   "Jalen Suggs|PTS": -0.11,
+   "Jalen Suggs|PA": 0.99,
+   "Jalen Suggs|PR": 0.35,
+   "Jalen Suggs|PRA": 1.45,
+   "Jalen Suggs|REB": 0.46,
+   "Jalen Suggs|RA": 1.55,
+   "Jalen Suggs|3PM": 0.19,
    "Bobby Portis|AST": -0.59,
    "Bobby Portis|PA": 0.75,
    "Bobby Portis|PRA": 1.0,
@@ -29233,7 +29229,7 @@
    "Charles Bassey|RA": -0.63
   },
   "team": [],
-  "games_learned": 174,
+  "games_learned": 175,
   "history": [],
   "alpha": 0.138
  },
@@ -29246,148 +29242,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-17T01:54",
-   "games": [
-    {
-     "id": "NYK@TOR",
-     "matchup": "NYK @ TOR",
-     "model_spread": -0.8,
-     "model_total": 223.1,
-     "dk_spread": "+2.5",
-     "dk_total": 216.5
-    },
-    {
-     "id": "POR@MIN",
-     "matchup": "POR @ MIN",
-     "model_spread": -3.9,
-     "model_total": 226.9,
-     "dk_spread": "-2.5",
-     "dk_total": 226.5
-    },
-    {
-     "id": "DET@SAS",
-     "matchup": "DET @ SAS",
-     "model_spread": -4.8,
-     "model_total": 226.2,
-     "dk_spread": "-9.5",
-     "dk_total": 221.5
-    },
-    {
-     "id": "UTA@LAC",
-     "matchup": "UTA @ LAC",
-     "model_spread": -4.5,
-     "model_total": 227.2,
-     "dk_spread": "-6.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "CHA@LAL",
-     "matchup": "CHA @ LAL",
-     "model_spread": -8.2,
-     "model_total": 225.0,
-     "dk_spread": "-7.5",
-     "dk_total": 218.5
-    },
-    {
-     "id": "MEM@CLE",
-     "matchup": "MEM @ CLE",
-     "model_spread": -0.0,
-     "model_total": 231.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "HOU@IND",
-     "matchup": "HOU @ IND",
-     "model_spread": 1.2,
-     "model_total": 227.2,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "MIL@MIA",
-     "matchup": "MIL @ MIA",
-     "model_spread": -6.7,
-     "model_total": 230.5,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "PHI@ORL",
-     "matchup": "PHI @ ORL",
-     "model_spread": -0.4,
-     "model_total": 224.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "CHI@BKN",
-     "matchup": "CHI @ BKN",
-     "model_spread": -3.7,
-     "model_total": 232.1,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "WAS@TOR",
-     "matchup": "WAS @ TOR",
-     "model_spread": -5.2,
-     "model_total": 228.2,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DET@NOP",
-     "matchup": "DET @ NOP",
-     "model_spread": 1.6,
-     "model_total": 230.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "ATL@OKC",
-     "matchup": "ATL @ OKC",
-     "model_spread": -3.4,
-     "model_total": 226.9,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "GSW@DAL",
-     "matchup": "GSW @ DAL",
-     "model_spread": -0.7,
-     "model_total": 227.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "BOS@DEN",
-     "matchup": "BOS @ DEN",
-     "model_spread": 1.2,
-     "model_total": 224.4,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "UTA@LAL",
-     "matchup": "UTA @ LAL",
-     "model_spread": -8.3,
-     "model_total": 230.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "PHX@SAC",
-     "matchup": "PHX @ SAC",
-     "model_spread": 0.8,
-     "model_total": 228.6,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": []
-  },
   {
    "timestamp": "2026-11-17T11:51",
    "games": [
@@ -46435,10 +46289,1707 @@
      "edge": 4.5
     }
    ]
+  },
+  {
+   "timestamp": "2026-11-28T20:30",
+   "games": [
+    {
+     "id": "BKN@CHA",
+     "matchup": "BKN @ CHA",
+     "model_spread": -2.1,
+     "model_total": 222.2,
+     "dk_spread": "-6.5",
+     "dk_total": 212.5
+    },
+    {
+     "id": "IND@CHI",
+     "matchup": "IND @ CHI",
+     "model_spread": -1.7,
+     "model_total": 230.6,
+     "dk_spread": "+1.5",
+     "dk_total": 231.5
+    },
+    {
+     "id": "OKC@MIL",
+     "matchup": "OKC @ MIL",
+     "model_spread": 2.7,
+     "model_total": 225.9,
+     "dk_spread": "+12.5",
+     "dk_total": 222.5
+    },
+    {
+     "id": "PHI@HOU",
+     "matchup": "PHI @ HOU",
+     "model_spread": -4.0,
+     "model_total": 226.8,
+     "dk_spread": "-13.5",
+     "dk_total": 219.5
+    },
+    {
+     "id": "MIA@CLE",
+     "matchup": "MIA @ CLE",
+     "model_spread": -2.1,
+     "model_total": 232.8,
+     "dk_spread": "-1.5",
+     "dk_total": 239.5
+    },
+    {
+     "id": "LAL@MEM",
+     "matchup": "LAL @ MEM",
+     "model_spread": -3.4,
+     "model_total": 229.0,
+     "dk_spread": "+3.5",
+     "dk_total": 229.5
+    },
+    {
+     "id": "BOS@SAS",
+     "matchup": "BOS @ SAS",
+     "model_spread": -3.0,
+     "model_total": 219.9,
+     "dk_spread": "-5.5",
+     "dk_total": 211.5
+    },
+    {
+     "id": "PHX@UTA",
+     "matchup": "PHX @ UTA",
+     "model_spread": 0.0,
+     "model_total": 225.9,
+     "dk_spread": "+5.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "ORL@DET",
+     "matchup": "ORL @ DET",
+     "model_spread": -5.6,
+     "model_total": 221.3,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "ATL@NYK",
+     "matchup": "ATL @ NYK",
+     "model_spread": -3.4,
+     "model_total": 221.7,
+     "dk_spread": "-7.5",
+     "dk_total": 218.5
+    },
+    {
+     "id": "DEN@TOR",
+     "matchup": "DEN @ TOR",
+     "model_spread": -2.3,
+     "model_total": 226.8,
+     "dk_spread": "+3.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "NOP@POR",
+     "matchup": "NOP @ POR",
+     "model_spread": -7.5,
+     "model_total": 229.5,
+     "dk_spread": "-9.5",
+     "dk_total": 230.5
+    },
+    {
+     "id": "LAC@GSW",
+     "matchup": "LAC @ GSW",
+     "model_spread": -4.4,
+     "model_total": 225.1,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIN@SAC",
+     "matchup": "MIN @ SAC",
+     "model_spread": 5.6,
+     "model_total": 224.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Isaiah Hartenstein",
+     "stat": "PRA",
+     "model": 33.9,
+     "dk": 25.5,
+     "edge": 8.4
+    },
+    {
+     "player": "Ryan Rollins",
+     "stat": "PA",
+     "model": 15.4,
+     "dk": 22.5,
+     "edge": -7.1
+    },
+    {
+     "player": "Ryan Rollins",
+     "stat": "PRA",
+     "model": 20.9,
+     "dk": 27.5,
+     "edge": -6.6
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "stat": "PR",
+     "model": 42.0,
+     "dk": 35.5,
+     "edge": 6.5
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PR",
+     "model": 24.8,
+     "dk": 18.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "stat": "PR",
+     "model": 27.7,
+     "dk": 21.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Moussa Diabate",
+     "stat": "PRA",
+     "model": 27.5,
+     "dk": 21.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "stat": "PTS",
+     "model": 37.5,
+     "dk": 31.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "stat": "PRA",
+     "model": 47.4,
+     "dk": 41.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PRA",
+     "model": 27.3,
+     "dk": 21.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Moussa Diabate",
+     "stat": "PR",
+     "model": 25.1,
+     "dk": 19.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "stat": "RA",
+     "model": 22.1,
+     "dk": 16.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Shai Gilgeous-Alexander",
+     "stat": "PA",
+     "model": 43.0,
+     "dk": 37.5,
+     "edge": 5.5
+    },
+    {
+     "player": "Jalen Smith",
+     "stat": "PR",
+     "model": 26.9,
+     "dk": 21.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PTS",
+     "model": 19.8,
+     "dk": 14.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Jalen Smith",
+     "stat": "PRA",
+     "model": 29.8,
+     "dk": 24.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Ryan Rollins",
+     "stat": "PTS",
+     "model": 11.2,
+     "dk": 16.5,
+     "edge": -5.3
+    },
+    {
+     "player": "Nate Ament",
+     "stat": "PR",
+     "model": 12.2,
+     "dk": 17.5,
+     "edge": -5.3
+    },
+    {
+     "player": "Sion James",
+     "stat": "PRA",
+     "model": 16.7,
+     "dk": 11.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Franz Wagner",
+     "stat": "PRA",
+     "model": 45.5,
+     "dk": 40.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PA",
+     "model": 22.5,
+     "dk": 17.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Ryan Rollins",
+     "stat": "PR",
+     "model": 16.6,
+     "dk": 21.5,
+     "edge": -4.9
+    },
+    {
+     "player": "Kyshawn George",
+     "stat": "PRA",
+     "model": 32.3,
+     "dk": 27.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Kyshawn George",
+     "stat": "PTS",
+     "model": 22.2,
+     "dk": 17.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Nate Ament",
+     "stat": "PTS",
+     "model": 7.8,
+     "dk": 12.5,
+     "edge": -4.7
+    },
+    {
+     "player": "Sion James",
+     "stat": "PR",
+     "model": 13.1,
+     "dk": 8.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Kyshawn George",
+     "stat": "PR",
+     "model": 28.0,
+     "dk": 23.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PA",
+     "model": 29.0,
+     "dk": 24.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Jalen Smith",
+     "stat": "PTS",
+     "model": 18.0,
+     "dk": 13.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Isaiah Hartenstein",
+     "stat": "PA",
+     "model": 18.0,
+     "dk": 13.5,
+     "edge": 4.5
+    }
+   ]
   }
  ],
  "notes": "Model data updates automatically each day.",
  "settled_bets": [
+  {
+   "key": "Desmond Bane|3PM",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "3PM",
+   "dir": "Over",
+   "line": 3.5,
+   "price": -126,
+   "price_book": "draftkings",
+   "model": 4.7,
+   "edge": 1.2,
+   "confidence": 81.7,
+   "win_chance": 51.3,
+   "win_raw": 68.1,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "side": "Desmond Bane Over 3.5 3PM",
+   "result": "L",
+   "actual": "1 3PM",
+   "units": -1.0
+  },
+  {
+   "key": "Desmond Bane|RA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "RA",
+   "dir": "Over",
+   "line": 7.5,
+   "price": -105,
+   "price_book": "draftkings",
+   "model": 8.3,
+   "edge": 0.8,
+   "confidence": 35.7,
+   "win_chance": 48.8,
+   "win_raw": 52.9,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     3,
+     10
+    ],
+    "l15": [
+     6,
+     15
+    ]
+   },
+   "side": "Desmond Bane Over 7.5 RA",
+   "result": "W",
+   "actual": "8 RA",
+   "units": 0.95
+  },
+  {
+   "key": "Jalen Suggs|RA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "RA",
+   "dir": "Over",
+   "line": 9.5,
+   "price": -103,
+   "price_book": "draftkings",
+   "model": 11.0,
+   "edge": 1.5,
+   "confidence": 52.3,
+   "win_chance": 51.3,
+   "win_raw": 60.2,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     4,
+     9
+    ],
+    "l15": [
+     4,
+     9
+    ]
+   },
+   "side": "Jalen Suggs Over 9.5 RA",
+   "result": "W",
+   "actual": "19 RA",
+   "units": 0.97
+  },
+  {
+   "key": "Wendell Carter Jr.|RA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "RA",
+   "dir": "Over",
+   "line": 9.5,
+   "price": -125,
+   "price_book": "draftkings",
+   "model": 11.9,
+   "edge": 2.4,
+   "confidence": 81.7,
+   "win_chance": 51.3,
+   "win_raw": 74.1,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "side": "Wendell Carter Jr. Over 9.5 RA",
+   "result": "W",
+   "actual": "11 RA",
+   "units": 0.8
+  },
+  {
+   "key": "Trae Young|RA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Trae Young",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "RA",
+   "dir": "Over",
+   "line": 10.5,
+   "price": -111,
+   "price_book": "draftkings",
+   "model": 11.8,
+   "edge": 1.3,
+   "confidence": 48.9,
+   "win_chance": 51.3,
+   "win_raw": 60.9,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "side": "Trae Young Over 10.5 RA",
+   "result": "L",
+   "actual": "10 RA",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|RA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "RA",
+   "dir": "Over",
+   "line": 11.5,
+   "price": -105,
+   "price_book": "draftkings",
+   "model": 13.4,
+   "edge": 1.9,
+   "confidence": 60.0,
+   "win_chance": 51.1,
+   "win_raw": 57.2,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     6,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 11.5 RA",
+   "result": "L",
+   "actual": "9 RA",
+   "units": -1.0
+  },
+  {
+   "key": "Franz Wagner|RA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "RA",
+   "dir": "Over",
+   "line": 14.5,
+   "price": -108,
+   "price_book": "draftkings",
+   "model": 16.9,
+   "edge": 2.4,
+   "confidence": 62.8,
+   "win_chance": 51.3,
+   "win_raw": 65.9,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 14.5 RA",
+   "result": "L",
+   "actual": "10 RA",
+   "units": -1.0
+  },
+  {
+   "key": "Tristan da Silva|REB",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "REB",
+   "dir": "Over",
+   "line": 3.5,
+   "price": -151,
+   "price_book": "draftkings",
+   "model": 4.5,
+   "edge": 1.0,
+   "confidence": 66.1,
+   "win_chance": 48.8,
+   "win_raw": 52.8,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     5,
+     15
+    ]
+   },
+   "side": "Tristan da Silva Over 3.5 REB",
+   "result": "W",
+   "actual": "4 REB",
+   "units": 0.66
+  },
+  {
+   "key": "Jalen Suggs|REB",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "REB",
+   "dir": "Over",
+   "line": 4.5,
+   "price": 103,
+   "price_book": "draftkings",
+   "model": 5.9,
+   "edge": 1.4,
+   "confidence": 76.2,
+   "win_chance": 51.3,
+   "win_raw": 64.3,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     5,
+     9
+    ],
+    "l15": [
+     5,
+     9
+    ]
+   },
+   "side": "Jalen Suggs Over 4.5 REB",
+   "result": "W",
+   "actual": "8 REB",
+   "units": 1.03
+  },
+  {
+   "key": "Kyshawn George|REB",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "REB",
+   "dir": "Over",
+   "line": 4.5,
+   "price": -137,
+   "price_book": "draftkings",
+   "model": 5.8,
+   "edge": 1.3,
+   "confidence": 71.6,
+   "win_chance": 49.7,
+   "win_raw": 54.6,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     5,
+     15
+    ]
+   },
+   "side": "Kyshawn George Over 4.5 REB",
+   "result": "W",
+   "actual": "5 REB",
+   "units": 0.73
+  },
+  {
+   "key": "Franz Wagner|REB",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "REB",
+   "dir": "Over",
+   "line": 6.5,
+   "price": -114,
+   "price_book": "draftkings",
+   "model": 8.0,
+   "edge": 1.5,
+   "confidence": 82.8,
+   "win_chance": 51.3,
+   "win_raw": 65.2,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 6.5 REB",
+   "result": "L",
+   "actual": "4 REB",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|REB",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "REB",
+   "dir": "Over",
+   "line": 7.5,
+   "price": -104,
+   "price_book": "draftkings",
+   "model": 9.0,
+   "edge": 1.5,
+   "confidence": 69.9,
+   "win_chance": 51.3,
+   "win_raw": 59.2,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 7.5 REB",
+   "result": "L",
+   "actual": "6 REB",
+   "units": -1.0
+  },
+  {
+   "key": "Wendell Carter Jr.|REB",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "REB",
+   "dir": "Over",
+   "line": 7.5,
+   "price": -130,
+   "price_book": "draftkings",
+   "model": 9.8,
+   "edge": 2.3,
+   "confidence": 82.6,
+   "win_chance": 51.3,
+   "win_raw": 75.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     11,
+     15
+    ]
+   },
+   "side": "Wendell Carter Jr. Over 7.5 REB",
+   "result": "L",
+   "actual": "7 REB",
+   "units": -1.0
+  },
+  {
+   "key": "Wendell Carter Jr.|PRA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PRA",
+   "dir": "Over",
+   "line": 21.5,
+   "price": -109,
+   "price_book": "draftkings",
+   "model": 25.5,
+   "edge": 4.0,
+   "confidence": 54.6,
+   "win_chance": 50.4,
+   "win_raw": 55.8,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     5,
+     15
+    ]
+   },
+   "side": "Wendell Carter Jr. Over 21.5 PRA",
+   "result": "W",
+   "actual": "28 PRA",
+   "units": 0.92
+  },
+  {
+   "key": "Kyshawn George|PRA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PRA",
+   "dir": "Over",
+   "line": 27.5,
+   "price": -115,
+   "price_book": "draftkings",
+   "model": 32.3,
+   "edge": 4.8,
+   "confidence": 50.7,
+   "win_chance": 51.3,
+   "win_raw": 59.1,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     3,
+     10
+    ],
+    "l15": [
+     6,
+     15
+    ]
+   },
+   "side": "Kyshawn George Over 27.5 PRA",
+   "result": "L",
+   "actual": "22 PRA",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|PRA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PRA",
+   "dir": "Over",
+   "line": 31.5,
+   "price": -117,
+   "price_book": "draftkings",
+   "model": 35.3,
+   "edge": 3.8,
+   "confidence": 41.0,
+   "win_chance": 51.6,
+   "win_raw": 48.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     3,
+     10
+    ],
+    "l15": [
+     3,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 31.5 PRA",
+   "result": "L",
+   "actual": "25 PRA",
+   "units": -1.0
+  },
+  {
+   "key": "Franz Wagner|PRA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PRA",
+   "dir": "Over",
+   "line": 40.5,
+   "price": -106,
+   "price_book": "draftkings",
+   "model": 45.5,
+   "edge": 5.0,
+   "confidence": 51.6,
+   "win_chance": 51.3,
+   "win_raw": 61.5,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 40.5 PRA",
+   "result": "L",
+   "actual": "33 PRA",
+   "units": -1.0
+  },
+  {
+   "key": "Bilal Coulibaly|PR",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Bilal Coulibaly",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PR",
+   "dir": "Over",
+   "line": 12.5,
+   "price": -112,
+   "price_book": "draftkings",
+   "model": 13.9,
+   "edge": 1.4,
+   "confidence": 44.0,
+   "win_chance": 48.2,
+   "win_raw": 51.6,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     5,
+     15
+    ]
+   },
+   "side": "Bilal Coulibaly Over 12.5 PR",
+   "result": "W",
+   "actual": "19 PR",
+   "units": 0.89
+  },
+  {
+   "key": "Tristan da Silva|PR",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PR",
+   "dir": "Over",
+   "line": 17.5,
+   "price": -116,
+   "price_book": "draftkings",
+   "model": 21.1,
+   "edge": 3.6,
+   "confidence": 72.8,
+   "win_chance": 51.3,
+   "win_raw": 65.7,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "side": "Tristan da Silva Over 17.5 PR",
+   "result": "W",
+   "actual": "26 PR",
+   "units": 0.86
+  },
+  {
+   "key": "Wendell Carter Jr.|PR",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PR",
+   "dir": "Over",
+   "line": 19.5,
+   "price": -108,
+   "price_book": "draftkings",
+   "model": 23.4,
+   "edge": 3.9,
+   "confidence": 60.7,
+   "win_chance": 51.3,
+   "win_raw": 58.2,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     6,
+     15
+    ]
+   },
+   "side": "Wendell Carter Jr. Over 19.5 PR",
+   "result": "W",
+   "actual": "24 PR",
+   "units": 0.93
+  },
+  {
+   "key": "Kyshawn George|PR",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PR",
+   "dir": "Over",
+   "line": 23.5,
+   "price": -105,
+   "price_book": "draftkings",
+   "model": 28.0,
+   "edge": 4.5,
+   "confidence": 60.1,
+   "win_chance": 51.3,
+   "win_raw": 61.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "side": "Kyshawn George Over 23.5 PR",
+   "result": "L",
+   "actual": "18 PR",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|PR",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PR",
+   "dir": "Over",
+   "line": 27.5,
+   "price": -116,
+   "price_book": "draftkings",
+   "model": 30.9,
+   "edge": 3.4,
+   "confidence": 45.2,
+   "win_chance": 48.8,
+   "win_raw": 50.9,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     4,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 27.5 PR",
+   "result": "L",
+   "actual": "22 PR",
+   "units": -1.0
+  },
+  {
+   "key": "Franz Wagner|PR",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PR",
+   "dir": "Over",
+   "line": 32.5,
+   "price": -110,
+   "price_book": "draftkings",
+   "model": 36.6,
+   "edge": 4.1,
+   "confidence": 51.1,
+   "win_chance": 51.3,
+   "win_raw": 59.0,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 32.5 PR",
+   "result": "L",
+   "actual": "27 PR",
+   "units": -1.0
+  },
+  {
+   "key": "Wendell Carter Jr.|PA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PA",
+   "dir": "Over",
+   "line": 13.5,
+   "price": -106,
+   "price_book": "draftkings",
+   "model": 15.6,
+   "edge": 2.1,
+   "confidence": 42.7,
+   "win_chance": 51.9,
+   "win_raw": 48.5,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     3,
+     10
+    ],
+    "l15": [
+     4,
+     15
+    ]
+   },
+   "side": "Wendell Carter Jr. Over 13.5 PA",
+   "result": "W",
+   "actual": "21 PA",
+   "units": 0.94
+  },
+  {
+   "key": "Kyshawn George|PA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PA",
+   "dir": "Over",
+   "line": 22.5,
+   "price": -110,
+   "price_book": "draftkings",
+   "model": 26.6,
+   "edge": 4.1,
+   "confidence": 58.5,
+   "win_chance": 51.3,
+   "win_raw": 61.3,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "side": "Kyshawn George Over 22.5 PA",
+   "result": "L",
+   "actual": "17 PA",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|PA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PA",
+   "dir": "Over",
+   "line": 23.5,
+   "price": -125,
+   "price_book": "draftkings",
+   "model": 26.3,
+   "edge": 2.8,
+   "confidence": 47.1,
+   "win_chance": 49.2,
+   "win_raw": 50.6,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     4,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 23.5 PA",
+   "result": "L",
+   "actual": "19 PA",
+   "units": -1.0
+  },
+  {
+   "key": "Franz Wagner|PA",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PA",
+   "dir": "Over",
+   "line": 33.5,
+   "price": -112,
+   "price_book": "draftkings",
+   "model": 37.5,
+   "edge": 4.0,
+   "confidence": 49.9,
+   "win_chance": 51.3,
+   "win_raw": 58.6,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 33.5 PA",
+   "result": "L",
+   "actual": "29 PA",
+   "units": -1.0
+  },
+  {
+   "key": "Wendell Carter Jr.|PTS",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Wendell Carter Jr.",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PTS",
+   "dir": "Over",
+   "line": 11.5,
+   "price": -106,
+   "price_book": "draftkings",
+   "model": 13.6,
+   "edge": 2.1,
+   "confidence": 51.2,
+   "win_chance": 48.4,
+   "win_raw": 51.2,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     5,
+     15
+    ]
+   },
+   "side": "Wendell Carter Jr. Over 11.5 PTS",
+   "result": "W",
+   "actual": "17 PTS",
+   "units": 0.94
+  },
+  {
+   "key": "Tristan da Silva|PTS",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PTS",
+   "dir": "Over",
+   "line": 13.5,
+   "price": -111,
+   "price_book": "draftkings",
+   "model": 16.4,
+   "edge": 2.9,
+   "confidence": 65.2,
+   "win_chance": 51.3,
+   "win_raw": 63.6,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "side": "Tristan da Silva Over 13.5 PTS",
+   "result": "W",
+   "actual": "22 PTS",
+   "units": 0.9
+  },
+  {
+   "key": "Kyshawn George|PTS",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PTS",
+   "dir": "Over",
+   "line": 17.5,
+   "price": -125,
+   "price_book": "draftkings",
+   "model": 22.2,
+   "edge": 4.7,
+   "confidence": 77.1,
+   "win_chance": 51.3,
+   "win_raw": 66.0,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "side": "Kyshawn George Over 17.5 PTS",
+   "result": "L",
+   "actual": "13 PTS",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|PTS",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "PTS",
+   "dir": "Over",
+   "line": 19.5,
+   "price": -124,
+   "price_book": "draftkings",
+   "model": 21.9,
+   "edge": 2.4,
+   "confidence": 52.4,
+   "win_chance": 50.6,
+   "win_raw": 56.1,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     6,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 19.5 PTS",
+   "result": "L",
+   "actual": "16 PTS",
+   "units": -1.0
+  },
+  {
+   "key": "Franz Wagner|PTS",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "PTS",
+   "dir": "Over",
+   "line": 25.5,
+   "price": -110,
+   "price_book": "draftkings",
+   "model": 28.6,
+   "edge": 3.1,
+   "confidence": 50.3,
+   "win_chance": 51.3,
+   "win_raw": 57.7,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 25.5 PTS",
+   "result": "L",
+   "actual": "23 PTS",
+   "units": -1.0
+  },
+  {
+   "key": "AJ Dybantsa|AST",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "AST",
+   "dir": "Over",
+   "line": 3.5,
+   "price": -139,
+   "price_book": "draftkings",
+   "model": 4.4,
+   "edge": 0.9,
+   "confidence": 67.9,
+   "win_chance": 51.2,
+   "win_raw": 49.1,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     4,
+     15
+    ]
+   },
+   "side": "AJ Dybantsa Over 3.5 AST",
+   "result": "L",
+   "actual": "3 AST",
+   "units": -1.0
+  },
+  {
+   "key": "Franz Wagner|AST",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "opp": "WAS",
+   "stat": "AST",
+   "dir": "Over",
+   "line": 7.5,
+   "price": -121,
+   "price_book": "draftkings",
+   "model": 8.9,
+   "edge": 1.4,
+   "confidence": 60.2,
+   "win_chance": 51.3,
+   "win_raw": 61.2,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "side": "Franz Wagner Over 7.5 AST",
+   "result": "L",
+   "actual": "6 AST",
+   "units": -1.0
+  },
+  {
+   "key": "Trae Young|AST",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Prop",
+   "market": "Player Prop",
+   "player": "Trae Young",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "AST",
+   "dir": "Over",
+   "line": 7.5,
+   "price": -140,
+   "price_book": "draftkings",
+   "model": 9.3,
+   "edge": 1.8,
+   "confidence": 79.9,
+   "win_chance": 51.3,
+   "win_raw": 69.3,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "side": "Trae Young Over 7.5 AST",
+   "result": "L",
+   "actual": "7 AST",
+   "units": -1.0
+  },
+  {
+   "key": "Total",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Total",
+   "market": "Total",
+   "team": null,
+   "opp": null,
+   "stat": "Total",
+   "dir": "Over",
+   "line": 219.5,
+   "price": -112,
+   "model": 224.2,
+   "edge": 4.7,
+   "side": "Over 219.5",
+   "result": "L",
+   "actual": "Total 207",
+   "units": -1.0
+  },
+  {
+   "key": "Spread",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "type": "Spread",
+   "market": "Spread",
+   "team": "WAS",
+   "opp": "ORL",
+   "stat": "Spread",
+   "dir": "Cover",
+   "line": 6.5,
+   "price": -116,
+   "model": 2.0,
+   "edge": 8.5,
+   "side": "WAS +6.5",
+   "result": "L",
+   "actual": "116-91",
+   "units": -1.0
+  },
   {
    "key": "Brandin Podziemski|RA",
    "date": "2026-11-27",
@@ -63576,1401 +65127,24 @@
    "result": "W",
    "actual": "4 RA",
    "units": 0.72
-  },
-  {
-   "key": "Myles Turner|RA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Myles Turner",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 7.5,
-   "price": -117,
-   "price_book": "draftkings",
-   "model": 8.9,
-   "edge": 1.4,
-   "confidence": 74.9,
-   "win_chance": 50.9,
-   "win_raw": 63.1,
-   "hits": {
-    "l5": [
-     5,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "side": "Myles Turner Over 7.5 RA",
-   "result": "W",
-   "actual": "8 RA",
-   "units": 0.85
-  },
-  {
-   "key": "Ryan Rollins|RA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Ryan Rollins",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 7.5,
-   "price": -132,
-   "price_book": "draftkings",
-   "model": 8.8,
-   "edge": 1.3,
-   "confidence": 61.5,
-   "win_chance": 50.8,
-   "win_raw": 62.9,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "side": "Ryan Rollins Over 7.5 RA",
-   "result": "L",
-   "actual": "6 RA",
-   "units": -1.0
-  },
-  {
-   "key": "Brayden Burries|RA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Brayden Burries",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 8.5,
-   "price": -143,
-   "price_book": "draftkings",
-   "model": 9.6,
-   "edge": 1.1,
-   "confidence": 50.8,
-   "win_chance": 47.8,
-   "win_raw": 52.7,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Brayden Burries Over 8.5 RA",
-   "result": "L",
-   "actual": "6 RA",
-   "units": -1.0
-  },
-  {
-   "key": "Day'Ron Sharpe|RA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 12.5,
-   "price": -105,
-   "price_book": "draftkings",
-   "model": 14.1,
-   "edge": 1.6,
-   "confidence": 50.5,
-   "win_chance": 48.2,
-   "win_raw": 53.7,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Day'Ron Sharpe Over 12.5 RA",
-   "result": "W",
-   "actual": "19 RA",
-   "units": 0.95
-  },
-  {
-   "key": "Danny Wolf|REB",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Danny Wolf",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "REB",
-   "dir": "Over",
-   "line": 5.5,
-   "price": -128,
-   "price_book": "draftkings",
-   "model": 6.5,
-   "edge": 1.0,
-   "confidence": 58.2,
-   "win_chance": 48.8,
-   "win_raw": 56.0,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     5,
-     11
-    ]
-   },
-   "side": "Danny Wolf Over 5.5 REB",
-   "result": "L",
-   "actual": "0 REB",
-   "units": -1.0
-  },
-  {
-   "key": "Egor Demin|PRA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Egor Demin",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PRA",
-   "dir": "Over",
-   "line": 15.5,
-   "price": -122,
-   "price_book": "draftkings",
-   "model": 18.6,
-   "edge": 3.1,
-   "confidence": 64.9,
-   "win_chance": 49.3,
-   "win_raw": 57.5,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     5,
-     10
-    ]
-   },
-   "side": "Egor Demin Over 15.5 PRA",
-   "result": "W",
-   "actual": "22 PRA",
-   "units": 0.82
-  },
-  {
-   "key": "Danny Wolf|PRA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Danny Wolf",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PRA",
-   "dir": "Over",
-   "line": 17.5,
-   "price": -125,
-   "price_book": "draftkings",
-   "model": 20.7,
-   "edge": 3.2,
-   "confidence": 65.2,
-   "win_chance": 51.0,
-   "win_raw": 63.3,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     6,
-     11
-    ]
-   },
-   "side": "Danny Wolf Over 17.5 PRA",
-   "result": "L",
-   "actual": "6 PRA",
-   "units": -1.0
-  },
-  {
-   "key": "Kyle Kuzma|PRA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PRA",
-   "dir": "Over",
-   "line": 20.5,
-   "price": -124,
-   "price_book": "draftkings",
-   "model": 22.3,
-   "edge": 1.8,
-   "confidence": 40.6,
-   "win_chance": 47.5,
-   "win_raw": 51.5,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Kyle Kuzma Over 20.5 PRA",
-   "result": "L",
-   "actual": "18 PRA",
-   "units": -1.0
-  },
-  {
-   "key": "Day'Ron Sharpe|PRA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PRA",
-   "dir": "Over",
-   "line": 22.5,
-   "price": -107,
-   "price_book": "draftkings",
-   "model": 25.6,
-   "edge": 3.1,
-   "confidence": 45.9,
-   "win_chance": 47.7,
-   "win_raw": 52.0,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     5,
-     15
-    ]
-   },
-   "side": "Day'Ron Sharpe Over 22.5 PRA",
-   "result": "W",
-   "actual": "30 PRA",
-   "units": 0.93
-  },
-  {
-   "key": "Noah Clowney|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Noah Clowney",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 10.5,
-   "price": -131,
-   "price_book": "draftkings",
-   "model": 12.4,
-   "edge": 1.9,
-   "confidence": 61.9,
-   "win_chance": 49.8,
-   "win_raw": 59.4,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "side": "Noah Clowney Over 10.5 PR",
-   "result": "W",
-   "actual": "22 PR",
-   "units": 0.76
-  },
-  {
-   "key": "Nate Ament|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Nate Ament",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 10.5,
-   "price": -131,
-   "price_book": "draftkings",
-   "model": 12.6,
-   "edge": 2.1,
-   "confidence": 69.0,
-   "win_chance": 50.7,
-   "win_raw": 62.6,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "side": "Nate Ament Over 10.5 PR",
-   "result": "W",
-   "actual": "11 PR",
-   "units": 0.76
-  },
-  {
-   "key": "Egor Demin|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Egor Demin",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 12.5,
-   "price": -125,
-   "price_book": "draftkings",
-   "model": 15.5,
-   "edge": 3.0,
-   "confidence": 65.2,
-   "win_chance": 48.3,
-   "win_raw": 54.1,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     4,
-     10
-    ]
-   },
-   "side": "Egor Demin Over 12.5 PR",
-   "result": "W",
-   "actual": "18 PR",
-   "units": 0.8
-  },
-  {
-   "key": "Danny Wolf|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Danny Wolf",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 15.5,
-   "price": -110,
-   "price_book": "draftkings",
-   "model": 18.1,
-   "edge": 2.6,
-   "confidence": 62.4,
-   "win_chance": 50.6,
-   "win_raw": 62.0,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     6,
-     11
-    ]
-   },
-   "side": "Danny Wolf Over 15.5 PR",
-   "result": "L",
-   "actual": "5 PR",
-   "units": -1.0
-  },
-  {
-   "key": "Jaime Jaquez Jr.|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PR",
-   "dir": "Under",
-   "line": 16.5,
-   "price": -119,
-   "price_book": "draftkings",
-   "model": 14.3,
-   "edge": -2.2,
-   "confidence": 61.6,
-   "win_chance": 49.4,
-   "win_raw": 58.0,
-   "hits": {
-    "l5": [
-     5,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "side": "Jaime Jaquez Jr. Under 16.5 PR",
-   "result": "L",
-   "actual": "26 PR",
-   "units": -1.0
-  },
-  {
-   "key": "Day'Ron Sharpe|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 17.5,
-   "price": -120,
-   "price_book": "draftkings",
-   "model": 19.8,
-   "edge": 2.3,
-   "confidence": 44.7,
-   "win_chance": 48.0,
-   "win_raw": 51.1,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     5,
-     15
-    ]
-   },
-   "side": "Day'Ron Sharpe Over 17.5 PR",
-   "result": "W",
-   "actual": "25 PR",
-   "units": 0.83
-  },
-  {
-   "key": "Kyle Kuzma|PR",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 18.5,
-   "price": -108,
-   "price_book": "draftkings",
-   "model": 20.2,
-   "edge": 1.7,
-   "confidence": 41.3,
-   "win_chance": 48.2,
-   "win_raw": 51.0,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Kyle Kuzma Over 18.5 PR",
-   "result": "L",
-   "actual": "16 PR",
-   "units": -1.0
-  },
-  {
-   "key": "Danny Wolf|PA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Danny Wolf",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PA",
-   "dir": "Over",
-   "line": 11.5,
-   "price": -129,
-   "price_book": "draftkings",
-   "model": 14.2,
-   "edge": 2.7,
-   "confidence": 78.5,
-   "win_chance": 51.4,
-   "win_raw": 68.1,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     7,
-     11
-    ]
-   },
-   "side": "Danny Wolf Over 11.5 PA",
-   "result": "L",
-   "actual": "6 PA",
-   "units": -1.0
-  },
-  {
-   "key": "Egor Demin|PA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Egor Demin",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PA",
-   "dir": "Over",
-   "line": 12.5,
-   "price": -130,
-   "price_book": "draftkings",
-   "model": 15.9,
-   "edge": 3.4,
-   "confidence": 80.8,
-   "win_chance": 50.8,
-   "win_raw": 62.9,
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     6,
-     10
-    ]
-   },
-   "side": "Egor Demin Over 12.5 PA",
-   "result": "W",
-   "actual": "19 PA",
-   "units": 0.77
-  },
-  {
-   "key": "Day'Ron Sharpe|PA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PA",
-   "dir": "Over",
-   "line": 14.5,
-   "price": 100,
-   "price_book": "draftkings",
-   "model": 17.4,
-   "edge": 2.9,
-   "confidence": 57.1,
-   "win_chance": 48.1,
-   "win_raw": 53.7,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     5,
-     15
-    ]
-   },
-   "side": "Day'Ron Sharpe Over 14.5 PA",
-   "result": "W",
-   "actual": "16 PA",
-   "units": 1.0
-  },
-  {
-   "key": "Kyle Kuzma|PA",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PA",
-   "dir": "Over",
-   "line": 16.5,
-   "price": -102,
-   "price_book": "draftkings",
-   "model": 18.0,
-   "edge": 1.5,
-   "confidence": 35.6,
-   "win_chance": 47.9,
-   "win_raw": 51.2,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     3,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Kyle Kuzma Over 16.5 PA",
-   "result": "L",
-   "actual": "15 PA",
-   "units": -1.0
-  },
-  {
-   "key": "Noah Clowney|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Noah Clowney",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 7.5,
-   "price": -113,
-   "price_book": "draftkings",
-   "model": 8.3,
-   "edge": 0.8,
-   "confidence": 44.0,
-   "win_chance": 50.3,
-   "win_raw": 49.8,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Noah Clowney Over 7.5 PTS",
-   "result": "W",
-   "actual": "17 PTS",
-   "units": 0.88
-  },
-  {
-   "key": "Nate Ament|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Nate Ament",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 7.5,
-   "price": -124,
-   "price_book": "draftkings",
-   "model": 8.8,
-   "edge": 1.3,
-   "confidence": 51.4,
-   "win_chance": 48.8,
-   "win_raw": 55.8,
-   "hits": {
-    "l5": [
-     1,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "side": "Nate Ament Over 7.5 PTS",
-   "result": "W",
-   "actual": "8 PTS",
-   "units": 0.81
-  },
-  {
-   "key": "Danny Wolf|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Danny Wolf",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 9.5,
-   "price": -113,
-   "price_book": "draftkings",
-   "model": 11.7,
-   "edge": 2.2,
-   "confidence": 77.9,
-   "win_chance": 51.4,
-   "win_raw": 66.7,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     7,
-     11
-    ]
-   },
-   "side": "Danny Wolf Over 9.5 PTS",
-   "result": "L",
-   "actual": "5 PTS",
-   "units": -1.0
-  },
-  {
-   "key": "Day'Ron Sharpe|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 9.5,
-   "price": -118,
-   "price_book": "draftkings",
-   "model": 11.6,
-   "edge": 2.1,
-   "confidence": 61.8,
-   "win_chance": 48.8,
-   "win_raw": 56.0,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "side": "Day'Ron Sharpe Over 9.5 PTS",
-   "result": "W",
-   "actual": "11 PTS",
-   "units": 0.85
-  },
-  {
-   "key": "Egor Demin|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Egor Demin",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 10.5,
-   "price": -101,
-   "price_book": "draftkings",
-   "model": 12.8,
-   "edge": 2.3,
-   "confidence": 61.4,
-   "win_chance": 47.9,
-   "win_raw": 52.7,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     4,
-     10
-    ]
-   },
-   "side": "Egor Demin Over 10.5 PTS",
-   "result": "W",
-   "actual": "15 PTS",
-   "units": 0.99
-  },
-  {
-   "key": "Kyle Kuzma|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "opp": "BKN",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 13.5,
-   "price": -110,
-   "price_book": "draftkings",
-   "model": 15.9,
-   "edge": 2.4,
-   "confidence": 64.1,
-   "win_chance": 49.7,
-   "win_raw": 59.1,
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "side": "Kyle Kuzma Over 13.5 PTS",
-   "result": "L",
-   "actual": "13 PTS",
-   "units": -1.0
-  },
-  {
-   "key": "Julius Randle|PTS",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Julius Randle",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 22.5,
-   "price": -103,
-   "price_book": "draftkings",
-   "model": 24.6,
-   "edge": 2.1,
-   "confidence": 37.9,
-   "win_chance": 47.6,
-   "win_raw": 51.4,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     3,
-     10
-    ],
-    "l15": [
-     5,
-     15
-    ]
-   },
-   "side": "Julius Randle Over 22.5 PTS",
-   "result": "W",
-   "actual": "28 PTS",
-   "units": 0.97
-  },
-  {
-   "key": "Day'Ron Sharpe|AST",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "opp": "MIL",
-   "stat": "AST",
-   "dir": "Over",
-   "line": 4.5,
-   "price": 115,
-   "price_book": "draftkings",
-   "model": 5.7,
-   "edge": 1.2,
-   "confidence": 78.9,
-   "win_chance": 49.7,
-   "win_raw": 59.0,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "side": "Day'Ron Sharpe Over 4.5 AST",
-   "result": "W",
-   "actual": "5 AST",
-   "units": 1.15
-  },
-  {
-   "key": "Total",
-   "date": "2026-11-25",
-   "game": "BKN @ MIL",
-   "type": "Total",
-   "market": "Total",
-   "team": null,
-   "opp": null,
-   "stat": "Total",
-   "dir": "Under",
-   "line": 234.5,
-   "price": -113,
-   "model": 229.8,
-   "edge": -4.7,
-   "side": "Under 234.5",
-   "result": "W",
-   "actual": "Total 201",
-   "units": 0.88
-  },
-  {
-   "key": "Brook Lopez|RA",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Brook Lopez",
-   "team": "LAC",
-   "opp": "MEM",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 6.5,
-   "price": 112,
-   "price_book": "draftkings",
-   "model": 7.5,
-   "edge": 1.0,
-   "confidence": 61.6,
-   "win_chance": 49.0,
-   "win_raw": 56.8,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "side": "Brook Lopez Over 6.5 RA",
-   "result": "L",
-   "actual": "4 RA",
-   "units": -1.0
-  },
-  {
-   "key": "Rui Hachimura|RA",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Rui Hachimura",
-   "team": "LAC",
-   "opp": "MEM",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 6.5,
-   "price": 110,
-   "price_book": "draftkings",
-   "model": 7.4,
-   "edge": 0.9,
-   "confidence": 51.0,
-   "win_chance": 48.7,
-   "win_raw": 55.6,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     7,
-     14
-    ]
-   },
-   "side": "Rui Hachimura Over 6.5 RA",
-   "result": "W",
-   "actual": "17 RA",
-   "units": 1.1
-  },
-  {
-   "key": "Cam Spencer|RA",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Cam Spencer",
-   "team": "MEM",
-   "opp": "LAC",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 7.5,
-   "price": -101,
-   "price_book": "draftkings",
-   "model": 9.7,
-   "edge": 2.2,
-   "confidence": 78.9,
-   "win_chance": 51.4,
-   "win_raw": 67.9,
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     10,
-     15
-    ]
-   },
-   "side": "Cam Spencer Over 7.5 RA",
-   "result": "L",
-   "actual": "4 RA",
-   "units": -1.0
-  },
-  {
-   "key": "Ty Jerome|RA",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Ty Jerome",
-   "team": "MEM",
-   "opp": "LAC",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 8.5,
-   "price": -142,
-   "price_book": "draftkings",
-   "model": 9.4,
-   "edge": 0.9,
-   "confidence": 41.9,
-   "win_chance": 49.2,
-   "win_raw": 57.4,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     6,
-     13
-    ]
-   },
-   "side": "Ty Jerome Over 8.5 RA",
-   "result": "W",
-   "actual": "12 RA",
-   "units": 0.7
-  },
-  {
-   "key": "Cedric Coward|RA",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "opp": "LAC",
-   "stat": "RA",
-   "dir": "Over",
-   "line": 10.5,
-   "price": -115,
-   "price_book": "draftkings",
-   "model": 14.1,
-   "edge": 3.6,
-   "confidence": 72.5,
-   "win_chance": 51.4,
-   "win_raw": 74.8,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "side": "Cedric Coward Over 10.5 RA",
-   "result": "W",
-   "actual": "11 RA",
-   "units": 0.87
-  },
-  {
-   "key": "Rui Hachimura|REB",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Rui Hachimura",
-   "team": "LAC",
-   "opp": "MEM",
-   "stat": "REB",
-   "dir": "Over",
-   "line": 4.5,
-   "price": -137,
-   "price_book": "draftkings",
-   "model": 5.6,
-   "edge": 1.1,
-   "confidence": 81.3,
-   "win_chance": 51.4,
-   "win_raw": 68.1,
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     10,
-     14
-    ]
-   },
-   "side": "Rui Hachimura Over 4.5 REB",
-   "result": "W",
-   "actual": "12 REB",
-   "units": 0.73
-  },
-  {
-   "key": "Cedric Coward|REB",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "opp": "LAC",
-   "stat": "REB",
-   "dir": "Over",
-   "line": 7.5,
-   "price": 104,
-   "price_book": "draftkings",
-   "model": 9.3,
-   "edge": 1.8,
-   "confidence": 69.8,
-   "win_chance": 51.1,
-   "win_raw": 63.9,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "side": "Cedric Coward Over 7.5 REB",
-   "result": "W",
-   "actual": "10 REB",
-   "units": 1.04
-  },
-  {
-   "key": "Jaylen Wells|PRA",
-   "date": "2026-11-25",
-   "game": "LAC @ MEM",
-   "type": "Prop",
-   "market": "Player Prop",
-   "player": "Jaylen Wells",
-   "team": "MEM",
-   "opp": "LAC",
-   "stat": "PRA",
-   "dir": "Over",
-   "line": 13.5,
-   "price": -129,
-   "price_book": "draftkings",
-   "model": 17.4,
-   "edge": 3.9,
-   "confidence": 70.7,
-   "win_chance": 50.2,
-   "win_raw": 60.9,
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "side": "Jaylen Wells Over 13.5 PRA",
-   "result": "W",
-   "actual": "26 PRA",
-   "units": 0.78
   }
  ],
  "record": {
-  "wins": 2542,
-  "losses": 2702,
-  "units": -523.44
+  "wins": 2555,
+  "losses": 2726,
+  "units": -535.92
  },
  "accuracy": [
+  {
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "model_spread": -2.0,
+   "dk_spread": 6.5,
+   "actual_margin": -25,
+   "model_total": 224.2,
+   "dk_total": 219.5,
+   "actual_total": 207
+  },
   {
    "date": "2026-11-27",
    "game": "GSW @ POR",
@@ -66751,18 +66925,18 @@
     {
      "team": "ORL",
      "name": "Orlando Magic",
-     "w": 7,
+     "w": 8,
      "l": 10,
-     "pct": ".412",
-     "gb": "7.5",
+     "pct": ".444",
+     "gb": "7",
      "seed": 8,
-     "streak": "L2",
-     "l10": "5-5",
+     "streak": "W1",
+     "l10": "6-4",
      "home": "1-6",
-     "road": "6-4",
-     "ppg": "107.4",
-     "opp": "112.4",
-     "diff": "-5.0"
+     "road": "7-4",
+     "ppg": "107.9",
+     "opp": "111.2",
+     "diff": "-3.3"
     },
     {
      "team": "TOR",
@@ -66784,17 +66958,17 @@
      "team": "WAS",
      "name": "Washington Wizards",
      "w": 7,
-     "l": 12,
-     "pct": ".368",
-     "gb": "8.5",
+     "l": 13,
+     "pct": ".350",
+     "gb": "9",
      "seed": 10,
-     "streak": "L1",
+     "streak": "L2",
      "l10": "3-7",
-     "home": "3-6",
+     "home": "3-7",
      "road": "4-6",
-     "ppg": "110.6",
+     "ppg": "109.7",
      "opp": "116.2",
-     "diff": "-5.6"
+     "diff": "-6.5"
     },
     {
      "team": "CHI",
@@ -69695,9 +69869,9 @@
  ],
  "board": {
   "date": "2026-11-28",
-  "qualified": 96,
-  "positive": 34,
-  "top_win": 59.7,
+  "qualified": 37,
+  "positive": 6,
+  "top_win": 58.0,
   "trust": {
    "s": 0.22440127000733773,
    "n": 42,
@@ -71078,8 +71252,9 @@
      "line": 0.0,
      "price": 0.0,
      "beat": false,
-     "final": false
-    }
+     "final": true
+    },
+    "locked_at": "2026-11-28 08:30 PM ET"
    },
    {
     "type": "Prop",
@@ -78604,29 +78779,29 @@
   "buckets": {
    "ALL": {
     "50": {
-     "n": 3371,
-     "w": 1661,
-     "p": 1762.285
+     "n": 3380,
+     "w": 1665,
+     "p": 1766.992
     },
     "65": {
-     "n": 2107,
-     "w": 1076,
-     "p": 1420.818
+     "n": 2126,
+     "w": 1079,
+     "p": 1433.611
     },
     "55": {
-     "n": 3330,
-     "w": 1641,
-     "p": 1913.918
+     "n": 3343,
+     "w": 1644,
+     "p": 1921.386
     },
     "60": {
-     "n": 2664,
-     "w": 1372,
-     "p": 1663.201
+     "n": 2676,
+     "w": 1381,
+     "p": 1670.653
     },
     "70": {
-     "n": 1270,
-     "w": 643,
-     "p": 918.897
+     "n": 1283,
+     "w": 649,
+     "p": 928.166
     },
     "80": {
      "n": 390,
@@ -78634,9 +78809,9 @@
      "p": 320.368
     },
     "75": {
-     "n": 739,
-     "w": 385,
-     "p": 569.946
+     "n": 742,
+     "w": 386,
+     "p": 572.258
     },
     "85": {
      "n": 109,
@@ -78676,9 +78851,9 @@
      "p": 18.258
     },
     "75": {
-     "n": 13,
+     "n": 14,
      "w": 4,
-     "p": 10.112
+     "p": 10.873
     },
     "85": {
      "n": 1,
@@ -78698,9 +78873,9 @@
      "p": 33.065
     },
     "60": {
-     "n": 31,
+     "n": 32,
      "w": 14,
-     "p": 19.283
+     "p": 19.892
     },
     "65": {
      "n": 23,
@@ -78725,9 +78900,9 @@
    },
    "AST": {
     "65": {
-     "n": 228,
+     "n": 229,
      "w": 126,
-     "p": 154.229
+     "p": 154.893
     },
     "50": {
      "n": 333,
@@ -78735,14 +78910,14 @@
      "p": 172.084
     },
     "55": {
-     "n": 356,
-     "w": 189,
-     "p": 204.84
+     "n": 359,
+     "w": 192,
+     "p": 206.598
     },
     "60": {
-     "n": 270,
-     "w": 146,
-     "p": 168.907
+     "n": 273,
+     "w": 148,
+     "p": 170.78
     },
     "75": {
      "n": 80,
@@ -78750,9 +78925,9 @@
      "p": 61.544
     },
     "70": {
-     "n": 139,
+     "n": 140,
      "w": 78,
-     "p": 100.836
+     "p": 101.546
     },
     "80": {
      "n": 42,
@@ -78804,19 +78979,19 @@
    },
    "PTS": {
     "50": {
-     "n": 522,
-     "w": 250,
-     "p": 274.785
+     "n": 524,
+     "w": 251,
+     "p": 275.852
     },
     "70": {
-     "n": 168,
-     "w": 84,
-     "p": 121.28
+     "n": 170,
+     "w": 85,
+     "p": 122.728
     },
     "60": {
-     "n": 383,
-     "w": 191,
-     "p": 238.824
+     "n": 385,
+     "w": 193,
+     "p": 240.055
     },
     "80": {
      "n": 49,
@@ -78824,14 +78999,14 @@
      "p": 40.3
     },
     "65": {
-     "n": 317,
+     "n": 319,
      "w": 148,
-     "p": 213.585
+     "p": 214.904
     },
     "55": {
-     "n": 472,
+     "n": 474,
      "w": 231,
-     "p": 271.197
+     "p": 272.318
     },
     "75": {
      "n": 89,
@@ -78851,19 +79026,19 @@
    },
    "PA": {
     "55": {
-     "n": 373,
+     "n": 375,
      "w": 175,
-     "p": 213.744
+     "p": 214.896
     },
     "65": {
-     "n": 212,
+     "n": 214,
      "w": 106,
-     "p": 142.633
+     "p": 143.963
     },
     "50": {
-     "n": 436,
-     "w": 218,
-     "p": 228.617
+     "n": 438,
+     "w": 220,
+     "p": 229.645
     },
     "75": {
      "n": 65,
@@ -78871,14 +79046,14 @@
      "p": 50.084
     },
     "60": {
-     "n": 321,
-     "w": 170,
-     "p": 199.847
+     "n": 322,
+     "w": 171,
+     "p": 200.478
     },
     "70": {
-     "n": 142,
+     "n": 143,
      "w": 68,
-     "p": 102.521
+     "p": 103.231
     },
     "80": {
      "n": 32,
@@ -78898,19 +79073,19 @@
    },
    "PR": {
     "50": {
-     "n": 484,
+     "n": 485,
      "w": 250,
-     "p": 254.183
+     "p": 254.707
     },
     "65": {
-     "n": 286,
-     "w": 126,
-     "p": 192.857
+     "n": 289,
+     "w": 127,
+     "p": 194.895
     },
     "60": {
-     "n": 377,
-     "w": 188,
-     "p": 235.154
+     "n": 378,
+     "w": 189,
+     "p": 235.792
     },
     "75": {
      "n": 87,
@@ -78918,14 +79093,14 @@
      "p": 67.183
     },
     "55": {
-     "n": 479,
+     "n": 481,
      "w": 231,
-     "p": 274.921
+     "p": 276.054
     },
     "70": {
-     "n": 166,
-     "w": 80,
-     "p": 120.068
+     "n": 168,
+     "w": 81,
+     "p": 121.477
     },
     "80": {
      "n": 38,
@@ -78945,19 +79120,19 @@
    },
    "PRA": {
     "50": {
-     "n": 432,
-     "w": 216,
-     "p": 226.643
+     "n": 435,
+     "w": 217,
+     "p": 228.194
     },
     "70": {
-     "n": 118,
-     "w": 52,
-     "p": 85.157
+     "n": 120,
+     "w": 53,
+     "p": 86.583
     },
     "55": {
-     "n": 410,
+     "n": 411,
      "w": 200,
-     "p": 235.474
+     "p": 236.043
     },
     "60": {
      "n": 314,
@@ -78970,9 +79145,9 @@
      "p": 54.086
     },
     "65": {
-     "n": 245,
+     "n": 247,
      "w": 116,
-     "p": 165.112
+     "p": 166.449
     },
     "80": {
      "n": 35,
@@ -78997,19 +79172,19 @@
      "p": 208.802
     },
     "70": {
-     "n": 190,
-     "w": 98,
-     "p": 137.251
+     "n": 192,
+     "w": 99,
+     "p": 138.68
     },
     "65": {
-     "n": 295,
-     "w": 161,
-     "p": 198.378
+     "n": 299,
+     "w": 163,
+     "p": 201.086
     },
     "55": {
-     "n": 431,
+     "n": 432,
      "w": 212,
-     "p": 247.28
+     "p": 247.866
     },
     "60": {
      "n": 344,
@@ -79022,9 +79197,9 @@
      "p": 15.63
     },
     "75": {
-     "n": 117,
+     "n": 118,
      "w": 72,
-     "p": 90.453
+     "p": 91.214
     },
     "80": {
      "n": 55,
@@ -79044,24 +79219,24 @@
      "p": 189.538
     },
     "65": {
-     "n": 204,
+     "n": 207,
      "w": 105,
-     "p": 137.329
+     "p": 139.373
     },
     "70": {
-     "n": 149,
-     "w": 78,
-     "p": 107.838
+     "n": 150,
+     "w": 79,
+     "p": 108.545
     },
     "55": {
-     "n": 366,
+     "n": 367,
      "w": 178,
-     "p": 210.023
+     "p": 210.602
     },
     "60": {
-     "n": 315,
-     "w": 155,
-     "p": 196.676
+     "n": 317,
+     "w": 157,
+     "p": 197.892
     },
     "80": {
      "n": 40,
@@ -79069,9 +79244,9 @@
      "p": 32.759
     },
     "75": {
-     "n": 98,
-     "w": 59,
-     "p": 75.718
+     "n": 99,
+     "w": 60,
+     "p": 76.508
     },
     "85": {
      "n": 13,
@@ -79123,14 +79298,14 @@
    },
    "3PM": {
     "50": {
-     "n": 288,
+     "n": 289,
      "w": 136,
-     "p": 147.317
+     "p": 147.854
     },
     "55": {
-     "n": 359,
+     "n": 360,
      "w": 183,
-     "p": 208.134
+     "p": 208.704
     },
     "75": {
      "n": 113,
@@ -79138,19 +79313,19 @@
      "p": 86.838
     },
     "70": {
-     "n": 156,
-     "w": 87,
-     "p": 113.399
+     "n": 158,
+     "w": 88,
+     "p": 114.829
     },
     "65": {
-     "n": 262,
+     "n": 264,
      "w": 151,
-     "p": 177.454
+     "p": 178.807
     },
     "60": {
-     "n": 260,
-     "w": 138,
-     "p": 163.613
+     "n": 262,
+     "w": 139,
+     "p": 164.867
     },
     "80": {
      "n": 91,
@@ -79171,22 +79346,22 @@
   },
   "markets": {
    "Spread": {
-    "n": 166,
+    "n": 167,
     "w": 83,
-    "p": 105.609,
-    "units": -7.86
+    "p": 106.37,
+    "units": -8.86
    },
    "Total": {
-    "n": 164,
+    "n": 165,
     "w": 70,
-    "p": 96.307,
-    "units": -30.29
+    "p": 96.916,
+    "units": -31.29
    },
    "AST": {
-    "n": 1463,
-    "w": 792,
-    "p": 910.305,
-    "units": -37.01
+    "n": 1471,
+    "w": 797,
+    "p": 915.31,
+    "units": -36.11
    },
    "BLK": {
     "n": 23,
@@ -79195,40 +79370,40 @@
     "units": -3.85
    },
    "PTS": {
-    "n": 2026,
-    "w": 982,
-    "p": 1251.599,
-    "units": -183.93
+    "n": 2036,
+    "w": 986,
+    "p": 1257.785,
+    "units": -186.3
    },
    "PA": {
-    "n": 1599,
-    "w": 788,
-    "p": 979.799,
-    "units": -128.57
+    "n": 1607,
+    "w": 791,
+    "p": 984.65,
+    "units": -130.84
    },
    "PR": {
-    "n": 1941,
-    "w": 938,
-    "p": 1197.114,
-    "units": -193.34
+    "n": 1950,
+    "w": 941,
+    "p": 1202.856,
+    "units": -196.66
    },
    "PRA": {
-    "n": 1639,
-    "w": 791,
-    "p": 1004.838,
-    "units": -162.09
+    "n": 1647,
+    "w": 793,
+    "p": 1009.721,
+    "units": -166.29
    },
    "REB": {
-    "n": 1857,
-    "w": 950,
-    "p": 1162.933,
-    "units": -117.46
+    "n": 1865,
+    "w": 953,
+    "p": 1168.417,
+    "units": -120.04
    },
    "RA": {
-    "n": 1552,
-    "w": 793,
-    "p": 967.69,
-    "units": -94.73
+    "n": 1560,
+    "w": 797,
+    "p": 973.026,
+    "units": -95.2
    },
    "STL": {
     "n": 55,
@@ -79237,27 +79412,27 @@
     "units": -4.49
    },
    "3PM": {
-    "n": 1555,
-    "w": 828,
-    "p": 995.051,
-    "units": -111.1
+    "n": 1563,
+    "w": 830,
+    "p": 1000.195,
+    "units": -115.39
    }
   },
   "blend": {
    "65": {
-    "n": 1585,
-    "w": 781,
-    "p": 1065.75
+    "n": 1595,
+    "w": 783,
+    "p": 1072.427
    },
    "50": {
-    "n": 4239,
-    "w": 2037,
-    "p": 2180.131
+    "n": 4259,
+    "w": 2046,
+    "p": 2190.454
    },
    "70": {
-    "n": 835,
-    "w": 426,
-    "p": 603.295
+    "n": 837,
+    "w": 427,
+    "p": 604.754
    },
    "80": {
     "n": 208,
@@ -79265,19 +79440,19 @@
     "p": 170.932
    },
    "55": {
-    "n": 2833,
-    "w": 1453,
-    "p": 1627.936
+    "n": 2852,
+    "w": 1459,
+    "p": 1638.931
    },
    "60": {
-    "n": 2299,
-    "w": 1250,
-    "p": 1431.597
+    "n": 2314,
+    "w": 1258,
+    "p": 1440.907
    },
    "75": {
-    "n": 429,
+    "n": 430,
     "w": 199,
-    "p": 330.802
+    "p": 331.552
    },
    "90": {
     "n": 60,
@@ -79394,13 +79569,13 @@
   },
   "alt_backfilled": true,
   "paused": {
-   "Spread": "model misses the margin by 8.9 pts vs DraftKings 8.4 (last 40 games)",
-   "Moneyline": "model misses the margin by 8.9 pts vs DraftKings 8.4 (last 40 games)",
-   "Total": -18.5,
-   "PTS": -9.1,
-   "PA": -8.0,
-   "PR": -10.0,
-   "PRA": -9.9
+   "Spread": "model misses the margin by 9.3 pts vs DraftKings 8.7 (last 40 games)",
+   "Moneyline": "model misses the margin by 9.3 pts vs DraftKings 8.7 (last 40 games)",
+   "Total": -19.0,
+   "PTS": -9.2,
+   "PA": -8.1,
+   "PR": -10.1,
+   "PRA": -10.1
   },
   "pause_rule": {
    "min_bets": 150,
@@ -79482,13 +79657,13 @@
    "avg_price": 0.43
   },
   "ladder": {
-   "bets": 21,
+   "bets": 22,
    "beat": 5,
    "avg_line": 0.0,
-   "avg_price": 0.26
+   "avg_price": 0.25
   },
   "all": {
-   "bets": 43,
+   "bets": 44,
    "beat": 10,
    "avg_line": 0.0,
    "avg_price": 0.34
@@ -79895,11 +80070,11 @@
     },
     "Model bet": {
      "bets": 5477,
-     "won": 2542,
-     "lost": 2702,
+     "won": 2555,
+     "lost": 2726,
      "push": 64,
-     "pending": 169,
-     "units": -523.44
+     "pending": 132,
+     "units": -535.92
     },
     "Alt Ladder": {
      "bets": 365,
@@ -79937,11 +80112,11 @@
     },
     "Model bet": {
      "bets": 5477,
-     "won": 2542,
-     "lost": 2702,
+     "won": 2555,
+     "lost": 2726,
      "push": 64,
-     "pending": 169,
-     "units": -523.44
+     "pending": 132,
+     "units": -535.92
     },
     "Alt Ladder": {
      "bets": 365,
@@ -80034,7 +80209,7 @@
      "line": 0.0,
      "price": 0.0,
      "beat": false,
-     "final": false
+     "final": true
     },
     "open": [
      22.5,
@@ -80290,10 +80465,10 @@
     "confidence": null,
     "win_chance": null,
     "price_book": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "116-91",
+    "units": -1.0,
     "why": "Model 2.0 vs DraftKings 6.5 (edge 8.5)"
    },
    {
@@ -80316,10 +80491,10 @@
     "confidence": null,
     "win_chance": null,
     "price_book": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "Total 207",
+    "units": -1.0,
     "why": "Model 224.2 vs DraftKings 219.5 (edge 4.7)"
    },
    {
@@ -80498,10 +80673,10 @@
     "confidence": 52.4,
     "win_chance": 50.6,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "16 PTS",
+    "units": -1.0,
     "why": "Model 21.9 vs DraftKings 19.5 (edge 2.4)"
    },
    {
@@ -80524,10 +80699,10 @@
     "confidence": 77.1,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "13 PTS",
+    "units": -1.0,
     "why": "Model 22.2 vs DraftKings 17.5 (edge 4.7)"
    },
    {
@@ -80550,10 +80725,10 @@
     "confidence": 65.2,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "22 PTS",
+    "units": 0.9,
     "why": "Model 16.4 vs DraftKings 13.5 (edge 2.9)"
    },
    {
@@ -80576,10 +80751,10 @@
     "confidence": 49.9,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "29 PA",
+    "units": -1.0,
     "why": "Model 37.5 vs DraftKings 33.5 (edge 4.0)"
    },
    {
@@ -80602,10 +80777,10 @@
     "confidence": 47.1,
     "win_chance": 49.2,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "19 PA",
+    "units": -1.0,
     "why": "Model 26.3 vs DraftKings 23.5 (edge 2.8)"
    },
    {
@@ -80628,10 +80803,10 @@
     "confidence": 58.5,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "17 PA",
+    "units": -1.0,
     "why": "Model 26.6 vs DraftKings 22.5 (edge 4.1)"
    },
    {
@@ -80654,10 +80829,10 @@
     "confidence": 51.1,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "27 PR",
+    "units": -1.0,
     "why": "Model 36.6 vs DraftKings 32.5 (edge 4.1)"
    },
    {
@@ -80680,10 +80855,10 @@
     "confidence": 60.1,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "18 PR",
+    "units": -1.0,
     "why": "Model 28.0 vs DraftKings 23.5 (edge 4.5)"
    },
    {
@@ -80706,10 +80881,10 @@
     "confidence": 60.7,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "24 PR",
+    "units": 0.93,
     "why": "Model 23.4 vs DraftKings 19.5 (edge 3.9)"
    },
    {
@@ -80732,10 +80907,10 @@
     "confidence": 72.8,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "26 PR",
+    "units": 0.86,
     "why": "Model 21.1 vs DraftKings 17.5 (edge 3.6)"
    },
    {
@@ -80758,10 +80933,10 @@
     "confidence": 51.6,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "33 PRA",
+    "units": -1.0,
     "why": "Model 45.5 vs DraftKings 40.5 (edge 5.0)"
    },
    {
@@ -80784,10 +80959,10 @@
     "confidence": 50.7,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "22 PRA",
+    "units": -1.0,
     "why": "Model 32.3 vs DraftKings 27.5 (edge 4.8)"
    },
    {
@@ -80810,10 +80985,10 @@
     "confidence": 82.8,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "4 REB",
+    "units": -1.0,
     "why": "Model 8.0 vs DraftKings 6.5 (edge 1.5)"
    },
    {
@@ -80836,10 +81011,10 @@
     "confidence": 62.8,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "10 RA",
+    "units": -1.0,
     "why": "Model 16.9 vs DraftKings 14.5 (edge 2.4)"
    },
    {
@@ -82082,7 +82257,7 @@
     "model": 22.9,
     "edge": 2.4,
     "confidence": 56.8,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82136,10 +82311,10 @@
     "confidence": 50.3,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "23 PTS",
+    "units": -1.0,
     "why": "Model 28.6 vs DraftKings 25.5 (edge 3.1)"
    },
    {
@@ -82162,10 +82337,10 @@
     "confidence": 44.0,
     "win_chance": 48.2,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "19 PR",
+    "units": 0.89,
     "why": "Model 13.9 vs DraftKings 12.5 (edge 1.4)"
    },
    {
@@ -82188,10 +82363,10 @@
     "confidence": 60.0,
     "win_chance": 51.1,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "9 RA",
+    "units": -1.0,
     "why": "Model 13.4 vs DraftKings 11.5 (edge 1.9)"
    },
    {
@@ -82602,7 +82777,7 @@
     "model": 14.4,
     "edge": 1.9,
     "confidence": 64.0,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82651,16 +82826,16 @@
     "dir": "Over",
     "line": 24.5,
     "price": -106,
-    "model": 26.9,
-    "edge": 2.4,
-    "confidence": 46.0,
-    "win_chance": 51.0,
+    "model": 26.8,
+    "edge": 2.3,
+    "confidence": 45.3,
+    "win_chance": 50.9,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 26.9 vs DraftKings 24.5 (edge 2.4)"
+    "why": "Model 26.8 vs DraftKings 24.5 (edge 2.3)"
    },
    {
     "id": "model|2026-11-28|PHI @ HOU|Fred VanVleet|PA",
@@ -82680,7 +82855,7 @@
     "model": 19.4,
     "edge": 1.9,
     "confidence": 56.2,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82706,7 +82881,7 @@
     "model": 29.2,
     "edge": 3.7,
     "confidence": 51.8,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82732,7 +82907,7 @@
     "model": 24.6,
     "edge": 2.1,
     "confidence": 57.1,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82758,7 +82933,7 @@
     "model": 17.0,
     "edge": 1.5,
     "confidence": 54.1,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82810,7 +82985,7 @@
     "model": 33.1,
     "edge": 3.6,
     "confidence": 50.4,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82836,7 +83011,7 @@
     "model": 2.6,
     "edge": -0.9,
     "confidence": 76.2,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -82890,10 +83065,10 @@
     "confidence": 79.9,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "7 AST",
+    "units": -1.0,
     "why": "Model 9.3 vs DraftKings 7.5 (edge 1.8)"
    },
    {
@@ -82916,10 +83091,10 @@
     "confidence": 60.2,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "6 AST",
+    "units": -1.0,
     "why": "Model 8.9 vs DraftKings 7.5 (edge 1.4)"
    },
    {
@@ -82942,10 +83117,10 @@
     "confidence": 67.9,
     "win_chance": 51.2,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "3 AST",
+    "units": -1.0,
     "why": "Model 4.4 vs DraftKings 3.5 (edge 0.9)"
    },
    {
@@ -82968,10 +83143,10 @@
     "confidence": 51.2,
     "win_chance": 48.4,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "17 PTS",
+    "units": 0.94,
     "why": "Model 13.6 vs DraftKings 11.5 (edge 2.1)"
    },
    {
@@ -82994,10 +83169,10 @@
     "confidence": 42.7,
     "win_chance": 51.9,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "21 PA",
+    "units": 0.94,
     "why": "Model 15.6 vs DraftKings 13.5 (edge 2.1)"
    },
    {
@@ -83020,10 +83195,10 @@
     "confidence": 45.2,
     "win_chance": 48.8,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "22 PR",
+    "units": -1.0,
     "why": "Model 30.9 vs DraftKings 27.5 (edge 3.4)"
    },
    {
@@ -83046,10 +83221,10 @@
     "confidence": 41.0,
     "win_chance": 51.6,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "25 PRA",
+    "units": -1.0,
     "why": "Model 35.3 vs DraftKings 31.5 (edge 3.8)"
    },
    {
@@ -83072,10 +83247,10 @@
     "confidence": 54.6,
     "win_chance": 50.4,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "28 PRA",
+    "units": 0.92,
     "why": "Model 25.5 vs DraftKings 21.5 (edge 4.0)"
    },
    {
@@ -83098,10 +83273,10 @@
     "confidence": 82.6,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "7 REB",
+    "units": -1.0,
     "why": "Model 9.8 vs DraftKings 7.5 (edge 2.3)"
    },
    {
@@ -83124,10 +83299,10 @@
     "confidence": 69.9,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "6 REB",
+    "units": -1.0,
     "why": "Model 9.0 vs DraftKings 7.5 (edge 1.5)"
    },
    {
@@ -83150,10 +83325,10 @@
     "confidence": 71.6,
     "win_chance": 49.7,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "5 REB",
+    "units": 0.73,
     "why": "Model 5.8 vs DraftKings 4.5 (edge 1.3)"
    },
    {
@@ -83176,10 +83351,10 @@
     "confidence": 76.2,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "8 REB",
+    "units": 1.03,
     "why": "Model 5.9 vs DraftKings 4.5 (edge 1.4)"
    },
    {
@@ -83202,10 +83377,10 @@
     "confidence": 66.1,
     "win_chance": 48.8,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "4 REB",
+    "units": 0.66,
     "why": "Model 4.5 vs DraftKings 3.5 (edge 1.0)"
    },
    {
@@ -83228,10 +83403,10 @@
     "confidence": 48.9,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "10 RA",
+    "units": -1.0,
     "why": "Model 11.8 vs DraftKings 10.5 (edge 1.3)"
    },
    {
@@ -83254,10 +83429,10 @@
     "confidence": 81.7,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "11 RA",
+    "units": 0.8,
     "why": "Model 11.9 vs DraftKings 9.5 (edge 2.4)"
    },
    {
@@ -83280,10 +83455,10 @@
     "confidence": 52.3,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "19 RA",
+    "units": 0.97,
     "why": "Model 11.0 vs DraftKings 9.5 (edge 1.5)"
    },
    {
@@ -83306,10 +83481,10 @@
     "confidence": 35.7,
     "win_chance": 48.8,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "W",
+    "status": "Won",
+    "actual": "8 RA",
+    "units": 0.95,
     "why": "Model 8.3 vs DraftKings 7.5 (edge 0.8)"
    },
    {
@@ -83332,10 +83507,10 @@
     "confidence": 81.7,
     "win_chance": 51.3,
     "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
+    "result": "L",
+    "status": "Lost",
+    "actual": "1 3PM",
+    "units": -1.0,
     "why": "Model 4.7 vs DraftKings 3.5 (edge 1.2)"
    },
    {
@@ -84162,7 +84337,7 @@
     "model": 21.3,
     "edge": 1.8,
     "confidence": 51.4,
-    "win_chance": 50.8,
+    "win_chance": 50.7,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -84240,7 +84415,7 @@
     "model": 18.0,
     "edge": 2.5,
     "confidence": 62.0,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -84266,7 +84441,7 @@
     "model": 8.2,
     "edge": 1.7,
     "confidence": 82.6,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
@@ -84292,7 +84467,7 @@
     "model": 5.5,
     "edge": 1.0,
     "confidence": 70.2,
-    "win_chance": 51.3,
+    "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
