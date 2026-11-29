@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "used_today": 191,
+ "used_today": 250,
  "calls": [
   {
    "time": "10:00 AM",
@@ -176,13 +176,63 @@
    "time": "02:00 PM",
    "call": "alt lines LAL@MEM",
    "cost": 4
+  },
+  {
+   "time": "05:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "05:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props PHX@UTA",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props ORL@DET",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props ATL@NYK",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props DEN@TOR",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props NOP@POR",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props LAC@GSW",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props MIN@SAC",
+   "cost": 8
   }
  ],
- "remaining": 2442,
+ "remaining": 2281,
  "history": [
   {
    "date": "2026-11-29",
-   "used": 191,
+   "used": 250,
    "limit": 250
   },
   {
@@ -314,6 +364,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 5,
- "month_used": 3335,
+ "month_used": 3394,
  "month_limit": 5500
 }
