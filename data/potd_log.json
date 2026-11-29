@@ -2,6 +2,100 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-11-29",
+   "eid": "401910054",
+   "game": "MIA@CLE",
+   "time": "3:30 PM ET",
+   "home": "CLE",
+   "away": "MIA",
+   "type": "Prop",
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "stat": "RA",
+   "side": "Over",
+   "line": 3.5,
+   "price": -119,
+   "model": 5.0,
+   "edge": 1.5,
+   "edge_pct": 42.9,
+   "label": "Meleek Thomas Over 3.5 RA",
+   "best": null,
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     9,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     4.0,
+     6.0,
+     5.0,
+     3.0,
+     6.0,
+     9.0,
+     4.0,
+     5.0,
+     5.0,
+     4.0
+    ],
+    "line": 3.5,
+    "side": "Over",
+    "label": "RA",
+    "opps": [
+     "NYK",
+     "CHA",
+     "NYK",
+     "MIA",
+     "DAL",
+     "CHI",
+     "MEM",
+     "IND",
+     "CHI",
+     "NYK"
+    ]
+   },
+   "score": 94.5,
+   "reasons": [
+    "Model projects 5 RA vs a line of 3.5 (+1.5, 43% edge)",
+    "Win chance 55.5% vs 54% implied by -119: +2.1% expected value (raw model said 78.4%; past picks went 23-20, so it trusts 19% of the model's edge)",
+    "Went over the line in 9 of his last 10 games (5/5 in the last 5)",
+    "Averaging 5.4 over the last 5 and 4.7 over the last 15",
+    "Minutes steady: 22 per game over the last 5 (23 over the last 15)",
+    "Matchup vs MIA: +3.1% to his RA projection from their defense and pace (helps the over)",
+    "MIA ranks among the middle-10 defenses for RA; he went over 3.5 in 1 of 3 games against that tier",
+    "Teammate injury boost: Evan Mobley out, +2.9% to his RA projection (extra minutes and usage)",
+    "Game script / rest: 3 days rest +1% (net +1%)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 280,
+   "p_model": 77.3,
+   "p_win_raw": 78.4,
+   "p_honest": 51.2,
+   "p_win": 55.5,
+   "ev": 2.1,
+   "picked_at": "2026-11-29 10:00 AM ET",
+   "open_line": 3.5,
+   "open_price": -119,
+   "close_line": 3.5,
+   "close_price": -119,
+   "close_at": "2026-11-29 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-11-28",
    "eid": "401910047",
    "game": "BKN@CHA",
