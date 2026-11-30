@@ -2,6 +2,99 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-11-30",
+   "eid": "401910066",
+   "game": "SAS@MIL",
+   "time": "8:00 PM ET",
+   "home": "MIL",
+   "away": "SAS",
+   "type": "Prop",
+   "player": "De'Aaron Fox",
+   "team": "SAS",
+   "stat": "PA",
+   "side": "Under",
+   "line": 18.5,
+   "price": -114,
+   "model": 13.0,
+   "edge": -5.5,
+   "edge_pct": 29.7,
+   "label": "De'Aaron Fox Under 18.5 PA",
+   "best": null,
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     13.0,
+     14.0,
+     21.0,
+     26.0,
+     8.0,
+     8.0,
+     15.0,
+     15.0,
+     14.0,
+     5.0
+    ],
+    "line": 18.5,
+    "side": "Under",
+    "label": "PA",
+    "opps": [
+     "SAC",
+     "POR",
+     "PHX",
+     "CHI",
+     "GSW",
+     "DET",
+     "LAC",
+     "NOP",
+     "LAL",
+     "BOS"
+    ]
+   },
+   "score": 91.8,
+   "reasons": [
+    "Model projects 13 PA vs a line of 18.5 (-5.5, 30% edge)",
+    "Win chance 53.3% vs 53% implied by -114: +0.1% expected value (raw model said 80.7%; past picks went 23-23, so it trusts 11% of the model's edge)",
+    "Went under the line in 8 of his last 10 games (5/5 in the last 5)",
+    "Averaging 11.4 over the last 5 and 15.5 over the last 15",
+    "Minutes steady: 30 per game over the last 5 (29 over the last 15)",
+    "Matchup vs MIL: neutral for PA (defense and pace about league average)",
+    "MIL ranks among the middle-10 defenses for PA; he went under 18.5 in 3 of 6 games against that tier",
+    "Game script / rest: blowout risk (13.5-pt spread) -2.75%, back-to-back -3% (net -5%)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 185,
+   "p_model": 81.1,
+   "p_win_raw": 80.7,
+   "p_honest": 51.5,
+   "p_win": 53.3,
+   "ev": 0.1,
+   "picked_at": "2026-11-30 10:00 AM ET",
+   "open_line": 18.5,
+   "open_price": -114,
+   "close_line": 18.5,
+   "close_price": -114,
+   "close_at": "2026-11-30 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-11-29",
    "eid": "401910054",
    "game": "MIA@CLE",
