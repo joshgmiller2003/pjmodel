@@ -6,29 +6,29 @@
  "steps": [
   {
    "type": "Prop",
-   "label": "Walker Kessler Over 11.5 RA",
+   "label": "Walker Kessler Over 12.5 RA",
    "game": "LAL@HOU",
    "eid": "401910064",
    "time": "7:30 PM ET",
    "home": "HOU",
    "away": "LAL",
    "side": "Over",
-   "line": 11.5,
-   "price": -111,
+   "line": 12.5,
+   "price": 104,
    "model": 13.5,
-   "edge": 2.0,
-   "edge_pct": 17.4,
+   "edge": 1.0,
+   "edge_pct": 8.0,
    "hits": {
     "l5": [
-     4,
+     2,
      5
     ],
     "l10": [
-     9,
+     7,
      10
     ],
     "l15": [
-     12,
+     10,
      15
     ]
    },
@@ -45,7 +45,7 @@
      17.0,
      18.0
     ],
-    "line": 11.5,
+    "line": 12.5,
     "side": "Over",
     "label": "RA",
     "opps": [
@@ -62,19 +62,19 @@
     ]
    },
    "reasons": [
-    "Model projects 13.5 RA vs a line of 11.5 (+2, 17% edge)",
-    "Went over the line in 9 of his last 10 games (4/5 in the last 5)",
+    "Model projects 13.5 RA vs a line of 12.5 (+1, 8% edge)",
+    "Went over the line in 7 of his last 10 games (2/5 in the last 5)",
     "Averaging 13.6 over the last 5 and 14.1 over the last 15",
     "Minutes steady: 33 per game over the last 5 (32 over the last 15)",
     "Matchup vs HOU: -7.1% to his RA projection from their defense and pace (works against the over)",
-    "HOU ranks among the top-10 defenses for RA; he went over 11.5 in 4 of 7 games against that tier",
+    "HOU ranks among the top-10 defenses for RA; he went over 12.5 in 4 of 7 games against that tier",
     "Game script / rest: back-to-back -3% (net -3%)",
     "Not on the injury report at pick time"
    ],
-   "p_win": 52.7,
-   "p_model": 72.3,
-   "ev": 0.2,
-   "score": 78.1,
+   "p_win": 51.5,
+   "p_model": 61.6,
+   "ev": 5.1,
+   "score": 48.3,
    "best": null,
    "player": "Walker Kessler",
    "team": "LAL",
@@ -83,14 +83,14 @@
    "attempt": 13,
    "day": 1,
    "stake": 10,
-   "to_win": 9.01,
-   "picked_at": "2026-11-30 10:00 AM ET",
+   "to_win": 10.4,
+   "picked_at": "2026-11-30 02:00 PM ET",
    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 52.7% to win, +0.2% expected value",
-   "open_line": 11.5,
-   "open_price": -111,
-   "close_line": 11.5,
-   "close_price": -111,
-   "close_at": "2026-11-30 10:00 AM ET",
+   "open_line": 12.5,
+   "open_price": 104,
+   "close_line": 12.5,
+   "close_price": 104,
+   "close_at": "2026-11-30 02:00 PM ET",
    "clv": {
     "line": 0.0,
     "price": 0.0,
