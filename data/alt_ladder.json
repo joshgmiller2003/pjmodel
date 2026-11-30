@@ -6,24 +6,78 @@
  "steps": [
   {
    "type": "Parlay",
-   "label": "Julius Randle 15+ PTS + Dylan Harper 12+ PTS",
-   "game": "OKC@BKN / SAS@MIL",
-   "eid": "401910063",
-   "time": "7:30 PM ET",
-   "home": "BKN",
-   "away": "OKC",
+   "label": "Alex Sarr 1+ 3PM + Julius Randle 15+ PTS",
+   "game": "WAS@CHA / OKC@BKN",
+   "eid": "401910061",
+   "time": "7:00 PM ET",
+   "home": "CHA",
+   "away": "WAS",
    "side": null,
    "line": null,
-   "price": -144,
+   "price": -137,
    "reasons": [
-    "Leg 1: Julius Randle 15+ PTS (-413): 91% to win. Alt line 15+ PTS at -413: our chance 91% vs the book's 80.5% (+13% expected value)",
-    "Leg 2: Dylan Harper 12+ PTS (-275): 73.6% to win. Alt line 12+ PTS at -275: our chance 73.6% vs the book's 73.3% (+0.4% expected value)"
+    "Leg 1: Alex Sarr 1+ 3PM (-255): 73.3% to win. Alt line 1+ 3PM at -255: our chance 73.3% vs the book's 71.8% (+2% expected value)",
+    "Leg 2: Julius Randle 15+ PTS (-413): 91% to win. Alt line 15+ PTS at -413: our chance 91% vs the book's 80.5% (+13% expected value)"
    ],
-   "p_win": 67.0,
-   "p_model": 67.0,
-   "ev": 13.4,
-   "score": 73.6,
+   "p_win": 66.7,
+   "p_model": 66.7,
+   "ev": 15.3,
+   "score": 73.3,
    "legs": [
+    {
+     "type": "Prop",
+     "label": "Alex Sarr 1+ 3PM",
+     "game": "WAS@CHA",
+     "eid": "401910061",
+     "time": "7:00 PM ET",
+     "home": "CHA",
+     "away": "WAS",
+     "side": "Over",
+     "line": 0.5,
+     "price": -255,
+     "model": 1.6,
+     "chart": {
+      "vals": [
+       0.0,
+       1.0,
+       4.0,
+       3.0,
+       1.0,
+       3.0,
+       1.0,
+       2.0,
+       1.0,
+       1.0
+      ],
+      "line": 0.5,
+      "side": "Over",
+      "label": "3PM",
+      "opps": [
+       "DET",
+       "IND",
+       "DET",
+       "HOU",
+       "MEM",
+       "TOR",
+       "CHI",
+       "ORL",
+       "BOS",
+       "ORL"
+      ]
+     },
+     "reasons": [
+      "Alt line 1+ 3PM at -255: our chance 73.3% vs the book's 71.8% (+2% expected value)",
+      "Cleared 1+ in 13 of his last 15 games",
+      "We project 1.6 3PM (DraftKings main line 1.5)"
+     ],
+     "p_win": 73.3,
+     "p_model": 73.3,
+     "ev": 2.0,
+     "score": 73.3,
+     "player": "Alex Sarr",
+     "team": "WAS",
+     "stat": "3PM"
+    },
     {
      "type": "Prop",
      "label": "Julius Randle 15+ PTS",
@@ -77,69 +131,15 @@
      "player": "Julius Randle",
      "team": "BKN",
      "stat": "PTS"
-    },
-    {
-     "type": "Prop",
-     "label": "Dylan Harper 12+ PTS",
-     "game": "SAS@MIL",
-     "eid": "401910066",
-     "time": "8:00 PM ET",
-     "home": "MIL",
-     "away": "SAS",
-     "side": "Over",
-     "line": 11.5,
-     "price": -275,
-     "model": 16.1,
-     "chart": {
-      "vals": [
-       21.0,
-       19.0,
-       13.0,
-       17.0,
-       18.0,
-       9.0,
-       31.0,
-       20.0,
-       14.0,
-       21.0
-      ],
-      "line": 11.5,
-      "side": "Over",
-      "label": "PTS",
-      "opps": [
-       "DAL",
-       "SAC",
-       "POR",
-       "PHX",
-       "CHI",
-       "GSW",
-       "UTA",
-       "DET",
-       "LAL",
-       "BOS"
-      ]
-     },
-     "reasons": [
-      "Alt line 12+ PTS at -275: our chance 73.6% vs the book's 73.3% (+0.4% expected value)",
-      "Cleared 12+ in 14 of his last 15 games",
-      "We project 16.1 PTS (DraftKings main line 14.5)"
-     ],
-     "p_win": 73.6,
-     "p_model": 73.6,
-     "ev": 0.4,
-     "score": 73.6,
-     "player": "Dylan Harper",
-     "team": "SAS",
-     "stat": "PTS"
     }
    ],
    "date": "2026-11-30",
    "attempt": 5,
    "day": 4,
    "stake": 35.31,
-   "to_win": 24.52,
-   "picked_at": "2026-11-30 02:00 PM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 67% to hit by our numbers (67% trusting only half our edge) at -144. The most likely winner on today's alt lines at a ladder price Replaced the earlier pick (Grayson Allen 2+ 3PM + Julius Randle 15+ PTS), which is no longer playable."
+   "to_win": 25.77,
+   "picked_at": "2026-11-30 05:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 67% to hit by our numbers (67% trusting only half our edge) at -137. The most likely winner on today's alt lines at a ladder price Replaced the earlier pick (Julius Randle 15+ PTS + Dylan Harper 12+ PTS), which is no longer playable."
   },
   {
    "type": "Parlay",
