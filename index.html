@@ -440,6 +440,7 @@ nav button:first-child { margin-left: -13px; }
   <button data-tab="potd">Pick of the Day</button>
   <button data-tab="ladders">Ladders</button>
   <button data-tab="altparlay">Alt Parlay</button>
+  <button data-tab="monthly">Monthly Records</button>
   <button data-tab="best">Best Bets</button>
   <button data-tab="props">Player Props</button>
   <button data-tab="parlays">Parlays</button>
@@ -541,6 +542,24 @@ nav button:first-child { margin-left: -13px; }
       <button class="btn" style="margin-left:auto;" onclick="downloadPotd()">Download CSV</button></div>
     <div class="card table-wrap"><table id="potd-history"></table></div>
     <p class="note" style="margin-top:12px;">How it's picked: each update ranks every bet on today's board that hasn't tipped off, including player props, spreads, totals and moneylines. Every candidate must be backed by recent results (60%+ hit rate over the last 10 for props, spreads and totals; a winning record for moneylines), have a sane edge (props 6–40% of the line, spreads 1.5–6 pts, totals 3–12 pts, moneylines 4–20 points of win probability over the price), and a price no worse than -160 (-250 for moneylines). Props also need a healthy player with steady minutes. Score = 55% recent hit rate + 45% edge size. The pick locks at tip-off and is saved permanently in <code>data/potd_log.json</code> with its reasons and result.</p>
+  </section>
+
+<section id="monthly" class="tab" style="display:none;">
+    <div class="section-title">Monthly Records <small>Each month starts fresh at 0-0 · live runs keep going</small></div>
+    <div class="filters" id="mr-kind">
+      <button data-k="potd" class="active">Pick of the Day</button>
+      <button data-k="ladder">Ladder Challenge</button>
+      <button data-k="alt">Alt Parlay</button>
+      <span class="sep"></span>
+      <select id="mr-month" title="Pick a month"></select>
+    </div>
+    <div id="mr-run"></div>
+    <div class="kpis" id="mr-kpis"></div>
+    <div class="section-title" style="font-size:16px;margin-top:10px;" id="mr-list-title">Picks this month</div>
+    <div class="card table-wrap" style="margin-bottom:16px;"><table id="mr-table"></table></div>
+    <div class="section-title" style="font-size:16px;margin-top:22px;">Month by month</div>
+    <div class="card table-wrap"><table id="mr-months"></table></div>
+    <p class="note" style="margin-top:12px;">Same saved picks as the Pick of the Day, Ladders and Alt Parlay tabs, just split by month (Eastern time). Nothing is reset: the all-time records stay as they are, and a ladder attempt that is on a run when the month changes keeps climbing with the same bankroll. Its steps from the new month count toward the new month. Click a row for the reasons.</p>
   </section>
 
 <section id="altparlay" class="tab" style="display:none;">
@@ -2368,6 +2387,93 @@ renderLadders();
 renderModel();
 try { renderCalibration(); } catch (e) { console.error(e); }
 try { renderStreaks(); } catch (e) { console.error(e); }
+// Monthly Records: POTD, Ladder Challenge and Alt Parlay split by month. Display only: runs are never reset.
+let mrKind = "potd", mrMonth = null;
+function renderMonthly() {
+  const thisMonth = new Date().toLocaleDateString("en-CA", {timeZone: "America/New_York"}).slice(0, 7);
+  const sign = v => (v > 0 ? "+" : "") + (Math.round(v * 100) / 100);
+  const L = mrKind === "ladder" ? DATA.ladder : mrKind === "alt" ? DATA.alt_ladder : null;
+  const all = (mrKind === "potd" ? (DATA.potd_history || []) : ((L && L.steps) || [])).map(potdNorm).filter(x => x.date);
+  const months = [...new Set(all.map(x => x.date.slice(0, 7)).concat([thisMonth]))].sort().reverse();
+  if (!mrMonth || !months.includes(mrMonth)) mrMonth = thisMonth;
+  const mName = m => new Date(m + "-15T12:00").toLocaleDateString([], {month: "long", year: "numeric"});
+  const sel = document.getElementById("mr-month");
+  sel.innerHTML = months.map(m => `<option value="${m}" ${m === mrMonth ? "selected" : ""}>${mName(m)}${m === thisMonth ? " (this month)" : ""}</option>`).join("");
+  sel.onchange = () => { mrMonth = sel.value; renderMonthly(); };
+  document.querySelectorAll("#mr-kind button").forEach(b => { b.classList.toggle("active", b.dataset.k === mrKind); b.onclick = () => { mrKind = b.dataset.k; renderMonthly(); }; });
+  const kindName = mrKind === "potd" ? "Pick of the Day" : mrKind === "ladder" ? "Ladder Challenge" : "Alt Parlay";
+  const stats = rows => {
+    const g = rows.filter(x => x.result === "W" || x.result === "L"), w = g.filter(x => x.result === "W").length;
+    const ord = rows.filter(x => x.result).sort((a, b) => a.date.localeCompare(b.date));
+    let best = 0, run = 0; ord.forEach(x => { if (x.result === "W") { run++; best = Math.max(best, run); } else if (x.result === "L") run = 0; });
+    let streak = "–"; const gd = g.slice().sort((a, b) => b.date.localeCompare(a.date));
+    if (gd.length) { let n = 0; for (const x of gd) { if (x.result === gd[0].result) n++; else break; } streak = gd[0].result + n; }
+    const units = Math.round(rows.reduce((t, x) => t + (x.result && x.units != null ? x.units : 0), 0) * 100) / 100;
+    const peak = rows.reduce((m, x) => Math.max(m, x.bankroll_after || 0), 0);
+    const atts = [...new Set(rows.map(x => x.attempt).filter(a => a != null))];
+    const net = Math.round(rows.reduce((t, x) => t + (x.result === "W" ? (x.to_win || 0) : x.result === "L" ? -(x.stake || 0) : 0), 0) * 100) / 100;
+    return {g, w, l: g.length - w, p: rows.filter(x => x.result === "P").length, pending: rows.filter(x => !x.result).length, best, streak, units, peak, atts, net, graded: rows.filter(x => x.result).length};
+  };
+  const rows = all.filter(x => x.date.slice(0, 7) === mrMonth).sort((a, b) => b.date.localeCompare(a.date));
+  const S = stats(rows);
+  const rate = S.g.length ? Math.round(100 * S.w / S.g.length) + "%" : "–";
+  const kpi = (l, v, s, cls) => `<div class="kpi"><div class="l">${l}</div><div class="v ${cls || ""}">${v}</div><div class="s">${s}</div></div>`;
+  const streakCls = /^W/.test(S.streak) ? "positive" : /^L/.test(S.streak) ? "negative" : "";
+  if (mrKind === "potd") {
+    document.getElementById("mr-kpis").innerHTML =
+      kpi(mName(mrMonth).split(" ")[0] + " record", `${S.w}-${S.l}${S.p ? "-" + S.p : ""}`, `${rate} hit rate`) +
+      kpi("Units", S.graded ? sign(S.units) : "–", "1 unit per pick", S.units > 0 ? "positive" : S.units < 0 ? "negative" : "") +
+      kpi("ROI", S.graded ? sign(Math.round(S.units / S.graded * 1000) / 10) + "%" : "–", "per pick", S.units > 0 ? "positive" : S.units < 0 ? "negative" : "") +
+      kpi("Streak", S.streak, "current run this month", streakCls) +
+      kpi("Best win run", S.best || "–", "in a row this month") +
+      kpi("Pending", S.pending, "graded after the game");
+  } else {
+    document.getElementById("mr-kpis").innerHTML =
+      kpi(mName(mrMonth).split(" ")[0] + " record", `${S.w}-${S.l}${S.p ? "-" + S.p : ""}`, `${rate} of steps hit`) +
+      kpi("Best bankroll", S.peak ? money(S.peak) : "–", "highest this month", S.peak ? "positive" : "") +
+      kpi("Step $ won / lost", S.graded ? (S.net >= 0 ? "+" : "-") + money(Math.abs(S.net)) : "–", "sum of each step's win or stake", S.net > 0 ? "positive" : S.net < 0 ? "negative" : "") +
+      kpi("Attempts played", S.atts.length, S.atts.length ? "#" + Math.min(...S.atts) + (S.atts.length > 1 ? " to #" + Math.max(...S.atts) : "") : "none yet") +
+      kpi("Best win run", S.best || "–", "steps in a row this month") +
+      kpi("Pending", S.pending, "graded after the game");
+  }
+  // a ladder run that started in an earlier month keeps going
+  let runHtml = "";
+  if (L && mrMonth === thisMonth) {
+    const cur = (L.steps || []).filter(x => x.attempt === L.attempt).sort((a, b) => a.date.localeCompare(b.date));
+    if (cur.length && cur[0].date.slice(0, 7) < thisMonth) {
+      const before = cur.filter(x => x.date.slice(0, 7) < thisMonth), last = before[before.length - 1];
+      runHtml = `<div class="card" style="margin-bottom:16px;border-color:var(--accent2);"><div style="font-weight:800;">Attempt #${L.attempt} is still on its run</div>
+        <div class="note" style="margin-top:4px;">Started ${cur[0].date} and carried into ${mName(thisMonth).split(" ")[0]} with ${money(last && last.bankroll_after != null ? last.bankroll_after : L.bankroll)} after ${before.length} day${before.length === 1 ? "" : "s"}. Nothing resets: it keeps climbing, and only its steps from this month count in this month's record. Bankroll now: <strong>${money(L.bankroll)}</strong>.</div></div>`;
+    }
+  }
+  document.getElementById("mr-run").innerHTML = runHtml;
+  document.getElementById("mr-list-title").textContent = `${kindName} · ${mName(mrMonth)}`;
+  const isL = mrKind !== "potd";
+  const head = `<thead><tr><th>Date</th>${isL ? "<th>Attempt</th>" : "<th>Type</th>"}<th>Pick</th><th>Game</th>${isL ? "<th>Stake</th>" : ""}<th>Result</th><th>Final</th><th>${isL ? "Bankroll" : "Units"}</th></tr></thead>`;
+  const cols = isL ? 8 : 7;
+  document.getElementById("mr-table").innerHTML = head + "<tbody>" + (rows.length ? rows.map((x, i) => `<tr class="mr-row" data-i="${i}" style="cursor:pointer;">
+      <td class="team" style="font-size:12px;white-space:nowrap;">${x.date}</td>
+      ${isL ? `<td class="stat">#${x.attempt}<div class="team">Day ${x.day}</div></td>` : `<td><span class="stat-tag">${x.type}</span></td>`}
+      <td><strong>${x.label}</strong> <span class="price">${fmtPrice(x.price)}</span></td>
+      <td class="team" style="font-size:12px;">${(x.game || "").replace(/@/g, " @ ")}</td>
+      ${isL ? `<td class="stat">${money(x.stake || 0)}</td>` : ""}
+      <td>${resultPill(x)}</td>
+      <td class="team" style="font-size:12px;">${x.actual || "–"}</td>
+      <td class="stat ${isL ? "" : x.units > 0 ? "positive" : x.units < 0 ? "negative" : ""}">${isL ? (x.bankroll_after != null ? `<strong>${money(x.bankroll_after)}</strong>` : "–") : (x.result && x.units != null ? sign(x.units) : "–")}</td></tr>
+      <tr class="mr-why" data-i="${i}" style="display:none;"><td colspan="${cols}" style="background:var(--bg);"><ul class="potd-why" style="margin:4px 0;">${[x.why_ladder].concat(x.reasons || []).filter(Boolean).map(r => `<li>${r}</li>`).join("")}</ul>
+        <div class="note">Picked ${x.picked_at || x.date}${x.locked_at ? " · locked " + x.locked_at : ""}${x.graded_at ? " · graded " + x.graded_at : ""}</div></td></tr>`).join("")
+    : `<tr><td colspan="${cols}" class="note" style="text-align:center;padding:22px;">Fresh month: 0-0. The first ${isL ? "step" : "pick"} of ${mName(mrMonth).split(" ")[0]} shows here once it's posted.</td></tr>`) + "</tbody>";
+  document.querySelectorAll("#mr-table .mr-row").forEach(r => r.onclick = () => {
+    const w = document.querySelector(`#mr-table .mr-why[data-i="${r.dataset.i}"]`); w.style.display = w.style.display === "none" ? "" : "none";
+  });
+  document.getElementById("mr-months").innerHTML = `<thead><tr><th>Month</th><th>Record</th><th>Hit rate</th><th>${isL ? "Best bankroll" : "Units"}</th><th>${isL ? "Attempts" : "ROI"}</th></tr></thead><tbody>` +
+    months.map(m => { const T = stats(all.filter(x => x.date.slice(0, 7) === m));
+      return `<tr style="cursor:pointer;${m === mrMonth ? "background:var(--bg);" : ""}" data-m="${m}"><td><strong>${mName(m)}</strong></td><td class="stat">${T.w}-${T.l}${T.p ? "-" + T.p : ""}</td><td class="stat">${T.g.length ? Math.round(100 * T.w / T.g.length) + "%" : "–"}</td>
+        <td class="stat ${isL ? "" : T.units > 0 ? "positive" : T.units < 0 ? "negative" : ""}">${isL ? (T.peak ? money(T.peak) : "–") : (T.graded ? sign(T.units) : "–")}</td>
+        <td class="stat">${isL ? T.atts.length : (T.graded ? sign(Math.round(T.units / T.graded * 1000) / 10) + "%" : "–")}</td></tr>`; }).join("") + "</tbody>";
+  document.querySelectorAll("#mr-months tr[data-m]").forEach(r => r.onclick = () => { mrMonth = r.dataset.m; renderMonthly(); });
+}
+document.querySelector('nav button[data-tab="monthly"]').addEventListener("click", () => { try { renderMonthly(); } catch (e) { console.error(e); } });
 document.querySelector('nav button[data-tab="picklog"]').addEventListener("click", () => { renderPickLog().catch(e => console.error(e)); });
 renderCredits();
 renderStandings();
