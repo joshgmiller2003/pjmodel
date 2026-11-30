@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 5,
- "bankroll": 23.01,
+ "bankroll": 35.31,
  "steps": [
   {
    "type": "Parlay",
@@ -76,7 +76,11 @@
      "score": 93.5,
      "player": "Davion Mitchell",
      "team": "MIA",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "14 PTS",
+     "units": 0.23,
+     "graded_at": "2026-11-29 07:00 PM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +134,11 @@
      "score": 80.7,
      "player": "Walker Kessler",
      "team": "LAL",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "11 PTS",
+     "units": 0.25,
+     "graded_at": "2026-11-29 07:00 PM ET"
     }
    ],
    "date": "2026-11-29",
@@ -141,7 +149,12 @@
    "picked_at": "2026-11-29 02:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 75% to hit by our numbers (75% trusting only half our edge) at -187. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-11-29 10:00 AM ET",
-   "locked_at": "2026-11-29 05:00 PM ET"
+   "locked_at": "2026-11-29 05:00 PM ET",
+   "result": "W",
+   "actual": "Davion Mitchell 10+ PTS: 14 PTS \u2713 \u00b7 Walker Kessler 10+ PTS: 11 PTS \u2713",
+   "graded_at": "2026-11-29 07:00 PM ET",
+   "applied": true,
+   "bankroll_after": 35.31
   },
   {
    "type": "Prop",

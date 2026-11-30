@@ -1,7 +1,7 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 12,
+ "attempt": 13,
  "bankroll": 10,
  "steps": [
   {
@@ -101,7 +101,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-11-29 05:00 PM ET"
+   "locked_at": "2026-11-29 05:00 PM ET",
+   "result": "L",
+   "actual": "16 PRA",
+   "units": -1.0,
+   "graded_at": "2026-11-29 07:00 PM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -2321,6 +2327,14 @@
  ],
  "attempts": [
   {
+   "attempt": 12,
+   "start": "2026-11-29",
+   "end": "2026-11-29",
+   "days": 1,
+   "peak": 10,
+   "result": "Busted"
+  },
+  {
    "attempt": 11,
    "start": "2026-11-27",
    "end": "2026-11-28",
@@ -2409,5 +2423,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-11-29"
+ "attempt_started": null
 }
