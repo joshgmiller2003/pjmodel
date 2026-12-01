@@ -1,89 +1,131 @@
 {
- "updated": "2026-11-30 09:30 PM ET",
+ "updated": "2026-12-01 10:00 AM ET",
  "note": "Units are 1 unit per bet for Model bets and Pick of the Day. Ladder steps are tracked in dollars on the ladder itself.",
  "by_month": {
   "All": {
    "Pick of the Day": {
-    "bets": 24,
+    "bets": 25,
     "won": 12,
-    "lost": 11,
+    "lost": 12,
     "push": 0,
     "pending": 1,
-    "units": 0.07
+    "units": -0.93
    },
    "Ladder Challenge": {
-    "bets": 24,
-    "won": 11,
+    "bets": 25,
+    "won": 12,
     "lost": 12,
     "push": 0,
     "pending": 1,
     "units": 0.0
    },
    "Alt Parlay": {
-    "bets": 19,
-    "won": 14,
+    "bets": 20,
+    "won": 15,
     "lost": 4,
     "push": 0,
     "pending": 1,
     "units": 0.0
    },
    "Model bet": {
-    "bets": 6025,
-    "won": 2829,
-    "lost": 2964,
-    "push": 76,
-    "pending": 156,
-    "units": -538.03
+    "bets": 6246,
+    "won": 2899,
+    "lost": 3044,
+    "push": 82,
+    "pending": 221,
+    "units": -558.98
    },
    "Alt Ladder": {
-    "bets": 402,
-    "won": 142,
-    "lost": 233,
-    "push": 16,
-    "pending": 11,
-    "units": -52.5
+    "bets": 415,
+    "won": 144,
+    "lost": 240,
+    "push": 18,
+    "pending": 13,
+    "units": -57.64
+   }
+  },
+  "2026-12": {
+   "Pick of the Day": {
+    "bets": 1,
+    "won": 0,
+    "lost": 0,
+    "push": 0,
+    "pending": 1,
+    "units": 0.0
+   },
+   "Ladder Challenge": {
+    "bets": 1,
+    "won": 0,
+    "lost": 0,
+    "push": 0,
+    "pending": 1,
+    "units": 0.0
+   },
+   "Alt Parlay": {
+    "bets": 1,
+    "won": 0,
+    "lost": 0,
+    "push": 0,
+    "pending": 1,
+    "units": 0.0
+   },
+   "Model bet": {
+    "bets": 221,
+    "won": 0,
+    "lost": 0,
+    "push": 0,
+    "pending": 221,
+    "units": 0.0
+   },
+   "Alt Ladder": {
+    "bets": 13,
+    "won": 0,
+    "lost": 0,
+    "push": 0,
+    "pending": 13,
+    "units": 0.0
    }
   },
   "2026-11": {
    "Pick of the Day": {
     "bets": 24,
     "won": 12,
-    "lost": 11,
+    "lost": 12,
     "push": 0,
-    "pending": 1,
-    "units": 0.07
+    "pending": 0,
+    "units": -0.93
    },
    "Ladder Challenge": {
     "bets": 24,
-    "won": 11,
+    "won": 12,
     "lost": 12,
     "push": 0,
-    "pending": 1,
+    "pending": 0,
     "units": 0.0
    },
    "Alt Parlay": {
     "bets": 19,
-    "won": 14,
+    "won": 15,
     "lost": 4,
     "push": 0,
-    "pending": 1,
+    "pending": 0,
     "units": 0.0
    },
    "Model bet": {
     "bets": 6025,
-    "won": 2829,
-    "lost": 2964,
-    "push": 76,
-    "pending": 156,
-    "units": -538.03
+    "won": 2899,
+    "lost": 3044,
+    "push": 82,
+    "pending": 0,
+    "units": -558.98
    },
    "Alt Ladder": {
     "bets": 402,
-    "won": 142,
-    "lost": 233,
-    "push": 16,
-    "pending": 11,
-    "units": -52.5
+    "won": 144,
+    "lost": 240,
+    "push": 18,
+    "pending": 0,
+    "units": -57.64
    }
   }
  }

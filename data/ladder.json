@@ -2,8 +2,101 @@
  "start": 10,
  "goal": 1000,
  "attempt": 13,
- "bankroll": 10,
+ "bankroll": 19.09,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Kelly Oubre Jr. Over 15.5 PR",
+   "game": "IND@CLE",
+   "eid": "401910068",
+   "time": "7:00 PM ET",
+   "home": "CLE",
+   "away": "IND",
+   "side": "Over",
+   "line": 15.5,
+   "price": -103,
+   "model": 20.6,
+   "edge": 5.1,
+   "edge_pct": 32.9,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     9,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     16.0,
+     20.0,
+     21.0,
+     20.0,
+     21.0,
+     23.0,
+     20.0,
+     24.0,
+     11.0,
+     23.0
+    ],
+    "line": 15.5,
+    "side": "Over",
+    "label": "PR",
+    "opps": [
+     "DAL",
+     "WAS",
+     "NYK",
+     "PHI",
+     "HOU",
+     "CLE",
+     "NYK",
+     "OKC",
+     "PHI",
+     "CHI"
+    ]
+   },
+   "reasons": [
+    "Model projects 20.6 PR vs a line of 15.5 (+5.1, 33% edge)",
+    "Went over the line in 9 of his last 10 games (4/5 in the last 5)",
+    "Averaging 20.2 over the last 5 and 17.3 over the last 15",
+    "Minutes steady: 26 per game over the last 5 (25 over the last 15)",
+    "Matchup vs CLE: +2.1% to his PR projection from their defense and pace (helps the over)",
+    "CLE ranks among the middle-10 defenses for PR; he went over 15.5 in 5 of 5 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 52.2,
+   "p_model": 83.9,
+   "ev": 2.9,
+   "score": 89.9,
+   "best": null,
+   "player": "Kelly Oubre Jr.",
+   "team": "IND",
+   "stat": "PR",
+   "date": "2026-12-01",
+   "attempt": 13,
+   "day": 2,
+   "stake": 19.09,
+   "to_win": 18.53,
+   "picked_at": "2026-12-01 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 52.2% to win, +2.9% expected value",
+   "open_line": 15.5,
+   "open_price": -103,
+   "close_line": 15.5,
+   "close_price": -103,
+   "close_at": "2026-12-01 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Walker Kessler Over 11.5 RA",
@@ -98,7 +191,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-11-30 08:30 PM ET"
+   "locked_at": "2026-11-30 08:30 PM ET",
+   "result": "W",
+   "actual": "13 RA",
+   "units": 0.91,
+   "graded_at": "2026-12-01 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 19.09
   },
   {
    "type": "Prop",

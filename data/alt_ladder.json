@@ -2,8 +2,69 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 5,
- "bankroll": 35.31,
+ "bankroll": 61.08,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Aaron Wiggins 2+ AST",
+   "game": "ATL@MIA",
+   "eid": "401910070",
+   "time": "7:30 PM ET",
+   "home": "MIA",
+   "away": "ATL",
+   "side": "Over",
+   "line": 1.5,
+   "price": -148,
+   "model": 2.9,
+   "chart": {
+    "vals": [
+     3.0,
+     6.0,
+     3.0,
+     3.0,
+     3.0,
+     1.0,
+     3.0,
+     1.0,
+     2.0,
+     4.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "WAS",
+     "BKN",
+     "LAL",
+     "CHI",
+     "MIL",
+     "OKC",
+     "CHA",
+     "DET",
+     "BOS",
+     "NYK"
+    ]
+   },
+   "reasons": [
+    "Alt line 2+ AST at -148: our chance 70.8% vs the book's 59.7% (+18.6% expected value)",
+    "Cleared 2+ in 12 of his last 15 games",
+    "We project 2.9 AST"
+   ],
+   "p_win": 70.8,
+   "p_model": 70.8,
+   "ev": 18.6,
+   "score": 70.8,
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "stat": "AST",
+   "date": "2026-12-01",
+   "attempt": 5,
+   "day": 5,
+   "stake": 61.08,
+   "to_win": 41.27,
+   "picked_at": "2026-12-01 10:00 AM ET",
+   "why_ladder": "Single alt line: 70.8% to hit by our numbers (71% trusting only half our edge) at -148, +18.6% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Alex Sarr 1+ 3PM + Julius Randle 15+ PTS",
@@ -134,7 +195,11 @@
      "score": 91.0,
      "player": "Julius Randle",
      "team": "BKN",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "20 PTS",
+     "units": 0.24,
+     "graded_at": "2026-12-01 10:00 AM ET"
     }
    ],
    "date": "2026-11-30",
@@ -145,7 +210,12 @@
    "picked_at": "2026-11-30 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 67% to hit by our numbers (67% trusting only half our edge) at -137. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-11-30 05:00 PM ET",
-   "locked_at": "2026-11-30 08:30 PM ET"
+   "locked_at": "2026-11-30 08:30 PM ET",
+   "result": "W",
+   "actual": "Alex Sarr 1+ 3PM: 1 3PM \u2713 \u00b7 Julius Randle 15+ PTS: 20 PTS \u2713",
+   "graded_at": "2026-12-01 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 61.08
   },
   {
    "type": "Parlay",
