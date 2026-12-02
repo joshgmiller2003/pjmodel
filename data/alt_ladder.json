@@ -2,8 +2,69 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 5,
- "bankroll": 61.08,
+ "bankroll": 104.71,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Desmond Bane 3+ 3PM",
+   "game": "ORL@DAL",
+   "eid": "401910079",
+   "time": "8:00 PM ET",
+   "home": "DAL",
+   "away": "ORL",
+   "side": "Over",
+   "line": 2.5,
+   "price": -189,
+   "model": 4.0,
+   "chart": {
+    "vals": [
+     4.0,
+     7.0,
+     6.0,
+     3.0,
+     5.0,
+     7.0,
+     3.0,
+     4.0,
+     1.0,
+     4.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "3PM",
+    "opps": [
+     "SAC",
+     "UTA",
+     "MIL",
+     "BOS",
+     "PHI",
+     "BKN",
+     "WAS",
+     "DET",
+     "WAS",
+     "DET"
+    ]
+   },
+   "reasons": [
+    "Alt line 3+ 3PM at -189: our chance 70.7% vs the book's 65.4% (+8.2% expected value)",
+    "Cleared 3+ in 13 of his last 15 games",
+    "We project 4.0 3PM (DraftKings main line 3.5)"
+   ],
+   "p_win": 70.7,
+   "p_model": 70.7,
+   "ev": 8.2,
+   "score": 70.7,
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "stat": "3PM",
+   "date": "2026-12-02",
+   "attempt": 5,
+   "day": 6,
+   "stake": 104.71,
+   "to_win": 55.4,
+   "picked_at": "2026-12-02 10:00 AM ET",
+   "why_ladder": "Single alt line: 70.7% to hit by our numbers (71% trusting only half our edge) at -189, +8.2% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Cedric Coward 15+ PTS + Karl-Anthony Towns 10+ REB",
@@ -134,7 +195,11 @@
      "score": 90.4,
      "player": "Karl-Anthony Towns",
      "team": "NYK",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "W",
+     "actual": "13 REB",
+     "units": 0.17,
+     "graded_at": "2026-12-02 10:00 AM ET"
     }
    ],
    "date": "2026-12-01",
@@ -145,7 +210,12 @@
    "picked_at": "2026-12-01 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 64% to hit by our numbers (64% trusting only half our edge) at -140. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-01 02:00 PM ET",
-   "locked_at": "2026-12-01 08:30 PM ET"
+   "locked_at": "2026-12-01 08:30 PM ET",
+   "result": "W",
+   "actual": "Cedric Coward 15+ PTS: 24 PTS \u2713 \u00b7 Karl-Anthony Towns 10+ REB: 13 REB \u2713",
+   "graded_at": "2026-12-02 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 104.71
   },
   {
    "type": "Parlay",

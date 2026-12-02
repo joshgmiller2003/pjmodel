@@ -1,9 +1,104 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 13,
- "bankroll": 19.09,
+ "attempt": 14,
+ "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Cedric Coward Over 26.5 PRA",
+   "game": "MEM@DET",
+   "eid": "401910076",
+   "time": "7:00 PM ET",
+   "home": "DET",
+   "away": "MEM",
+   "side": "Over",
+   "line": 26.5,
+   "price": -104,
+   "model": 31.6,
+   "edge": 5.1,
+   "edge_pct": 19.2,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     9,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     39.0,
+     32.0,
+     27.0,
+     27.0,
+     32.0,
+     28.0,
+     25.0,
+     28.0,
+     33.0,
+     31.0
+    ],
+    "line": 26.5,
+    "side": "Over",
+    "label": "PRA",
+    "opps": [
+     "BKN",
+     "WAS",
+     "CLE",
+     "GSW",
+     "MIN",
+     "CHA",
+     "LAC",
+     "MIN",
+     "LAL",
+     "PHI"
+    ]
+   },
+   "reasons": [
+    "Model projects 31.6 PRA vs a line of 26.5 (+5.1, 19% edge)",
+    "Went over the line in 9 of his last 10 games (4/5 in the last 5)",
+    "Averaging 29.0 over the last 5 and 28.5 over the last 15",
+    "Minutes steady: 29 per game over the last 5 (29 over the last 15)",
+    "Matchup vs DET: neutral for PRA (defense and pace about league average)",
+    "DET ranks among the bottom-10 defenses for PRA; he went over 26.5 in 3 of 4 games against that tier",
+    "Teammate injury boost: Cameron Boozer, Jerami Grant out, +9.4% to his PRA projection (extra minutes and usage)",
+    "Game script / rest: back-to-back -3% (net -3%)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 53.4,
+   "p_model": 74.1,
+   "ev": 4.7,
+   "score": 81.4,
+   "best": null,
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "stat": "PRA",
+   "date": "2026-12-02",
+   "attempt": 14,
+   "day": 1,
+   "stake": 10,
+   "to_win": 9.62,
+   "picked_at": "2026-12-02 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 53.4% to win, +4.7% expected value",
+   "open_line": 26.5,
+   "open_price": -104,
+   "close_line": 26.5,
+   "close_price": -104,
+   "close_at": "2026-12-02 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Brook Lopez Over 18.5 PRA",
@@ -102,7 +197,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-01 09:30 PM ET"
+   "locked_at": "2026-12-01 09:30 PM ET",
+   "result": "L",
+   "actual": "12 PRA",
+   "units": -1.0,
+   "graded_at": "2026-12-02 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -2529,6 +2630,14 @@
  ],
  "attempts": [
   {
+   "attempt": 13,
+   "start": "2026-11-30",
+   "end": "2026-12-01",
+   "days": 2,
+   "peak": 19.09,
+   "result": "Busted"
+  },
+  {
    "attempt": 12,
    "start": "2026-11-29",
    "end": "2026-11-29",
@@ -2625,5 +2734,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-11-30"
+ "attempt_started": "2026-12-02"
 }
