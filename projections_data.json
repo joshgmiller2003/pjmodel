@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:00:41Z",
+ "generated_at": "2026-12-03T00:00:45Z",
  "season": "2026-27",
  "games": [
   {
@@ -356,19 +356,19 @@
     "ml_away": 0.33
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-10.5",
+    "total": 232.5,
+    "ml_away": "+368",
+    "ml_home": "-478"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -5.3,
+   "total_edge": -3.3,
+   "note": "Model MIA -5.2, total 229.2; leans WAS vs the market spread."
   },
   {
    "id": "CLE@CHI",
@@ -4866,15 +4866,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "AST",
-   "model": 6.8,
-   "base": 6.9,
+   "model": 7.1,
+   "base": 7.2,
    "matchup": 6.3,
-   "injury": 15.4,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -4903,10 +4904,10 @@
      15
     ]
    },
-   "conf": 24.8,
+   "conf": 33.1,
    "win_raw": 47.2,
    "win_chance": 51.1,
-   "edge": 0.3,
+   "edge": 0.6,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -4930,15 +4931,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "AST",
-   "model": 7.3,
-   "base": 7.2,
+   "model": 7.8,
+   "base": 7.7,
    "matchup": 6.6,
-   "injury": 12.2,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -4970,7 +4972,7 @@
    "conf": 85.3,
    "win_raw": 65.5,
    "win_chance": 51.5,
-   "edge": 1.8,
+   "edge": 2.3,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -5067,7 +5069,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -5313,15 +5316,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PTS",
-   "model": 24.8,
-   "base": 25.2,
+   "model": 25.0,
+   "base": 25.4,
    "matchup": -3.9,
-   "injury": 19.0,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -5350,10 +5354,10 @@
      15
     ]
    },
-   "conf": 58.9,
+   "conf": 57.6,
    "win_raw": 71.9,
    "win_chance": 51.6,
-   "edge": -2.7,
+   "edge": -2.5,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -5491,15 +5495,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PTS",
-   "model": 15.0,
-   "base": 15.3,
+   "model": 15.6,
+   "base": 15.9,
    "matchup": -3.8,
-   "injury": 15.7,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -5528,10 +5533,10 @@
      15
     ]
    },
-   "conf": 68.8,
+   "conf": 62.6,
    "win_raw": 71.9,
    "win_chance": 51.6,
-   "edge": -2.5,
+   "edge": -1.9,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -5563,7 +5568,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -5806,7 +5812,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -5874,7 +5881,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -5937,7 +5945,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -5993,15 +6002,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PA",
-   "model": 31.5,
-   "base": 32.0,
+   "model": 32.0,
+   "base": 32.5,
    "matchup": -1.8,
-   "injury": 18.2,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -6030,10 +6040,10 @@
      15
     ]
    },
-   "conf": 58.7,
+   "conf": 56.1,
    "win_raw": 68.2,
    "win_chance": 51.6,
-   "edge": -3.0,
+   "edge": -2.5,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -6179,15 +6189,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PA",
-   "model": 22.3,
-   "base": 22.6,
+   "model": 23.3,
+   "base": 23.6,
    "matchup": -0.6,
-   "injury": 14.6,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -6204,35 +6215,35 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     11,
+     4,
      15
     ]
    },
-   "conf": 41.9,
-   "win_raw": 60.2,
-   "win_chance": 51.3,
-   "edge": -0.2,
-   "side": "Under",
+   "conf": 21.1,
+   "win_raw": 39.8,
+   "win_chance": 48.7,
+   "edge": 0.8,
+   "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     6,
+     1,
      7
     ],
     "mid": [
-     7,
+     2,
      9
     ],
     "soft": [
-     4,
+     1,
      5
     ]
    }
@@ -6434,7 +6445,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -6550,15 +6562,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PR",
-   "model": 27.3,
-   "base": 27.8,
+   "model": 27.5,
+   "base": 28.0,
    "matchup": -3.4,
-   "injury": 19.1,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -6587,10 +6600,10 @@
      15
     ]
    },
-   "conf": 71.7,
+   "conf": 70.5,
    "win_raw": 78.2,
    "win_chance": 51.6,
-   "edge": -4.2,
+   "edge": -4.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -6675,15 +6688,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PR",
-   "model": 21.6,
-   "base": 22.1,
+   "model": 22.4,
+   "base": 22.9,
    "matchup": -2.3,
-   "injury": 15.8,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -6716,10 +6730,10 @@
      15
     ]
    },
-   "conf": 58.6,
+   "conf": 52.4,
    "win_raw": 70.3,
    "win_chance": 51.6,
-   "edge": -1.9,
+   "edge": -1.1,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -6816,7 +6830,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -7006,7 +7021,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -7066,7 +7082,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -7186,15 +7203,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PRA",
-   "model": 34.1,
-   "base": 34.7,
+   "model": 34.6,
+   "base": 35.2,
    "matchup": -1.6,
-   "injury": 18.3,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -7223,10 +7241,10 @@
      15
     ]
    },
-   "conf": 67.3,
+   "conf": 65.0,
    "win_raw": 73.8,
    "win_chance": 51.6,
-   "edge": -4.4,
+   "edge": -3.9,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -7311,15 +7329,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "PRA",
-   "model": 28.9,
-   "base": 29.3,
+   "model": 30.2,
+   "base": 30.6,
    "matchup": -0.2,
-   "injury": 14.9,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -7336,35 +7355,35 @@
    ],
    "hits": {
     "l5": [
-     5,
+     0,
      5
     ],
     "l10": [
-     8,
+     2,
      10
     ],
     "l15": [
-     13,
+     2,
      15
     ]
    },
-   "conf": 51.3,
-   "win_raw": 66.6,
-   "win_chance": 51.6,
-   "edge": -0.6,
-   "side": "Under",
+   "conf": 11.6,
+   "win_raw": 33.4,
+   "win_chance": 48.4,
+   "edge": 0.7,
+   "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     5,
+     1,
      6
     ],
     "mid": [
-     7,
+     1,
      8
     ],
     "soft": [
-     6,
+     1,
      7
     ]
    }
@@ -7570,7 +7589,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -7634,7 +7654,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -7766,7 +7787,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -7822,15 +7844,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "REB",
-   "model": 6.6,
-   "base": 6.7,
+   "model": 6.9,
+   "base": 7.0,
    "matchup": 1.2,
-   "injury": 16.1,
+   "injury": 19.9,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -7863,10 +7886,10 @@
      15
     ]
    },
-   "conf": 20.2,
+   "conf": 28.5,
    "win_raw": 40.0,
    "win_chance": 48.7,
-   "edge": 0.1,
+   "edge": 0.4,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -7898,7 +7921,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -8201,12 +8225,13 @@
    "model": 2.6,
    "base": 2.7,
    "matchup": 1.3,
-   "injury": 19.8,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -8274,7 +8299,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -8394,15 +8420,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "RA",
-   "model": 14.0,
-   "base": 14.0,
+   "model": 14.7,
+   "base": 14.7,
    "matchup": 4.0,
-   "injury": 14.1,
+   "injury": 19.9,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -8431,10 +8458,10 @@
      15
     ]
    },
-   "conf": 69.4,
+   "conf": 75.2,
    "win_raw": 61.7,
    "win_chance": 51.4,
-   "edge": 2.5,
+   "edge": 3.2,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -8458,15 +8485,16 @@
    "opp": "DEN",
    "game": "DEN@PHI",
    "stat": "RA",
-   "model": 9.3,
-   "base": 9.5,
+   "model": 9.6,
+   "base": 9.8,
    "matchup": 4.9,
-   "injury": 16.6,
+   "injury": 20.0,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -8487,35 +8515,35 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 39.5,
-   "win_raw": 56.0,
-   "win_chance": 50.5,
-   "edge": -0.2,
-   "side": "Under",
+   "conf": 21.1,
+   "win_raw": 44.0,
+   "win_chance": 49.5,
+   "edge": 0.1,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     5,
+     2,
      7
     ],
     "mid": [
-     7,
+     3,
      10
     ],
     "soft": [
-     3,
+     1,
      4
     ]
    }
@@ -8778,7 +8806,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -8841,7 +8870,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -2.8,
    "sched_notes": [
@@ -8900,12 +8930,13 @@
    "model": 2.2,
    "base": 2.3,
    "matchup": -3.2,
-   "injury": 13.2,
+   "injury": 14.7,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -9082,12 +9113,13 @@
    "model": 1.3,
    "base": 1.3,
    "matchup": -3.6,
-   "injury": 10.0,
+   "injury": 11.6,
    "inj_out": [
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.2,
    "sched_notes": [
@@ -9155,7 +9187,8 @@
     "Dean Wade",
     "Dominick Barlow",
     "Jaylen Brown",
-    "Joel Embiid"
+    "Joel Embiid",
+    "LeBron James"
    ],
    "sched": -3.0,
    "sched_notes": [
@@ -15199,11 +15232,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "AST",
-   "model": 7.0,
-   "base": 7.1,
+   "model": 7.9,
+   "base": 8.0,
    "matchup": 8.7,
-   "injury": 0.8,
+   "injury": 14.6,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15234,10 +15268,10 @@
      15
     ]
    },
-   "conf": 38.6,
+   "conf": 63.5,
    "win_raw": 49.0,
    "win_chance": 51.2,
-   "edge": 0.5,
+   "edge": 1.4,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -15317,11 +15351,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "AST",
-   "model": 4.4,
-   "base": 4.4,
+   "model": 4.8,
+   "base": 4.8,
    "matchup": -5.3,
-   "injury": 1.1,
+   "injury": 9.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15336,35 +15371,35 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 33.3,
-   "win_raw": 54.4,
-   "win_chance": 49.7,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 37.7,
+   "win_raw": 45.6,
+   "win_chance": 50.3,
+   "edge": 0.3,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
+     3,
      7
     ],
     "mid": [
-     3,
+     1,
      4
     ],
     "soft": [
-     2,
+     3,
      5
     ]
    }
@@ -15495,11 +15530,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "AST",
-   "model": 2.8,
-   "base": 2.9,
+   "model": 3.2,
+   "base": 3.3,
    "matchup": 8.8,
-   "injury": 0.9,
+   "injury": 14.9,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15526,10 +15562,10 @@
      15
     ]
    },
-   "conf": 45.4,
+   "conf": 68.8,
    "win_raw": 53.2,
    "win_chance": 49.1,
-   "edge": 0.3,
+   "edge": 0.7,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -15613,11 +15649,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "AST",
-   "model": 2.6,
-   "base": 2.6,
+   "model": 3.0,
+   "base": 3.0,
    "matchup": 8.9,
-   "injury": 0.8,
+   "injury": 14.1,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15647,7 +15684,7 @@
    "conf": 83.5,
    "win_raw": 68.0,
    "win_chance": 51.6,
-   "edge": 1.1,
+   "edge": 1.5,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -15727,11 +15764,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "AST",
-   "model": 1.3,
-   "base": 1.3,
+   "model": 1.4,
+   "base": 1.4,
    "matchup": 8.9,
-   "injury": 1.1,
+   "injury": 15.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15758,10 +15796,10 @@
      15
     ]
    },
-   "conf": 57.9,
+   "conf": 45.9,
    "win_raw": 64.3,
    "win_chance": 51.5,
-   "edge": -0.2,
+   "edge": -0.1,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -15785,11 +15823,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 26.5,
-   "base": 26.7,
+   "model": 29.5,
+   "base": 29.7,
    "matchup": 5.8,
-   "injury": 0.8,
+   "injury": 12.1,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15812,10 +15851,10 @@
      15
     ]
    },
-   "conf": 51.4,
+   "conf": 73.4,
    "win_raw": 56.9,
    "win_chance": 51.0,
-   "edge": 3.0,
+   "edge": 6.0,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -15895,11 +15934,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 18.4,
-   "base": 19.2,
+   "model": 19.5,
+   "base": 20.3,
    "matchup": -4.8,
-   "injury": 1.1,
+   "injury": 6.8,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -15926,10 +15966,10 @@
      15
     ]
    },
-   "conf": 64.5,
+   "conf": 55.2,
    "win_raw": 62.4,
    "win_chance": 51.4,
-   "edge": -3.1,
+   "edge": -2.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -16241,11 +16281,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 12.5,
-   "base": 12.7,
+   "model": 13.9,
+   "base": 14.1,
    "matchup": 5.3,
-   "injury": 1.1,
+   "injury": 12.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16268,10 +16309,10 @@
      15
     ]
    },
-   "conf": 39.5,
+   "conf": 61.4,
    "win_raw": 55.0,
    "win_chance": 50.0,
-   "edge": 1.0,
+   "edge": 2.4,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -16295,11 +16336,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 10.9,
-   "base": 10.9,
+   "model": 12.1,
+   "base": 12.1,
    "matchup": 5.8,
-   "injury": 0.9,
+   "injury": 12.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16326,10 +16368,10 @@
      15
     ]
    },
-   "conf": 35.3,
+   "conf": 55.8,
    "win_raw": 50.7,
    "win_chance": 49.2,
-   "edge": 0.4,
+   "edge": 1.6,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -16353,11 +16395,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 11.6,
-   "base": 11.9,
+   "model": 12.8,
+   "base": 13.1,
    "matchup": 6.4,
-   "injury": 0.8,
+   "injury": 11.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16387,7 +16430,7 @@
    "conf": 79.8,
    "win_raw": 62.4,
    "win_chance": 51.4,
-   "edge": 3.1,
+   "edge": 4.3,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -16411,11 +16454,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 7.7,
-   "base": 8.1,
+   "model": 8.6,
+   "base": 9.0,
    "matchup": 5.6,
-   "injury": 0.8,
+   "injury": 11.7,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16446,10 +16490,10 @@
      15
     ]
    },
-   "conf": 40.6,
+   "conf": 62.1,
    "win_raw": 54.8,
    "win_chance": 49.9,
-   "edge": 0.2,
+   "edge": 1.1,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -16473,11 +16517,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PTS",
-   "model": 6.9,
-   "base": 7.2,
+   "model": 7.2,
+   "base": 7.5,
    "matchup": -5.4,
-   "injury": 1.1,
+   "injury": 5.9,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16504,10 +16549,10 @@
      15
     ]
    },
-   "conf": 33.1,
+   "conf": 41.4,
    "win_raw": 47.6,
    "win_chance": 51.2,
-   "edge": 0.4,
+   "edge": 0.7,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -16647,11 +16692,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PA",
-   "model": 33.5,
-   "base": 33.8,
+   "model": 37.4,
+   "base": 37.7,
    "matchup": 6.4,
-   "injury": 0.8,
+   "injury": 12.6,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16678,10 +16724,10 @@
      15
     ]
    },
-   "conf": 46.1,
+   "conf": 69.1,
    "win_raw": 56.0,
    "win_chance": 50.5,
-   "edge": 3.0,
+   "edge": 6.9,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -16705,11 +16751,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PA",
-   "model": 22.8,
-   "base": 23.6,
+   "model": 24.3,
+   "base": 25.1,
    "matchup": -4.9,
-   "injury": 1.1,
+   "injury": 7.3,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -16736,10 +16783,10 @@
      15
     ]
    },
-   "conf": 63.6,
+   "conf": 53.4,
    "win_raw": 63.4,
    "win_chance": 51.4,
-   "edge": -3.7,
+   "edge": -2.2,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -16991,11 +17038,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PA",
-   "model": 13.7,
-   "base": 13.8,
+   "model": 15.4,
+   "base": 15.5,
    "matchup": 6.5,
-   "injury": 0.9,
+   "injury": 12.9,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17026,10 +17074,10 @@
      15
     ]
    },
-   "conf": 32.0,
+   "conf": 54.7,
    "win_raw": 52.3,
    "win_chance": 48.7,
-   "edge": 0.2,
+   "edge": 1.9,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -17109,11 +17157,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PA",
-   "model": 13.7,
-   "base": 13.9,
+   "model": 15.4,
+   "base": 15.6,
    "matchup": 5.7,
-   "injury": 1.1,
+   "injury": 12.7,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17144,10 +17193,10 @@
      15
     ]
    },
-   "conf": 47.5,
+   "conf": 72.0,
    "win_raw": 58.2,
    "win_chance": 51.2,
-   "edge": 1.2,
+   "edge": 2.9,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -17171,11 +17220,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PA",
-   "model": 10.4,
-   "base": 10.8,
+   "model": 11.6,
+   "base": 12.0,
    "matchup": 6.4,
-   "injury": 0.8,
+   "injury": 12.3,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17206,10 +17256,10 @@
      15
     ]
    },
-   "conf": 46.4,
+   "conf": 69.1,
    "win_raw": 55.0,
    "win_chance": 50.0,
-   "edge": 0.9,
+   "edge": 2.1,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -17233,11 +17283,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 32.4,
-   "base": 32.7,
+   "model": 36.0,
+   "base": 36.3,
    "matchup": 3.7,
-   "injury": 0.8,
+   "injury": 12.1,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17264,10 +17315,10 @@
      15
     ]
    },
-   "conf": 33.2,
+   "conf": 54.5,
    "win_raw": 50.9,
    "win_chance": 49.0,
-   "edge": 1.9,
+   "edge": 5.5,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -17347,11 +17398,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 21.7,
-   "base": 22.6,
+   "model": 23.0,
+   "base": 23.9,
    "matchup": -4.1,
-   "injury": 1.1,
+   "injury": 6.8,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17378,10 +17430,10 @@
      15
     ]
    },
-   "conf": 66.2,
+   "conf": 57.1,
    "win_raw": 66.3,
    "win_chance": 51.6,
-   "edge": -3.8,
+   "edge": -2.5,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -17521,11 +17573,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 17.5,
-   "base": 17.8,
+   "model": 19.5,
+   "base": 19.8,
    "matchup": 2.3,
-   "injury": 1.1,
+   "injury": 12.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17556,10 +17609,10 @@
      15
     ]
    },
-   "conf": 41.2,
+   "conf": 63.0,
    "win_raw": 57.2,
    "win_chance": 51.1,
-   "edge": 1.0,
+   "edge": 3.0,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -17759,11 +17812,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 12.2,
-   "base": 12.8,
+   "model": 13.6,
+   "base": 14.2,
    "matchup": 1.4,
-   "injury": 0.8,
+   "injury": 11.8,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17782,23 +17836,23 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 43.9,
-   "win_raw": 55.5,
-   "win_chance": 50.2,
-   "edge": -1.3,
-   "side": "Under",
+   "conf": 29.8,
+   "win_raw": 44.5,
+   "win_chance": 49.8,
+   "edge": 0.1,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
@@ -17806,11 +17860,11 @@
      8
     ],
     "mid": [
-     3,
+     5,
      8
     ],
     "soft": [
-     3,
+     1,
      4
     ]
    }
@@ -17821,11 +17875,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 12.9,
-   "base": 13.1,
+   "model": 14.4,
+   "base": 14.6,
    "matchup": 3.9,
-   "injury": 0.9,
+   "injury": 12.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17840,35 +17895,35 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 33.7,
-   "win_raw": 51.3,
-   "win_chance": 48.5,
-   "edge": -0.6,
-   "side": "Under",
+   "conf": 41.3,
+   "win_raw": 48.7,
+   "win_chance": 51.5,
+   "edge": 0.9,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
+     5,
      7
     ],
     "mid": [
-     4,
+     3,
      7
     ],
     "soft": [
-     1,
+     2,
      3
     ]
    }
@@ -17879,11 +17934,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 16.3,
-   "base": 16.7,
+   "model": 18.1,
+   "base": 18.5,
    "matchup": 2.7,
-   "injury": 0.8,
+   "injury": 11.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -17913,7 +17969,7 @@
    "conf": 79.8,
    "win_raw": 62.2,
    "win_chance": 51.4,
-   "edge": 3.8,
+   "edge": 5.6,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -17993,11 +18049,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PR",
-   "model": 9.7,
-   "base": 10.0,
+   "model": 10.2,
+   "base": 10.5,
    "matchup": -3.9,
-   "injury": 1.1,
+   "injury": 6.0,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18020,10 +18077,10 @@
      15
     ]
    },
-   "conf": 46.7,
+   "conf": 38.1,
    "win_raw": 56.6,
    "win_chance": 50.8,
-   "edge": -0.8,
+   "edge": -0.3,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -18103,11 +18160,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PRA",
-   "model": 39.4,
-   "base": 39.8,
+   "model": 44.0,
+   "base": 44.4,
    "matchup": 4.5,
-   "injury": 0.8,
+   "injury": 12.6,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18134,10 +18192,10 @@
      15
     ]
    },
-   "conf": 32.0,
+   "conf": 54.1,
    "win_raw": 53.0,
    "win_chance": 49.1,
-   "edge": 1.9,
+   "edge": 6.5,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -18161,11 +18219,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PRA",
-   "model": 26.2,
-   "base": 27.1,
+   "model": 27.8,
+   "base": 28.7,
    "matchup": -4.3,
-   "injury": 1.1,
+   "injury": 7.2,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18192,10 +18251,10 @@
      15
     ]
    },
-   "conf": 64.8,
+   "conf": 55.4,
    "win_raw": 66.8,
    "win_chance": 51.6,
-   "edge": -4.3,
+   "edge": -2.7,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -18455,11 +18514,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PRA",
-   "model": 18.7,
-   "base": 19.1,
+   "model": 20.8,
+   "base": 21.2,
    "matchup": 2.7,
-   "injury": 1.1,
+   "injury": 12.6,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18486,10 +18546,10 @@
      15
     ]
    },
-   "conf": 42.6,
+   "conf": 64.2,
    "win_raw": 57.7,
    "win_chance": 51.2,
-   "edge": 1.2,
+   "edge": 3.3,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -18569,11 +18629,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PRA",
-   "model": 15.7,
-   "base": 16.0,
+   "model": 17.6,
+   "base": 17.9,
    "matchup": 4.8,
-   "injury": 0.9,
+   "injury": 12.9,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18588,35 +18649,35 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 34.4,
-   "win_raw": 52.0,
-   "win_chance": 48.6,
-   "edge": -0.8,
-   "side": "Under",
+   "conf": 41.3,
+   "win_raw": 48.0,
+   "win_chance": 51.4,
+   "edge": 1.1,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
+     4,
      6
     ],
     "mid": [
-     5,
+     4,
      9
     ],
     "soft": [
-     0,
+     2,
      2
     ]
    }
@@ -18627,11 +18688,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "PRA",
-   "model": 14.9,
-   "base": 15.5,
+   "model": 16.6,
+   "base": 17.2,
    "matchup": 2.6,
-   "injury": 0.8,
+   "injury": 12.2,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18646,27 +18708,27 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 33.6,
-   "win_raw": 53.3,
-   "win_chance": 49.2,
-   "edge": -0.6,
-   "side": "Under",
+   "conf": 41.2,
+   "win_raw": 46.7,
+   "win_chance": 50.8,
+   "edge": 1.1,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     4,
+     2,
      6
     ],
     "mid": [
@@ -18674,7 +18736,7 @@
      10
     ],
     "soft": [
-     1,
+     3,
      4
     ]
    }
@@ -18801,11 +18863,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "REB",
-   "model": 5.9,
-   "base": 6.0,
+   "model": 6.6,
+   "base": 6.7,
    "matchup": -5.0,
-   "injury": 0.8,
+   "injury": 12.2,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18824,7 +18887,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -18832,27 +18895,27 @@
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 45.0,
-   "win_raw": 56.0,
-   "win_chance": 50.5,
-   "edge": -0.6,
-   "side": "Under",
+   "conf": 29.4,
+   "win_raw": 44.0,
+   "win_chance": 49.5,
+   "edge": 0.1,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     4,
      6
     ],
     "mid": [
-     5,
+     3,
      8
     ],
     "soft": [
-     4,
+     1,
      5
     ]
    }
@@ -18923,11 +18986,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "REB",
-   "model": 4.5,
-   "base": 4.7,
+   "model": 5.0,
+   "base": 5.2,
    "matchup": -5.1,
-   "injury": 0.8,
+   "injury": 11.8,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -18958,10 +19022,10 @@
      15
     ]
    },
-   "conf": 63.0,
+   "conf": 46.6,
    "win_raw": 66.2,
    "win_chance": 51.6,
-   "edge": -1.0,
+   "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -18985,11 +19049,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "REB",
-   "model": 5.1,
-   "base": 5.1,
+   "model": 5.7,
+   "base": 5.7,
    "matchup": -4.7,
-   "injury": 1.1,
+   "injury": 12.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19008,7 +19073,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -19016,27 +19081,27 @@
      10
     ],
     "l15": [
-     6,
+     9,
      15
     ]
    },
-   "conf": 37.8,
-   "win_raw": 51.9,
-   "win_chance": 48.5,
-   "edge": -0.4,
-   "side": "Under",
+   "conf": 36.8,
+   "win_raw": 48.1,
+   "win_chance": 51.5,
+   "edge": 0.2,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
-     7
-    ],
-    "mid": [
      3,
      7
     ],
+    "mid": [
+     4,
+     7
+    ],
     "soft": [
-     1,
+     3,
      4
     ]
    }
@@ -19107,11 +19172,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "REB",
-   "model": 4.7,
-   "base": 4.8,
+   "model": 5.2,
+   "base": 5.3,
    "matchup": -5.3,
-   "injury": 0.8,
+   "injury": 11.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19142,10 +19208,10 @@
      15
     ]
    },
-   "conf": 43.8,
+   "conf": 63.8,
    "win_raw": 54.3,
    "win_chance": 49.7,
-   "edge": 0.2,
+   "edge": 0.7,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -19341,11 +19407,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "REB",
-   "model": 3.4,
-   "base": 3.5,
+   "model": 3.6,
+   "base": 3.7,
    "matchup": 0.0,
-   "injury": 1.1,
+   "injury": 6.8,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19364,35 +19431,35 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 34.5,
-   "win_raw": 54.8,
-   "win_chance": 49.9,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 30.8,
+   "win_raw": 45.2,
+   "win_chance": 50.1,
+   "edge": 0.1,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     1,
+     4,
      5
     ],
     "mid": [
-     5,
+     3,
      8
     ],
     "soft": [
-     2,
+     1,
      3
     ]
    }
@@ -19403,11 +19470,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "REB",
-   "model": 2.0,
-   "base": 2.2,
+   "model": 2.2,
+   "base": 2.4,
    "matchup": -4.8,
-   "injury": 0.9,
+   "injury": 12.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19434,10 +19502,10 @@
      15
     ]
    },
-   "conf": 71.8,
+   "conf": 57.3,
    "win_raw": 64.6,
    "win_chance": 51.5,
-   "edge": -0.5,
+   "edge": -0.3,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -19517,11 +19585,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "RA",
-   "model": 12.9,
-   "base": 13.1,
+   "model": 14.5,
+   "base": 14.7,
    "matchup": 1.9,
-   "injury": 0.8,
+   "injury": 13.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19552,10 +19621,10 @@
      15
     ]
    },
-   "conf": 39.7,
+   "conf": 62.7,
    "win_raw": 59.4,
    "win_chance": 51.3,
-   "edge": 0.4,
+   "edge": 2.0,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -19695,11 +19764,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "RA",
-   "model": 7.9,
-   "base": 7.9,
+   "model": 8.5,
+   "base": 8.5,
    "matchup": -3.0,
-   "injury": 1.1,
+   "injury": 8.3,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19726,10 +19796,10 @@
      15
     ]
    },
-   "conf": 35.6,
+   "conf": 22.9,
    "win_raw": 53.1,
    "win_chance": 49.1,
-   "edge": -0.6,
+   "edge": 0.0,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -19753,11 +19823,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "RA",
-   "model": 7.1,
-   "base": 7.3,
+   "model": 8.0,
+   "base": 8.2,
    "matchup": -0.5,
-   "injury": 0.8,
+   "injury": 12.6,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19772,7 +19843,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
@@ -19780,27 +19851,27 @@
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 34.4,
-   "win_raw": 57.4,
-   "win_chance": 51.2,
-   "edge": -0.4,
-   "side": "Under",
+   "conf": 42.3,
+   "win_raw": 42.6,
+   "win_chance": 48.8,
+   "edge": 0.5,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     3,
+     1,
      4
     ],
     "mid": [
-     5,
+     6,
      11
     ],
     "soft": [
-     2,
+     3,
      5
     ]
    }
@@ -19927,11 +19998,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "RA",
-   "model": 6.3,
-   "base": 6.4,
+   "model": 7.0,
+   "base": 7.1,
    "matchup": -2.3,
-   "injury": 1.1,
+   "injury": 13.1,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -19950,27 +20022,27 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     5,
+     10,
      15
     ]
    },
-   "conf": 23.9,
-   "win_raw": 45.1,
+   "conf": 50.5,
+   "win_raw": 54.9,
    "win_chance": 50.0,
-   "edge": -0.2,
-   "side": "Under",
+   "edge": 0.5,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     2,
+     1,
      3
     ],
     "mid": [
@@ -19978,7 +20050,7 @@
      10
     ],
     "soft": [
-     0,
+     5,
      5
     ]
    }
@@ -19989,11 +20061,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "RA",
-   "model": 4.8,
-   "base": 5.1,
+   "model": 5.5,
+   "base": 5.8,
    "matchup": 2.6,
-   "injury": 0.9,
+   "injury": 13.9,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20020,10 +20093,10 @@
      15
     ]
    },
-   "conf": 56.8,
+   "conf": 33.9,
    "win_raw": 55.4,
    "win_chance": 50.2,
-   "edge": -0.7,
+   "edge": 0.0,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -20159,11 +20232,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "3PM",
-   "model": 2.7,
-   "base": 2.9,
+   "model": 2.9,
+   "base": 3.1,
    "matchup": 1.6,
-   "injury": 1.1,
+   "injury": 8.3,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20190,10 +20264,10 @@
      15
     ]
    },
-   "conf": 79.6,
+   "conf": 69.4,
    "win_raw": 66.8,
    "win_chance": 51.6,
-   "edge": -0.8,
+   "edge": -0.6,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -20277,11 +20351,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "3PM",
-   "model": 2.0,
-   "base": 2.0,
+   "model": 2.3,
+   "base": 2.3,
    "matchup": 5.3,
-   "injury": 0.8,
+   "injury": 13.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20315,7 +20390,7 @@
    "conf": 76.2,
    "win_raw": 54.3,
    "win_chance": 49.7,
-   "edge": 0.5,
+   "edge": 0.8,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -20395,11 +20470,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "3PM",
-   "model": 2.0,
-   "base": 2.1,
+   "model": 2.3,
+   "base": 2.4,
    "matchup": 4.2,
-   "injury": 1.1,
+   "injury": 13.5,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20429,7 +20505,7 @@
    "conf": 69.8,
    "win_raw": 59.6,
    "win_chance": 51.3,
-   "edge": 0.5,
+   "edge": 0.8,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -20453,11 +20529,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "3PM",
-   "model": 1.7,
-   "base": 1.7,
+   "model": 1.8,
+   "base": 1.8,
    "matchup": 0.9,
-   "injury": 1.1,
+   "injury": 7.4,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20488,10 +20565,10 @@
      15
     ]
    },
-   "conf": 46.0,
+   "conf": 58.0,
    "win_raw": 46.4,
    "win_chance": 50.7,
-   "edge": 0.2,
+   "edge": 0.3,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -20631,11 +20708,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "3PM",
-   "model": 1.3,
-   "base": 1.3,
+   "model": 1.4,
+   "base": 1.4,
    "matchup": 6.2,
-   "injury": 0.8,
+   "injury": 12.7,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20669,7 +20747,7 @@
    "conf": 87.2,
    "win_raw": 70.3,
    "win_chance": 51.6,
-   "edge": 0.8,
+   "edge": 0.9,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -20693,11 +20771,12 @@
    "opp": "ORL",
    "game": "ORL@DAL",
    "stat": "3PM",
-   "model": 1.1,
-   "base": 1.0,
+   "model": 1.3,
+   "base": 1.2,
    "matchup": 5.1,
-   "injury": 0.9,
+   "injury": 13.8,
    "inj_out": [
+    "Caleb Martin",
     "Marcus Sasser"
    ],
    "sched": 0.0,
@@ -20727,7 +20806,7 @@
    "conf": 78.0,
    "win_raw": 64.0,
    "win_chance": 51.5,
-   "edge": 0.6,
+   "edge": 0.8,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -26813,11 +26892,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "AST",
-   "model": 6.5,
-   "base": 6.7,
+   "model": 7.0,
+   "base": 7.2,
    "matchup": 5.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.7,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -26844,10 +26925,10 @@
      15
     ]
    },
-   "conf": 57.5,
+   "conf": 69.8,
    "win_raw": 53.9,
    "win_chance": 49.5,
-   "edge": 1.0,
+   "edge": 1.5,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -26933,11 +27014,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "AST",
-   "model": 3.0,
-   "base": 2.9,
+   "model": 3.4,
+   "base": 3.3,
    "matchup": -5.9,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.8,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -26968,10 +27051,10 @@
      15
     ]
    },
-   "conf": 55.0,
+   "conf": 34.5,
    "win_raw": 60.2,
    "win_chance": 51.3,
-   "edge": -0.5,
+   "edge": -0.1,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -26995,11 +27078,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "AST",
-   "model": 2.8,
-   "base": 2.9,
+   "model": 3.2,
+   "base": 3.3,
    "matchup": -4.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.7,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -27026,10 +27111,10 @@
      13
     ]
    },
-   "conf": 55.9,
+   "conf": 79.3,
    "win_raw": 59.6,
    "win_chance": 51.3,
-   "edge": 0.3,
+   "edge": 0.7,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -27053,11 +27138,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "AST",
-   "model": 2.5,
-   "base": 2.6,
+   "model": 2.7,
+   "base": 2.8,
    "matchup": -5.7,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 10.6,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -27076,23 +27163,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     3,
+     7,
      10
     ],
     "l15": [
-     4,
+     11,
      15
     ]
    },
-   "conf": 17.4,
-   "win_raw": 43.3,
-   "win_chance": 49.2,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 52.0,
+   "win_raw": 56.7,
+   "win_chance": 50.8,
+   "edge": 0.2,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
@@ -27104,7 +27191,7 @@
      6
     ],
     "soft": [
-     1,
+     7,
      8
     ]
    }
@@ -27285,11 +27372,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PTS",
-   "model": 25.1,
-   "base": 24.9,
+   "model": 27.9,
+   "base": 27.7,
    "matchup": -2.7,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.0,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -27312,10 +27401,10 @@
      15
     ]
    },
-   "conf": 79.6,
+   "conf": 94.5,
    "win_raw": 75.0,
    "win_chance": 51.6,
-   "edge": 3.6,
+   "edge": 6.4,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -27339,11 +27428,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PTS",
-   "model": 16.8,
-   "base": 17.1,
+   "model": 17.8,
+   "base": 18.1,
    "matchup": 0.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.9,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -27370,10 +27461,10 @@
      15
     ]
    },
-   "conf": 29.9,
+   "conf": 40.8,
    "win_raw": 52.5,
    "win_chance": 48.8,
-   "edge": 0.3,
+   "edge": 1.3,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -27397,11 +27488,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PTS",
-   "model": 18.5,
-   "base": 17.5,
+   "model": 20.8,
+   "base": 19.8,
    "matchup": -1.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.3,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -27428,10 +27521,10 @@
      13
     ]
    },
-   "conf": 56.7,
+   "conf": 79.9,
    "win_raw": 57.6,
    "win_chance": 51.2,
-   "edge": 2.0,
+   "edge": 4.3,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -27455,11 +27548,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PTS",
-   "model": 13.0,
-   "base": 13.8,
+   "model": 14.3,
+   "base": 15.1,
    "matchup": -1.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 9.7,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -27490,10 +27585,10 @@
      15
     ]
    },
-   "conf": 49.8,
+   "conf": 33.6,
    "win_raw": 53.4,
    "win_chance": 49.2,
-   "edge": -1.5,
+   "edge": -0.2,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -27805,11 +27900,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PTS",
-   "model": 4.8,
-   "base": 5.2,
+   "model": 5.2,
+   "base": 5.6,
    "matchup": -3.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.8,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "p_over": 0.535,
@@ -27834,10 +27931,10 @@
      10
     ]
    },
-   "conf": 31.2,
+   "conf": 47.3,
    "win_raw": 48.1,
    "win_chance": 51.5,
-   "edge": 0.3,
+   "edge": 0.7,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -27973,11 +28070,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PA",
-   "model": 28.3,
-   "base": 27.9,
+   "model": 31.3,
+   "base": 30.9,
    "matchup": -3.0,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 11.1,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28004,10 +28103,10 @@
      15
     ]
    },
-   "conf": 54.6,
+   "conf": 75.8,
    "win_raw": 60.6,
    "win_chance": 51.3,
-   "edge": 2.8,
+   "edge": 5.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -28031,11 +28130,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PA",
-   "model": 23.4,
-   "base": 23.9,
+   "model": 24.8,
+   "base": 25.3,
    "matchup": 1.9,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.1,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28062,10 +28163,10 @@
      15
     ]
    },
-   "conf": 41.6,
+   "conf": 53.3,
    "win_raw": 56.3,
    "win_chance": 50.6,
-   "edge": 1.9,
+   "edge": 3.3,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -28089,11 +28190,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PA",
-   "model": 21.2,
-   "base": 20.4,
+   "model": 24.0,
+   "base": 23.2,
    "matchup": -2.0,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.4,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28120,10 +28223,10 @@
      13
     ]
    },
-   "conf": 47.8,
+   "conf": 73.7,
    "win_raw": 56.6,
    "win_chance": 50.8,
-   "edge": 1.7,
+   "edge": 4.5,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -28147,11 +28250,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PA",
-   "model": 15.5,
-   "base": 16.3,
+   "model": 17.1,
+   "base": 17.9,
    "matchup": -2.2,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 9.8,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28166,7 +28271,7 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
@@ -28174,27 +28279,27 @@
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 42.1,
-   "win_raw": 52.0,
-   "win_chance": 48.6,
-   "edge": -1.0,
-   "side": "Under",
+   "conf": 30.4,
+   "win_raw": 48.0,
+   "win_chance": 51.4,
+   "edge": 0.6,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     6,
      8
     ],
     "mid": [
-     6,
+     1,
      7
     ],
     "soft": [
-     2,
+     5,
      7
     ]
    }
@@ -28313,11 +28418,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PR",
-   "model": 31.7,
-   "base": 31.3,
+   "model": 35.1,
+   "base": 34.7,
    "matchup": -2.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.0,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28344,10 +28451,10 @@
      15
     ]
    },
-   "conf": 72.4,
+   "conf": 89.9,
    "win_raw": 68.8,
    "win_chance": 51.6,
-   "edge": 4.2,
+   "edge": 7.6,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -28491,11 +28598,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PR",
-   "model": 23.2,
-   "base": 22.3,
+   "model": 26.2,
+   "base": 25.3,
    "matchup": -1.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.3,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28518,10 +28627,10 @@
      13
     ]
    },
-   "conf": 58.6,
+   "conf": 79.9,
    "win_raw": 59.2,
    "win_chance": 51.3,
-   "edge": 2.7,
+   "edge": 5.7,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -28545,11 +28654,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PR",
-   "model": 21.4,
-   "base": 22.0,
+   "model": 22.7,
+   "base": 23.3,
    "matchup": 0.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.9,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28576,10 +28687,10 @@
      15
     ]
    },
-   "conf": 38.2,
+   "conf": 49.6,
    "win_raw": 57.0,
    "win_chance": 51.0,
-   "edge": 0.9,
+   "edge": 2.2,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -28603,11 +28714,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PR",
-   "model": 18.7,
-   "base": 19.5,
+   "model": 20.6,
+   "base": 21.4,
    "matchup": -1.0,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 9.7,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -28634,10 +28747,10 @@
      15
     ]
    },
-   "conf": 24.9,
+   "conf": 43.3,
    "win_raw": 49.2,
    "win_chance": 50.9,
-   "edge": 0.2,
+   "edge": 2.1,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -28715,11 +28828,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PR",
-   "model": 13.4,
-   "base": 13.8,
+   "model": 14.3,
+   "base": 14.7,
    "matchup": -4.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.8,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "p_over": 0.611,
@@ -28740,10 +28855,10 @@
      10
     ]
    },
-   "conf": 65.5,
+   "conf": 79.6,
    "win_raw": 60.7,
    "win_chance": 51.3,
-   "edge": 1.9,
+   "edge": 2.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -29055,11 +29170,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PRA",
-   "model": 34.8,
-   "base": 34.2,
+   "model": 38.6,
+   "base": 38.0,
    "matchup": -2.4,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 11.1,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29086,10 +29203,10 @@
      15
     ]
    },
-   "conf": 52.8,
+   "conf": 74.5,
    "win_raw": 57.5,
    "win_chance": 51.2,
-   "edge": 3.3,
+   "edge": 7.1,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -29113,11 +29230,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PRA",
-   "model": 28.0,
-   "base": 28.8,
+   "model": 29.7,
+   "base": 30.5,
    "matchup": 1.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.1,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29144,10 +29263,10 @@
      15
     ]
    },
-   "conf": 36.8,
+   "conf": 48.3,
    "win_raw": 56.4,
    "win_chance": 50.7,
-   "edge": 1.5,
+   "edge": 3.2,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -29171,11 +29290,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PRA",
-   "model": 25.9,
-   "base": 25.2,
+   "model": 29.3,
+   "base": 28.6,
    "matchup": -1.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.3,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29202,10 +29323,10 @@
      13
     ]
    },
-   "conf": 50.5,
+   "conf": 76.6,
    "win_raw": 58.3,
    "win_chance": 51.2,
-   "edge": 2.4,
+   "edge": 5.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -29229,11 +29350,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "PRA",
-   "model": 21.2,
-   "base": 22.1,
+   "model": 23.4,
+   "base": 24.3,
    "matchup": -1.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 9.8,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29248,35 +29371,35 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 30.9,
-   "win_raw": 49.5,
-   "win_chance": 50.6,
-   "edge": -0.3,
-   "side": "Under",
+   "conf": 42.5,
+   "win_raw": 50.5,
+   "win_chance": 49.4,
+   "edge": 1.9,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     6,
      8
     ],
     "mid": [
-     6,
+     1,
      7
     ],
     "soft": [
-     3,
+     4,
      7
     ]
    }
@@ -29403,11 +29526,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "REB",
-   "model": 8.5,
-   "base": 8.6,
+   "model": 9.0,
+   "base": 9.1,
    "matchup": -4.8,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.8,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "p_over": 0.744,
@@ -29439,7 +29564,7 @@
    "conf": 84.9,
    "win_raw": 72.6,
    "win_chance": 51.6,
-   "edge": 2.0,
+   "edge": 2.5,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -29521,11 +29646,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "REB",
-   "model": 6.6,
-   "base": 6.4,
+   "model": 7.3,
+   "base": 7.1,
    "matchup": 0.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.0,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29552,10 +29679,10 @@
      15
     ]
    },
-   "conf": 72.7,
+   "conf": 81.7,
    "win_raw": 65.4,
    "win_chance": 51.5,
-   "edge": 1.1,
+   "edge": 1.8,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -29579,11 +29706,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "REB",
-   "model": 4.7,
-   "base": 4.8,
+   "model": 5.3,
+   "base": 5.4,
    "matchup": 0.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.3,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29614,10 +29743,10 @@
      13
     ]
    },
-   "conf": 41.2,
+   "conf": 65.2,
    "win_raw": 54.9,
    "win_chance": 50.0,
-   "edge": 0.2,
+   "edge": 0.8,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -29641,11 +29770,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "REB",
-   "model": 5.7,
-   "base": 5.8,
+   "model": 6.2,
+   "base": 6.3,
    "matchup": 0.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 9.7,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29679,7 +29810,7 @@
    "conf": 83.5,
    "win_raw": 64.4,
    "win_chance": 51.5,
-   "edge": 1.2,
+   "edge": 1.7,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -29823,11 +29954,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "REB",
-   "model": 4.6,
-   "base": 4.9,
+   "model": 4.9,
+   "base": 5.2,
    "matchup": 0.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.9,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -29854,10 +29987,10 @@
      15
     ]
    },
-   "conf": 34.2,
+   "conf": 46.3,
    "win_raw": 53.2,
    "win_chance": 49.2,
-   "edge": 0.1,
+   "edge": 0.4,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -30115,11 +30248,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "RA",
-   "model": 11.2,
-   "base": 11.7,
+   "model": 11.9,
+   "base": 12.4,
    "matchup": 3.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.4,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30146,10 +30281,10 @@
      15
     ]
    },
-   "conf": 56.0,
+   "conf": 68.8,
    "win_raw": 61.6,
    "win_chance": 51.4,
-   "edge": 1.7,
+   "edge": 2.4,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -30173,11 +30308,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "RA",
-   "model": 9.6,
-   "base": 9.3,
+   "model": 10.7,
+   "base": 10.4,
    "matchup": -1.7,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.3,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30204,10 +30341,10 @@
      15
     ]
    },
-   "conf": 49.0,
+   "conf": 70.7,
    "win_raw": 55.7,
    "win_chance": 50.4,
-   "edge": 1.1,
+   "edge": 2.2,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -30293,11 +30430,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "RA",
-   "model": 7.5,
-   "base": 7.7,
+   "model": 8.6,
+   "base": 8.8,
    "matchup": -1.3,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.5,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30316,35 +30455,35 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     3,
+     7,
      10
     ],
     "l15": [
-     4,
+     9,
      13
     ]
    },
-   "conf": 18.0,
-   "win_raw": 42.3,
-   "win_chance": 48.8,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 63.4,
+   "win_raw": 57.7,
+   "win_chance": 51.2,
+   "edge": 1.1,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     0,
+     5,
      5
     ],
     "mid": [
-     3,
+     4,
      7
     ],
     "soft": [
-     1,
+     0,
      1
     ]
    }
@@ -30355,11 +30494,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "RA",
-   "model": 8.2,
-   "base": 8.3,
+   "model": 9.1,
+   "base": 9.2,
    "matchup": -1.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 10.0,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30393,7 +30534,7 @@
    "conf": 91.8,
    "win_raw": 74.5,
    "win_chance": 51.6,
-   "edge": 1.7,
+   "edge": 2.6,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -30529,11 +30670,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "3PM",
-   "model": 2.6,
-   "base": 2.5,
+   "model": 2.9,
+   "base": 2.8,
    "matchup": 1.7,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 14.0,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30560,10 +30703,10 @@
      13
     ]
    },
-   "conf": 38.3,
+   "conf": 59.9,
    "win_raw": 47.4,
    "win_chance": 51.1,
-   "edge": 0.1,
+   "edge": 0.4,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -30587,11 +30730,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "3PM",
-   "model": 2.1,
-   "base": 2.2,
+   "model": 2.3,
+   "base": 2.4,
    "matchup": 0.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 10.3,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30625,7 +30770,7 @@
    "conf": 78.9,
    "win_raw": 63.9,
    "win_chance": 51.5,
-   "edge": 0.6,
+   "edge": 0.8,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -30707,11 +30852,13 @@
    "opp": "LAL",
    "game": "LAL@NOP",
    "stat": "3PM",
-   "model": 0.9,
-   "base": 1.0,
+   "model": 1.0,
+   "base": 1.1,
    "matchup": 1.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 6.5,
+   "inj_out": [
+    "Herbert Jones"
+   ],
    "sched": -0.2,
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
@@ -30741,7 +30888,7 @@
    "conf": 84.4,
    "win_raw": 73.0,
    "win_chance": 51.6,
-   "edge": -0.6,
+   "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -38077,13 +38224,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "AST",
-   "model": 5.8,
-   "base": 5.9,
+   "model": 5.7,
+   "base": 5.8,
    "matchup": -0.8,
-   "injury": 4.2,
+   "injury": 2.9,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38112,10 +38258,10 @@
      15
     ]
    },
-   "conf": 51.5,
+   "conf": 54.2,
    "win_raw": 59.6,
    "win_chance": 51.3,
-   "edge": -0.7,
+   "edge": -0.8,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -38139,13 +38285,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "AST",
-   "model": 6.4,
-   "base": 6.6,
+   "model": 6.3,
+   "base": 6.5,
    "matchup": -0.3,
-   "injury": 6.4,
+   "injury": 5.1,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38174,10 +38319,10 @@
      15
     ]
    },
-   "conf": 57.9,
+   "conf": 54.6,
    "win_raw": 55.6,
    "win_chance": 50.3,
-   "edge": 0.9,
+   "edge": 0.8,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -38201,13 +38346,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "AST",
-   "model": 4.1,
-   "base": 4.2,
+   "model": 4.0,
+   "base": 4.1,
    "matchup": -2.2,
-   "injury": 7.7,
+   "injury": 5.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38240,10 +38384,10 @@
      15
     ]
    },
-   "conf": 48.1,
+   "conf": 52.1,
    "win_raw": 57.9,
    "win_chance": 51.2,
-   "edge": -0.4,
+   "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -38331,10 +38475,9 @@
    "model": 3.1,
    "base": 3.1,
    "matchup": -0.6,
-   "injury": 7.0,
+   "injury": 5.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38397,10 +38540,9 @@
    "model": 2.3,
    "base": 2.3,
    "matchup": -0.8,
-   "injury": 4.1,
+   "injury": 2.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38631,13 +38773,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PTS",
-   "model": 22.3,
-   "base": 21.8,
+   "model": 22.0,
+   "base": 21.5,
    "matchup": -1.3,
-   "injury": 5.2,
+   "injury": 3.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38662,10 +38803,10 @@
      15
     ]
    },
-   "conf": 50.6,
+   "conf": 48.0,
    "win_raw": 57.8,
    "win_chance": 51.2,
-   "edge": 1.8,
+   "edge": 1.5,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -38689,13 +38830,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PTS",
-   "model": 20.0,
-   "base": 20.5,
+   "model": 19.7,
+   "base": 20.2,
    "matchup": 1.9,
-   "injury": 8.0,
+   "injury": 6.6,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38724,10 +38864,10 @@
      15
     ]
    },
-   "conf": 49.3,
+   "conf": 51.9,
    "win_raw": 58.8,
    "win_chance": 51.3,
-   "edge": -0.5,
+   "edge": -0.8,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -38751,13 +38891,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PTS",
-   "model": 14.3,
-   "base": 14.8,
+   "model": 14.1,
+   "base": 14.6,
    "matchup": -1.3,
-   "injury": 5.1,
+   "injury": 3.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -38786,10 +38925,10 @@
      15
     ]
    },
-   "conf": 24.5,
+   "conf": 27.0,
    "win_raw": 46.7,
    "win_chance": 50.8,
-   "edge": -0.2,
+   "edge": -0.4,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39114,13 +39253,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PTS",
-   "model": 8.6,
-   "base": 9.0,
+   "model": 8.5,
+   "base": 8.9,
    "matchup": 2.2,
-   "injury": 7.4,
+   "injury": 6.0,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39153,10 +39291,10 @@
      15
     ]
    },
-   "conf": 73.8,
+   "conf": 75.5,
    "win_raw": 72.8,
    "win_chance": 51.6,
-   "edge": -1.9,
+   "edge": -2.0,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39180,13 +39318,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PTS",
-   "model": 12.4,
-   "base": 12.1,
+   "model": 12.3,
+   "base": 12.0,
    "matchup": 2.3,
-   "injury": 7.0,
+   "injury": 5.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39218,7 +39355,7 @@
    "conf": 80.8,
    "win_raw": 64.0,
    "win_chance": 51.5,
-   "edge": 2.9,
+   "edge": 2.8,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -39242,13 +39379,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PTS",
-   "model": 7.2,
-   "base": 8.0,
+   "model": 7.1,
+   "base": 7.9,
    "matchup": 2.3,
-   "injury": 8.4,
+   "injury": 6.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39277,10 +39413,10 @@
      15
     ]
    },
-   "conf": 76.6,
+   "conf": 78.0,
    "win_raw": 62.8,
    "win_chance": 51.4,
-   "edge": -2.3,
+   "edge": -2.4,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39304,13 +39440,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PA",
-   "model": 28.1,
-   "base": 27.7,
+   "model": 27.7,
+   "base": 27.3,
    "matchup": -1.2,
-   "injury": 5.0,
+   "injury": 3.6,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39335,10 +39470,10 @@
      15
     ]
    },
-   "conf": 31.4,
+   "conf": 28.8,
    "win_raw": 47.7,
    "win_chance": 51.3,
-   "edge": 0.6,
+   "edge": 0.2,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -39419,13 +39554,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PA",
-   "model": 23.0,
-   "base": 23.6,
+   "model": 22.7,
+   "base": 23.3,
    "matchup": 1.5,
-   "injury": 7.9,
+   "injury": 6.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39454,10 +39588,10 @@
      15
     ]
    },
-   "conf": 37.7,
+   "conf": 40.0,
    "win_raw": 50.7,
    "win_chance": 49.2,
-   "edge": -0.5,
+   "edge": -0.8,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39542,13 +39676,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PA",
-   "model": 16.6,
-   "base": 17.1,
+   "model": 16.4,
+   "base": 16.9,
    "matchup": -1.2,
-   "injury": 5.0,
+   "injury": 3.6,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39577,10 +39710,10 @@
      15
     ]
    },
-   "conf": 46.8,
+   "conf": 48.9,
    "win_raw": 54.3,
    "win_chance": 49.7,
-   "edge": -0.9,
+   "edge": -1.1,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39604,13 +39737,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PA",
-   "model": 15.0,
-   "base": 15.6,
+   "model": 14.8,
+   "base": 15.4,
    "matchup": 1.1,
-   "injury": 7.0,
+   "injury": 5.6,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39635,10 +39767,10 @@
      15
     ]
    },
-   "conf": 38.8,
+   "conf": 41.1,
    "win_raw": 56.2,
    "win_chance": 50.6,
-   "edge": -0.5,
+   "edge": -0.7,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39780,13 +39912,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PA",
-   "model": 11.3,
-   "base": 12.2,
+   "model": 11.1,
+   "base": 12.0,
    "matchup": 0.7,
-   "injury": 8.2,
+   "injury": 6.3,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39819,10 +39950,10 @@
      15
     ]
    },
-   "conf": 76.4,
+   "conf": 78.9,
    "win_raw": 67.2,
    "win_chance": 51.6,
-   "edge": -3.2,
+   "edge": -3.4,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -39964,13 +40095,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PA",
-   "model": 13.4,
-   "base": 13.1,
+   "model": 13.3,
+   "base": 13.0,
    "matchup": 2.1,
-   "injury": 6.9,
+   "injury": 5.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -39999,10 +40129,10 @@
      15
     ]
    },
-   "conf": 64.6,
+   "conf": 63.0,
    "win_raw": 57.6,
    "win_chance": 51.2,
-   "edge": 1.9,
+   "edge": 1.8,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -40026,13 +40156,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PR",
-   "model": 32.2,
-   "base": 31.6,
+   "model": 31.8,
+   "base": 31.2,
    "matchup": -0.9,
-   "injury": 5.0,
+   "injury": 3.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40061,10 +40190,10 @@
      15
     ]
    },
-   "conf": 37.9,
+   "conf": 35.6,
    "win_raw": 50.8,
    "win_chance": 49.1,
-   "edge": 0.7,
+   "edge": 0.3,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -40145,13 +40274,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PR",
-   "model": 22.4,
-   "base": 23.0,
+   "model": 22.1,
+   "base": 22.7,
    "matchup": -1.0,
-   "injury": 4.8,
+   "injury": 3.3,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40184,10 +40312,10 @@
      15
     ]
    },
-   "conf": 43.3,
+   "conf": 45.6,
    "win_raw": 54.6,
    "win_chance": 49.8,
-   "edge": -1.1,
+   "edge": -1.4,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -40211,13 +40339,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PR",
-   "model": 23.5,
-   "base": 24.2,
+   "model": 23.2,
+   "base": 23.9,
    "matchup": 1.8,
-   "injury": 7.9,
+   "injury": 6.4,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40242,10 +40369,10 @@
      15
     ]
    },
-   "conf": 31.2,
+   "conf": 33.5,
    "win_raw": 48.7,
    "win_chance": 51.6,
-   "edge": 0.0,
+   "edge": -0.3,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -40326,13 +40453,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PR",
-   "model": 18.6,
-   "base": 19.1,
+   "model": 18.3,
+   "base": 18.8,
    "matchup": 1.9,
-   "injury": 7.0,
+   "injury": 5.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40349,23 +40475,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 33.1,
-   "win_raw": 51.8,
-   "win_chance": 48.5,
-   "edge": 0.1,
-   "side": "Over",
+   "conf": 24.9,
+   "win_raw": 48.2,
+   "win_chance": 51.5,
+   "edge": -0.2,
+   "side": "Under",
    "tiers": {
     "tonight": "mid",
     "tough": [
@@ -40377,7 +40503,7 @@
      8
     ],
     "soft": [
-     4,
+     2,
      6
     ]
    }
@@ -40628,13 +40754,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PR",
-   "model": 16.4,
-   "base": 16.0,
+   "model": 16.2,
+   "base": 15.8,
    "matchup": 2.2,
-   "injury": 6.8,
+   "injury": 5.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40663,10 +40788,10 @@
      15
     ]
    },
-   "conf": 70.7,
+   "conf": 68.1,
    "win_raw": 59.8,
    "win_chance": 51.3,
-   "edge": 2.9,
+   "edge": 2.7,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -40690,13 +40815,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PR",
-   "model": 10.0,
-   "base": 10.8,
+   "model": 9.8,
+   "base": 10.6,
    "matchup": 2.3,
-   "injury": 8.4,
+   "injury": 6.3,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40729,10 +40853,10 @@
      15
     ]
    },
-   "conf": 76.3,
+   "conf": 79.2,
    "win_raw": 67.8,
    "win_chance": 51.6,
-   "edge": -2.5,
+   "edge": -2.7,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -40756,13 +40880,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PRA",
-   "model": 37.9,
-   "base": 37.5,
+   "model": 37.4,
+   "base": 37.0,
    "matchup": -0.9,
-   "injury": 4.9,
+   "injury": 3.4,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40775,35 +40898,35 @@
    "under": -108,
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 39.5,
-   "win_raw": 52.4,
-   "win_chance": 48.7,
-   "edge": 0.4,
-   "side": "Over",
+   "conf": 17.9,
+   "win_raw": 47.6,
+   "win_chance": 51.3,
+   "edge": -0.1,
+   "side": "Under",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     1,
+     3,
      4
     ],
     "mid": [
-     4,
+     2,
      6
     ],
     "soft": [
-     4,
+     3,
      7
     ]
    }
@@ -40871,13 +40994,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PRA",
-   "model": 24.7,
-   "base": 25.3,
+   "model": 24.4,
+   "base": 25.0,
    "matchup": -0.9,
-   "injury": 4.8,
+   "injury": 3.3,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40910,10 +41032,10 @@
      15
     ]
    },
-   "conf": 47.1,
+   "conf": 49.1,
    "win_raw": 56.7,
    "win_chance": 50.9,
-   "edge": -1.8,
+   "edge": -2.1,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -40937,13 +41059,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PRA",
-   "model": 26.6,
-   "base": 27.3,
+   "model": 26.3,
+   "base": 27.0,
    "matchup": 1.5,
-   "injury": 7.8,
+   "injury": 6.3,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -40960,7 +41081,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -40968,27 +41089,27 @@
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 28.2,
-   "win_raw": 54.4,
-   "win_chance": 49.7,
-   "edge": 0.1,
-   "side": "Over",
+   "conf": 28.9,
+   "win_raw": 45.6,
+   "win_chance": 50.3,
+   "edge": -0.2,
+   "side": "Under",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     5,
+     2,
      7
     ],
     "mid": [
-     1,
+     2,
      3
     ],
     "soft": [
-     6,
+     4,
      10
     ]
    }
@@ -41117,13 +41238,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PRA",
-   "model": 25.0,
-   "base": 25.7,
+   "model": 24.6,
+   "base": 25.3,
    "matchup": 1.3,
-   "injury": 6.8,
+   "injury": 5.4,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -41152,10 +41272,10 @@
      15
     ]
    },
-   "conf": 28.4,
+   "conf": 25.5,
    "win_raw": 47.8,
    "win_chance": 51.3,
-   "edge": 0.5,
+   "edge": 0.1,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -41354,13 +41474,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PRA",
-   "model": 14.1,
-   "base": 15.0,
+   "model": 13.8,
+   "base": 14.7,
    "matchup": 1.0,
-   "injury": 8.2,
+   "injury": 6.2,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -41393,10 +41512,10 @@
      15
     ]
    },
-   "conf": 70.7,
+   "conf": 73.8,
    "win_raw": 64.0,
    "win_chance": 51.5,
-   "edge": -3.4,
+   "edge": -3.7,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -41420,13 +41539,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "PRA",
-   "model": 17.1,
-   "base": 17.1,
+   "model": 16.9,
+   "base": 16.9,
    "matchup": 2.1,
-   "injury": 6.8,
+   "injury": 5.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -41455,10 +41573,10 @@
      15
     ]
    },
-   "conf": 63.4,
+   "conf": 61.0,
    "win_raw": 55.9,
    "win_chance": 50.4,
-   "edge": 2.6,
+   "edge": 2.4,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -41543,13 +41661,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "REB",
-   "model": 9.9,
-   "base": 9.8,
+   "model": 9.7,
+   "base": 9.6,
    "matchup": -0.2,
-   "injury": 4.4,
+   "injury": 2.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -41578,10 +41695,10 @@
      15
     ]
    },
-   "conf": 35.0,
+   "conf": 38.5,
    "win_raw": 59.8,
    "win_chance": 51.3,
-   "edge": -0.6,
+   "edge": -0.8,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -41605,13 +41722,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "REB",
-   "model": 8.1,
-   "base": 8.2,
+   "model": 8.0,
+   "base": 8.1,
    "matchup": -0.3,
-   "injury": 4.3,
+   "injury": 2.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -41640,10 +41756,10 @@
      15
     ]
    },
-   "conf": 28.6,
+   "conf": 30.8,
    "win_raw": 45.4,
    "win_chance": 50.2,
-   "edge": -0.4,
+   "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -41667,13 +41783,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "REB",
-   "model": 9.9,
-   "base": 10.0,
+   "model": 9.8,
+   "base": 9.9,
    "matchup": 1.7,
-   "injury": 6.6,
+   "injury": 5.0,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -41705,7 +41820,7 @@
    "conf": 88.1,
    "win_raw": 75.6,
    "win_chance": 51.6,
-   "edge": 2.4,
+   "edge": 2.3,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -41976,10 +42091,9 @@
    "model": 2.8,
    "base": 2.8,
    "matchup": 2.2,
-   "injury": 8.1,
+   "injury": 5.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42038,10 +42152,9 @@
    "model": 4.0,
    "base": 3.9,
    "matchup": 1.9,
-   "injury": 6.3,
+   "injury": 4.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42104,10 +42217,9 @@
    "model": 3.6,
    "base": 3.7,
    "matchup": 1.3,
-   "injury": 7.2,
+   "injury": 5.5,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42224,13 +42336,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "RA",
-   "model": 15.6,
-   "base": 15.7,
+   "model": 15.3,
+   "base": 15.4,
    "matchup": -0.4,
-   "injury": 4.4,
+   "injury": 2.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42259,10 +42370,10 @@
      15
     ]
    },
-   "conf": 49.2,
+   "conf": 52.5,
    "win_raw": 61.3,
    "win_chance": 51.4,
-   "edge": -0.9,
+   "edge": -1.2,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -42286,13 +42397,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "RA",
-   "model": 16.3,
-   "base": 16.6,
+   "model": 16.1,
+   "base": 16.4,
    "matchup": 0.9,
-   "injury": 6.5,
+   "injury": 5.1,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42321,10 +42431,10 @@
      15
     ]
    },
-   "conf": 79.5,
+   "conf": 76.8,
    "win_raw": 70.6,
    "win_chance": 51.6,
-   "edge": 2.8,
+   "edge": 2.6,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -42409,13 +42519,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "RA",
-   "model": 10.4,
-   "base": 10.5,
+   "model": 10.3,
+   "base": 10.4,
    "matchup": -0.4,
-   "injury": 4.3,
+   "injury": 2.7,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42448,10 +42557,10 @@
      15
     ]
    },
-   "conf": 53.0,
+   "conf": 54.5,
    "win_raw": 62.2,
    "win_chance": 51.4,
-   "edge": -1.1,
+   "edge": -1.2,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -42597,13 +42706,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "RA",
-   "model": 6.8,
-   "base": 7.0,
+   "model": 6.7,
+   "base": 6.9,
    "matchup": -0.5,
-   "injury": 7.8,
+   "injury": 5.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42632,10 +42740,10 @@
      15
     ]
    },
-   "conf": 53.5,
+   "conf": 55.9,
    "win_raw": 61.8,
    "win_chance": 51.4,
-   "edge": -0.7,
+   "edge": -0.8,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -42659,13 +42767,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "RA",
-   "model": 6.7,
-   "base": 6.9,
+   "model": 6.6,
+   "base": 6.8,
    "matchup": 0.4,
-   "injury": 7.1,
+   "injury": 5.6,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42694,10 +42801,10 @@
      15
     ]
    },
-   "conf": 68.6,
+   "conf": 65.3,
    "win_raw": 62.4,
    "win_chance": 51.4,
-   "edge": 1.2,
+   "edge": 1.1,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -42904,13 +43011,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "RA",
-   "model": 4.9,
-   "base": 5.0,
+   "model": 4.8,
+   "base": 4.9,
    "matchup": 1.5,
-   "injury": 6.3,
+   "injury": 4.8,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -42939,10 +43045,10 @@
      15
     ]
    },
-   "conf": 41.7,
+   "conf": 37.7,
    "win_raw": 52.3,
    "win_chance": 48.7,
-   "edge": 0.4,
+   "edge": 0.3,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -42966,13 +43072,12 @@
    "opp": "IND",
    "game": "IND@ATL",
    "stat": "3PM",
-   "model": 2.8,
-   "base": 2.9,
+   "model": 2.7,
+   "base": 2.8,
    "matchup": 3.9,
-   "injury": 7.3,
+   "injury": 5.9,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -43001,10 +43106,10 @@
      15
     ]
    },
-   "conf": 77.3,
+   "conf": 82.4,
    "win_raw": 65.5,
    "win_chance": 51.5,
-   "edge": -0.7,
+   "edge": -0.8,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -43031,10 +43136,9 @@
    "model": 2.0,
    "base": 2.1,
    "matchup": 1.2,
-   "injury": 4.4,
+   "injury": 3.0,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -43097,10 +43201,9 @@
    "model": 1.8,
    "base": 1.8,
    "matchup": 4.1,
-   "injury": 6.3,
+   "injury": 5.1,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -43342,10 +43445,9 @@
    "model": 1.0,
    "base": 0.9,
    "matchup": 1.5,
-   "injury": 4.5,
+   "injury": 3.1,
    "inj_out": [
-    "CJ McCollum",
-    "Jock Landale"
+    "CJ McCollum"
    ],
    "sched": -1.5,
    "sched_notes": [
@@ -52757,11 +52859,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "AST",
-   "model": 6.0,
-   "base": 5.9,
+   "model": 6.5,
+   "base": 6.4,
    "matchup": -5.2,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 9.9,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -52789,10 +52894,10 @@
      15
     ]
    },
-   "conf": 28.5,
+   "conf": 14.7,
    "win_raw": 47.0,
    "win_chance": 51.0,
-   "edge": -0.5,
+   "edge": 0.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -53002,65 +53107,6 @@
    }
   },
   {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "AST",
-   "model": 4.7,
-   "base": 4.5,
-   "matchup": -6.2,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.69,
-   "dk": 3.5,
-   "over": -107,
-   "under": -123,
-   "best_under": [
-    -106,
-    "fanduel"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     4,
-     5
-    ],
-    "l15": [
-     4,
-     5
-    ]
-   },
-   "conf": 89.0,
-   "win_raw": 73.4,
-   "win_chance": 51.6,
-   "edge": 1.2,
-   "side": "Over",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     1,
-     2
-    ],
-    "mid": [
-     1,
-     1
-    ],
-    "soft": [
-     2,
-     2
-    ]
-   }
-  },
-  {
    "player": "Jaden McDaniels",
    "team": "MIN",
    "opp": "LAC",
@@ -53192,11 +53238,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "AST",
-   "model": 2.3,
-   "base": 2.2,
+   "model": 2.6,
+   "base": 2.5,
    "matchup": -5.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 14.0,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -53231,7 +53280,7 @@
    "conf": 79.8,
    "win_raw": 61.5,
    "win_chance": 51.4,
-   "edge": 0.8,
+   "edge": 1.1,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -53255,11 +53304,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "AST",
-   "model": 2.3,
-   "base": 2.4,
+   "model": 2.6,
+   "base": 2.7,
    "matchup": -0.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.2,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -53294,7 +53346,7 @@
    "conf": 72.5,
    "win_raw": 56.1,
    "win_chance": 50.6,
-   "edge": 0.8,
+   "edge": 1.1,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -53318,11 +53370,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "AST",
-   "model": 0.8,
-   "base": 0.9,
+   "model": 1.0,
+   "base": 1.1,
    "matchup": -5.3,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 14.8,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -53353,7 +53408,7 @@
    "conf": 86.2,
    "win_raw": 80.5,
    "win_chance": 51.6,
-   "edge": -0.7,
+   "edge": -0.5,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -53377,11 +53432,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PTS",
-   "model": 19.2,
-   "base": 19.2,
+   "model": 20.8,
+   "base": 20.8,
    "matchup": -3.0,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 8.2,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -53397,7 +53455,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -53405,27 +53463,27 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 40.7,
-   "win_raw": 56.5,
-   "win_chance": 50.7,
-   "edge": -1.3,
-   "side": "Under",
+   "conf": 28.3,
+   "win_raw": 43.5,
+   "win_chance": 49.3,
+   "edge": 0.3,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
+     2,
      5
     ],
     "mid": [
-     4,
+     2,
      6
     ],
     "soft": [
-     3,
+     6,
      9
     ]
    }
@@ -53492,65 +53550,6 @@
     "soft": [
      6,
      8
-    ]
-   }
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "PTS",
-   "model": 14.8,
-   "base": 14.9,
-   "matchup": -0.9,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.256,
-   "dk": 17.5,
-   "over": -112,
-   "under": -114,
-   "best_over": [
-    -105,
-    "williamhill_us"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     3,
-     5
-    ],
-    "l15": [
-     3,
-     5
-    ]
-   },
-   "conf": 60.8,
-   "win_raw": 68.6,
-   "win_chance": 51.6,
-   "edge": -2.7,
-   "side": "Under",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     2,
-     4
-    ],
-    "mid": [
-     0,
-     0
-    ],
-    "soft": [
-     1,
-     1
     ]
    }
   },
@@ -53743,11 +53742,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PTS",
-   "model": 15.5,
-   "base": 15.4,
+   "model": 17.4,
+   "base": 17.3,
    "matchup": -1.0,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 12.4,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -53775,10 +53777,10 @@
      15
     ]
    },
-   "conf": 44.5,
+   "conf": 68.1,
    "win_raw": 55.8,
    "win_chance": 50.4,
-   "edge": 1.0,
+   "edge": 2.9,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -53863,11 +53865,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PTS",
-   "model": 11.9,
-   "base": 12.5,
+   "model": 13.3,
+   "base": 13.9,
    "matchup": -6.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.5,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -53891,10 +53896,10 @@
      15
     ]
    },
-   "conf": 54.3,
+   "conf": 75.2,
    "win_raw": 58.3,
    "win_chance": 51.2,
-   "edge": 1.4,
+   "edge": 2.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -53979,11 +53984,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PTS",
-   "model": 9.3,
-   "base": 9.1,
+   "model": 10.5,
+   "base": 10.3,
    "matchup": -1.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.2,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -54011,10 +54019,10 @@
      15
     ]
    },
-   "conf": 78.0,
+   "conf": 79.8,
    "win_raw": 70.7,
    "win_chance": 51.6,
-   "edge": 1.8,
+   "edge": 3.0,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -54103,11 +54111,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PA",
-   "model": 25.2,
-   "base": 25.1,
+   "model": 27.3,
+   "base": 27.2,
    "matchup": -3.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 8.6,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -54131,10 +54142,10 @@
      15
     ]
    },
-   "conf": 38.0,
+   "conf": 24.2,
    "win_raw": 56.6,
    "win_chance": 50.8,
-   "edge": -2.3,
+   "edge": -0.2,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -54214,65 +54225,6 @@
     "soft": [
      3,
      7
-    ]
-   }
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "PA",
-   "model": 19.5,
-   "base": 19.4,
-   "matchup": -2.2,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.358,
-   "dk": 21.5,
-   "over": -105,
-   "under": -125,
-   "best_over": [
-    -104,
-    "fanduel"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     3,
-     5
-    ],
-    "l15": [
-     3,
-     5
-    ]
-   },
-   "conf": 49.7,
-   "win_raw": 62.5,
-   "win_chance": 51.4,
-   "edge": -2.0,
-   "side": "Under",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     1,
-     2
-    ],
-    "mid": [
-     1,
-     2
-    ],
-    "soft": [
-     1,
-     1
     ]
    }
   },
@@ -54534,11 +54486,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PA",
-   "model": 17.7,
-   "base": 17.6,
+   "model": 19.9,
+   "base": 19.8,
    "matchup": -1.6,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 12.6,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -54566,10 +54521,10 @@
      15
     ]
    },
-   "conf": 58.0,
+   "conf": 82.0,
    "win_raw": 61.5,
    "win_chance": 51.4,
-   "edge": 1.2,
+   "edge": 3.4,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -54593,11 +54548,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PA",
-   "model": 14.1,
-   "base": 14.8,
+   "model": 15.8,
+   "base": 16.5,
    "matchup": -5.3,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 11.7,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -54625,10 +54583,10 @@
      15
     ]
    },
-   "conf": 74.6,
+   "conf": 78.9,
    "win_raw": 64.3,
    "win_chance": 51.5,
-   "edge": 2.6,
+   "edge": 4.3,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -54652,11 +54610,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PA",
-   "model": 9.9,
-   "base": 10.0,
+   "model": 11.3,
+   "base": 11.4,
    "matchup": -1.5,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 13.3,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -54680,10 +54641,10 @@
      15
     ]
    },
-   "conf": 45.2,
+   "conf": 71.7,
    "win_raw": 62.0,
    "win_chance": 51.4,
-   "edge": 0.4,
+   "edge": 1.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -54707,11 +54668,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PR",
-   "model": 21.5,
-   "base": 21.6,
+   "model": 23.3,
+   "base": 23.4,
    "matchup": -2.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 8.3,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -54739,10 +54703,10 @@
      15
     ]
    },
-   "conf": 48.3,
+   "conf": 34.5,
    "win_raw": 61.6,
    "win_chance": 51.4,
-   "edge": -2.0,
+   "edge": -0.2,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -54891,65 +54855,6 @@
    }
   },
   {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "PR",
-   "model": 20.7,
-   "base": 20.8,
-   "matchup": -1.5,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.364,
-   "dk": 22.5,
-   "over": -123,
-   "under": -107,
-   "best_over": [
-    -104,
-    "betrivers"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     2,
-     5
-    ],
-    "l15": [
-     2,
-     5
-    ]
-   },
-   "conf": 36.4,
-   "win_raw": 54.2,
-   "win_chance": 49.6,
-   "edge": -1.8,
-   "side": "Under",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     0,
-     2
-    ],
-    "mid": [
-     1,
-     2
-    ],
-    "soft": [
-     1,
-     1
-    ]
-   }
-  },
-  {
    "player": "Jonathan Kuminga",
    "team": "MIN",
    "opp": "LAC",
@@ -55081,11 +54986,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PR",
-   "model": 21.9,
-   "base": 21.9,
+   "model": 24.6,
+   "base": 24.6,
    "matchup": -1.5,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 12.6,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -55113,10 +55021,10 @@
      15
     ]
    },
-   "conf": 50.8,
+   "conf": 74.5,
    "win_raw": 59.2,
    "win_chance": 51.3,
-   "edge": 1.4,
+   "edge": 4.1,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -55266,11 +55174,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PR",
-   "model": 16.2,
-   "base": 16.9,
+   "model": 18.2,
+   "base": 18.9,
    "matchup": -4.9,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.6,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -55298,10 +55209,10 @@
      15
     ]
    },
-   "conf": 38.4,
+   "conf": 61.6,
    "win_raw": 55.9,
    "win_chance": 50.5,
-   "edge": 0.7,
+   "edge": 2.7,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -55390,11 +55301,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PR",
-   "model": 12.9,
-   "base": 12.7,
+   "model": 14.6,
+   "base": 14.4,
    "matchup": -1.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.3,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -55422,10 +55336,10 @@
      15
     ]
    },
-   "conf": 52.2,
+   "conf": 75.2,
    "win_raw": 60.8,
    "win_chance": 51.3,
-   "edge": 1.4,
+   "edge": 3.1,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -55449,11 +55363,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PRA",
-   "model": 27.5,
-   "base": 27.5,
+   "model": 29.8,
+   "base": 29.8,
    "matchup": -3.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 8.6,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -55477,10 +55394,10 @@
      15
     ]
    },
-   "conf": 44.3,
+   "conf": 30.7,
    "win_raw": 61.3,
    "win_chance": 51.4,
-   "edge": -3.0,
+   "edge": -0.7,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -55625,65 +55542,6 @@
    }
   },
   {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "PRA",
-   "model": 25.4,
-   "base": 25.3,
-   "matchup": -2.4,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.431,
-   "dk": 26.5,
-   "over": -115,
-   "under": -115,
-   "best_over": [
-    -105,
-    "hardrockbet"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     2,
-     5
-    ],
-    "l15": [
-     2,
-     5
-    ]
-   },
-   "conf": 29.5,
-   "win_raw": 50.1,
-   "win_chance": 49.8,
-   "edge": -1.1,
-   "side": "Under",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     0,
-     1
-    ],
-    "mid": [
-     1,
-     3
-    ],
-    "soft": [
-     1,
-     1
-    ]
-   }
-  },
-  {
    "player": "Jonathan Kuminga",
    "team": "MIN",
    "opp": "LAC",
@@ -55815,11 +55673,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PRA",
-   "model": 24.0,
-   "base": 24.0,
+   "model": 27.1,
+   "base": 27.1,
    "matchup": -1.9,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 12.7,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -55843,10 +55704,10 @@
      15
     ]
    },
-   "conf": 50.5,
+   "conf": 75.3,
    "win_raw": 58.9,
    "win_chance": 51.3,
-   "edge": 1.5,
+   "edge": 4.6,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -55935,11 +55796,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PRA",
-   "model": 18.5,
-   "base": 19.3,
+   "model": 20.8,
+   "base": 21.6,
    "matchup": -4.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.8,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -55967,10 +55831,10 @@
      15
     ]
    },
-   "conf": 55.7,
+   "conf": 78.9,
    "win_raw": 61.8,
    "win_chance": 51.4,
-   "edge": 2.0,
+   "edge": 4.3,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -55994,11 +55858,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "PRA",
-   "model": 13.5,
-   "base": 13.7,
+   "model": 15.3,
+   "base": 15.5,
    "matchup": -1.8,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.4,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -56026,10 +55893,10 @@
      15
     ]
    },
-   "conf": 51.1,
+   "conf": 77.0,
    "win_raw": 61.6,
    "win_chance": 51.4,
-   "edge": 1.0,
+   "edge": 2.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -56240,11 +56107,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "REB",
-   "model": 6.4,
-   "base": 6.5,
+   "model": 7.2,
+   "base": 7.3,
    "matchup": -2.7,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.0,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -56276,10 +56146,10 @@
      15
     ]
    },
-   "conf": 61.5,
+   "conf": 77.1,
    "win_raw": 58.3,
    "win_chance": 51.2,
-   "edge": 0.9,
+   "edge": 1.7,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -56298,79 +56168,19 @@
    }
   },
   {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "REB",
-   "model": 5.8,
-   "base": 5.8,
-   "matchup": -3.0,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.522,
-   "dk": 5.5,
-   "over": 111,
-   "under": -146,
-   "best_over": [
-    128,
-    "fanduel"
-   ],
-   "best_under": [
-    -143,
-    "betrivers"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     3,
-     5
-    ],
-    "l15": [
-     3,
-     5
-    ]
-   },
-   "conf": 42.8,
-   "win_raw": 55.3,
-   "win_chance": 50.2,
-   "edge": 0.3,
-   "side": "Over",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     1,
-     1
-    ],
-    "mid": [
-     2,
-     3
-    ],
-    "soft": [
-     0,
-     1
-    ]
-   }
-  },
-  {
    "player": "Brook Lopez",
    "team": "LAC",
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "REB",
-   "model": 4.4,
-   "base": 4.5,
+   "model": 4.9,
+   "base": 5.0,
    "matchup": -1.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 12.1,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -56386,35 +56196,35 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     6,
+     9,
      15
     ]
    },
-   "conf": 28.7,
-   "win_raw": 49.1,
-   "win_chance": 51.1,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 46.3,
+   "win_raw": 50.9,
+   "win_chance": 48.9,
+   "edge": 0.4,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     6,
+     3,
      9
     ],
     "mid": [
-     1,
+     7,
      8
     ],
     "soft": [
-     2,
+     1,
      3
     ]
    }
@@ -56612,11 +56422,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "REB",
-   "model": 3.6,
-   "base": 3.6,
+   "model": 4.1,
+   "base": 4.1,
    "matchup": -2.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.7,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -56644,10 +56457,10 @@
      15
     ]
    },
-   "conf": 31.7,
+   "conf": 57.4,
    "win_raw": 50.4,
    "win_chance": 49.5,
-   "edge": 0.1,
+   "edge": 0.6,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -56736,11 +56549,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "REB",
-   "model": 2.3,
-   "base": 2.4,
+   "model": 2.5,
+   "base": 2.6,
    "matchup": 2.3,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 8.8,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -56772,10 +56588,10 @@
      15
     ]
    },
-   "conf": 43.7,
+   "conf": 29.3,
    "win_raw": 57.1,
    "win_chance": 51.0,
-   "edge": -0.2,
+   "edge": 0.0,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -56860,11 +56676,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "RA",
-   "model": 8.2,
-   "base": 8.2,
+   "model": 9.0,
+   "base": 9.0,
    "matchup": -3.2,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 9.5,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -56876,27 +56695,27 @@
    "under": 110,
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     3,
+     7,
      10
     ],
     "l15": [
-     5,
+     10,
      15
     ]
    },
-   "conf": 21.9,
-   "win_raw": 46.0,
-   "win_chance": 50.5,
-   "edge": -0.3,
-   "side": "Under",
+   "conf": 50.0,
+   "win_raw": 54.0,
+   "win_chance": 49.5,
+   "edge": 0.5,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     6,
      8
     ],
     "mid": [
@@ -56904,7 +56723,7 @@
      6
     ],
     "soft": [
-     4,
+     2,
      6
     ]
    }
@@ -56971,65 +56790,6 @@
     "soft": [
      6,
      7
-    ]
-   }
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "RA",
-   "model": 10.6,
-   "base": 10.4,
-   "matchup": -4.4,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.783,
-   "dk": 8.5,
-   "over": -128,
-   "under": -103,
-   "best_under": [
-    102,
-    "fanduel"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     4,
-     5
-    ],
-    "l15": [
-     4,
-     5
-    ]
-   },
-   "conf": 88.5,
-   "win_raw": 79.0,
-   "win_chance": 51.6,
-   "edge": 2.1,
-   "side": "Over",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     1,
-     1
-    ],
-    "mid": [
-     2,
-     3
-    ],
-    "soft": [
-     1,
-     1
     ]
    }
   },
@@ -57161,11 +56921,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "RA",
-   "model": 8.5,
-   "base": 8.6,
+   "model": 9.7,
+   "base": 9.8,
    "matchup": -3.4,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.2,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -57193,10 +56956,10 @@
      15
     ]
    },
-   "conf": 55.2,
+   "conf": 76.2,
    "win_raw": 53.9,
    "win_chance": 49.5,
-   "edge": 1.0,
+   "edge": 2.2,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -57281,11 +57044,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "RA",
-   "model": 6.6,
-   "base": 6.8,
+   "model": 7.5,
+   "base": 7.7,
    "matchup": -1.1,
-   "injury": -0.0,
-   "inj_out": [],
+   "injury": 12.5,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -57313,10 +57079,10 @@
      15
     ]
    },
-   "conf": 33.0,
+   "conf": 57.9,
    "win_raw": 54.9,
    "win_chance": 50.0,
-   "edge": 0.1,
+   "edge": 1.0,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -57340,11 +57106,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "RA",
-   "model": 4.4,
-   "base": 4.6,
+   "model": 5.0,
+   "base": 5.2,
    "matchup": -3.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 13.9,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -57364,7 +57133,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -57372,15 +57141,15 @@
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 32.4,
-   "win_raw": 49.6,
-   "win_chance": 50.5,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 46.6,
+   "win_raw": 50.4,
+   "win_chance": 49.5,
+   "edge": 0.5,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
@@ -57388,11 +57157,11 @@
      6
     ],
     "mid": [
-     4,
+     3,
      7
     ],
     "soft": [
-     0,
+     6,
      6
     ]
    }
@@ -57403,11 +57172,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "3PM",
-   "model": 2.7,
-   "base": 2.6,
+   "model": 2.9,
+   "base": 2.8,
    "matchup": -4.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 7.7,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -57439,10 +57211,10 @@
      15
     ]
    },
-   "conf": 46.5,
+   "conf": 60.9,
    "win_raw": 51.7,
    "win_chance": 48.4,
-   "edge": 0.2,
+   "edge": 0.4,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -57588,11 +57360,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "3PM",
-   "model": 2.3,
-   "base": 2.3,
+   "model": 2.6,
+   "base": 2.6,
    "matchup": -7.3,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 12.0,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -57612,7 +57387,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -57620,27 +57395,27 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 41.0,
-   "win_raw": 57.1,
-   "win_chance": 51.0,
-   "edge": -0.2,
-   "side": "Under",
+   "conf": 35.6,
+   "win_raw": 42.9,
+   "win_chance": 49.0,
+   "edge": 0.1,
+   "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     6,
+     1,
      7
     ],
     "mid": [
-     1,
+     5,
      6
     ],
     "soft": [
-     3,
+     2,
      5
     ]
    }
@@ -57768,65 +57543,6 @@
    }
   },
   {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "opp": "MIN",
-   "game": "MIN@LAC",
-   "stat": "3PM",
-   "model": 1.2,
-   "base": 1.1,
-   "matchup": -5.5,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -1.5,
-   "sched_notes": [
-    "back-to-back -3%",
-    "opponent on a back-to-back +1.5%"
-   ],
-   "p_over": 0.337,
-   "dk": 1.5,
-   "over": 106,
-   "under": -139,
-   "best_under": [
-    -124,
-    "williamhill_us"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     3,
-     5
-    ],
-    "l15": [
-     3,
-     5
-    ]
-   },
-   "conf": 69.0,
-   "win_raw": 63.8,
-   "win_chance": 51.5,
-   "edge": -0.3,
-   "side": "Under",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
-     2,
-     3
-    ],
-    "mid": [
-     0,
-     1
-    ],
-    "soft": [
-     1,
-     1
-    ]
-   }
-  },
-  {
    "player": "Jonathan Kuminga",
    "team": "MIN",
    "opp": "LAC",
@@ -57897,11 +57613,14 @@
    "opp": "MIN",
    "game": "MIN@LAC",
    "stat": "3PM",
-   "model": 1.8,
-   "base": 1.8,
+   "model": 2.0,
+   "base": 2.0,
    "matchup": -3.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 11.0,
+   "inj_out": [
+    "Brandon Ingram",
+    "Yanic Konan Niederhauser"
+   ],
    "sched": -1.5,
    "sched_notes": [
     "back-to-back -3%",
@@ -57933,10 +57652,10 @@
      15
     ]
    },
-   "conf": 60.8,
+   "conf": 69.8,
    "win_raw": 48.2,
    "win_chance": 51.5,
-   "edge": 0.3,
+   "edge": 0.5,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -57988,13 +57707,6 @@
   "WAS": "Washington Wizards"
  },
  "injuries": [
-  {
-   "player": "Jock Landale",
-   "team": "ATL",
-   "status": "Out",
-   "reason": "Right Toe",
-   "game": "IND@ATL"
-  },
   {
    "player": "Asa Newell",
    "team": "ATL",
@@ -58101,6 +57813,13 @@
    "game": "CLE@CHI"
   },
   {
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "ORL@DAL"
+  },
+  {
    "player": "Tobi Lawal",
    "team": "DAL",
    "status": "Out",
@@ -58122,13 +57841,6 @@
    "game": "ORL@DAL"
   },
   {
-   "player": "Caleb Martin",
-   "team": "DAL",
-   "status": "Day-To-Day",
-   "reason": "Left Ankle",
-   "game": "ORL@DAL"
-  },
-  {
    "player": "Dereck Lively II",
    "team": "DAL",
    "status": "Out",
@@ -58141,13 +57853,6 @@
    "status": "Out",
    "reason": "Right Knee",
    "game": "ORL@DAL"
-  },
-  {
-   "player": "Christian Braun",
-   "team": "DEN",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "DEN@PHI"
   },
   {
    "player": "Spencer Jones",
@@ -58168,20 +57873,6 @@
    "team": "DET",
    "status": "Out",
    "reason": "Right Knee",
-   "game": "MEM@DET"
-  },
-  {
-   "player": "Paul Reed",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "reason": "Right Wrist",
-   "game": "MEM@DET"
-  },
-  {
-   "player": "Kevin Huerter",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "reason": "Left Calf",
    "game": "MEM@DET"
   },
   {
@@ -58423,13 +58114,6 @@
    "game": "NYK@MIL"
   },
   {
-   "player": "Josh Hart",
-   "team": "NYK",
-   "status": "Day-To-Day",
-   "reason": "Left Calf",
-   "game": "NYK@MIL"
-  },
-  {
    "player": "Jaylin Williams",
    "team": "OKC",
    "status": "Out",
@@ -58493,6 +58177,13 @@
    "game": "ORL@DAL"
   },
   {
+   "player": "LeBron James",
+   "team": "PHI",
+   "status": "Out",
+   "reason": "Back",
+   "game": "DEN@PHI"
+  },
+  {
    "player": "Dominick Barlow",
    "team": "PHI",
    "status": "Out",
@@ -58518,13 +58209,6 @@
    "team": "PHI",
    "status": "Out",
    "reason": "Foot",
-   "game": "DEN@PHI"
-  },
-  {
-   "player": "LeBron James",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "reason": "Back",
    "game": "DEN@PHI"
   },
   {
@@ -58724,7 +58408,7 @@
    "game": "WAS@MIA"
   }
  ],
- "injuries_updated": "12/02 05:00 PM ET",
+ "injuries_updated": "12/02 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -60908,311 +60592,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-20T22:12",
-   "games": [
-    {
-     "id": "WAS@CHI",
-     "matchup": "WAS @ CHI",
-     "model_spread": -2.0,
-     "model_total": 232.1,
-     "dk_spread": "-2.5",
-     "dk_total": 238.5
-    },
-    {
-     "id": "NOP@OKC",
-     "matchup": "NOP @ OKC",
-     "model_spread": -6.2,
-     "model_total": 228.5,
-     "dk_spread": "-11.5",
-     "dk_total": 229.5
-    },
-    {
-     "id": "PHX@UTA",
-     "matchup": "PHX @ UTA",
-     "model_spread": -0.4,
-     "model_total": 227.3,
-     "dk_spread": "+4.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "HOU@DEN",
-     "matchup": "HOU @ DEN",
-     "model_spread": 0.3,
-     "model_total": 226.6,
-     "dk_spread": "-1.5",
-     "dk_total": 228.5
-    },
-    {
-     "id": "SAC@LAL",
-     "matchup": "SAC @ LAL",
-     "model_spread": -8.9,
-     "model_total": 230.7,
-     "dk_spread": "-14.5",
-     "dk_total": 229.5
-    },
-    {
-     "id": "MIL@PHI",
-     "matchup": "MIL @ PHI",
-     "model_spread": -7.6,
-     "model_total": 227.5,
-     "dk_spread": "-11.5",
-     "dk_total": 228.5
-    },
-    {
-     "id": "POR@NYK",
-     "matchup": "POR @ NYK",
-     "model_spread": -2.2,
-     "model_total": 223.1,
-     "dk_spread": "-5.5",
-     "dk_total": 218.5
-    },
-    {
-     "id": "LAC@DAL",
-     "matchup": "LAC @ DAL",
-     "model_spread": -4.0,
-     "model_total": 227.6,
-     "dk_spread": "-5.5",
-     "dk_total": 229.5
-    },
-    {
-     "id": "MEM@MIN",
-     "matchup": "MEM @ MIN",
-     "model_spread": -2.2,
-     "model_total": 227.6,
-     "dk_spread": "-5.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "NOP@SAS",
-     "matchup": "NOP @ SAS",
-     "model_spread": -8.5,
-     "model_total": 229.7,
-     "dk_spread": "-16.5",
-     "dk_total": 226.5
-    },
-    {
-     "id": "BOS@SAC",
-     "matchup": "BOS @ SAC",
-     "model_spread": 5.6,
-     "model_total": 224.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Onyeka Okongwu",
-     "stat": "PR",
-     "model": 31.5,
-     "dk": 22.5,
-     "edge": 9.0
-    },
-    {
-     "player": "Onyeka Okongwu",
-     "stat": "PRA",
-     "model": 33.8,
-     "dk": 25.5,
-     "edge": 8.3
-    },
-    {
-     "player": "Quenton Jackson",
-     "stat": "PRA",
-     "model": 19.7,
-     "dk": 12.5,
-     "edge": 7.2
-    },
-    {
-     "player": "Jamal Shead",
-     "stat": "PA",
-     "model": 19.1,
-     "dk": 12.5,
-     "edge": 6.6
-    },
-    {
-     "player": "Onyeka Okongwu",
-     "stat": "PTS",
-     "model": 21.0,
-     "dk": 14.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Jamal Shead",
-     "stat": "PRA",
-     "model": 21.0,
-     "dk": 14.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Quenton Jackson",
-     "stat": "PR",
-     "model": 16.5,
-     "dk": 10.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Onyeka Okongwu",
-     "stat": "PA",
-     "model": 23.3,
-     "dk": 17.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Saddiq Bey",
-     "stat": "PRA",
-     "model": 28.3,
-     "dk": 22.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PRA",
-     "model": 41.2,
-     "dk": 35.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Franz Wagner",
-     "stat": "PA",
-     "model": 37.0,
-     "dk": 31.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PR",
-     "model": 36.0,
-     "dk": 30.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Trae Young",
-     "stat": "PRA",
-     "model": 26.0,
-     "dk": 31.5,
-     "edge": -5.5
-    },
-    {
-     "player": "Franz Wagner",
-     "stat": "PRA",
-     "model": 43.7,
-     "dk": 38.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PRA",
-     "model": 25.6,
-     "dk": 20.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Alperen Sengun",
-     "stat": "PRA",
-     "model": 31.5,
-     "dk": 36.5,
-     "edge": -5.0
-    },
-    {
-     "player": "Darius Acuff Jr.",
-     "stat": "PA",
-     "model": 35.5,
-     "dk": 30.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Quenton Jackson",
-     "stat": "PA",
-     "model": 15.4,
-     "dk": 10.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Ausar Thompson",
-     "stat": "PRA",
-     "model": 28.4,
-     "dk": 23.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Nickeil Alexander-Walker",
-     "stat": "PR",
-     "model": 29.2,
-     "dk": 24.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PR",
-     "model": 23.2,
-     "dk": 18.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Quenton Jackson",
-     "stat": "PTS",
-     "model": 12.2,
-     "dk": 7.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Saddiq Bey",
-     "stat": "PA",
-     "model": 22.2,
-     "dk": 17.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Darius Acuff Jr.",
-     "stat": "PRA",
-     "model": 39.2,
-     "dk": 34.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Kyshawn George",
-     "stat": "PA",
-     "model": 25.1,
-     "dk": 20.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Jeremiah Fears",
-     "stat": "PRA",
-     "model": 31.1,
-     "dk": 26.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Trae Young",
-     "stat": "PA",
-     "model": 24.0,
-     "dk": 28.5,
-     "edge": -4.5
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PR",
-     "model": 29.0,
-     "dk": 24.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Nickeil Alexander-Walker",
-     "stat": "PRA",
-     "model": 32.9,
-     "dk": 28.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Dyson Daniels",
-     "stat": "REB",
-     "model": 10.9,
-     "dk": 6.5,
-     "edge": 4.4
-    }
-   ]
-  },
   {
    "timestamp": "2026-11-21T22:19",
    "games": [
@@ -78808,6 +78187,335 @@
      "model": 29.8,
      "dk": 24.5,
      "edge": 5.3
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-02T19:00",
+   "games": [
+    {
+     "id": "MEM@DET",
+     "matchup": "MEM @ DET",
+     "model_spread": -1.6,
+     "model_total": 223.7,
+     "dk_spread": "-3.5",
+     "dk_total": 215.5
+    },
+    {
+     "id": "DEN@PHI",
+     "matchup": "DEN @ PHI",
+     "model_spread": -2.9,
+     "model_total": 226.8,
+     "dk_spread": "+8.5",
+     "dk_total": 227.5
+    },
+    {
+     "id": "CHA@BOS",
+     "matchup": "CHA @ BOS",
+     "model_spread": -8.2,
+     "model_total": 217.1,
+     "dk_spread": "-12.5",
+     "dk_total": 204.5
+    },
+    {
+     "id": "ORL@DAL",
+     "matchup": "ORL @ DAL",
+     "model_spread": -3.2,
+     "model_total": 222.7,
+     "dk_spread": "-1.5",
+     "dk_total": 219.5
+    },
+    {
+     "id": "NYK@MIL",
+     "matchup": "NYK @ MIL",
+     "model_spread": 2.7,
+     "model_total": 223.4,
+     "dk_spread": "+7.5",
+     "dk_total": 222.5
+    },
+    {
+     "id": "LAL@NOP",
+     "matchup": "LAL @ NOP",
+     "model_spread": 2.2,
+     "model_total": 229.5,
+     "dk_spread": "+8.5",
+     "dk_total": 230.5
+    },
+    {
+     "id": "BKN@OKC",
+     "matchup": "BKN @ OKC",
+     "model_spread": -6.2,
+     "model_total": 225.7,
+     "dk_spread": "-12.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "IND@ATL",
+     "matchup": "IND @ ATL",
+     "model_spread": -4.8,
+     "model_total": 226.1,
+     "dk_spread": "-6.5",
+     "dk_total": 227.5
+    },
+    {
+     "id": "TOR@SAS",
+     "matchup": "TOR @ SAS",
+     "model_spread": -5.6,
+     "model_total": 224.2,
+     "dk_spread": "-14.5",
+     "dk_total": 214.5
+    },
+    {
+     "id": "SAC@PHX",
+     "matchup": "SAC @ PHX",
+     "model_spread": -6.2,
+     "model_total": 225.9,
+     "dk_spread": "-9.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "MIN@LAC",
+     "matchup": "MIN @ LAC",
+     "model_spread": 3.5,
+     "model_total": 223.4,
+     "dk_spread": "+4.5",
+     "dk_total": 216.5
+    },
+    {
+     "id": "WAS@MIA",
+     "matchup": "WAS @ MIA",
+     "model_spread": -5.2,
+     "model_total": 229.2,
+     "dk_spread": "-10.5",
+     "dk_total": 232.5
+    },
+    {
+     "id": "CLE@CHI",
+     "matchup": "CLE @ CHI",
+     "model_spread": -0.7,
+     "model_total": 233.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "UTA@POR",
+     "matchup": "UTA @ POR",
+     "model_spread": -7.0,
+     "model_total": 224.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 54.3,
+     "dk": 43.5,
+     "edge": 10.8
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PR",
+     "model": 50.8,
+     "dk": 41.5,
+     "edge": 9.3
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PA",
+     "model": 40.7,
+     "dk": 32.5,
+     "edge": 8.2
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PRA",
+     "model": 24.4,
+     "dk": 16.5,
+     "edge": 7.9
+    },
+    {
+     "player": "Brayden Burries",
+     "stat": "PRA",
+     "model": 26.3,
+     "dk": 18.5,
+     "edge": 7.8
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PTS",
+     "model": 37.2,
+     "dk": 29.5,
+     "edge": 7.7
+    },
+    {
+     "player": "Zion Williamson",
+     "stat": "PR",
+     "model": 35.1,
+     "dk": 27.5,
+     "edge": 7.6
+    },
+    {
+     "player": "Zion Williamson",
+     "stat": "PRA",
+     "model": 38.6,
+     "dk": 31.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Quentin Grimes",
+     "stat": "PRA",
+     "model": 19.6,
+     "dk": 12.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Moussa Diabate",
+     "stat": "PRA",
+     "model": 24.5,
+     "dk": 17.5,
+     "edge": 7.0
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PRA",
+     "model": 24.5,
+     "dk": 17.5,
+     "edge": 7.0
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PA",
+     "model": 37.4,
+     "dk": 30.5,
+     "edge": 6.9
+    },
+    {
+     "player": "Quentin Grimes",
+     "stat": "PA",
+     "model": 17.2,
+     "dk": 10.5,
+     "edge": 6.7
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PA",
+     "model": 30.2,
+     "dk": 23.5,
+     "edge": 6.7
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PR",
+     "model": 22.2,
+     "dk": 15.5,
+     "edge": 6.7
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PRA",
+     "model": 44.0,
+     "dk": 37.5,
+     "edge": 6.5
+    },
+    {
+     "player": "Zion Williamson",
+     "stat": "PTS",
+     "model": 27.9,
+     "dk": 21.5,
+     "edge": 6.4
+    },
+    {
+     "player": "Moussa Diabate",
+     "stat": "PR",
+     "model": 21.8,
+     "dk": 15.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Brayden Burries",
+     "stat": "PR",
+     "model": 22.8,
+     "dk": 16.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PR",
+     "model": 31.7,
+     "dk": 25.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PTS",
+     "model": 25.6,
+     "dk": 19.5,
+     "edge": 6.1
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PTS",
+     "model": 29.5,
+     "dk": 23.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Brayden Burries",
+     "stat": "PA",
+     "model": 19.5,
+     "dk": 13.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Tyler Herro",
+     "stat": "PRA",
+     "model": 35.5,
+     "dk": 29.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Quentin Grimes",
+     "stat": "PR",
+     "model": 16.4,
+     "dk": 10.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PA",
+     "model": 18.4,
+     "dk": 12.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Zion Williamson",
+     "stat": "PA",
+     "model": 31.3,
+     "dk": 25.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Trey Murphy III",
+     "stat": "PRA",
+     "model": 29.3,
+     "dk": 23.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Trey Murphy III",
+     "stat": "PR",
+     "model": 26.2,
+     "dk": 20.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PA",
+     "model": 16.2,
+     "dk": 10.5,
+     "edge": 5.7
     }
    ]
   }
@@ -99860,19 +99568,19 @@
     "Best price: +100 at Caesars (DraftKings -110; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 320,
+   "candidates_considered": 341,
    "p_model": 83.0,
    "p_win_raw": 79.1,
    "p_honest": 51.6,
    "p_win": 52.9,
    "ev": 1.0,
-   "picked_at": "2026-12-02 05:00 PM ET",
+   "picked_at": "2026-12-02 07:00 PM ET",
    "open_line": 19.5,
    "open_price": -105,
    "first_picked_at": "2026-12-02 10:00 AM ET",
    "close_line": 19.5,
    "close_price": -110,
-   "close_at": "2026-12-02 05:00 PM ET",
+   "close_at": "2026-12-02 07:00 PM ET",
    "clv": {
     "line": 0.0,
     "price": 1.2,
@@ -102339,6 +102047,166 @@
  "potd_alts": [
   {
    "date": "2026-12-02",
+   "eid": "401910078",
+   "game": "CHA@BOS",
+   "time": "7:30 PM ET",
+   "home": "BOS",
+   "away": "CHA",
+   "type": "Prop",
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "stat": "PRA",
+   "side": "Over",
+   "line": 17.5,
+   "price": -119,
+   "model": 24.5,
+   "edge": 7.0,
+   "edge_pct": 40.0,
+   "label": "Moussa Diabate Over 17.5 PRA",
+   "best": null,
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     9,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     21.0,
+     18.0,
+     15.0,
+     22.0,
+     26.0,
+     23.0,
+     38.0,
+     23.0,
+     30.0,
+     20.0
+    ],
+    "line": 17.5,
+    "side": "Over",
+    "label": "PRA",
+    "opps": [
+     "PHI",
+     "DET",
+     "BKN",
+     "PHX",
+     "LAC",
+     "LAL",
+     "ATL",
+     "MEM",
+     "CHI",
+     "WAS"
+    ]
+   },
+   "score": 94.5,
+   "reasons": [
+    "Model projects 24.5 PRA vs a line of 17.5 (+7, 40% edge)",
+    "Went over the line in 9 of his last 10 games (5/5 in the last 5)",
+    "Averaging 26.8 over the last 5 and 22.3 over the last 15",
+    "Minutes steady: 34 per game over the last 5 (30 over the last 15)",
+    "Matchup vs BOS: neutral for PRA (defense and pace about league average)",
+    "BOS ranks among the middle-10 defenses for PRA; he went over 17.5 in 5 of 6 games against that tier",
+    "Game script / rest: blowout risk (12.5-pt spread) -2.25% (net -2.2%)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 341,
+   "p_model": 85.9,
+   "p_win_raw": 83.5,
+   "p_honest": 51.6,
+   "p_win": 53.4,
+   "ev": -1.7
+  },
+  {
+   "date": "2026-12-02",
+   "eid": "401910081",
+   "game": "LAL@NOP",
+   "time": "8:00 PM ET",
+   "home": "NOP",
+   "away": "LAL",
+   "type": "Prop",
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 21.5,
+   "price": -119,
+   "model": 27.9,
+   "edge": 6.4,
+   "edge_pct": 29.8,
+   "label": "Zion Williamson Over 21.5 PTS",
+   "best": null,
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     9,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     25.0,
+     29.0,
+     22.0,
+     24.0,
+     16.0,
+     24.0,
+     22.0,
+     25.0,
+     25.0,
+     34.0
+    ],
+    "line": 21.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "LAC",
+     "BKN",
+     "MEM",
+     "DEN",
+     "GSW",
+     "DET",
+     "OKC",
+     "PHX",
+     "LAC",
+     "SAC"
+    ]
+   },
+   "score": 94.5,
+   "reasons": [
+    "Model projects 27.9 PTS vs a line of 21.5 (+6.4, 30% edge)",
+    "Went over the line in 9 of his last 10 games (5/5 in the last 5)",
+    "Averaging 26.0 over the last 5 and 22.9 over the last 15",
+    "Minutes steady: 36 per game over the last 5 (33 over the last 15)",
+    "Matchup vs LAL: -2.7% to his PTS projection from their defense and pace (works against the over)",
+    "LAL ranks among the top-10 defenses for PTS; he went over 21.5 in 5 of 6 games against that tier",
+    "Teammate injury boost: Herbert Jones out, +11% to his PTS projection (extra minutes and usage)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 341,
+   "p_model": 82.1,
+   "p_win_raw": 81.2,
+   "p_honest": 51.6,
+   "p_win": 53.2,
+   "ev": -2.1
+  },
+  {
+   "date": "2026-12-02",
    "eid": "401910082",
    "game": "BKN@OKC",
    "time": "8:00 PM ET",
@@ -102414,7 +102282,7 @@
     "Best price: -139 at betPARX (DraftKings -147; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 320,
+   "candidates_considered": 341,
    "p_model": 73.1,
    "p_win_raw": 78.5,
    "p_honest": 51.6,
@@ -102493,7 +102361,7 @@
     "BOS ranks among the top-10 defenses for PTS; he went over 10.5 in 5 of 8 games against that tier",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 320,
+   "candidates_considered": 341,
    "p_model": 64.6,
    "p_win_raw": 70.7,
    "p_honest": 51.6,
@@ -102514,9 +102382,9 @@
    "side": "Over",
    "line": 6.5,
    "price": -139,
-   "model": 8.2,
-   "edge": 1.7,
-   "edge_pct": 26.2,
+   "model": 9.1,
+   "edge": 2.6,
+   "edge_pct": 40.0,
    "label": "Saddiq Bey Over 6.5 RA",
    "best": [
     -125,
@@ -102567,196 +102435,28 @@
    },
    "score": 91.8,
    "reasons": [
-    "Model projects 8.2 RA vs a line of 6.5 (+1.7, 26% edge)",
+    "Model projects 9.1 RA vs a line of 6.5 (+2.6, 40% edge)",
     "Went over the line in 9 of his last 10 games (4/5 in the last 5)",
     "Averaging 7.6 over the last 5 and 8.0 over the last 15",
     "Minutes steady: 31 per game over the last 5 (32 over the last 15)",
     "Matchup vs LAL: -1.5% to his RA projection from their defense and pace (works against the over)",
     "LAL ranks among the top-10 defenses for RA; he went over 6.5 in 5 of 7 games against that tier",
+    "Teammate injury boost: Herbert Jones out, +10% to his RA projection (extra minutes and usage)",
     "Best price: -125 at ESPN BET (DraftKings -139; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 320,
-   "p_model": 71.6,
-   "p_win_raw": 74.9,
+   "candidates_considered": 341,
+   "p_model": 80.8,
+   "p_win_raw": 80.5,
    "p_honest": 51.6,
-   "p_win": 52.5,
-   "ev": -9.7
-  },
-  {
-   "date": "2026-12-02",
-   "eid": "401910076",
-   "game": "MEM@DET",
-   "time": "7:00 PM ET",
-   "home": "DET",
-   "away": "MEM",
-   "type": "Prop",
-   "player": "Cedric Coward",
-   "team": "MEM",
-   "stat": "PTS",
-   "side": "Over",
-   "line": 15.5,
-   "price": -119,
-   "model": 20.2,
-   "edge": 4.7,
-   "edge_pct": 30.3,
-   "label": "Cedric Coward Over 15.5 PTS",
-   "best": [
-    -115,
-    "betparx"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     9,
-     10
-    ],
-    "l15": [
-     10,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     23.0,
-     18.0,
-     19.0,
-     19.0,
-     23.0,
-     16.0,
-     14.0,
-     22.0,
-     16.0,
-     24.0
-    ],
-    "line": 15.5,
-    "side": "Over",
-    "label": "PTS",
-    "opps": [
-     "BKN",
-     "WAS",
-     "CLE",
-     "GSW",
-     "MIN",
-     "CHA",
-     "LAC",
-     "MIN",
-     "LAL",
-     "PHI"
-    ]
-   },
-   "score": 89.9,
-   "reasons": [
-    "Model projects 20.2 PTS vs a line of 15.5 (+4.7, 30% edge)",
-    "Went over the line in 9 of his last 10 games (4/5 in the last 5)",
-    "Averaging 18.4 over the last 5 and 17.3 over the last 15",
-    "Minutes steady: 29 per game over the last 5 (29 over the last 15)",
-    "Matchup vs DET: -1.3% to his PTS projection from their defense and pace (works against the over)",
-    "DET ranks among the middle-10 defenses for PTS; he went over 15.5 in 1 of 4 games against that tier",
-    "Teammate injury boost: Cameron Boozer, Jerami Grant out, +9.4% to his PTS projection (extra minutes and usage)",
-    "Game script / rest: back-to-back -3% (net -3%)",
-    "Best price: -115 at betPARX (DraftKings -119; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 320,
-   "p_model": 82.4,
-   "p_win_raw": 76.1,
-   "p_honest": 51.6,
-   "p_win": 52.6,
-   "ev": -3.2
-  },
-  {
-   "date": "2026-12-02",
-   "eid": "401910078",
-   "game": "CHA@BOS",
-   "time": "7:30 PM ET",
-   "home": "BOS",
-   "away": "CHA",
-   "type": "Prop",
-   "player": "Brandon Miller",
-   "team": "CHA",
-   "stat": "REB",
-   "side": "Under",
-   "line": 4.5,
-   "price": -156,
-   "model": 2.9,
-   "edge": -1.6,
-   "edge_pct": 35.6,
-   "label": "Brandon Miller Under 4.5 REB",
-   "best": [
-    -136,
-    "betrivers"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     9,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     1.0,
-     4.0,
-     2.0,
-     2.0,
-     2.0,
-     8.0,
-     3.0,
-     3.0,
-     1.0,
-     3.0
-    ],
-    "line": 4.5,
-    "side": "Under",
-    "label": "REB",
-    "opps": [
-     "DET",
-     "BKN",
-     "BOS",
-     "LAC",
-     "LAL",
-     "ATL",
-     "MEM",
-     "CHI",
-     "BKN",
-     "WAS"
-    ]
-   },
-   "score": 89.0,
-   "reasons": [
-    "Model projects 2.9 REB vs a line of 4.5 (-1.6, 36% edge)",
-    "Went under the line in 9 of his last 10 games (4/5 in the last 5)",
-    "Averaging 3.6 over the last 5 and 4.5 over the last 15",
-    "Minutes steady: 33 per game over the last 5 (32 over the last 15)",
-    "Matchup vs BOS: +4.2% to his REB projection from their defense and pace (works against the under)",
-    "BOS ranks among the bottom-10 defenses for REB; he went under 4.5 in 4 of 8 games against that tier",
-    "Game script / rest: blowout risk (12.5-pt spread) -2.25% (net -2.2%)",
-    "Best price: -136 at BetRivers (DraftKings -156; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 320,
-   "p_model": 83.2,
-   "p_win_raw": 73.9,
-   "p_honest": 51.6,
-   "p_win": 52.4,
-   "ev": -14.0
+   "p_win": 53.1,
+   "ev": -8.7
   }
  ],
  "board": {
   "date": "2026-12-02",
-  "qualified": 320,
-  "positive": 56,
+  "qualified": 341,
+  "positive": 64,
   "top_win": 53.4,
   "trust": {
    "s": 0.10116366474555394,
@@ -104059,13 +103759,14 @@
     "day": 1,
     "stake": 10,
     "to_win": 10.8,
-    "picked_at": "2026-12-02 05:00 PM ET",
-    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 52.7% to win, +9.6% expected value Replaced the earlier pick (Moussa Diabate Over 18.5 PRA), which is no longer playable.",
+    "picked_at": "2026-12-02 07:00 PM ET",
+    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 52.7% to win, +9.6% expected value",
     "open_line": 5.5,
     "open_price": 108,
+    "first_picked_at": "2026-12-02 05:00 PM ET",
     "close_line": 5.5,
     "close_price": 108,
-    "close_at": "2026-12-02 05:00 PM ET",
+    "close_at": "2026-12-02 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 0.0,
@@ -106778,7 +106479,7 @@
     "day": 6,
     "stake": 104.71,
     "to_win": 53.42,
-    "picked_at": "2026-12-02 05:00 PM ET",
+    "picked_at": "2026-12-02 07:00 PM ET",
     "why_ladder": "2-leg alt-line parlay, every leg from a different game: 82% to hit by our numbers (82% trusting only half our edge) at -196. The most likely winner on today's alt lines at a ladder price",
     "first_picked_at": "2026-12-02 02:00 PM ET"
    },
@@ -113642,15 +113343,8 @@
   "used_today": 250,
   "remaining": 19412,
   "allowed_now": 0,
-  "skipped": [
-   "props LAL@NOP",
-   "props BKN@OKC",
-   "props IND@ATL",
-   "props TOR@SAS",
-   "props SAC@PHX",
-   "props MIN@LAC"
-  ],
-  "slot": "pretip",
+  "skipped": [],
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "02:00 PM",
@@ -113756,7 +113450,7 @@
   "history": [
    {
     "date": "2026-12-02",
-    "used": 207,
+    "used": 250,
     "limit": 250
    },
    {
@@ -114044,11 +113738,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 6617,
+     "bets": 6623,
      "won": 3043,
      "lost": 3172,
      "push": 82,
-     "pending": 320,
+     "pending": 326,
      "units": -562.46
     },
     "Alt Ladder": {
@@ -114086,11 +113780,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 592,
+     "bets": 598,
      "won": 144,
      "lost": 128,
      "push": 0,
-     "pending": 320,
+     "pending": 326,
      "units": -3.48
     },
     "Alt Ladder": {
@@ -114172,7 +113866,7 @@
     "actual": null,
     "units": null,
     "why": "Model projects 25.6 PTS vs a line of 19.5 (+6.1, 31% edge) | Win chance 52.9% vs 52% implied by -110: +1% expected value (raw model said 79.1%; past picks went 25-25, so it trusts 10% of the model's edge) | Went over the line in 8 of his last 10 games (5/5 in the last 5) | Averaging 25.2 over the last 5 and 22.5 over the last 15 | Minutes steady: 35 per game over the last 5 (34 over the last 15) | Matchup vs OKC: -2.1% to his PTS projection from their defense and pace (works against the over) | OKC ranks among the middle-10 defenses for PTS; he went over 19.5 in 5 of 10 games against that tier | Teammate injury boost: Moritz Wagner, Nolan Traore out, +7.6% to his PTS projection (extra minutes and usage) | Game script / rest: blowout risk (12.5-pt spread) -2.25% (net -2.2%) | Best price: +100 at Caesars (DraftKings -110; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-02 05:00 PM ET",
+    "picked_at": "2026-12-02 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -114219,8 +113913,8 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Highest win chance on the board at a ladder-friendly price: 52.7% to win, +9.6% expected value Replaced the earlier pick (Moussa Diabate Over 18.5 PRA), which is no longer playable. | Model projects 4 AST vs a line of 5.5 (-1.5, 27% edge) | Went under the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 4.4 over the last 5 and 4.7 over the last 15 | Minutes steady: 34 per game over the last 5 (33 over the last 15) | Matchup vs MEM: -5.1% to his AST projection from their defense and pace (helps the under) | MEM ranks among the top-10 defenses for AST; he went under 5.5 in 3 of 4 games against that tier | Teammate injury boost: Cade Cunningham out, +8.4% to his AST projection (extra minutes and usage) | Game script / rest: opponent on a back-to-back +1.5% (net +1.5%) | Best price: +115 at Hard Rock (DraftKings +108; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-02 05:00 PM ET",
+    "why": "Highest win chance on the board at a ladder-friendly price: 52.7% to win, +9.6% expected value | Model projects 4 AST vs a line of 5.5 (-1.5, 27% edge) | Went under the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 4.4 over the last 5 and 4.7 over the last 15 | Minutes steady: 34 per game over the last 5 (33 over the last 15) | Matchup vs MEM: -5.1% to his AST projection from their defense and pace (helps the under) | MEM ranks among the top-10 defenses for AST; he went under 5.5 in 3 of 4 games against that tier | Teammate injury boost: Cade Cunningham out, +8.4% to his AST projection (extra minutes and usage) | Game script / rest: opponent on a back-to-back +1.5% (net +1.5%) | Best price: +115 at Hard Rock (DraftKings +108; the record is graded at DraftKings) | Not on the injury report at pick time",
+    "picked_at": "2026-12-02 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -114268,7 +113962,7 @@
     "actual": null,
     "units": null,
     "why": "2-leg alt-line parlay, every leg from a different game: 82% to hit by our numbers (82% trusting only half our edge) at -196. The most likely winner on today's alt lines at a ladder price | Leg 1: Ausar Thompson 8+ PTS (-567): 90.8% to win. Alt line 8+ PTS at -567: our chance 90.8% vs the book's 85% (+6.8% expected value) | Leg 2: Julius Randle 15+ PTS (-352): 90.2% to win. Alt line 15+ PTS at -352: our chance 90.2% vs the book's 77.9% (+15.9% expected value)",
-    "picked_at": "2026-12-02 05:00 PM ET",
+    "picked_at": "2026-12-02 07:00 PM ET",
     "graded_at": null,
     "clv": null,
     "open": [
@@ -116635,16 +116329,16 @@
     "dir": "Over",
     "line": 23.5,
     "price": -124,
-    "model": 26.5,
-    "edge": 3.0,
-    "confidence": 51.4,
+    "model": 29.5,
+    "edge": 6.0,
+    "confidence": 73.4,
     "win_chance": 51.0,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 26.5 vs DraftKings 23.5 (edge 3.0)"
+    "why": "Model 29.5 vs DraftKings 23.5 (edge 6.0)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Franz Wagner|PTS",
@@ -116671,32 +116365,6 @@
     "actual": null,
     "units": null,
     "why": "Model 27.1 vs DraftKings 23.5 (edge 3.6)"
-   },
-   {
-    "id": "model|2026-12-02|ORL @ DAL|Kyrie Irving|PTS",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "ORL @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 21.5 PTS",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "ORL",
-    "stat": "PTS",
-    "dir": "Under",
-    "line": 21.5,
-    "price": -108,
-    "model": 18.4,
-    "edge": -3.1,
-    "confidence": 64.5,
-    "win_chance": 51.4,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 18.4 vs DraftKings 21.5 (edge -3.1)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Tristan da Silva|PTS",
@@ -116765,16 +116433,16 @@
     "dir": "Over",
     "line": 11.5,
     "price": 101,
-    "model": 12.5,
-    "edge": 1.0,
-    "confidence": 39.5,
+    "model": 13.9,
+    "edge": 2.4,
+    "confidence": 61.4,
     "win_chance": 50.0,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 12.5 vs DraftKings 11.5 (edge 1.0)"
+    "why": "Model 13.9 vs DraftKings 11.5 (edge 2.4)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Franz Wagner|PA",
@@ -116801,32 +116469,6 @@
     "actual": null,
     "units": null,
     "why": "Model 34.4 vs DraftKings 30.5 (edge 3.9)"
-   },
-   {
-    "id": "model|2026-12-02|ORL @ DAL|Kyrie Irving|PA",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "ORL @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 26.5 PA",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "ORL",
-    "stat": "PA",
-    "dir": "Under",
-    "line": 26.5,
-    "price": -114,
-    "model": 22.8,
-    "edge": -3.7,
-    "confidence": 63.6,
-    "win_chance": 51.4,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 22.8 vs DraftKings 26.5 (edge -3.7)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Anthony Black|PA",
@@ -116895,16 +116537,16 @@
     "dir": "Over",
     "line": 12.5,
     "price": -108,
-    "model": 13.7,
-    "edge": 1.2,
-    "confidence": 47.5,
+    "model": 15.4,
+    "edge": 2.9,
+    "confidence": 72.0,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.7 vs DraftKings 12.5 (edge 1.2)"
+    "why": "Model 15.4 vs DraftKings 12.5 (edge 2.9)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Franz Wagner|PR",
@@ -116933,32 +116575,6 @@
     "why": "Model 34.1 vs DraftKings 30.5 (edge 3.6)"
    },
    {
-    "id": "model|2026-12-02|ORL @ DAL|Kyrie Irving|PR",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "ORL @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 25.5 PR",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "ORL",
-    "stat": "PR",
-    "dir": "Under",
-    "line": 25.5,
-    "price": -116,
-    "model": 21.7,
-    "edge": -3.8,
-    "confidence": 66.2,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 21.7 vs DraftKings 25.5 (edge -3.8)"
-   },
-   {
     "id": "model|2026-12-02|ORL @ DAL|Anthony Black|PR",
     "source": "Model bet",
     "date": "2026-12-02",
@@ -116983,32 +116599,6 @@
     "actual": null,
     "units": null,
     "why": "Model 17.0 vs DraftKings 15.5 (edge 1.5)"
-   },
-   {
-    "id": "model|2026-12-02|ORL @ DAL|Zaccharie Risacher|PR",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "ORL @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Zaccharie Risacher Over 12.5 PR",
-    "player": "Zaccharie Risacher",
-    "team": "DAL",
-    "opp": "ORL",
-    "stat": "PR",
-    "dir": "Over",
-    "line": 12.5,
-    "price": -124,
-    "model": 16.3,
-    "edge": 3.8,
-    "confidence": 79.8,
-    "win_chance": 51.4,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 16.3 vs DraftKings 12.5 (edge 3.8)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Franz Wagner|PRA",
@@ -117037,32 +116627,6 @@
     "why": "Model 41.4 vs DraftKings 37.5 (edge 3.9)"
    },
    {
-    "id": "model|2026-12-02|ORL @ DAL|Kyrie Irving|PRA",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "ORL @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 30.5 PRA",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "ORL",
-    "stat": "PRA",
-    "dir": "Under",
-    "line": 30.5,
-    "price": -118,
-    "model": 26.2,
-    "edge": -4.3,
-    "confidence": 64.8,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 26.2 vs DraftKings 30.5 (edge -4.3)"
-   },
-   {
     "id": "model|2026-12-02|ORL @ DAL|Anthony Black|PRA",
     "source": "Model bet",
     "date": "2026-12-02",
@@ -117087,32 +116651,6 @@
     "actual": null,
     "units": null,
     "why": "Model 21.6 vs DraftKings 19.5 (edge 2.1)"
-   },
-   {
-    "id": "model|2026-12-02|ORL @ DAL|Daniel Gafford|REB",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "ORL @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Daniel Gafford Under 5.5 REB",
-    "player": "Daniel Gafford",
-    "team": "DAL",
-    "opp": "ORL",
-    "stat": "REB",
-    "dir": "Under",
-    "line": 5.5,
-    "price": -105,
-    "model": 4.5,
-    "edge": -1.0,
-    "confidence": 63.0,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 4.5 vs DraftKings 5.5 (edge -1.0)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Jalen Suggs|REB",
@@ -117961,16 +117499,16 @@
     "dir": "Over",
     "line": 5.5,
     "price": -105,
-    "model": 6.5,
-    "edge": 1.0,
-    "confidence": 57.5,
+    "model": 7.0,
+    "edge": 1.5,
+    "confidence": 69.8,
     "win_chance": 49.5,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.5 vs DraftKings 5.5 (edge 1.0)"
+    "why": "Model 7.0 vs DraftKings 5.5 (edge 1.5)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Zion Williamson|PTS",
@@ -117987,16 +117525,16 @@
     "dir": "Over",
     "line": 21.5,
     "price": -119,
-    "model": 25.1,
-    "edge": 3.6,
-    "confidence": 79.6,
+    "model": 27.9,
+    "edge": 6.4,
+    "confidence": 94.5,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 25.1 vs DraftKings 21.5 (edge 3.6)"
+    "why": "Model 27.9 vs DraftKings 21.5 (edge 6.4)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Trey Murphy III|PTS",
@@ -118013,16 +117551,16 @@
     "dir": "Over",
     "line": 16.5,
     "price": -105,
-    "model": 18.5,
-    "edge": 2.0,
-    "confidence": 56.7,
+    "model": 20.8,
+    "edge": 4.3,
+    "confidence": 79.9,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 18.5 vs DraftKings 16.5 (edge 2.0)"
+    "why": "Model 20.8 vs DraftKings 16.5 (edge 4.3)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Jake LaRavia|PTS",
@@ -118065,16 +117603,16 @@
     "dir": "Over",
     "line": 25.5,
     "price": -110,
-    "model": 28.3,
-    "edge": 2.8,
-    "confidence": 54.6,
+    "model": 31.3,
+    "edge": 5.8,
+    "confidence": 75.8,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 28.3 vs DraftKings 25.5 (edge 2.8)"
+    "why": "Model 31.3 vs DraftKings 25.5 (edge 5.8)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Trey Murphy III|PA",
@@ -118091,16 +117629,16 @@
     "dir": "Over",
     "line": 19.5,
     "price": -104,
-    "model": 21.2,
-    "edge": 1.7,
-    "confidence": 47.8,
+    "model": 24.0,
+    "edge": 4.5,
+    "confidence": 73.7,
     "win_chance": 50.8,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 21.2 vs DraftKings 19.5 (edge 1.7)"
+    "why": "Model 24.0 vs DraftKings 19.5 (edge 4.5)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Zion Williamson|PR",
@@ -118117,16 +117655,16 @@
     "dir": "Over",
     "line": 27.5,
     "price": -117,
-    "model": 31.7,
-    "edge": 4.2,
-    "confidence": 72.4,
+    "model": 35.1,
+    "edge": 7.6,
+    "confidence": 89.9,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 31.7 vs DraftKings 27.5 (edge 4.2)"
+    "why": "Model 35.1 vs DraftKings 27.5 (edge 7.6)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Trey Murphy III|PR",
@@ -118143,16 +117681,16 @@
     "dir": "Over",
     "line": 20.5,
     "price": -124,
-    "model": 23.2,
-    "edge": 2.7,
-    "confidence": 58.6,
+    "model": 26.2,
+    "edge": 5.7,
+    "confidence": 79.9,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 23.2 vs DraftKings 20.5 (edge 2.7)"
+    "why": "Model 26.2 vs DraftKings 20.5 (edge 5.7)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Jake LaRavia|PR",
@@ -118221,16 +117759,16 @@
     "dir": "Over",
     "line": 31.5,
     "price": -108,
-    "model": 34.8,
-    "edge": 3.3,
-    "confidence": 52.8,
+    "model": 38.6,
+    "edge": 7.1,
+    "confidence": 74.5,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 34.8 vs DraftKings 31.5 (edge 3.3)"
+    "why": "Model 38.6 vs DraftKings 31.5 (edge 7.1)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Trey Murphy III|PRA",
@@ -118247,16 +117785,16 @@
     "dir": "Over",
     "line": 23.5,
     "price": -121,
-    "model": 25.9,
-    "edge": 2.4,
-    "confidence": 50.5,
+    "model": 29.3,
+    "edge": 5.8,
+    "confidence": 76.6,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 25.9 vs DraftKings 23.5 (edge 2.4)"
+    "why": "Model 29.3 vs DraftKings 23.5 (edge 5.8)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Walker Kessler|REB",
@@ -118283,32 +117821,6 @@
     "actual": null,
     "units": null,
     "why": "Model 12.7 vs DraftKings 11.5 (edge 1.2)"
-   },
-   {
-    "id": "model|2026-12-02|LAL @ NOP|Yves Missi|REB",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "LAL @ NOP",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Yves Missi Over 6.5 REB",
-    "player": "Yves Missi",
-    "team": "NOP",
-    "opp": "LAL",
-    "stat": "REB",
-    "dir": "Over",
-    "line": 6.5,
-    "price": -132,
-    "model": 8.5,
-    "edge": 2.0,
-    "confidence": 84.9,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 8.5 vs DraftKings 6.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Luka Doncic|REB",
@@ -118351,42 +117863,16 @@
     "dir": "Over",
     "line": 5.5,
     "price": -110,
-    "model": 6.6,
-    "edge": 1.1,
-    "confidence": 72.7,
+    "model": 7.3,
+    "edge": 1.8,
+    "confidence": 81.7,
     "win_chance": 51.5,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.6 vs DraftKings 5.5 (edge 1.1)"
-   },
-   {
-    "id": "model|2026-12-02|LAL @ NOP|Saddiq Bey|REB",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "LAL @ NOP",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Saddiq Bey Over 4.5 REB",
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "opp": "LAL",
-    "stat": "REB",
-    "dir": "Over",
-    "line": 4.5,
-    "price": -107,
-    "model": 5.7,
-    "edge": 1.2,
-    "confidence": 83.5,
-    "win_chance": 51.5,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 5.7 vs DraftKings 4.5 (edge 1.2)"
+    "why": "Model 7.3 vs DraftKings 5.5 (edge 1.8)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Luka Doncic|RA",
@@ -118429,42 +117915,16 @@
     "dir": "Over",
     "line": 9.5,
     "price": -116,
-    "model": 11.2,
-    "edge": 1.7,
-    "confidence": 56.0,
+    "model": 11.9,
+    "edge": 2.4,
+    "confidence": 68.8,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 11.2 vs DraftKings 9.5 (edge 1.7)"
-   },
-   {
-    "id": "model|2026-12-02|LAL @ NOP|Saddiq Bey|RA",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "LAL @ NOP",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Saddiq Bey Over 6.5 RA",
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "opp": "LAL",
-    "stat": "RA",
-    "dir": "Over",
-    "line": 6.5,
-    "price": -139,
-    "model": 8.2,
-    "edge": 1.7,
-    "confidence": 91.8,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 8.2 vs DraftKings 6.5 (edge 1.7)"
+    "why": "Model 11.9 vs DraftKings 9.5 (edge 2.4)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Quentin Grimes|RA",
@@ -119325,32 +118785,6 @@
     "why": "Model 10.1 vs DraftKings 8.5 (edge 1.6)"
    },
    {
-    "id": "model|2026-12-02|IND @ ATL|Dyson Daniels|AST",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "IND @ ATL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dyson Daniels Over 5.5 AST",
-    "player": "Dyson Daniels",
-    "team": "ATL",
-    "opp": "IND",
-    "stat": "AST",
-    "dir": "Over",
-    "line": 5.5,
-    "price": -115,
-    "model": 6.4,
-    "edge": 0.9,
-    "confidence": 57.9,
-    "win_chance": 50.3,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 6.4 vs DraftKings 5.5 (edge 0.9)"
-   },
-   {
     "id": "model|2026-12-02|IND @ ATL|Andrew Nembhard|PTS",
     "source": "Model bet",
     "date": "2026-12-02",
@@ -119417,16 +118851,16 @@
     "dir": "Under",
     "line": 9.5,
     "price": -118,
-    "model": 7.2,
-    "edge": -2.3,
-    "confidence": 76.6,
+    "model": 7.1,
+    "edge": -2.4,
+    "confidence": 78.0,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 7.2 vs DraftKings 9.5 (edge -2.3)"
+    "why": "Model 7.1 vs DraftKings 9.5 (edge -2.4)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Luguentz Dort|PTS",
@@ -119443,8 +118877,8 @@
     "dir": "Over",
     "line": 9.5,
     "price": -127,
-    "model": 12.4,
-    "edge": 2.9,
+    "model": 12.3,
+    "edge": 2.8,
     "confidence": 80.8,
     "win_chance": 51.5,
     "price_book": "draftkings",
@@ -119452,7 +118886,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 12.4 vs DraftKings 9.5 (edge 2.9)"
+    "why": "Model 12.3 vs DraftKings 9.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Kingston Flemings|PA",
@@ -119469,16 +118903,16 @@
     "dir": "Under",
     "line": 14.5,
     "price": -130,
-    "model": 11.3,
-    "edge": -3.2,
-    "confidence": 76.4,
+    "model": 11.1,
+    "edge": -3.4,
+    "confidence": 78.9,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 11.3 vs DraftKings 14.5 (edge -3.2)"
+    "why": "Model 11.1 vs DraftKings 14.5 (edge -3.4)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Kelly Oubre Jr.|PA",
@@ -119521,16 +118955,16 @@
     "dir": "Over",
     "line": 11.5,
     "price": -107,
-    "model": 13.4,
-    "edge": 1.9,
-    "confidence": 64.6,
+    "model": 13.3,
+    "edge": 1.8,
+    "confidence": 63.0,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.4 vs DraftKings 11.5 (edge 1.9)"
+    "why": "Model 13.3 vs DraftKings 11.5 (edge 1.8)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Andrew Nembhard|PR",
@@ -119599,16 +119033,16 @@
     "dir": "Under",
     "line": 12.5,
     "price": -107,
-    "model": 10.0,
-    "edge": -2.5,
-    "confidence": 76.3,
+    "model": 9.8,
+    "edge": -2.7,
+    "confidence": 79.2,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 10.0 vs DraftKings 12.5 (edge -2.5)"
+    "why": "Model 9.8 vs DraftKings 12.5 (edge -2.7)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Luguentz Dort|PR",
@@ -119625,16 +119059,16 @@
     "dir": "Over",
     "line": 13.5,
     "price": -109,
-    "model": 16.4,
-    "edge": 2.9,
-    "confidence": 70.7,
+    "model": 16.2,
+    "edge": 2.7,
+    "confidence": 68.1,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 16.4 vs DraftKings 13.5 (edge 2.9)"
+    "why": "Model 16.2 vs DraftKings 13.5 (edge 2.7)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Andrew Nembhard|PRA",
@@ -119703,16 +119137,16 @@
     "dir": "Under",
     "line": 17.5,
     "price": -118,
-    "model": 14.1,
-    "edge": -3.4,
-    "confidence": 70.7,
+    "model": 13.8,
+    "edge": -3.7,
+    "confidence": 73.8,
     "win_chance": 51.5,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 14.1 vs DraftKings 17.5 (edge -3.4)"
+    "why": "Model 13.8 vs DraftKings 17.5 (edge -3.7)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Obi Toppin|PRA",
@@ -119755,16 +119189,16 @@
     "dir": "Over",
     "line": 14.5,
     "price": -117,
-    "model": 17.1,
-    "edge": 2.6,
-    "confidence": 63.4,
+    "model": 16.9,
+    "edge": 2.4,
+    "confidence": 61.0,
     "win_chance": 50.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 17.1 vs DraftKings 14.5 (edge 2.6)"
+    "why": "Model 16.9 vs DraftKings 14.5 (edge 2.4)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Dyson Daniels|REB",
@@ -119781,8 +119215,8 @@
     "dir": "Over",
     "line": 7.5,
     "price": -144,
-    "model": 9.9,
-    "edge": 2.4,
+    "model": 9.8,
+    "edge": 2.3,
     "confidence": 88.1,
     "win_chance": 51.6,
     "price_book": "draftkings",
@@ -119790,7 +119224,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 9.9 vs DraftKings 7.5 (edge 2.4)"
+    "why": "Model 9.8 vs DraftKings 7.5 (edge 2.3)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Pascal Siakam|REB",
@@ -119833,16 +119267,16 @@
     "dir": "Over",
     "line": 13.5,
     "price": -119,
-    "model": 16.3,
-    "edge": 2.8,
-    "confidence": 79.5,
+    "model": 16.1,
+    "edge": 2.6,
+    "confidence": 76.8,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 16.3 vs DraftKings 13.5 (edge 2.8)"
+    "why": "Model 16.1 vs DraftKings 13.5 (edge 2.6)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Pascal Siakam|RA",
@@ -119885,16 +119319,16 @@
     "dir": "Over",
     "line": 5.5,
     "price": -137,
-    "model": 6.7,
-    "edge": 1.2,
-    "confidence": 68.6,
+    "model": 6.6,
+    "edge": 1.1,
+    "confidence": 65.3,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.7 vs DraftKings 5.5 (edge 1.2)"
+    "why": "Model 6.6 vs DraftKings 5.5 (edge 1.1)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Obi Toppin|RA",
@@ -120795,16 +120229,16 @@
     "dir": "Over",
     "line": 10.5,
     "price": 100,
-    "model": 11.9,
-    "edge": 1.4,
-    "confidence": 54.3,
+    "model": 13.3,
+    "edge": 2.8,
+    "confidence": 75.2,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 11.9 vs DraftKings 10.5 (edge 1.4)"
+    "why": "Model 13.3 vs DraftKings 10.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Trey Lyles|PTS",
@@ -120831,32 +120265,6 @@
     "actual": null,
     "units": null,
     "why": "Model 8.6 vs DraftKings 7.5 (edge 1.1)"
-   },
-   {
-    "id": "model|2026-12-02|MIN @ LAC|Derrick Jones Jr.|PTS",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "MIN @ LAC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Derrick Jones Jr. Over 7.5 PTS",
-    "player": "Derrick Jones Jr.",
-    "team": "LAC",
-    "opp": "MIN",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 7.5,
-    "price": -125,
-    "model": 9.3,
-    "edge": 1.8,
-    "confidence": 78.0,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 9.3 vs DraftKings 7.5 (edge 1.8)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Jaden McDaniels|PA",
@@ -121003,16 +120411,16 @@
     "dir": "Over",
     "line": 11.5,
     "price": -121,
-    "model": 12.9,
-    "edge": 1.4,
-    "confidence": 52.2,
+    "model": 14.6,
+    "edge": 3.1,
+    "confidence": 75.2,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 12.9 vs DraftKings 11.5 (edge 1.4)"
+    "why": "Model 14.6 vs DraftKings 11.5 (edge 3.1)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Jaden McDaniels|PRA",
@@ -121081,16 +120489,16 @@
     "dir": "Over",
     "line": 16.5,
     "price": -123,
-    "model": 18.5,
-    "edge": 2.0,
-    "confidence": 55.7,
+    "model": 20.8,
+    "edge": 4.3,
+    "confidence": 78.9,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 18.5 vs DraftKings 16.5 (edge 2.0)"
+    "why": "Model 20.8 vs DraftKings 16.5 (edge 4.3)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Derrick Jones Jr.|PRA",
@@ -121107,16 +120515,16 @@
     "dir": "Over",
     "line": 12.5,
     "price": -130,
-    "model": 13.5,
-    "edge": 1.0,
-    "confidence": 51.1,
+    "model": 15.3,
+    "edge": 2.8,
+    "confidence": 77.0,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.5 vs DraftKings 12.5 (edge 1.0)"
+    "why": "Model 15.3 vs DraftKings 12.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Jaden McDaniels|REB",
@@ -121159,42 +120567,16 @@
     "dir": "Over",
     "line": 5.5,
     "price": -108,
-    "model": 6.4,
-    "edge": 0.9,
-    "confidence": 61.5,
+    "model": 7.2,
+    "edge": 1.7,
+    "confidence": 77.1,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.4 vs DraftKings 5.5 (edge 0.9)"
-   },
-   {
-    "id": "model|2026-12-02|MIN @ LAC|Brandon Ingram|RA",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "MIN @ LAC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brandon Ingram Over 8.5 RA",
-    "player": "Brandon Ingram",
-    "team": "LAC",
-    "opp": "MIN",
-    "stat": "RA",
-    "dir": "Over",
-    "line": 8.5,
-    "price": -128,
-    "model": 10.6,
-    "edge": 2.1,
-    "confidence": 88.5,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 10.6 vs DraftKings 8.5 (edge 2.1)"
+    "why": "Model 7.2 vs DraftKings 5.5 (edge 1.7)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Rui Hachimura|RA",
@@ -121211,16 +120593,16 @@
     "dir": "Over",
     "line": 7.5,
     "price": 105,
-    "model": 8.5,
-    "edge": 1.0,
-    "confidence": 55.2,
+    "model": 9.7,
+    "edge": 2.2,
+    "confidence": 76.2,
     "win_chance": 49.5,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 8.5 vs DraftKings 7.5 (edge 1.0)"
+    "why": "Model 9.7 vs DraftKings 7.5 (edge 2.2)"
    },
    {
     "id": "model|2026-12-02|MIN @ LAC|Bones Hyland|RA",
@@ -121483,32 +120865,6 @@
     "why": "Model 7.7 vs DraftKings 9.5 (edge -1.8)"
    },
    {
-    "id": "model|2026-12-02|DEN @ PHI|VJ Edgecombe|AST",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "DEN @ PHI",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "VJ Edgecombe Over 5.5 AST",
-    "player": "VJ Edgecombe",
-    "team": "PHI",
-    "opp": "DEN",
-    "stat": "AST",
-    "dir": "Over",
-    "line": 5.5,
-    "price": 106,
-    "model": 7.3,
-    "edge": 1.8,
-    "confidence": 85.3,
-    "win_chance": 51.5,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 7.3 vs DraftKings 5.5 (edge 1.8)"
-   },
-   {
     "id": "model|2026-12-02|DEN @ PHI|Anfernee Simons|PTS",
     "source": "Model bet",
     "date": "2026-12-02",
@@ -121653,16 +121009,16 @@
     "dir": "Over",
     "line": 11.5,
     "price": -131,
-    "model": 14.0,
-    "edge": 2.5,
-    "confidence": 69.4,
+    "model": 14.7,
+    "edge": 3.2,
+    "confidence": 75.2,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 14.0 vs DraftKings 11.5 (edge 2.5)"
+    "why": "Model 14.7 vs DraftKings 11.5 (edge 3.2)"
    },
    {
     "id": "model|2026-12-02|CHA @ BOS|Christian Anderson|PA",
@@ -121731,16 +121087,16 @@
     "dir": "Over",
     "line": 30.5,
     "price": -119,
-    "model": 33.5,
-    "edge": 3.0,
-    "confidence": 46.1,
+    "model": 37.4,
+    "edge": 6.9,
+    "confidence": 69.1,
     "win_chance": 50.5,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 33.5 vs DraftKings 30.5 (edge 3.0)"
+    "why": "Model 37.4 vs DraftKings 30.5 (edge 6.9)"
    },
    {
     "id": "model|2026-12-02|ORL @ DAL|Tristan da Silva|PR",
@@ -121887,16 +121243,16 @@
     "dir": "Over",
     "line": 21.5,
     "price": -123,
-    "model": 23.4,
-    "edge": 1.9,
-    "confidence": 41.6,
+    "model": 24.8,
+    "edge": 3.3,
+    "confidence": 53.3,
     "win_chance": 50.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 23.4 vs DraftKings 21.5 (edge 1.9)"
+    "why": "Model 24.8 vs DraftKings 21.5 (edge 3.3)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Yves Missi|PR",
@@ -121913,16 +121269,16 @@
     "dir": "Over",
     "line": 11.5,
     "price": -127,
-    "model": 13.4,
-    "edge": 1.9,
-    "confidence": 65.5,
+    "model": 14.3,
+    "edge": 2.8,
+    "confidence": 79.6,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.4 vs DraftKings 11.5 (edge 1.9)"
+    "why": "Model 14.3 vs DraftKings 11.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-02|LAL @ NOP|Zion Williamson|RA",
@@ -121939,16 +121295,16 @@
     "dir": "Over",
     "line": 8.5,
     "price": -139,
-    "model": 9.6,
-    "edge": 1.1,
-    "confidence": 49.0,
+    "model": 10.7,
+    "edge": 2.2,
+    "confidence": 70.7,
     "win_chance": 50.4,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 9.6 vs DraftKings 8.5 (edge 1.1)"
+    "why": "Model 10.7 vs DraftKings 8.5 (edge 2.2)"
    },
    {
     "id": "model|2026-12-02|BKN @ OKC|Kenrich Williams|REB",
@@ -122001,32 +121357,6 @@
     "actual": null,
     "units": null,
     "why": "Model 8.6 vs DraftKings 7.5 (edge 1.1)"
-   },
-   {
-    "id": "model|2026-12-02|IND @ ATL|Jalen Johnson|PTS",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "IND @ ATL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Jalen Johnson Over 20.5 PTS",
-    "player": "Jalen Johnson",
-    "team": "ATL",
-    "opp": "IND",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 20.5,
-    "price": -123,
-    "model": 22.3,
-    "edge": 1.8,
-    "confidence": 50.6,
-    "win_chance": 51.2,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 22.3 vs DraftKings 20.5 (edge 1.8)"
    },
    {
     "id": "model|2026-12-02|IND @ ATL|Obi Toppin|PTS",
@@ -122393,58 +121723,6 @@
     "why": "Model 15.6 vs DraftKings 13.5 (edge 2.1)"
    },
    {
-    "id": "model|2026-12-02|MIN @ LAC|Brandon Ingram|AST",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "MIN @ LAC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brandon Ingram Over 3.5 AST",
-    "player": "Brandon Ingram",
-    "team": "LAC",
-    "opp": "MIN",
-    "stat": "AST",
-    "dir": "Over",
-    "line": 3.5,
-    "price": -107,
-    "model": 4.7,
-    "edge": 1.2,
-    "confidence": 89.0,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 4.7 vs DraftKings 3.5 (edge 1.2)"
-   },
-   {
-    "id": "model|2026-12-02|MIN @ LAC|Brook Lopez|PA",
-    "source": "Model bet",
-    "date": "2026-12-02",
-    "game": "MIN @ LAC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brook Lopez Over 11.5 PA",
-    "player": "Brook Lopez",
-    "team": "LAC",
-    "opp": "MIN",
-    "stat": "PA",
-    "dir": "Over",
-    "line": 11.5,
-    "price": -125,
-    "model": 14.1,
-    "edge": 2.6,
-    "confidence": 74.6,
-    "win_chance": 51.5,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 14.1 vs DraftKings 11.5 (edge 2.6)"
-   },
-   {
     "id": "model|2026-12-02|MIN @ LAC|Jaden McDaniels|RA",
     "source": "Model bet",
     "date": "2026-12-02",
@@ -122521,6 +121799,422 @@
     "actual": null,
     "units": null,
     "why": "Model 226.1 vs DraftKings 227.5 (edge -1.4)"
+   },
+   {
+    "id": "model|2026-12-02|MEM @ DET|Cam Spencer|AST",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "MEM @ DET",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Cam Spencer Over 4.5 AST",
+    "player": "Cam Spencer",
+    "team": "MEM",
+    "opp": "DET",
+    "stat": "AST",
+    "dir": "Over",
+    "line": 4.5,
+    "price": -155,
+    "model": 6.0,
+    "edge": 1.5,
+    "confidence": 84.4,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 6.0 vs DraftKings 4.5 (edge 1.5)"
+   },
+   {
+    "id": "model|2026-12-02|MEM @ DET|John Collins|PA",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "MEM @ DET",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "John Collins Over 12.5 PA",
+    "player": "John Collins",
+    "team": "DET",
+    "opp": "MEM",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 12.5,
+    "price": -128,
+    "model": 14.0,
+    "edge": 1.5,
+    "confidence": 46.4,
+    "win_chance": 49.9,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 14.0 vs DraftKings 12.5 (edge 1.5)"
+   },
+   {
+    "id": "model|2026-12-02|MEM @ DET|Isaiah Joe|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "MEM @ DET",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Isaiah Joe Over 20.5 PR",
+    "player": "Isaiah Joe",
+    "team": "DET",
+    "opp": "MEM",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 20.5,
+    "price": -122,
+    "model": 23.1,
+    "edge": 2.6,
+    "confidence": 59.5,
+    "win_chance": 51.4,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 23.1 vs DraftKings 20.5 (edge 2.6)"
+   },
+   {
+    "id": "model|2026-12-02|MEM @ DET|Zach Edey|REB",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "MEM @ DET",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Zach Edey Under 7.5 REB",
+    "player": "Zach Edey",
+    "team": "MEM",
+    "opp": "DET",
+    "stat": "REB",
+    "dir": "Under",
+    "line": 7.5,
+    "price": -133,
+    "model": 6.0,
+    "edge": -1.5,
+    "confidence": 71.8,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 6.0 vs DraftKings 7.5 (edge -1.5)"
+   },
+   {
+    "id": "model|2026-12-02|DEN @ PHI|Nikola Jokic|PTS",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "DEN @ PHI",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Nikola Jokic Over 23.5 PTS",
+    "player": "Nikola Jokic",
+    "team": "DEN",
+    "opp": "PHI",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 23.5,
+    "price": -117,
+    "model": 25.7,
+    "edge": 2.2,
+    "confidence": 57.2,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 25.7 vs DraftKings 23.5 (edge 2.2)"
+   },
+   {
+    "id": "model|2026-12-02|DEN @ PHI|Tyrese Maxey|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "DEN @ PHI",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Tyrese Maxey Under 31.5 PR",
+    "player": "Tyrese Maxey",
+    "team": "PHI",
+    "opp": "DEN",
+    "stat": "PR",
+    "dir": "Under",
+    "line": 31.5,
+    "price": -119,
+    "model": 27.5,
+    "edge": -4.0,
+    "confidence": 70.5,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 27.5 vs DraftKings 31.5 (edge -4.0)"
+   },
+   {
+    "id": "model|2026-12-02|DEN @ PHI|Adem Bona|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "DEN @ PHI",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Adem Bona Under 12.5 PR",
+    "player": "Adem Bona",
+    "team": "PHI",
+    "opp": "DEN",
+    "stat": "PR",
+    "dir": "Under",
+    "line": 12.5,
+    "price": -107,
+    "model": 8.9,
+    "edge": -3.6,
+    "confidence": 89.6,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 8.9 vs DraftKings 12.5 (edge -3.6)"
+   },
+   {
+    "id": "model|2026-12-02|CHA @ BOS|Naz Reid|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "CHA @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Naz Reid Over 22.5 PR",
+    "player": "Naz Reid",
+    "team": "CHA",
+    "opp": "BOS",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 22.5,
+    "price": -125,
+    "model": 24.8,
+    "edge": 2.3,
+    "confidence": 56.9,
+    "win_chance": 51.4,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 24.8 vs DraftKings 22.5 (edge 2.3)"
+   },
+   {
+    "id": "model|2026-12-02|CHA @ BOS|Sam Hauser|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "CHA @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Sam Hauser Over 8.5 PR",
+    "player": "Sam Hauser",
+    "team": "BOS",
+    "opp": "CHA",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 8.5,
+    "price": -104,
+    "model": 10.8,
+    "edge": 2.3,
+    "confidence": 86.2,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 10.8 vs DraftKings 8.5 (edge 2.3)"
+   },
+   {
+    "id": "model|2026-12-02|CHA @ BOS|Neemias Queta|REB",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "CHA @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Neemias Queta Over 6.5 REB",
+    "player": "Neemias Queta",
+    "team": "BOS",
+    "opp": "CHA",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 6.5,
+    "price": -130,
+    "model": 7.8,
+    "edge": 1.3,
+    "confidence": 62.6,
+    "win_chance": 51.3,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 7.8 vs DraftKings 6.5 (edge 1.3)"
+   },
+   {
+    "id": "model|2026-12-02|CHA @ BOS|Neemias Queta|RA",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "CHA @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Neemias Queta Over 8.5 RA",
+    "player": "Neemias Queta",
+    "team": "BOS",
+    "opp": "CHA",
+    "stat": "RA",
+    "dir": "Over",
+    "line": 8.5,
+    "price": -127,
+    "model": 10.1,
+    "edge": 1.6,
+    "confidence": 60.5,
+    "win_chance": 51.2,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 10.1 vs DraftKings 8.5 (edge 1.6)"
+   },
+   {
+    "id": "model|2026-12-02|ORL @ DAL|Anthony Black|RA",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "ORL @ DAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Anthony Black Over 7.5 RA",
+    "player": "Anthony Black",
+    "team": "ORL",
+    "opp": "DAL",
+    "stat": "RA",
+    "dir": "Over",
+    "line": 7.5,
+    "price": -101,
+    "model": 8.8,
+    "edge": 1.3,
+    "confidence": 62.4,
+    "win_chance": 51.5,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 8.8 vs DraftKings 7.5 (edge 1.3)"
+   },
+   {
+    "id": "model|2026-12-02|NYK @ MIL|Tyler Herro|AST",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "NYK @ MIL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Tyler Herro Over 4.5 AST",
+    "player": "Tyler Herro",
+    "team": "MIL",
+    "opp": "NYK",
+    "stat": "AST",
+    "dir": "Over",
+    "line": 4.5,
+    "price": -122,
+    "model": 5.7,
+    "edge": 1.2,
+    "confidence": 75.2,
+    "win_chance": 50.7,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 5.7 vs DraftKings 4.5 (edge 1.2)"
+   },
+   {
+    "id": "model|2026-12-02|NYK @ MIL|Landry Shamet|PTS",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "NYK @ MIL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Landry Shamet Over 9.5 PTS",
+    "player": "Landry Shamet",
+    "team": "NYK",
+    "opp": "MIL",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -104,
+    "model": 12.6,
+    "edge": 3.1,
+    "confidence": 81.7,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 12.6 vs DraftKings 9.5 (edge 3.1)"
+   },
+   {
+    "id": "model|2026-12-02|NYK @ MIL|Landry Shamet|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "NYK @ MIL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Landry Shamet Over 11.5 PR",
+    "player": "Landry Shamet",
+    "team": "NYK",
+    "opp": "MIL",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 11.5,
+    "price": -113,
+    "model": 15.3,
+    "edge": 3.8,
+    "confidence": 84.4,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 15.3 vs DraftKings 11.5 (edge 3.8)"
+   },
+   {
+    "id": "model|2026-12-02|NYK @ MIL|Ryan Rollins|PRA",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "NYK @ MIL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Ryan Rollins Over 23.5 PRA",
+    "player": "Ryan Rollins",
+    "team": "MIL",
+    "opp": "NYK",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 23.5,
+    "price": -120,
+    "model": 26.6,
+    "edge": 3.1,
+    "confidence": 41.2,
+    "win_chance": 51.0,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 26.6 vs DraftKings 23.5 (edge 3.1)"
    },
    {
     "id": "potd|2026-12-01",
