@@ -2,6 +2,100 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-12-03",
+   "eid": "401910089",
+   "game": "UTA@POR",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "UTA",
+   "type": "Prop",
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "stat": "AST",
+   "side": "Over",
+   "line": 4.5,
+   "price": 107,
+   "model": 6.1,
+   "edge": 1.6,
+   "edge_pct": 35.6,
+   "label": "Jrue Holiday Over 4.5 AST",
+   "best": null,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     5.0,
+     3.0,
+     6.0,
+     7.0,
+     7.0,
+     5.0,
+     7.0,
+     6.0,
+     0.0,
+     8.0
+    ],
+    "line": 4.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "SAC",
+     "MIN",
+     "MIN",
+     "MIL",
+     "NYK",
+     "PHI",
+     "SAS",
+     "GSW",
+     "NOP",
+     "MIN"
+    ]
+   },
+   "score": 87.2,
+   "reasons": [
+    "Model projects 6.1 AST vs a line of 4.5 (+1.6, 36% edge)",
+    "Win chance 51.5% vs 48% implied by +107: +6.6% expected value (raw model said 70.4%; past picks went 25-26, so it trusts 8% of the model's edge)",
+    "Went over the line in 8 of his last 10 games (4/5 in the last 5)",
+    "Averaging 5.2 over the last 5 and 4.5 over the last 15",
+    "Minutes steady: 32 per game over the last 5 (29 over the last 15)",
+    "Matchup vs UTA: -1.1% to his AST projection from their defense and pace (works against the over)",
+    "UTA ranks among the top-10 defenses for AST; he went over 4.5 in 4 of 11 games against that tier",
+    "Teammate injury boost: Damian Lillard out, +12% to his AST projection (extra minutes and usage)",
+    "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 83,
+   "p_model": 72.8,
+   "p_win_raw": 70.4,
+   "p_honest": 51.9,
+   "p_win": 51.5,
+   "ev": 6.6,
+   "picked_at": "2026-12-03 10:00 AM ET",
+   "open_line": 4.5,
+   "open_price": 107,
+   "close_line": 4.5,
+   "close_price": 107,
+   "close_at": "2026-12-03 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-12-02",
    "eid": "401910082",
    "game": "BKN@OKC",
@@ -99,7 +193,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-02 08:30 PM ET"
+   "locked_at": "2026-12-02 08:30 PM ET",
+   "result": "L",
+   "actual": "18 PTS",
+   "units": -1.0,
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "date": "2026-12-01",

@@ -2,6 +2,1255 @@
  "note": "Every suggested alt-line ladder: 1 unit split across its rungs (50/30/20, or 60/40), graded after the game. Never trimmed.",
  "ladders": [
   {
+   "id": "2026-12-03|Tyrese Proctor|PTS",
+   "date": "2026-12-03",
+   "player": "Tyrese Proctor",
+   "team": "CLE",
+   "stat": "PTS",
+   "game": "CLE@CHI",
+   "eid": "401910087",
+   "time": "8:00 PM ET",
+   "main_line": null,
+   "model": 10.9,
+   "rungs": [
+    {
+     "line": 5.5,
+     "price": -178,
+     "p": 69.0,
+     "stake": 0.5
+    },
+    {
+     "line": 6.5,
+     "price": -126,
+     "p": 65.4,
+     "stake": 0.3
+    },
+    {
+     "line": 14.5,
+     "price": 840,
+     "p": 24.4,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -178,
+     75.3
+    ],
+    [
+     6.5,
+     -126,
+     70.3
+    ],
+    [
+     7.5,
+     110,
+     65.0
+    ],
+    [
+     9.5,
+     205,
+     55.2
+    ],
+    [
+     11.5,
+     363,
+     41.8
+    ],
+    [
+     14.5,
+     840,
+     29.4
+    ],
+    [
+     17.5,
+     1780,
+     16.3
+    ],
+    [
+     19.5,
+     2600,
+     11.5
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Tyrese Proctor|3PM",
+   "date": "2026-12-03",
+   "player": "Tyrese Proctor",
+   "team": "CLE",
+   "stat": "3PM",
+   "game": "CLE@CHI",
+   "eid": "401910087",
+   "time": "8:00 PM ET",
+   "main_line": null,
+   "model": 1.8,
+   "rungs": [
+    {
+     "line": 0.5,
+     "price": -237,
+     "p": 72.0,
+     "stake": 0.5
+    },
+    {
+     "line": 1.5,
+     "price": 183,
+     "p": 45.2,
+     "stake": 0.3
+    },
+    {
+     "line": 2.5,
+     "price": 556,
+     "p": 20.3,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     0.5,
+     -237,
+     79.4
+    ],
+    [
+     1.5,
+     183,
+     53.6
+    ],
+    [
+     2.5,
+     556,
+     25.3
+    ],
+    [
+     3.5,
+     1480,
+     11.5
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Tre Jones|PTS",
+   "date": "2026-12-03",
+   "player": "Tre Jones",
+   "team": "CHI",
+   "stat": "PTS",
+   "game": "CLE@CHI",
+   "eid": "401910087",
+   "time": "8:00 PM ET",
+   "main_line": 13.5,
+   "model": 14.3,
+   "rungs": [
+    {
+     "line": 11.5,
+     "price": -169,
+     "p": 66.1,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -591,
+     92.8
+    ],
+    [
+     9.5,
+     -298,
+     84.0
+    ],
+    [
+     11.5,
+     -169,
+     71.4
+    ],
+    [
+     13.5,
+     100,
+     53.6
+    ],
+    [
+     14.5,
+     127,
+     44.9
+    ],
+    [
+     17.5,
+     244,
+     19.0
+    ],
+    [
+     19.5,
+     382,
+     8.5
+    ],
+    [
+     24.5,
+     1100,
+     0.6
+    ],
+    [
+     29.5,
+     2400,
+     0.0
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Trae Young|3PM",
+   "date": "2026-12-03",
+   "player": "Trae Young",
+   "team": "WAS",
+   "stat": "3PM",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 2.5,
+   "model": 2.6,
+   "rungs": [
+    {
+     "line": 1.5,
+     "price": -205,
+     "p": 68.0,
+     "stake": 0.6
+    },
+    {
+     "line": 2.5,
+     "price": 135,
+     "p": 42.8,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     0.5,
+     -1000,
+     91.4
+    ],
+    [
+     1.5,
+     -205,
+     74.0
+    ],
+    [
+     2.5,
+     135,
+     50.3
+    ],
+    [
+     3.5,
+     318,
+     27.3
+    ],
+    [
+     4.5,
+     720,
+     11.5
+    ],
+    [
+     5.5,
+     1480,
+     4.0
+    ],
+    [
+     6.5,
+     2500,
+     1.4
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Sidy Cissoko|PTS",
+   "date": "2026-12-03",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "PTS",
+   "game": "UTA@POR",
+   "eid": "401910089",
+   "time": "10:00 PM ET",
+   "main_line": 7.5,
+   "model": 8.7,
+   "rungs": [
+    {
+     "line": 11.5,
+     "price": 292,
+     "p": 26.1,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -254,
+     68.3
+    ],
+    [
+     7.5,
+     -123,
+     53.8
+    ],
+    [
+     9.5,
+     157,
+     43.4
+    ],
+    [
+     11.5,
+     292,
+     31.9
+    ],
+    [
+     14.5,
+     700,
+     18.5
+    ],
+    [
+     17.5,
+     1520,
+     8.1
+    ],
+    [
+     19.5,
+     2300,
+     2.4
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Meleek Thomas|PTS",
+   "date": "2026-12-03",
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "stat": "PTS",
+   "game": "CLE@CHI",
+   "eid": "401910087",
+   "time": "8:00 PM ET",
+   "main_line": 10.5,
+   "model": 11.6,
+   "rungs": [
+    {
+     "line": 9.5,
+     "price": -143,
+     "p": 64.0,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -542,
+     92.2
+    ],
+    [
+     7.5,
+     -268,
+     85.2
+    ],
+    [
+     9.5,
+     -143,
+     69.6
+    ],
+    [
+     10.5,
+     -107,
+     61.5
+    ],
+    [
+     11.5,
+     122,
+     53.1
+    ],
+    [
+     14.5,
+     259,
+     25.7
+    ],
+    [
+     17.5,
+     529,
+     11.5
+    ],
+    [
+     19.5,
+     820,
+     4.3
+    ],
+    [
+     24.5,
+     2200,
+     0.1
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Klay Thompson|PTS",
+   "date": "2026-12-03",
+   "player": "Klay Thompson",
+   "team": "MIA",
+   "stat": "PTS",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 13.5,
+   "model": 14.4,
+   "rungs": [
+    {
+     "line": 19.5,
+     "price": 349,
+     "p": 24.0,
+     "stake": 0.6
+    },
+    {
+     "line": 24.5,
+     "price": 990,
+     "p": 9.5,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -660,
+     79.3
+    ],
+    [
+     9.5,
+     -308,
+     72.1
+    ],
+    [
+     11.5,
+     -180,
+     62.5
+    ],
+    [
+     13.5,
+     -111,
+     54.0
+    ],
+    [
+     14.5,
+     118,
+     50.4
+    ],
+    [
+     17.5,
+     231,
+     36.8
+    ],
+    [
+     19.5,
+     349,
+     28.9
+    ],
+    [
+     24.5,
+     990,
+     15.4
+    ],
+    [
+     29.5,
+     2300,
+     4.5
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Keyonte George|AST",
+   "date": "2026-12-03",
+   "player": "Keyonte George",
+   "team": "UTA",
+   "stat": "AST",
+   "game": "UTA@POR",
+   "eid": "401910089",
+   "time": "10:00 PM ET",
+   "main_line": 5.5,
+   "model": 5.7,
+   "rungs": [
+    {
+     "line": 4.5,
+     "price": -172,
+     "p": 64.3,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -370,
+     82.7
+    ],
+    [
+     4.5,
+     -172,
+     69.8
+    ],
+    [
+     5.5,
+     110,
+     53.7
+    ],
+    [
+     6.5,
+     207,
+     40.1
+    ],
+    [
+     7.5,
+     373,
+     25.5
+    ],
+    [
+     8.5,
+     670,
+     15.4
+    ],
+    [
+     9.5,
+     1120,
+     7.9
+    ],
+    [
+     10.5,
+     1860,
+     3.9
+    ],
+    [
+     11.5,
+     2800,
+     1.0
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Jalen Smith|AST",
+   "date": "2026-12-03",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "stat": "AST",
+   "game": "CLE@CHI",
+   "eid": "401910087",
+   "time": "8:00 PM ET",
+   "main_line": 2.5,
+   "model": 2.8,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": 139,
+     "p": 45.2,
+     "stake": 0.6
+    },
+    {
+     "line": 3.5,
+     "price": 345,
+     "p": 24.0,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     139,
+     53.8
+    ],
+    [
+     3.5,
+     345,
+     29.0
+    ],
+    [
+     4.5,
+     780,
+     12.6
+    ],
+    [
+     5.5,
+     1580,
+     4.6
+    ],
+    [
+     6.5,
+     2800,
+     1.7
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Donovan Clingan|REB",
+   "date": "2026-12-03",
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "stat": "REB",
+   "game": "UTA@POR",
+   "eid": "401910089",
+   "time": "10:00 PM ET",
+   "main_line": 11.5,
+   "model": 12.6,
+   "rungs": [
+    {
+     "line": 10.5,
+     "price": -205,
+     "p": 67.6,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -950,
+     93.4
+    ],
+    [
+     8.5,
+     -539,
+     87.7
+    ],
+    [
+     9.5,
+     -328,
+     82.1
+    ],
+    [
+     10.5,
+     -205,
+     73.3
+    ],
+    [
+     11.5,
+     -135,
+     60.4
+    ],
+    [
+     12.5,
+     109,
+     47.0
+    ],
+    [
+     13.5,
+     160,
+     30.7
+    ],
+    [
+     14.5,
+     232,
+     23.2
+    ],
+    [
+     15.5,
+     343,
+     17.0
+    ],
+    [
+     16.5,
+     500,
+     12.0
+    ],
+    [
+     17.5,
+     720,
+     8.4
+    ],
+    [
+     18.5,
+     1020,
+     4.2
+    ],
+    [
+     19.5,
+     1440,
+     2.5
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Davion Mitchell|PTS",
+   "date": "2026-12-03",
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "stat": "PTS",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 13.5,
+   "model": 15.0,
+   "rungs": [
+    {
+     "line": 11.5,
+     "price": -209,
+     "p": 75.6,
+     "stake": 0.6
+    },
+    {
+     "line": 13.5,
+     "price": -123,
+     "p": 65.4,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -780,
+     98.1
+    ],
+    [
+     9.5,
+     -382,
+     94.3
+    ],
+    [
+     11.5,
+     -209,
+     84.7
+    ],
+    [
+     13.5,
+     -123,
+     70.4
+    ],
+    [
+     14.5,
+     105,
+     59.6
+    ],
+    [
+     17.5,
+     215,
+     27.5
+    ],
+    [
+     19.5,
+     337,
+     15.5
+    ],
+    [
+     24.5,
+     1040,
+     0.5
+    ],
+    [
+     29.5,
+     2600,
+     0.0
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Bilal Coulibaly|REB",
+   "date": "2026-12-03",
+   "player": "Bilal Coulibaly",
+   "team": "WAS",
+   "stat": "REB",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 3.5,
+   "model": 4.0,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": -185,
+     "p": 70.7,
+     "stake": 0.5
+    },
+    {
+     "line": 3.5,
+     "price": 124,
+     "p": 47.2,
+     "stake": 0.3
+    },
+    {
+     "line": 4.5,
+     "price": 257,
+     "p": 31.9,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -185,
+     77.7
+    ],
+    [
+     3.5,
+     124,
+     58.2
+    ],
+    [
+     4.5,
+     257,
+     41.8
+    ],
+    [
+     5.5,
+     515,
+     21.7
+    ],
+    [
+     6.5,
+     970,
+     12.0
+    ],
+    [
+     7.5,
+     1700,
+     5.7
+    ],
+    [
+     8.5,
+     2700,
+     1.7
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Anthony Davis|PTS",
+   "date": "2026-12-03",
+   "player": "Anthony Davis",
+   "team": "WAS",
+   "stat": "PTS",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 23.5,
+   "model": 24.8,
+   "rungs": [
+    {
+     "line": 19.5,
+     "price": -234,
+     "p": 71.2,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     14.5,
+     -860,
+     91.8
+    ],
+    [
+     17.5,
+     -373,
+     85.6
+    ],
+    [
+     19.5,
+     -234,
+     78.3
+    ],
+    [
+     23.5,
+     -103,
+     57.4
+    ],
+    [
+     24.5,
+     119,
+     53.4
+    ],
+    [
+     29.5,
+     314,
+     26.5
+    ],
+    [
+     34.5,
+     790,
+     10.6
+    ],
+    [
+     39.5,
+     1940,
+     3.5
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Anthony Davis|REB",
+   "date": "2026-12-03",
+   "player": "Anthony Davis",
+   "team": "WAS",
+   "stat": "REB",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 9.5,
+   "model": 10.3,
+   "rungs": [
+    {
+     "line": 8.5,
+     "price": -188,
+     "p": 66.0,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     6.5,
+     -547,
+     88.5
+    ],
+    [
+     7.5,
+     -313,
+     80.7
+    ],
+    [
+     8.5,
+     -188,
+     71.2
+    ],
+    [
+     9.5,
+     -122,
+     60.5
+    ],
+    [
+     10.5,
+     126,
+     46.2
+    ],
+    [
+     11.5,
+     195,
+     35.7
+    ],
+    [
+     12.5,
+     291,
+     28.0
+    ],
+    [
+     13.5,
+     428,
+     15.5
+    ],
+    [
+     14.5,
+     640,
+     9.4
+    ],
+    [
+     15.5,
+     960,
+     4.7
+    ],
+    [
+     16.5,
+     1340,
+     2.7
+    ],
+    [
+     17.5,
+     1860,
+     1.5
+    ],
+    [
+     18.5,
+     2400,
+     0.8
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Alex Sarr|3PM",
+   "date": "2026-12-03",
+   "player": "Alex Sarr",
+   "team": "WAS",
+   "stat": "3PM",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": null,
+   "model": 1.8,
+   "rungs": [
+    {
+     "line": 1.5,
+     "price": 164,
+     "p": 40.0,
+     "stake": 0.6
+    },
+    {
+     "line": 2.5,
+     "price": 509,
+     "p": 20.3,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     0.5,
+     -270,
+     84.2
+    ],
+    [
+     1.5,
+     164,
+     47.2
+    ],
+    [
+     2.5,
+     509,
+     25.3
+    ],
+    [
+     3.5,
+     1380,
+     9.9
+    ],
+    [
+     4.5,
+     2800,
+     2.8
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Alex Sarr|PTS",
+   "date": "2026-12-03",
+   "player": "Alex Sarr",
+   "team": "WAS",
+   "stat": "PTS",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 8.5,
+   "model": 9.7,
+   "rungs": [
+    {
+     "line": 14.5,
+     "price": 457,
+     "p": 20.2,
+     "stake": 0.6
+    },
+    {
+     "line": 17.5,
+     "price": 980,
+     "p": 9.3,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -356,
+     71.2
+    ],
+    [
+     7.5,
+     -170,
+     60.9
+    ],
+    [
+     8.5,
+     -125,
+     57.1
+    ],
+    [
+     9.5,
+     110,
+     50.0
+    ],
+    [
+     11.5,
+     197,
+     39.0
+    ],
+    [
+     14.5,
+     457,
+     25.2
+    ],
+    [
+     17.5,
+     980,
+     15.2
+    ],
+    [
+     19.5,
+     1520,
+     11.1
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|Ace Bailey|PTS",
+   "date": "2026-12-03",
+   "player": "Ace Bailey",
+   "team": "UTA",
+   "stat": "PTS",
+   "game": "UTA@POR",
+   "eid": "401910089",
+   "time": "10:00 PM ET",
+   "main_line": 14.5,
+   "model": 16.2,
+   "rungs": [
+    {
+     "line": 17.5,
+     "price": 203,
+     "p": 34.0,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -860,
+     86.4
+    ],
+    [
+     9.5,
+     -416,
+     80.2
+    ],
+    [
+     11.5,
+     -225,
+     73.8
+    ],
+    [
+     14.5,
+     -101,
+     60.1
+    ],
+    [
+     17.5,
+     203,
+     43.3
+    ],
+    [
+     19.5,
+     320,
+     28.3
+    ],
+    [
+     24.5,
+     970,
+     9.6
+    ],
+    [
+     29.5,
+     2400,
+     1.7
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-03|AJ Dybantsa|REB",
+   "date": "2026-12-03",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "stat": "REB",
+   "game": "WAS@MIA",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "main_line": 6.5,
+   "model": 7.2,
+   "rungs": [
+    {
+     "line": 5.5,
+     "price": -214,
+     "p": 68.2,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -980,
+     94.5
+    ],
+    [
+     4.5,
+     -424,
+     86.6
+    ],
+    [
+     5.5,
+     -214,
+     74.2
+    ],
+    [
+     6.5,
+     -119,
+     56.9
+    ],
+    [
+     7.5,
+     146,
+     44.0
+    ],
+    [
+     8.5,
+     245,
+     29.0
+    ],
+    [
+     9.5,
+     407,
+     19.3
+    ],
+    [
+     10.5,
+     670,
+     11.8
+    ],
+    [
+     11.5,
+     1100,
+     6.4
+    ],
+    [
+     12.5,
+     1700,
+     2.5
+    ],
+    [
+     13.5,
+     2300,
+     1.2
+    ]
+   ],
+   "saved_at": "2026-12-03 10:00 AM ET",
+   "updated_at": "2026-12-03 10:00 AM ET"
+  },
+  {
    "id": "2026-12-02|Taylor Hendricks|PTS",
    "date": "2026-12-02",
    "player": "Taylor Hendricks",
@@ -63,7 +1312,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 12.0,
+   "hit": 1,
+   "units": 1.4,
+   "result": "W",
+   "actual": "12 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Shai Gilgeous-Alexander|PTS",
@@ -122,7 +1377,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 33.0,
+   "hit": 1,
+   "units": 0.73,
+   "result": "W",
+   "actual": "33 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Noah Clowney|AST",
@@ -172,7 +1433,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 2.0,
+   "hit": 1,
+   "units": 0.39,
+   "result": "W",
+   "actual": "2 AST \u00b7 1 of 2 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Kenrich Williams|PTS",
@@ -236,7 +1503,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 10.0,
+   "hit": 1,
+   "units": 0.64,
+   "result": "W",
+   "actual": "10 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Julius Randle|PTS",
@@ -301,7 +1574,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 18.0,
+   "hit": 1,
+   "units": -0.05,
+   "result": "L",
+   "actual": "18 PTS \u00b7 1 of 2 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|John Collins|PTS",
@@ -365,7 +1644,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 8.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "8 PTS \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Jalen Suggs|REB",
@@ -441,7 +1726,13 @@
     ]
    ],
    "saved_at": "2026-12-02 10:00 AM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 3.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "3 REB \u00b7 0 of 3 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Duncan Robinson|PTS",
@@ -516,7 +1807,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 12.0,
+   "hit": 2,
+   "units": 0.54,
+   "result": "W",
+   "actual": "12 PTS \u00b7 2 of 2 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Desmond Bane|3PM",
@@ -587,7 +1884,13 @@
     ]
    ],
    "saved_at": "2026-12-02 10:00 AM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 7.0,
+   "hit": 3,
+   "units": 1.7,
+   "result": "W",
+   "actual": "7 3PM \u00b7 3 of 3 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Cedric Coward|PTS",
@@ -657,7 +1960,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 12.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "12 PTS \u00b7 0 of 2 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Cedric Coward|AST",
@@ -711,7 +2020,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 3.0,
+   "hit": 1,
+   "units": 0.51,
+   "result": "W",
+   "actual": "3 AST \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Anthony Black|AST",
@@ -776,7 +2091,13 @@
     ]
    ],
    "saved_at": "2026-12-02 10:00 AM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 8.0,
+   "hit": 2,
+   "units": 1.94,
+   "result": "W",
+   "actual": "8 AST \u00b7 2 of 2 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Anthony Black|REB",
@@ -835,7 +2156,13 @@
     ]
    ],
    "saved_at": "2026-12-02 10:00 AM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 8.0,
+   "hit": 1,
+   "units": 3.86,
+   "result": "W",
+   "actual": "8 REB \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Anthony Black|3PM",
@@ -884,7 +2211,13 @@
     ]
    ],
    "saved_at": "2026-12-02 10:00 AM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 0.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "0 3PM \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Anthony Black|PTS",
@@ -943,7 +2276,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 11.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "11 PTS \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Alex Caruso|3PM",
@@ -998,7 +2337,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 2.0,
+   "hit": 1,
+   "units": 0.39,
+   "result": "W",
+   "actual": "2 3PM \u00b7 1 of 2 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-02|Aday Mara|REB",
@@ -1094,7 +2439,13 @@
     ]
    ],
    "saved_at": "2026-12-02 02:00 PM ET",
-   "updated_at": "2026-12-02 07:00 PM ET"
+   "updated_at": "2026-12-02 07:00 PM ET",
+   "value": 8.0,
+   "hit": 2,
+   "units": 0.63,
+   "result": "W",
+   "actual": "8 REB \u00b7 2 of 3 rungs hit",
+   "graded_at": "2026-12-03 10:00 AM ET"
   },
   {
    "id": "2026-12-01|Tyrese Maxey|AST",

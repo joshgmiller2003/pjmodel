@@ -2,8 +2,145 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 5,
- "bankroll": 104.71,
+ "bankroll": 158.13,
  "steps": [
+  {
+   "type": "Parlay",
+   "label": "Davion Mitchell 10+ PTS + Jrue Holiday 10+ PTS",
+   "game": "WAS@MIA / UTA@POR",
+   "eid": "401910086",
+   "time": "7:30 PM ET",
+   "home": "MIA",
+   "away": "WAS",
+   "side": null,
+   "line": null,
+   "price": -174,
+   "reasons": [
+    "Leg 1: Davion Mitchell 10+ PTS (-382): 92.2% to win. Alt line 10+ PTS at -382: our chance 92.2% vs the book's 79.3% (+16.4% expected value)",
+    "Leg 2: Jrue Holiday 10+ PTS (-405): 82% to win. Alt line 10+ PTS at -405: our chance 82% vs the book's 80.2% (+2.2% expected value)"
+   ],
+   "p_win": 75.6,
+   "p_model": 75.6,
+   "ev": 19.0,
+   "score": 82.0,
+   "legs": [
+    {
+     "type": "Prop",
+     "label": "Davion Mitchell 10+ PTS",
+     "game": "WAS@MIA",
+     "eid": "401910086",
+     "time": "7:30 PM ET",
+     "home": "MIA",
+     "away": "WAS",
+     "side": "Over",
+     "line": 9.5,
+     "price": -382,
+     "model": 15.0,
+     "chart": {
+      "vals": [
+       19.0,
+       22.0,
+       15.0,
+       16.0,
+       24.0,
+       14.0,
+       20.0,
+       12.0,
+       14.0,
+       16.0
+      ],
+      "line": 9.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "UTA",
+       "CLE",
+       "DET",
+       "HOU",
+       "MIL",
+       "OKC",
+       "PHI",
+       "NYK",
+       "CLE",
+       "ATL"
+      ]
+     },
+     "reasons": [
+      "Alt line 10+ PTS at -382: our chance 92.2% vs the book's 79.3% (+16.4% expected value)",
+      "Cleared 10+ in 15 of his last 15 games",
+      "We project 15.0 PTS (DraftKings main line 13.5)"
+     ],
+     "p_win": 92.2,
+     "p_model": 92.2,
+     "ev": 16.4,
+     "score": 92.2,
+     "player": "Davion Mitchell",
+     "team": "MIA",
+     "stat": "PTS"
+    },
+    {
+     "type": "Prop",
+     "label": "Jrue Holiday 10+ PTS",
+     "game": "UTA@POR",
+     "eid": "401910089",
+     "time": "10:00 PM ET",
+     "home": "POR",
+     "away": "UTA",
+     "side": "Over",
+     "line": 9.5,
+     "price": -405,
+     "model": 15.4,
+     "chart": {
+      "vals": [
+       6.0,
+       10.0,
+       23.0,
+       22.0,
+       13.0,
+       18.0,
+       11.0,
+       12.0,
+       20.0,
+       10.0
+      ],
+      "line": 9.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "SAC",
+       "MIN",
+       "MIN",
+       "MIL",
+       "NYK",
+       "PHI",
+       "SAS",
+       "GSW",
+       "NOP",
+       "MIN"
+      ]
+     },
+     "reasons": [
+      "Alt line 10+ PTS at -405: our chance 82% vs the book's 80.2% (+2.2% expected value)",
+      "Cleared 10+ in 14 of his last 15 games",
+      "We project 15.4 PTS (DraftKings main line 13.5)"
+     ],
+     "p_win": 82.0,
+     "p_model": 82.0,
+     "ev": 2.2,
+     "score": 82.0,
+     "player": "Jrue Holiday",
+     "team": "POR",
+     "stat": "PTS"
+    }
+   ],
+   "date": "2026-12-03",
+   "attempt": 5,
+   "day": 7,
+   "stake": 158.13,
+   "to_win": 90.88,
+   "picked_at": "2026-12-03 10:00 AM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 76% to hit by our numbers (76% trusting only half our edge) at -174. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Ausar Thompson 8+ PTS + Julius Randle 15+ PTS",
@@ -76,7 +213,11 @@
      "score": 90.8,
      "player": "Ausar Thompson",
      "team": "DET",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "11 PTS",
+     "units": 0.18,
+     "graded_at": "2026-12-03 10:00 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +271,11 @@
      "score": 90.2,
      "player": "Julius Randle",
      "team": "BKN",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "18 PTS",
+     "units": 0.28,
+     "graded_at": "2026-12-03 10:00 AM ET"
     }
    ],
    "date": "2026-12-02",
@@ -141,7 +286,12 @@
    "picked_at": "2026-12-02 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 82% to hit by our numbers (82% trusting only half our edge) at -196. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-02 02:00 PM ET",
-   "locked_at": "2026-12-02 08:30 PM ET"
+   "locked_at": "2026-12-02 08:30 PM ET",
+   "result": "W",
+   "actual": "Ausar Thompson 8+ PTS: 11 PTS \u2713 \u00b7 Julius Randle 15+ PTS: 18 PTS \u2713",
+   "graded_at": "2026-12-03 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 158.13
   },
   {
    "type": "Parlay",

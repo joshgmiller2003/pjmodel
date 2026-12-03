@@ -2,8 +2,106 @@
  "start": 10,
  "goal": 1000,
  "attempt": 14,
- "bankroll": 10,
+ "bankroll": 20.8,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Meleek Thomas Over 12.5 PA",
+   "game": "CLE@CHI",
+   "eid": "401910087",
+   "time": "8:00 PM ET",
+   "home": "CHI",
+   "away": "CLE",
+   "side": "Over",
+   "line": 12.5,
+   "price": -105,
+   "model": 15.5,
+   "edge": 3.0,
+   "edge_pct": 24.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     11,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     15.0,
+     15.0,
+     22.0,
+     13.0,
+     16.0,
+     8.0,
+     15.0,
+     9.0,
+     20.0,
+     15.0
+    ],
+    "line": 12.5,
+    "side": "Over",
+    "label": "PA",
+    "opps": [
+     "NYK",
+     "MIA",
+     "DAL",
+     "CHI",
+     "MEM",
+     "IND",
+     "CHI",
+     "NYK",
+     "MIA",
+     "IND"
+    ]
+   },
+   "reasons": [
+    "Model projects 15.5 PA vs a line of 12.5 (+3, 24% edge)",
+    "Went over the line in 8 of his last 10 games (3/5 in the last 5)",
+    "Averaging 13.4 over the last 5 and 14.7 over the last 15",
+    "Minutes steady: 21 per game over the last 5 (24 over the last 15)",
+    "Matchup vs CHI: +1.5% to his PA projection from their defense and pace (helps the over)",
+    "CHI ranks among the middle-10 defenses for PA; he went over 12.5 in 6 of 9 games against that tier",
+    "Teammate injury boost: Norchad Omier out, +2.2% to his PA projection (extra minutes and usage)",
+    "Best price: +104 at betPARX (DraftKings -105; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 51.9,
+   "p_model": 75.9,
+   "ev": 1.3,
+   "score": 83.5,
+   "best": [
+    104,
+    "betparx"
+   ],
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "stat": "PA",
+   "date": "2026-12-03",
+   "attempt": 14,
+   "day": 2,
+   "stake": 20.8,
+   "to_win": 19.81,
+   "picked_at": "2026-12-03 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 51.9% to win, +1.3% expected value",
+   "open_line": 12.5,
+   "open_price": -105,
+   "close_line": 12.5,
+   "close_price": -105,
+   "close_at": "2026-12-03 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Daniss Jenkins Under 5.5 AST",
@@ -103,7 +201,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-02 08:30 PM ET"
+   "locked_at": "2026-12-02 08:30 PM ET",
+   "result": "W",
+   "actual": "4 AST",
+   "units": 1.08,
+   "graded_at": "2026-12-03 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 20.8
   },
   {
    "type": "Prop",
