@@ -14,15 +14,15 @@
    "away": "WAS",
    "side": null,
    "line": null,
-   "price": -174,
+   "price": -179,
    "reasons": [
-    "Leg 1: Davion Mitchell 10+ PTS (-382): 92.2% to win. Alt line 10+ PTS at -382: our chance 92.2% vs the book's 79.3% (+16.4% expected value)",
-    "Leg 2: Jrue Holiday 10+ PTS (-405): 82% to win. Alt line 10+ PTS at -405: our chance 82% vs the book's 80.2% (+2.2% expected value)"
+    "Leg 1: Davion Mitchell 10+ PTS (-390): 92.4% to win. Alt line 10+ PTS at -390: our chance 92.4% vs the book's 79.6% (+16.1% expected value)",
+    "Leg 2: Jrue Holiday 10+ PTS (-415): 86.2% to win. Alt line 10+ PTS at -415: our chance 86.2% vs the book's 80.6% (+7% expected value)"
    ],
-   "p_win": 75.6,
-   "p_model": 75.6,
-   "ev": 19.0,
-   "score": 82.0,
+   "p_win": 79.6,
+   "p_model": 79.6,
+   "ev": 24.2,
+   "score": 86.2,
    "legs": [
     {
      "type": "Prop",
@@ -34,7 +34,7 @@
      "away": "WAS",
      "side": "Over",
      "line": 9.5,
-     "price": -382,
+     "price": -390,
      "model": 15.0,
      "chart": {
       "vals": [
@@ -66,14 +66,14 @@
       ]
      },
      "reasons": [
-      "Alt line 10+ PTS at -382: our chance 92.2% vs the book's 79.3% (+16.4% expected value)",
+      "Alt line 10+ PTS at -390: our chance 92.4% vs the book's 79.6% (+16.1% expected value)",
       "Cleared 10+ in 15 of his last 15 games",
       "We project 15.0 PTS (DraftKings main line 13.5)"
      ],
-     "p_win": 92.2,
-     "p_model": 92.2,
-     "ev": 16.4,
-     "score": 92.2,
+     "p_win": 92.4,
+     "p_model": 92.4,
+     "ev": 16.1,
+     "score": 92.4,
      "player": "Davion Mitchell",
      "team": "MIA",
      "stat": "PTS"
@@ -88,8 +88,8 @@
      "away": "UTA",
      "side": "Over",
      "line": 9.5,
-     "price": -405,
-     "model": 15.4,
+     "price": -415,
+     "model": 15.9,
      "chart": {
       "vals": [
        6.0,
@@ -120,14 +120,14 @@
       ]
      },
      "reasons": [
-      "Alt line 10+ PTS at -405: our chance 82% vs the book's 80.2% (+2.2% expected value)",
+      "Alt line 10+ PTS at -415: our chance 86.2% vs the book's 80.6% (+7% expected value)",
       "Cleared 10+ in 14 of his last 15 games",
-      "We project 15.4 PTS (DraftKings main line 13.5)"
+      "We project 15.9 PTS (DraftKings main line 14.5)"
      ],
-     "p_win": 82.0,
-     "p_model": 82.0,
-     "ev": 2.2,
-     "score": 82.0,
+     "p_win": 86.2,
+     "p_model": 86.2,
+     "ev": 7.0,
+     "score": 86.2,
      "player": "Jrue Holiday",
      "team": "POR",
      "stat": "PTS"
@@ -137,9 +137,10 @@
    "attempt": 5,
    "day": 7,
    "stake": 158.13,
-   "to_win": 90.88,
-   "picked_at": "2026-12-03 10:00 AM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 76% to hit by our numbers (76% trusting only half our edge) at -174. The most likely winner on today's alt lines at a ladder price"
+   "to_win": 88.34,
+   "picked_at": "2026-12-03 02:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 80% to hit by our numbers (80% trusting only half our edge) at -179. The most likely winner on today's alt lines at a ladder price",
+   "first_picked_at": "2026-12-03 10:00 AM ET"
   },
   {
    "type": "Parlay",

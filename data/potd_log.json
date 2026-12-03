@@ -14,12 +14,15 @@
    "stat": "AST",
    "side": "Over",
    "line": 4.5,
-   "price": 107,
+   "price": 116,
    "model": 6.1,
    "edge": 1.6,
    "edge_pct": 35.6,
    "label": "Jrue Holiday Over 4.5 AST",
-   "best": null,
+   "best": [
+    120,
+    "espnbet"
+   ],
    "hits": {
     "l5": [
      4,
@@ -66,7 +69,7 @@
    "score": 87.2,
    "reasons": [
     "Model projects 6.1 AST vs a line of 4.5 (+1.6, 36% edge)",
-    "Win chance 51.5% vs 48% implied by +107: +6.6% expected value (raw model said 70.4%; past picks went 25-26, so it trusts 8% of the model's edge)",
+    "Win chance 52% vs 46% implied by +116: +12.3% expected value (raw model said 70.4%; past picks went 26-26, so it trusts 10% of the model's edge)",
     "Went over the line in 8 of his last 10 games (4/5 in the last 5)",
     "Averaging 5.2 over the last 5 and 4.5 over the last 15",
     "Minutes steady: 32 per game over the last 5 (29 over the last 15)",
@@ -74,23 +77,25 @@
     "UTA ranks among the top-10 defenses for AST; he went over 4.5 in 4 of 11 games against that tier",
     "Teammate injury boost: Damian Lillard out, +12% to his AST projection (extra minutes and usage)",
     "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
+    "Best price: +120 at ESPN BET (DraftKings +116; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 83,
+   "candidates_considered": 90,
    "p_model": 72.8,
    "p_win_raw": 70.4,
    "p_honest": 51.9,
-   "p_win": 51.5,
-   "ev": 6.6,
-   "picked_at": "2026-12-03 10:00 AM ET",
+   "p_win": 52.0,
+   "ev": 12.3,
+   "picked_at": "2026-12-03 02:00 PM ET",
    "open_line": 4.5,
    "open_price": 107,
+   "first_picked_at": "2026-12-03 10:00 AM ET",
    "close_line": 4.5,
-   "close_price": 107,
-   "close_at": "2026-12-03 10:00 AM ET",
+   "close_price": 116,
+   "close_at": "2026-12-03 02:00 PM ET",
    "clv": {
     "line": 0.0,
-    "price": 0.0,
+    "price": -2.0,
     "beat": false,
     "final": false
    }
