@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "used_today": 79,
+ "used_today": 106,
  "calls": [
   {
    "time": "10:00 AM",
@@ -106,13 +106,43 @@
    "time": "02:00 PM",
    "call": "alt lines UTA@POR",
    "cost": 4
+  },
+  {
+   "time": "05:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "05:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props WAS@MIA",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props CLE@CHI",
+   "cost": 8
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props UTA@POR",
+   "cost": 8
   }
  ],
- "remaining": 19117,
+ "remaining": 19064,
  "history": [
   {
    "date": "2026-12-03",
-   "used": 79,
+   "used": 106,
    "limit": 250
   },
   {
@@ -264,6 +294,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 1,
- "month_used": 4151,
+ "month_used": 4178,
  "month_limit": 5500
 }
