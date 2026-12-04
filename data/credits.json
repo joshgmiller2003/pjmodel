@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "used_today": 28,
+ "used_today": 55,
  "calls": [
   {
    "time": "10:00 AM",
@@ -46,13 +46,53 @@
    "time": "10:00 AM",
    "call": "alt lines PHI@ATL",
    "cost": 4
+  },
+  {
+   "time": "02:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "02:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "props PHI@ATL",
+   "cost": 8
+  },
+  {
+   "time": "02:00 PM",
+   "call": "props SAS@DAL",
+   "cost": 8
+  },
+  {
+   "time": "02:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "alt lines SAS@DAL",
+   "cost": 4
+  },
+  {
+   "time": "02:00 PM",
+   "call": "alt lines PHI@ATL",
+   "cost": 4
   }
  ],
- "remaining": 18793,
+ "remaining": 18736,
  "history": [
   {
    "date": "2026-12-04",
-   "used": 28,
+   "used": 55,
    "limit": 250
   },
   {
@@ -209,6 +249,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 31,
- "month_used": 28,
+ "month_used": 55,
  "month_limit": 5500
 }
