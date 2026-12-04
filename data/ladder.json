@@ -1,9 +1,102 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 14,
- "bankroll": 20.8,
+ "attempt": 15,
+ "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "De'Aaron Fox Under 12.5 PTS",
+   "game": "SAS@DAL",
+   "eid": "401909451",
+   "time": "9:30 PM ET",
+   "home": "DAL",
+   "away": "SAS",
+   "side": "Under",
+   "line": 12.5,
+   "price": 101,
+   "model": 11.3,
+   "edge": -1.2,
+   "edge_pct": 9.6,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     15.0,
+     17.0,
+     7.0,
+     6.0,
+     10.0,
+     5.0,
+     12.0,
+     2.0,
+     17.0,
+     19.0
+    ],
+    "line": 12.5,
+    "side": "Under",
+    "label": "PTS",
+    "opps": [
+     "PHX",
+     "CHI",
+     "GSW",
+     "DET",
+     "LAC",
+     "NOP",
+     "LAL",
+     "BOS",
+     "MIL",
+     "TOR"
+    ]
+   },
+   "reasons": [
+    "Model projects 11.3 PTS vs a line of 12.5 (-1.2, 10% edge)",
+    "Went under the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 11.0 over the last 5 and 11.4 over the last 15",
+    "Minutes steady: 30 per game over the last 5 (29 over the last 15)",
+    "Matchup vs DAL: -1% to his PTS projection from their defense and pace (helps the under)",
+    "DAL ranks among the middle-10 defenses for PTS; he went under 12.5 in 3 of 6 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 50.9,
+   "p_model": 58.1,
+   "ev": 2.3,
+   "score": 51.2,
+   "best": null,
+   "player": "De'Aaron Fox",
+   "team": "SAS",
+   "stat": "PTS",
+   "date": "2026-12-04",
+   "attempt": 15,
+   "day": 1,
+   "stake": 10,
+   "to_win": 10.1,
+   "picked_at": "2026-12-04 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 50.9% to win, +2.3% expected value",
+   "open_line": 12.5,
+   "open_price": 101,
+   "close_line": 12.5,
+   "close_price": 101,
+   "close_at": "2026-12-04 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Meleek Thomas Over 15.5 PRA",
@@ -102,7 +195,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-03 08:25 PM ET"
+   "locked_at": "2026-12-03 08:25 PM ET",
+   "result": "L",
+   "actual": "7 PRA",
+   "units": -1.0,
+   "graded_at": "2026-12-04 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -2742,6 +2841,14 @@
  ],
  "attempts": [
   {
+   "attempt": 14,
+   "start": "2026-12-02",
+   "end": "2026-12-03",
+   "days": 2,
+   "peak": 20.8,
+   "result": "Busted"
+  },
+  {
    "attempt": 13,
    "start": "2026-11-30",
    "end": "2026-12-01",
@@ -2846,5 +2953,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-02"
+ "attempt_started": "2026-12-04"
 }

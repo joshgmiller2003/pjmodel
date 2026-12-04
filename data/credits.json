@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
- "used_today": 106,
+ "date": "2026-12-04",
+ "used_today": 28,
  "calls": [
   {
    "time": "10:00 AM",
@@ -19,17 +19,12 @@
   },
   {
    "time": "10:00 AM",
-   "call": "props WAS@MIA",
+   "call": "props PHI@ATL",
    "cost": 8
   },
   {
    "time": "10:00 AM",
-   "call": "props CLE@CHI",
-   "cost": 8
-  },
-  {
-   "time": "10:00 AM",
-   "call": "props UTA@POR",
+   "call": "props SAS@DAL",
    "cost": 8
   },
   {
@@ -44,102 +39,22 @@
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines CLE@CHI",
+   "call": "alt lines SAS@DAL",
    "cost": 4
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines WAS@MIA",
+   "call": "alt lines PHI@ATL",
    "cost": 4
-  },
-  {
-   "time": "10:00 AM",
-   "call": "alt lines UTA@POR",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props WAS@MIA",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props CLE@CHI",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props UTA@POR",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines CLE@CHI",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines WAS@MIA",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines UTA@POR",
-   "cost": 4
-  },
-  {
-   "time": "05:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "05:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props WAS@MIA",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props CLE@CHI",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props UTA@POR",
-   "cost": 8
   }
  ],
- "remaining": 19064,
+ "remaining": 18793,
  "history": [
+  {
+   "date": "2026-12-04",
+   "used": 28,
+   "limit": 250
+  },
   {
    "date": "2026-12-03",
    "used": 106,
@@ -293,7 +208,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 1,
- "month_used": 4178,
+ "days_to_reset": 31,
+ "month_used": 28,
  "month_limit": 5500
 }

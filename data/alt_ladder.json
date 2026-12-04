@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 5,
- "bankroll": 158.13,
+ "bankroll": 246.47,
  "steps": [
   {
    "type": "Parlay",
@@ -76,7 +76,11 @@
      "score": 92.4,
      "player": "Davion Mitchell",
      "team": "MIA",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "16 PTS",
+     "units": 0.26,
+     "graded_at": "2026-12-04 10:00 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +134,11 @@
      "score": 86.2,
      "player": "Jrue Holiday",
      "team": "POR",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "12 PTS",
+     "units": 0.24,
+     "graded_at": "2026-12-04 10:00 AM ET"
     }
    ],
    "date": "2026-12-03",
@@ -141,7 +149,12 @@
    "picked_at": "2026-12-03 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 80% to hit by our numbers (80% trusting only half our edge) at -179. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-03 10:00 AM ET",
-   "locked_at": "2026-12-03 08:25 PM ET"
+   "locked_at": "2026-12-03 08:25 PM ET",
+   "result": "W",
+   "actual": "Davion Mitchell 10+ PTS: 16 PTS \u2713 \u00b7 Jrue Holiday 10+ PTS: 12 PTS \u2713",
+   "graded_at": "2026-12-04 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 246.47
   },
   {
    "type": "Parlay",

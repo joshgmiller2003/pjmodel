@@ -2,6 +2,103 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-12-04",
+   "eid": "401909450",
+   "game": "PHI@ATL",
+   "time": "7:00 PM ET",
+   "home": "ATL",
+   "away": "PHI",
+   "type": "Prop",
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "stat": "AST",
+   "side": "Under",
+   "line": 2.5,
+   "price": -105,
+   "model": 1.8,
+   "edge": -0.7,
+   "edge_pct": 28.0,
+   "label": "Onyeka Okongwu Under 2.5 AST",
+   "best": [
+    -104,
+    "betparx"
+   ],
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     3.0,
+     1.0,
+     0.0,
+     2.0,
+     1.0,
+     2.0,
+     2.0,
+     5.0,
+     2.0,
+     1.0
+    ],
+    "line": 2.5,
+    "side": "Under",
+    "label": "AST",
+    "opps": [
+     "LAL",
+     "CHI",
+     "MIL",
+     "OKC",
+     "CHA",
+     "DET",
+     "BOS",
+     "NYK",
+     "MIA",
+     "IND"
+    ]
+   },
+   "score": 87.2,
+   "reasons": [
+    "Model projects 1.8 AST vs a line of 2.5 (-0.7, 28% edge)",
+    "Win chance 51.5% vs 51% implied by -105: +0.5% expected value (raw model said 70.5%; past picks went 26-27, so it trusts 7% of the model's edge)",
+    "Went under the line in 8 of his last 10 games (4/5 in the last 5)",
+    "Averaging 2.4 over the last 5 and 2.2 over the last 15",
+    "Minutes steady: 31 per game over the last 5 (32 over the last 15)",
+    "Matchup vs PHI: -4.7% to his AST projection from their defense and pace (helps the under)",
+    "PHI ranks among the top-10 defenses for AST; he went under 2.5 in 2 of 3 games against that tier",
+    "Teammate injury boost: CJ McCollum out, +2.7% to his AST projection (extra minutes and usage)",
+    "Best price: -104 at betPARX (DraftKings -105; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 88,
+   "p_model": 73.1,
+   "p_win_raw": 70.5,
+   "p_honest": 51.8,
+   "p_win": 51.5,
+   "ev": 0.5,
+   "picked_at": "2026-12-04 10:00 AM ET",
+   "open_line": 2.5,
+   "open_price": -105,
+   "close_line": 2.5,
+   "close_price": -105,
+   "close_at": "2026-12-04 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-12-03",
    "eid": "401910089",
    "game": "UTA@POR",
@@ -97,8 +194,12 @@
     "line": 0.0,
     "price": -0.7,
     "beat": false,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "L",
+   "actual": "3 AST",
+   "units": -1.0,
+   "graded_at": "2026-12-04 10:00 AM ET"
   },
   {
    "date": "2026-12-02",
