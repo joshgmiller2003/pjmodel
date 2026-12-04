@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:00:37Z",
+ "generated_at": "2026-12-04T01:25:32Z",
  "season": "2026-27",
  "games": [
   {
@@ -24,14 +24,18 @@
     "over_px": -111,
     "under_px": -109
    },
-   "status": "Upcoming",
+   "status": "Live",
    "rest": {
     "away": 2,
     "home": 1
    },
    "spread_edge": -5.3,
    "total_edge": -2.3,
-   "note": "Model MIA -5.2, total 229.2; leans WAS vs the market spread."
+   "note": "Model MIA -5.2, total 229.2; leans WAS vs the market spread.",
+   "score": {
+    "away": 39,
+    "home": 41
+   }
   },
   {
    "id": "CLE@CHI",
@@ -55,14 +59,18 @@
     "over_px": -110,
     "under_px": -109
    },
-   "status": "Upcoming",
+   "status": "Live",
    "rest": {
     "away": 1,
     "home": 1
    },
    "spread_edge": 5.2,
    "total_edge": -2.4,
-   "note": "Model CHI -0.7, total 233.1; leans CHI vs the market spread."
+   "note": "Model CHI -0.7, total 233.1; leans CHI vs the market spread.",
+   "score": {
+    "away": 17,
+    "home": 16
+   }
   },
   {
    "id": "UTA@POR",
@@ -17932,13 +17940,6 @@
    "game": "CLE@CHI"
   },
   {
-   "player": "James Harden",
-   "team": "CLE",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "CLE@CHI"
-  },
-  {
    "player": "Norchad Omier",
    "team": "CLE",
    "status": "Out",
@@ -18128,7 +18129,7 @@
    "game": "WAS@MIA"
   }
  ],
- "injuries_updated": "12/03 07:00 PM ET",
+ "injuries_updated": "12/03 08:25 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -20330,319 +20331,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-24T14:00",
-   "games": [
-    {
-     "id": "DET@ORL",
-     "matchup": "DET @ ORL",
-     "model_spread": 0.7,
-     "model_total": 223.5,
-     "dk_spread": "+2.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "BOS@WAS",
-     "matchup": "BOS @ WAS",
-     "model_spread": 2.5,
-     "model_total": 221.9,
-     "dk_spread": "+10.5",
-     "dk_total": 218.5
-    },
-    {
-     "id": "DAL@DEN",
-     "matchup": "DAL @ DEN",
-     "model_spread": -2.9,
-     "model_total": 228.0,
-     "dk_spread": "-8.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "MIA@PHI",
-     "matchup": "MIA @ PHI",
-     "model_spread": -2.5,
-     "model_total": 232.0,
-     "dk_spread": "-3.5",
-     "dk_total": 239.5
-    },
-    {
-     "id": "CHI@CHA",
-     "matchup": "CHI @ CHA",
-     "model_spread": -1.1,
-     "model_total": 226.4,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "CLE@NYK",
-     "matchup": "CLE @ NYK",
-     "model_spread": -3.7,
-     "model_total": 224.7,
-     "dk_spread": "-5.5",
-     "dk_total": 220.5
-    },
-    {
-     "id": "MIN@OKC",
-     "matchup": "MIN @ OKC",
-     "model_spread": 0.3,
-     "model_total": 224.1,
-     "dk_spread": "-2.5",
-     "dk_total": 223.5
-    },
-    {
-     "id": "LAC@MEM",
-     "matchup": "LAC @ MEM",
-     "model_spread": -7.6,
-     "model_total": 229.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "BKN@MIL",
-     "matchup": "BKN @ MIL",
-     "model_spread": -1.4,
-     "model_total": 229.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "PHX@HOU",
-     "matchup": "PHX @ HOU",
-     "model_spread": -5.2,
-     "model_total": 228.3,
-     "dk_spread": "-9.5",
-     "dk_total": 223.5
-    },
-    {
-     "id": "SAC@GSW",
-     "matchup": "SAC @ GSW",
-     "model_spread": -6.3,
-     "model_total": 225.4,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "SAS@POR",
-     "matchup": "SAS @ POR",
-     "model_spread": -0.3,
-     "model_total": 225.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Franz Wagner",
-     "stat": "PRA",
-     "model": 41.9,
-     "dk": 36.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Ausar Thompson",
-     "stat": "PRA",
-     "model": 28.4,
-     "dk": 23.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PR",
-     "model": 32.4,
-     "dk": 27.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Franz Wagner",
-     "stat": "PR",
-     "model": 34.0,
-     "dk": 29.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Zaccharie Risacher",
-     "stat": "PR",
-     "model": 16.0,
-     "dk": 11.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PA",
-     "model": 33.9,
-     "dk": 29.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PRA",
-     "model": 38.9,
-     "dk": 34.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Franz Wagner",
-     "stat": "PA",
-     "model": 34.6,
-     "dk": 30.5,
-     "edge": 4.1
-    },
-    {
-     "player": "John Collins",
-     "stat": "PTS",
-     "model": 14.5,
-     "dk": 10.5,
-     "edge": 4.0
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PR",
-     "model": 35.4,
-     "dk": 31.5,
-     "edge": 3.9
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PTS",
-     "model": 27.4,
-     "dk": 23.5,
-     "edge": 3.9
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PRA",
-     "model": 37.3,
-     "dk": 33.5,
-     "edge": 3.8
-    },
-    {
-     "player": "Daniel Gafford",
-     "stat": "PR",
-     "model": 12.9,
-     "dk": 16.5,
-     "edge": -3.6
-    },
-    {
-     "player": "Ausar Thompson",
-     "stat": "PR",
-     "model": 23.0,
-     "dk": 19.5,
-     "edge": 3.5
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PTS",
-     "model": 24.8,
-     "dk": 21.5,
-     "edge": 3.3
-    },
-    {
-     "player": "Ausar Thompson",
-     "stat": "PA",
-     "model": 18.7,
-     "dk": 15.5,
-     "edge": 3.2
-    },
-    {
-     "player": "John Collins",
-     "stat": "PA",
-     "model": 14.7,
-     "dk": 11.5,
-     "edge": 3.2
-    },
-    {
-     "player": "Paul Reed",
-     "stat": "PR",
-     "model": 19.7,
-     "dk": 16.5,
-     "edge": 3.2
-    },
-    {
-     "player": "Sam Hauser",
-     "stat": "PTS",
-     "model": 9.7,
-     "dk": 6.5,
-     "edge": 3.2
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PA",
-     "model": 26.7,
-     "dk": 23.5,
-     "edge": 3.2
-    },
-    {
-     "player": "Franz Wagner",
-     "stat": "PTS",
-     "model": 26.6,
-     "dk": 23.5,
-     "edge": 3.1
-    },
-    {
-     "player": "John Collins",
-     "stat": "PR",
-     "model": 19.5,
-     "dk": 16.5,
-     "edge": 3.0
-    },
-    {
-     "player": "Tristan da Silva",
-     "stat": "PRA",
-     "model": 18.5,
-     "dk": 15.5,
-     "edge": 3.0
-    },
-    {
-     "player": "Tristan da Silva",
-     "stat": "PTS",
-     "model": 13.4,
-     "dk": 10.5,
-     "edge": 2.9
-    },
-    {
-     "player": "Tristan da Silva",
-     "stat": "PR",
-     "model": 17.4,
-     "dk": 14.5,
-     "edge": 2.9
-    },
-    {
-     "player": "Ausar Thompson",
-     "stat": "PTS",
-     "model": 13.3,
-     "dk": 10.5,
-     "edge": 2.8
-    },
-    {
-     "player": "Sam Hauser",
-     "stat": "PR",
-     "model": 13.3,
-     "dk": 10.5,
-     "edge": 2.8
-    },
-    {
-     "player": "Zaccharie Risacher",
-     "stat": "PTS",
-     "model": 11.3,
-     "dk": 8.5,
-     "edge": 2.8
-    },
-    {
-     "player": "Paul Reed",
-     "stat": "PTS",
-     "model": 12.1,
-     "dk": 9.5,
-     "edge": 2.6
-    },
-    {
-     "player": "Daniss Jenkins",
-     "stat": "PR",
-     "model": 21.1,
-     "dk": 18.5,
-     "edge": 2.6
-    }
-   ]
-  },
   {
    "timestamp": "2026-11-24T17:00",
    "games": [
@@ -37949,6 +37637,263 @@
   },
   {
    "timestamp": "2026-12-03T19:00",
+   "games": [
+    {
+     "id": "WAS@MIA",
+     "matchup": "WAS @ MIA",
+     "model_spread": -5.2,
+     "model_total": 229.2,
+     "dk_spread": "-10.5",
+     "dk_total": 231.5
+    },
+    {
+     "id": "CLE@CHI",
+     "matchup": "CLE @ CHI",
+     "model_spread": -0.7,
+     "model_total": 233.1,
+     "dk_spread": "+4.5",
+     "dk_total": 235.5
+    },
+    {
+     "id": "UTA@POR",
+     "matchup": "UTA @ POR",
+     "model_spread": -7.0,
+     "model_total": 224.6,
+     "dk_spread": "-10.5",
+     "dk_total": 225.5
+    },
+    {
+     "id": "PHI@ATL",
+     "matchup": "PHI @ ATL",
+     "model_spread": -2.6,
+     "model_total": 226.0,
+     "dk_spread": "+2.5",
+     "dk_total": 227.5
+    },
+    {
+     "id": "SAS@DAL",
+     "matchup": "SAS @ DAL",
+     "model_spread": 1.8,
+     "model_total": 224.2,
+     "dk_spread": "+8.5",
+     "dk_total": 222.5
+    }
+   ],
+   "props": [
+    {
+     "player": "Jrue Holiday",
+     "stat": "PRA",
+     "model": 29.4,
+     "dk": 22.5,
+     "edge": 6.9
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PR",
+     "model": 22.0,
+     "dk": 15.5,
+     "edge": 6.5
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "PRA",
+     "model": 32.8,
+     "dk": 26.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PRA",
+     "model": 24.8,
+     "dk": 18.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Jrue Holiday",
+     "stat": "PA",
+     "model": 24.3,
+     "dk": 18.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Jusuf Nurkic",
+     "stat": "RA",
+     "model": 20.1,
+     "dk": 14.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PA",
+     "model": 20.9,
+     "dk": 15.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Jusuf Nurkic",
+     "stat": "PRA",
+     "model": 28.7,
+     "dk": 23.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "PR",
+     "model": 29.5,
+     "dk": 24.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Anthony Davis",
+     "stat": "PRA",
+     "model": 40.1,
+     "dk": 35.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Jusuf Nurkic",
+     "stat": "AST",
+     "model": 11.1,
+     "dk": 6.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Jrue Holiday",
+     "stat": "PTS",
+     "model": 18.0,
+     "dk": 13.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Jrue Holiday",
+     "stat": "PR",
+     "model": 23.0,
+     "dk": 18.5,
+     "edge": 4.5
+    },
+    {
+     "player": "James Harden",
+     "stat": "PA",
+     "model": 30.8,
+     "dk": 26.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Ace Bailey",
+     "stat": "PR",
+     "model": 23.8,
+     "dk": 19.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Tre Jones",
+     "stat": "PA",
+     "model": 22.7,
+     "dk": 18.5,
+     "edge": 4.2
+    },
+    {
+     "player": "Jusuf Nurkic",
+     "stat": "PA",
+     "model": 19.7,
+     "dk": 15.5,
+     "edge": 4.2
+    },
+    {
+     "player": "James Harden",
+     "stat": "PTS",
+     "model": 23.6,
+     "dk": 19.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PTS",
+     "model": 17.6,
+     "dk": 13.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PR",
+     "model": 20.5,
+     "dk": 16.5,
+     "edge": 4.0
+    },
+    {
+     "player": "Ace Bailey",
+     "stat": "PRA",
+     "model": 25.5,
+     "dk": 21.5,
+     "edge": 4.0
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PRA",
+     "model": 23.3,
+     "dk": 19.5,
+     "edge": 3.8
+    },
+    {
+     "player": "Jaxson Hayes",
+     "stat": "PR",
+     "model": 18.3,
+     "dk": 14.5,
+     "edge": 3.8
+    },
+    {
+     "player": "Anthony Davis",
+     "stat": "PR",
+     "model": 37.2,
+     "dk": 33.5,
+     "edge": 3.7
+    },
+    {
+     "player": "Davion Mitchell",
+     "stat": "PRA",
+     "model": 29.2,
+     "dk": 25.5,
+     "edge": 3.7
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "RA",
+     "model": 18.2,
+     "dk": 14.5,
+     "edge": 3.7
+    },
+    {
+     "player": "Davion Mitchell",
+     "stat": "PA",
+     "model": 26.1,
+     "dk": 22.5,
+     "edge": 3.6
+    },
+    {
+     "player": "Buddy Hield",
+     "stat": "PA",
+     "model": 19.1,
+     "dk": 15.5,
+     "edge": 3.6
+    },
+    {
+     "player": "Anthony Davis",
+     "stat": "PTS",
+     "model": 26.0,
+     "dk": 22.5,
+     "edge": 3.5
+    },
+    {
+     "player": "James Harden",
+     "stat": "PRA",
+     "model": 35.0,
+     "dk": 31.5,
+     "edge": 3.5
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-03T20:25",
    "games": [
     {
      "id": "WAS@MIA",
@@ -59344,19 +59289,19 @@
     "Best price: +124 at FanDuel (DraftKings +110; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 90,
+   "candidates_considered": 19,
    "p_model": 75.3,
    "p_win_raw": 71.9,
    "p_honest": 51.9,
    "p_win": 52.2,
    "ev": 9.6,
-   "picked_at": "2026-12-03 07:00 PM ET",
+   "picked_at": "2026-12-03 08:25 PM ET",
    "open_line": 4.5,
    "open_price": 107,
    "first_picked_at": "2026-12-03 10:00 AM ET",
    "close_line": 4.5,
    "close_price": 110,
-   "close_at": "2026-12-03 07:00 PM ET",
+   "close_at": "2026-12-03 08:25 PM ET",
    "clv": {
     "line": 0.0,
     "price": -0.7,
@@ -61927,318 +61872,6 @@
  "potd_alts": [
   {
    "date": "2026-12-03",
-   "eid": "401910086",
-   "game": "WAS@MIA",
-   "time": "7:30 PM ET",
-   "home": "MIA",
-   "away": "WAS",
-   "type": "Prop",
-   "player": "Davion Mitchell",
-   "team": "MIA",
-   "stat": "PTS",
-   "side": "Over",
-   "line": 13.5,
-   "price": -127,
-   "model": 16.5,
-   "edge": 3.0,
-   "edge_pct": 22.2,
-   "label": "Davion Mitchell Over 13.5 PTS",
-   "best": [
-    -120,
-    "betparx"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     9,
-     10
-    ],
-    "l15": [
-     13,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     19.0,
-     22.0,
-     15.0,
-     16.0,
-     24.0,
-     14.0,
-     20.0,
-     12.0,
-     14.0,
-     16.0
-    ],
-    "line": 13.5,
-    "side": "Over",
-    "label": "PTS",
-    "opps": [
-     "UTA",
-     "CLE",
-     "DET",
-     "HOU",
-     "MIL",
-     "OKC",
-     "PHI",
-     "NYK",
-     "CLE",
-     "ATL"
-    ]
-   },
-   "score": 87.7,
-   "reasons": [
-    "Model projects 16.5 PTS vs a line of 13.5 (+3, 22% edge)",
-    "Went over the line in 9 of his last 10 games (4/5 in the last 5)",
-    "Averaging 15.2 over the last 5 and 16.8 over the last 15",
-    "Minutes steady: 37 per game over the last 5 (36 over the last 15)",
-    "Matchup vs WAS: -1.5% to his PTS projection from their defense and pace (works against the over)",
-    "WAS ranks among the top-10 defenses for PTS; he went over 13.5 in 6 of 8 games against that tier",
-    "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
-    "Best price: -120 at betPARX (DraftKings -127; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 90,
-   "p_model": 76.6,
-   "p_win_raw": 80.7,
-   "p_honest": 51.9,
-   "p_win": 53.0,
-   "ev": -5.3
-  },
-  {
-   "date": "2026-12-03",
-   "eid": "401910087",
-   "game": "CLE@CHI",
-   "time": "8:00 PM ET",
-   "home": "CHI",
-   "away": "CLE",
-   "type": "Spread",
-   "team": "CHI",
-   "side": "Cover",
-   "line": 4.5,
-   "price": -115,
-   "model": 0.7,
-   "edge": 5.2,
-   "edge_pct": null,
-   "label": "CHI +4.5",
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     8,
-     11,
-     -11,
-     30,
-     -4,
-     -6,
-     14,
-     2,
-     1,
-     6
-    ],
-    "line": -4.5,
-    "side": "Over",
-    "label": "CHI margin"
-   },
-   "score": 85.3,
-   "reasons": [
-    "Model has CHI winning by 0.7; the line is CHI +4.5 (5.2-point edge)",
-    "CHI would have covered +4.5 in 8 of their last 10 games (4/5 in the last 5)",
-    "CHI average margin: +3.4 over the last 5, -1.5 over the last 15"
-   ],
-   "candidates_considered": 90,
-   "p_model": 66.8,
-   "p_win_raw": 72.1,
-   "p_honest": 51.9,
-   "p_win": 52.2,
-   "ev": -2.4
-  },
-  {
-   "date": "2026-12-03",
-   "eid": "401910087",
-   "game": "CLE@CHI",
-   "time": "8:00 PM ET",
-   "home": "CHI",
-   "away": "CLE",
-   "type": "Prop",
-   "player": "Meleek Thomas",
-   "team": "CLE",
-   "stat": "PA",
-   "side": "Over",
-   "line": 12.5,
-   "price": -115,
-   "model": 15.5,
-   "edge": 3.0,
-   "edge_pct": 24.0,
-   "label": "Meleek Thomas Over 12.5 PA",
-   "best": [
-    100,
-    "betparx"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
-    "l15": [
-     11,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     15.0,
-     15.0,
-     22.0,
-     13.0,
-     16.0,
-     8.0,
-     15.0,
-     9.0,
-     20.0,
-     15.0
-    ],
-    "line": 12.5,
-    "side": "Over",
-    "label": "PA",
-    "opps": [
-     "NYK",
-     "MIA",
-     "DAL",
-     "CHI",
-     "MEM",
-     "IND",
-     "CHI",
-     "NYK",
-     "MIA",
-     "IND"
-    ]
-   },
-   "score": 83.5,
-   "reasons": [
-    "Model projects 15.5 PA vs a line of 12.5 (+3, 24% edge)",
-    "Went over the line in 8 of his last 10 games (3/5 in the last 5)",
-    "Averaging 13.4 over the last 5 and 14.7 over the last 15",
-    "Minutes steady: 21 per game over the last 5 (24 over the last 15)",
-    "Matchup vs CHI: +1.5% to his PA projection from their defense and pace (helps the over)",
-    "CHI ranks among the middle-10 defenses for PA; he went over 12.5 in 6 of 9 games against that tier",
-    "Teammate injury boost: Norchad Omier out, +2.2% to his PA projection (extra minutes and usage)",
-    "Best price: +100 at betPARX (DraftKings -115; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 90,
-   "p_model": 75.9,
-   "p_win_raw": 74.9,
-   "p_honest": 51.9,
-   "p_win": 52.5,
-   "ev": -1.8
-  },
-  {
-   "date": "2026-12-03",
-   "eid": "401910087",
-   "game": "CLE@CHI",
-   "time": "8:00 PM ET",
-   "home": "CHI",
-   "away": "CLE",
-   "type": "Prop",
-   "player": "Tre Jones",
-   "team": "CHI",
-   "stat": "RA",
-   "side": "Over",
-   "line": 7.5,
-   "price": -132,
-   "model": 9.9,
-   "edge": 2.4,
-   "edge_pct": 32.0,
-   "label": "Tre Jones Over 7.5 RA",
-   "best": [
-    -111,
-    "fanduel"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     4.0,
-     4.0,
-     8.0,
-     8.0,
-     8.0,
-     6.0,
-     13.0,
-     12.0,
-     10.0,
-     10.0
-    ],
-    "line": 7.5,
-    "side": "Over",
-    "label": "RA",
-    "opps": [
-     "ATL",
-     "MIN",
-     "CLE",
-     "BKN",
-     "WAS",
-     "DEN",
-     "CLE",
-     "CHA",
-     "IND",
-     "NYK"
-    ]
-   },
-   "score": 82.6,
-   "reasons": [
-    "Model projects 9.9 RA vs a line of 7.5 (+2.4, 32% edge)",
-    "Went over the line in 7 of his last 10 games (4/5 in the last 5)",
-    "Averaging 10.2 over the last 5 and 7.3 over the last 15",
-    "Minutes steady: 23 per game over the last 5 (21 over the last 15)",
-    "Matchup vs CLE: +3.1% to his RA projection from their defense and pace (helps the over)",
-    "CLE ranks among the bottom-10 defenses for RA; he went over 7.5 in 5 of 10 games against that tier",
-    "Teammate injury boost: Norman Powell out, +7.2% to his RA projection (extra minutes and usage)",
-    "Best price: -111 at FanDuel (DraftKings -132; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 90,
-   "p_model": 78.4,
-   "p_win_raw": 68.4,
-   "p_honest": 51.9,
-   "p_win": 51.8,
-   "ev": -9.0
-  },
-  {
-   "date": "2026-12-03",
    "eid": "401910089",
    "game": "UTA@POR",
    "time": "10:00 PM ET",
@@ -62315,19 +61948,414 @@
     "Best price: -135 at Hard Rock (DraftKings -138; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 90,
+   "candidates_considered": 19,
    "p_model": 71.9,
    "p_win_raw": 61.8,
    "p_honest": 51.8,
    "p_win": 51.2,
    "ev": -11.7
+  },
+  {
+   "date": "2026-12-03",
+   "eid": "401910089",
+   "game": "UTA@POR",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "UTA",
+   "type": "Prop",
+   "player": "Darryn Peterson",
+   "team": "UTA",
+   "stat": "REB",
+   "side": "Over",
+   "line": 4.5,
+   "price": -125,
+   "model": 5.7,
+   "edge": 1.2,
+   "edge_pct": 26.7,
+   "label": "Darryn Peterson Over 4.5 REB",
+   "best": [
+    100,
+    "fanduel"
+   ],
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     7.0,
+     5.0,
+     5.0,
+     1.0,
+     10.0,
+     3.0,
+     6.0,
+     5.0,
+     3.0,
+     5.0
+    ],
+    "line": 4.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "HOU",
+     "SAS",
+     "LAC",
+     "LAL",
+     "PHX",
+     "DAL",
+     "LAL",
+     "DEN",
+     "PHX",
+     "GSW"
+    ]
+   },
+   "score": 79.8,
+   "reasons": [
+    "Model projects 5.7 REB vs a line of 4.5 (+1.2, 27% edge)",
+    "Went over the line in 7 of his last 10 games (3/5 in the last 5)",
+    "Averaging 4.4 over the last 5 and 4.5 over the last 15",
+    "Minutes steady: 32 per game over the last 5 (31 over the last 15)",
+    "Matchup vs POR: -4.5% to his REB projection from their defense and pace (works against the over)",
+    "POR ranks among the top-10 defenses for REB; he went over 4.5 in 4 of 8 games against that tier",
+    "Teammate injury boost: Josh Green, Svi Mykhailiuk out, +19.1% to his REB projection (extra minutes and usage)",
+    "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
+    "Best price: +100 at FanDuel (DraftKings -125; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 19,
+   "p_model": 67.3,
+   "p_win_raw": 61.7,
+   "p_honest": 51.8,
+   "p_win": 51.2,
+   "ev": -7.8
+  },
+  {
+   "date": "2026-12-03",
+   "eid": "401910089",
+   "game": "UTA@POR",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "UTA",
+   "type": "Prop",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "REB",
+   "side": "Over",
+   "line": 3.5,
+   "price": -124,
+   "model": 4.7,
+   "edge": 1.2,
+   "edge_pct": 34.3,
+   "label": "Sidy Cissoko Over 3.5 REB",
+   "best": [
+    -103,
+    "betrivers"
+   ],
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     4.0,
+     4.0,
+     5.0,
+     5.0,
+     2.0,
+     4.0,
+     4.0,
+     3.0,
+     6.0,
+     3.0
+    ],
+    "line": 3.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "SAC",
+     "MIN",
+     "MIN",
+     "MIL",
+     "NYK",
+     "PHI",
+     "SAS",
+     "GSW",
+     "NOP",
+     "MIN"
+    ]
+   },
+   "score": 79.8,
+   "reasons": [
+    "Model projects 4.7 REB vs a line of 3.5 (+1.2, 34% edge)",
+    "Went over the line in 7 of his last 10 games (3/5 in the last 5)",
+    "Averaging 4.0 over the last 5 and 3.6 over the last 15",
+    "Minutes steady: 29 per game over the last 5 (27 over the last 15)",
+    "Matchup vs UTA: neutral for REB (defense and pace about league average)",
+    "UTA ranks among the middle-10 defenses for REB; he went over 3.5 in 4 of 9 games against that tier",
+    "Teammate injury boost: Damian Lillard, Robert Williams III out, +17.5% to his REB projection (extra minutes and usage)",
+    "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
+    "Best price: -103 at BetRivers (DraftKings -124; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 19,
+   "p_model": 69.0,
+   "p_win_raw": 62.8,
+   "p_honest": 51.8,
+   "p_win": 51.3,
+   "ev": -7.3
+  },
+  {
+   "date": "2026-12-03",
+   "eid": "401910089",
+   "game": "UTA@POR",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "UTA",
+   "type": "Prop",
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "stat": "REB",
+   "side": "Over",
+   "line": 5.5,
+   "price": -129,
+   "model": 7.3,
+   "edge": 1.8,
+   "edge_pct": 32.7,
+   "label": "Jaxson Hayes Over 5.5 REB",
+   "best": [
+    -110,
+    "espnbet"
+   ],
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     6.0,
+     2.0,
+     8.0,
+     5.0,
+     7.0,
+     14.0,
+     3.0,
+     5.0,
+     6.0,
+     10.0
+    ],
+    "line": 5.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "MIN",
+     "MIA",
+     "ORL",
+     "HOU",
+     "LAL",
+     "PHX",
+     "DAL",
+     "DEN",
+     "PHX",
+     "GSW"
+    ]
+   },
+   "score": 78.9,
+   "reasons": [
+    "Model projects 7.3 REB vs a line of 5.5 (+1.8, 33% edge)",
+    "Went over the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 7.6 over the last 5 and 6.8 over the last 15",
+    "Minutes steady: 22 per game over the last 5 (23 over the last 15)",
+    "Matchup vs POR: neutral for REB (defense and pace about league average)",
+    "POR ranks among the middle-10 defenses for REB; he went over 5.5 in 5 of 9 games against that tier",
+    "Teammate injury boost: Josh Green, Svi Mykhailiuk out, +8.6% to his REB projection (extra minutes and usage)",
+    "Best price: -110 at ESPN BET (DraftKings -129; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 19,
+   "p_model": 73.6,
+   "p_win_raw": 70.8,
+   "p_honest": 51.9,
+   "p_win": 52.1,
+   "ev": -7.5
+  },
+  {
+   "date": "2026-12-03",
+   "eid": "401910089",
+   "game": "UTA@POR",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "UTA",
+   "type": "Prop",
+   "player": "Deni Avdija",
+   "team": "POR",
+   "stat": "3PM",
+   "side": "Over",
+   "line": 1.5,
+   "price": -155,
+   "model": 2.3,
+   "edge": 0.8,
+   "edge_pct": 53.3,
+   "label": "Deni Avdija Over 1.5 3PM",
+   "best": null,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     4.0,
+     3.0,
+     3.0,
+     2.0,
+     5.0,
+     5.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "3PM",
+    "opps": [
+     "OKC",
+     "OKC",
+     "SAC",
+     "MIN",
+     "NYK",
+     "PHI",
+     "SAS",
+     "GSW",
+     "NOP",
+     "MIN"
+    ]
+   },
+   "score": 78.9,
+   "reasons": [
+    "Model projects 2.3 3PM vs a line of 1.5 (+0.8, 53% edge)",
+    "Went over the line in 7 of his last 10 games (2/5 in the last 5)",
+    "Averaging 2.0 over the last 5 and 2.1 over the last 15",
+    "Minutes steady: 31 per game over the last 5 (32 over the last 15)",
+    "Matchup vs UTA: -4.2% to his 3PM projection from their defense and pace (works against the over)",
+    "UTA ranks among the middle-10 defenses for 3PM; he went over 1.5 in 4 of 6 games against that tier",
+    "Teammate injury boost: Damian Lillard, Robert Williams III out, +13.8% to his 3PM projection (extra minutes and usage)",
+    "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 19,
+   "p_model": 66.9,
+   "p_win_raw": 66.8,
+   "p_honest": 51.9,
+   "p_win": 51.7,
+   "ev": -14.9
+  },
+  {
+   "date": "2026-12-03",
+   "eid": "401910089",
+   "game": "UTA@POR",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "UTA",
+   "type": "Spread",
+   "team": "UTA",
+   "side": "Cover",
+   "line": 10.5,
+   "price": -112,
+   "model": -7.0,
+   "edge": 3.5,
+   "edge_pct": null,
+   "label": "UTA +10.5",
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     -7,
+     -8,
+     25,
+     12,
+     -10,
+     -2,
+     -15,
+     -13,
+     7,
+     4
+    ],
+    "line": -10.5,
+    "side": "Over",
+    "label": "UTA margin"
+   },
+   "score": 78.8,
+   "reasons": [
+    "Model has UTA losing by 7.0; the line is UTA +10.5 (3.5-point edge)",
+    "UTA would have covered +10.5 in 8 of their last 10 games (3/5 in the last 5)",
+    "UTA average margin: -3.8 over the last 5, -4.1 over the last 15"
+   ],
+   "candidates_considered": 19,
+   "p_model": 61.5,
+   "p_win_raw": 68.9,
+   "p_honest": 51.9,
+   "p_win": 51.9,
+   "ev": -1.8
   }
  ],
  "board": {
   "date": "2026-12-03",
-  "qualified": 90,
-  "positive": 21,
-  "top_win": 53.0,
+  "qualified": 19,
+  "positive": 3,
+  "top_win": 52.2,
   "trust": {
    "s": 0.09852783153319324,
    "n": 52,
@@ -64196,8 +64224,9 @@
      "line": 0.0,
      "price": 0.5,
      "beat": false,
-     "final": false
-    }
+     "final": true
+    },
+    "locked_at": "2026-12-03 08:25 PM ET"
    },
    {
     "type": "Prop",
@@ -67013,7 +67042,8 @@
     "to_win": 88.34,
     "picked_at": "2026-12-03 07:00 PM ET",
     "why_ladder": "2-leg alt-line parlay, every leg from a different game: 80% to hit by our numbers (80% trusting only half our edge) at -179. The most likely winner on today's alt lines at a ladder price",
-    "first_picked_at": "2026-12-03 10:00 AM ET"
+    "first_picked_at": "2026-12-03 10:00 AM ET",
+    "locked_at": "2026-12-03 08:25 PM ET"
    },
    {
     "type": "Parlay",
@@ -74092,13 +74122,13 @@
    "avg_price": 0.33
   },
   "ladder": {
-   "bets": 26,
+   "bets": 27,
    "beat": 5,
    "avg_line": 0.0,
-   "avg_price": 0.21
+   "avg_price": 0.22
   },
   "all": {
-   "bets": 52,
+   "bets": 53,
    "beat": 11,
    "avg_line": 0.0,
    "avg_price": 0.27
@@ -74736,7 +74766,7 @@
     "actual": null,
     "units": null,
     "why": "Model projects 6.3 AST vs a line of 4.5 (+1.8, 40% edge) | Win chance 52.2% vs 48% implied by +110: +9.6% expected value (raw model said 71.9%; past picks went 26-26, so it trusts 10% of the model's edge) | Went over the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 5.2 over the last 5 and 4.5 over the last 15 | Minutes steady: 32 per game over the last 5 (29 over the last 15) | Matchup vs UTA: -1.1% to his AST projection from their defense and pace (works against the over) | UTA ranks among the top-10 defenses for AST; he went over 4.5 in 4 of 11 games against that tier | Teammate injury boost: Damian Lillard, Robert Williams III out, +16.5% to his AST projection (extra minutes and usage) | Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%) | Best price: +124 at FanDuel (DraftKings +110; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-03 07:00 PM ET",
+    "picked_at": "2026-12-03 08:25 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -74790,7 +74820,7 @@
      "line": 0.0,
      "price": 0.5,
      "beat": false,
-     "final": false
+     "final": true
     },
     "open": [
      15.5,
