@@ -14,14 +14,14 @@
    "stat": "AST",
    "side": "Over",
    "line": 6.5,
-   "price": 103,
+   "price": -101,
    "model": 9.1,
    "edge": 2.6,
    "edge_pct": 40.0,
    "label": "Stephon Castle Over 6.5 AST",
    "best": [
-    110,
-    "hardrockbet"
+    107,
+    "betrivers"
    ],
    "hits": {
     "l5": [
@@ -69,32 +69,32 @@
    "score": 89.9,
    "reasons": [
     "Model projects 9.1 AST vs a line of 6.5 (+2.6, 40% edge)",
-    "Win chance 51.3% vs 49% implied by +103: +4.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge)",
+    "Win chance 51.3% vs 50% implied by -101: +2.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge)",
     "Went over the line in 8 of his last 10 games (5/5 in the last 5)",
     "Averaging 9.2 over the last 5 and 7.4 over the last 15",
     "Minutes steady: 35 per game over the last 5 (32 over the last 15)",
     "Matchup vs DAL: +1.5% to his AST projection from their defense and pace (helps the over)",
     "DAL ranks among the bottom-10 defenses for AST; he went over 6.5 in 5 of 8 games against that tier",
-    "Best price: +110 at Hard Rock (DraftKings +103; the record is graded at DraftKings)",
-    "Not on the injury report at pick time",
-    "Replaced the earlier pick (Onyeka Okongwu Under 2.5 AST), which is no longer playable"
+    "Best price: +107 at BetRivers (DraftKings -101; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 80.2,
    "p_win_raw": 74.8,
    "p_honest": 51.8,
    "p_win": 51.3,
-   "ev": 4.1,
-   "picked_at": "2026-12-04 02:00 PM ET",
+   "ev": 2.1,
+   "picked_at": "2026-12-04 05:00 PM ET",
    "open_line": 6.5,
    "open_price": 103,
+   "first_picked_at": "2026-12-04 02:00 PM ET",
    "close_line": 6.5,
-   "close_price": 103,
-   "close_at": "2026-12-04 02:00 PM ET",
+   "close_price": -101,
+   "close_at": "2026-12-04 05:00 PM ET",
    "clv": {
     "line": 0.0,
-    "price": 0.0,
-    "beat": false,
+    "price": 1.0,
+    "beat": true,
     "final": false
    }
   },

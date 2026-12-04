@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:00:43Z",
+ "generated_at": "2026-12-04T22:00:37Z",
  "season": "2026-27",
  "games": [
   {
@@ -15,14 +15,14 @@
     "ml_away": 0.41
    },
    "dk": {
-    "ml_home": "-104",
-    "ml_away": "-114",
+    "ml_home": "-108",
+    "ml_away": "-110",
     "spread": "+1.5",
-    "spread_px_home": -115,
-    "spread_px_away": -105,
-    "total": 227.5,
-    "over_px": -108,
-    "under_px": -112
+    "spread_px_home": -119,
+    "spread_px_away": -102,
+    "total": 226.5,
+    "over_px": -107,
+    "under_px": -113
    },
    "status": "Upcoming",
    "rest": {
@@ -30,7 +30,7 @@
     "home": 1
    },
    "spread_edge": 4.1,
-   "total_edge": -1.5,
+   "total_edge": -0.5,
    "note": "Model ATL -2.6, total 226; leans ATL vs the market spread."
   },
   {
@@ -51,9 +51,9 @@
     "spread": "+8.5",
     "spread_px_home": -108,
     "spread_px_away": -112,
-    "total": 223.5,
-    "over_px": -115,
-    "under_px": -105
+    "total": 224.5,
+    "over_px": -110,
+    "under_px": -110
    },
    "status": "Upcoming",
    "rest": {
@@ -61,7 +61,7 @@
     "home": 1
    },
    "spread_edge": 6.7,
-   "total_edge": 0.7,
+   "total_edge": -0.3,
    "note": "Model DAL +1.8, total 224.2; leans DAL vs the market spread."
   },
   {
@@ -110,9 +110,9 @@
    "dk": {
     "ml_home": "-205",
     "ml_away": "+171",
-    "spread": "-4.5",
-    "spread_px_home": -115,
-    "spread_px_away": -105,
+    "spread": "-5.5",
+    "spread_px_home": -102,
+    "spread_px_away": -119,
     "total": 224.5,
     "over_px": -112,
     "under_px": -108
@@ -122,7 +122,7 @@
     "away": 2,
     "home": 1
    },
-   "spread_edge": -2.5,
+   "spread_edge": -3.5,
    "total_edge": 1.1,
    "note": "Model POR -2, total 225.6; leans MEM vs the market spread."
   }
@@ -149,12 +149,12 @@
    "over": 105,
    "under": -138,
    "best_over": [
-    108,
+    112,
     "fanduel"
    ],
    "best_under": [
-    -125,
-    "betmgm"
+    -130,
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -211,12 +211,12 @@
    "over": -134,
    "under": 102,
    "best_over": [
-    -130,
-    "espnbet"
+    -125,
+    "fanduel"
    ],
    "best_under": [
-    112,
-    "betparx"
+    110,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -277,8 +277,8 @@
     "espnbet"
    ],
    "best_under": [
-    115,
-    "hardrockbet"
+    116,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -333,11 +333,15 @@
    "sched_notes": [],
    "p_over": 0.645,
    "dk": 5.5,
-   "over": -139,
-   "under": 105,
+   "over": -133,
+   "under": 101,
    "best_over": [
     -127,
     "williamhill_us"
+   ],
+   "best_under": [
+    105,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -392,14 +396,14 @@
    "sched_notes": [],
    "p_over": 0.524,
    "dk": 4.5,
-   "over": -119,
-   "under": -111,
+   "over": -123,
+   "under": -107,
    "best_over": [
-    -114,
+    -113,
     "fanduel"
    ],
    "best_under": [
-    -108,
+    -105,
     "betparx"
    ],
    "hits": {
@@ -455,11 +459,11 @@
    "sched_notes": [],
    "p_over": 0.753,
    "dk": 4.5,
-   "over": 106,
-   "under": -140,
+   "over": 112,
+   "under": -147,
    "best_under": [
-    -124,
-    "betparx"
+    -115,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -513,15 +517,15 @@
    "sched_notes": [],
    "p_over": 0.527,
    "dk": 3.5,
-   "over": -149,
-   "under": 113,
+   "over": -144,
+   "under": 109,
    "best_over": [
-    -140,
-    "betmgm"
+    -142,
+    "fanduel"
    ],
    "best_under": [
-    118,
-    "williamhill_us"
+    125,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -575,15 +579,15 @@
    "sched_notes": [],
    "p_over": 0.641,
    "dk": 2.5,
-   "over": -128,
-   "under": -103,
+   "over": -132,
+   "under": 100,
    "best_over": [
-    -124,
-    "betparx"
+    -130,
+    "espnbet"
    ],
    "best_under": [
-    110,
-    "fanduel"
+    120,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -639,6 +643,10 @@
    "dk": 2.5,
    "over": -103,
    "under": -127,
+   "best_over": [
+    105,
+    "betmgm"
+   ],
    "best_under": [
     100,
     "betparx"
@@ -695,10 +703,10 @@
    "sched_notes": [],
    "p_over": 0.62,
    "dk": 1.5,
-   "over": -154,
-   "under": 117,
+   "over": -156,
+   "under": 118,
    "best_over": [
-    -132,
+    -128,
     "fanduel"
    ],
    "best_under": [
@@ -758,10 +766,10 @@
    "sched_notes": [],
    "p_over": 0.453,
    "dk": 24.5,
-   "over": -115,
-   "under": -110,
+   "over": -111,
+   "under": -114,
    "best_under": [
-    100,
+    -102,
     "fanduel"
    ],
    "hits": {
@@ -800,64 +808,6 @@
    }
   },
   {
-   "player": "Jalen Johnson",
-   "team": "ATL",
-   "opp": "PHI",
-   "game": "PHI@ATL",
-   "stat": "PTS",
-   "model": 22.7,
-   "base": 22.2,
-   "matchup": 2.6,
-   "injury": 3.6,
-   "inj_out": [
-    "CJ McCollum"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "p_over": 0.452,
-   "dk": 23.5,
-   "over": -106,
-   "under": -120,
-   "best_under": [
-    102,
-    "betrivers"
-   ],
-   "hits": {
-    "l5": [
-     1,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "conf": 27.2,
-   "win_raw": 54.2,
-   "win_chance": 50.0,
-   "edge": -0.8,
-   "side": "Under",
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     4,
-     6
-    ],
-    "mid": [
-     3,
-     7
-    ],
-    "soft": [
-     3,
-     5
-    ]
-   }
-  },
-  {
    "player": "Joel Embiid",
    "team": "PHI",
    "opp": "ATL",
@@ -875,11 +825,11 @@
    "sched_notes": [],
    "p_over": 0.416,
    "dk": 23.5,
-   "over": -105,
-   "under": -122,
+   "over": -113,
+   "under": -113,
    "best_under": [
-    -115,
-    "espnbet"
+    -106,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -917,6 +867,60 @@
    }
   },
   {
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "opp": "PHI",
+   "game": "PHI@ATL",
+   "stat": "PTS",
+   "model": 22.7,
+   "base": 22.2,
+   "matchup": 2.6,
+   "injury": 3.6,
+   "inj_out": [
+    "CJ McCollum"
+   ],
+   "sched": 0.0,
+   "sched_notes": [],
+   "p_over": 0.452,
+   "dk": 23.5,
+   "over": -109,
+   "under": -117,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "conf": 27.2,
+   "win_raw": 54.2,
+   "win_chance": 50.0,
+   "edge": -0.8,
+   "side": "Under",
+   "tiers": {
+    "tonight": "soft",
+    "tough": [
+     4,
+     6
+    ],
+    "mid": [
+     3,
+     7
+    ],
+    "soft": [
+     3,
+     5
+    ]
+   }
+  },
+  {
    "player": "Nickeil Alexander-Walker",
    "team": "ATL",
    "opp": "PHI",
@@ -933,9 +937,13 @@
    "sched_notes": [],
    "p_over": 0.318,
    "dk": 20.5,
-   "over": -123,
-   "under": -103,
+   "over": -109,
+   "under": -117,
    "best_over": [
+    100,
+    "fanduel"
+   ],
+   "best_under": [
     -115,
     "betmgm"
    ],
@@ -992,15 +1000,11 @@
    "sched_notes": [],
    "p_over": 0.717,
    "dk": 18.5,
-   "over": -106,
-   "under": -120,
-   "best_over": [
-    -102,
-    "fanduel"
-   ],
+   "over": -102,
+   "under": -125,
    "best_under": [
-    -104,
-    "betparx"
+    -115,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -1054,15 +1058,11 @@
    "sched_notes": [],
    "p_over": 0.474,
    "dk": 14.5,
-   "over": -107,
-   "under": -119,
-   "best_over": [
-    -105,
-    "fanatics"
-   ],
+   "over": -102,
+   "under": -125,
    "best_under": [
     -115,
-    "hardrockbet"
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -1115,28 +1115,32 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.636,
-   "dk": 14.5,
-   "over": 100,
-   "under": -128,
+   "p_over": 0.706,
+   "dk": 13.5,
+   "over": -127,
+   "under": -101,
+   "best_over": [
+    -110,
+    "betparx"
+   ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     6,
+     8,
      15
     ]
    },
-   "conf": 44.3,
-   "win_raw": 54.2,
-   "win_chance": 49.9,
-   "edge": 1.8,
+   "conf": 69.4,
+   "win_raw": 63.7,
+   "win_chance": 51.8,
+   "edge": 2.8,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -1149,7 +1153,7 @@
      13
     ],
     "soft": [
-     2,
+     4,
      5
     ]
    }
@@ -1171,8 +1175,8 @@
    "sched_notes": [],
    "p_over": 0.591,
    "dk": 11.5,
-   "over": 101,
-   "under": -129,
+   "over": -103,
+   "under": -123,
    "hits": {
     "l5": [
      2,
@@ -1225,10 +1229,14 @@
    "sched_notes": [],
    "p_over": 0.392,
    "dk": 10.5,
-   "over": -112,
-   "under": -114,
+   "over": -121,
+   "under": -106,
+   "best_over": [
+    -108,
+    "fanduel"
+   ],
    "best_under": [
-    -105,
+    100,
     "betmgm"
    ],
    "hits": {
@@ -1283,8 +1291,12 @@
    "sched_notes": [],
    "p_over": 0.635,
    "dk": 9.5,
-   "over": -113,
-   "under": -113,
+   "over": -120,
+   "under": -106,
+   "best_over": [
+    -117,
+    "williamhill_us"
+   ],
    "best_under": [
     -103,
     "betparx"
@@ -1342,11 +1354,11 @@
    "sched_notes": [],
    "p_over": 0.914,
    "dk": 8.5,
-   "over": -126,
-   "under": -101,
+   "over": -125,
+   "under": -102,
    "best_over": [
-    -118,
-    "fanduel"
+    -115,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -1401,14 +1413,14 @@
    "sched_notes": [],
    "p_over": 0.626,
    "dk": 8.5,
-   "over": -111,
-   "under": -115,
+   "over": -113,
+   "under": -113,
    "best_over": [
-    100,
+    -106,
     "fanduel"
    ],
    "best_under": [
-    -114,
+    -112,
     "betparx"
    ],
    "hits": {
@@ -1461,45 +1473,45 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.474,
-   "dk": 7.5,
-   "over": -102,
-   "under": -125,
-   "best_over": [
-    100,
-    "hardrockbet"
+   "p_over": 0.539,
+   "dk": 6.5,
+   "over": -126,
+   "under": -101,
+   "best_under": [
+    105,
+    "betmgm"
    ],
    "hits": {
     "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "conf": 35.3,
-   "win_raw": 50.2,
-   "win_chance": 49.7,
-   "edge": -0.4,
-   "side": "Under",
-   "tiers": {
-    "tonight": "tough",
-    "tough": [
      2,
      5
     ],
-    "mid": [
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "conf": 45.9,
+   "win_raw": 53.7,
+   "win_chance": 49.6,
+   "edge": 0.6,
+   "side": "Over",
+   "tiers": {
+    "tonight": "tough",
+    "tough": [
      3,
      5
     ],
+    "mid": [
+     2,
+     5
+    ],
     "soft": [
-     4,
+     3,
      7
     ]
    }
@@ -1522,14 +1534,10 @@
    "sched_notes": [],
    "p_over": 0.782,
    "dk": 4.5,
-   "over": -122,
-   "under": -104,
-   "best_over": [
-    -120,
-    "espnbet"
-   ],
+   "over": -118,
+   "under": -108,
    "best_under": [
-    100,
+    105,
     "betmgm"
    ],
    "hits": {
@@ -1585,15 +1593,11 @@
    "sched_notes": [],
    "p_over": 0.505,
    "dk": 30.5,
-   "over": -119,
-   "under": -111,
-   "best_over": [
-    -109,
-    "betparx"
-   ],
+   "over": -115,
+   "under": -115,
    "best_under": [
-    -110,
-    "espnbet"
+    -104,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -1647,15 +1651,15 @@
    "sched_notes": [],
    "p_over": 0.371,
    "dk": 30.5,
-   "over": -110,
-   "under": -120,
+   "over": -114,
+   "under": -115,
    "best_over": [
     -105,
-    "betmgm"
+    "espnbet"
    ],
    "best_under": [
-    -118,
-    "fanduel"
+    -110,
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -1710,14 +1714,14 @@
    "sched_notes": [],
    "p_over": 0.415,
    "dk": 28.5,
-   "over": -105,
-   "under": -125,
+   "over": -111,
+   "under": -118,
    "best_over": [
-    -104,
-    "fanduel"
+    -110,
+    "espnbet"
    ],
    "best_under": [
-    -118,
+    -110,
     "betmgm"
    ],
    "hits": {
@@ -1776,12 +1780,8 @@
    "over": -120,
    "under": -110,
    "best_over": [
-    -118,
+    -112,
     "fanduel"
-   ],
-   "best_under": [
-    -105,
-    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -1835,10 +1835,10 @@
    "sched_notes": [],
    "p_over": 0.334,
    "dk": 23.5,
-   "over": -121,
-   "under": -108,
-   "best_over": [
-    -115,
+   "over": -109,
+   "under": -120,
+   "best_under": [
+    -111,
     "betmgm"
    ],
    "hits": {
@@ -1894,15 +1894,15 @@
    "sched_notes": [],
    "p_over": 0.766,
    "dk": 18.5,
-   "over": -116,
-   "under": -113,
+   "over": -112,
+   "under": -118,
    "best_over": [
-    -112,
+    -104,
     "betparx"
    ],
    "best_under": [
-    -112,
-    "fanduel"
+    -111,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -1940,64 +1940,6 @@
    }
   },
   {
-   "player": "Onyeka Okongwu",
-   "team": "ATL",
-   "opp": "PHI",
-   "game": "PHI@ATL",
-   "stat": "PA",
-   "model": 15.8,
-   "base": 16.4,
-   "matchup": 1.7,
-   "injury": 3.4,
-   "inj_out": [
-    "CJ McCollum"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "p_over": 0.455,
-   "dk": 16.5,
-   "over": -126,
-   "under": -104,
-   "best_over": [
-    -125,
-    "espnbet"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "conf": 38.8,
-   "win_raw": 51.4,
-   "win_chance": 48.5,
-   "edge": -0.7,
-   "side": "Under",
-   "tiers": {
-    "tonight": "mid",
-    "tough": [
-     2,
-     3
-    ],
-    "mid": [
-     7,
-     9
-    ],
-    "soft": [
-     3,
-     9
-    ]
-   }
-  },
-  {
    "player": "Dyson Daniels",
    "team": "ATL",
    "opp": "PHI",
@@ -2014,11 +1956,11 @@
    "sched_notes": [],
    "p_over": 0.43,
    "dk": 16.5,
-   "over": -120,
-   "under": -110,
-   "best_under": [
-    -105,
-    "hardrockbet"
+   "over": -128,
+   "under": -103,
+   "best_over": [
+    -114,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -2056,6 +1998,64 @@
    }
   },
   {
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "opp": "PHI",
+   "game": "PHI@ATL",
+   "stat": "PA",
+   "model": 15.8,
+   "base": 16.4,
+   "matchup": 1.7,
+   "injury": 3.4,
+   "inj_out": [
+    "CJ McCollum"
+   ],
+   "sched": 0.0,
+   "sched_notes": [],
+   "p_over": 0.455,
+   "dk": 16.5,
+   "over": -120,
+   "under": -109,
+   "best_under": [
+    -102,
+    "fanduel"
+   ],
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "conf": 38.8,
+   "win_raw": 51.4,
+   "win_chance": 48.5,
+   "edge": -0.7,
+   "side": "Under",
+   "tiers": {
+    "tonight": "mid",
+    "tough": [
+     2,
+     3
+    ],
+    "mid": [
+     7,
+     9
+    ],
+    "soft": [
+     3,
+     9
+    ]
+   }
+  },
+  {
    "player": "Aaron Wiggins",
    "team": "ATL",
    "opp": "PHI",
@@ -2072,10 +2072,10 @@
    "sched_notes": [],
    "p_over": 0.592,
    "dk": 13.5,
-   "over": -102,
-   "under": -129,
+   "over": -107,
+   "under": -123,
    "best_over": [
-    108,
+    -103,
     "betparx"
    ],
    "hits": {
@@ -2128,49 +2128,41 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.466,
-   "dk": 11.5,
-   "over": -103,
-   "under": -128,
-   "best_over": [
-    100,
-    "fanduel"
-   ],
-   "best_under": [
-    -121,
-    "betparx"
-   ],
+   "p_over": 0.522,
+   "dk": 10.5,
+   "over": -129,
+   "under": -102,
    "hits": {
     "l5": [
      3,
      5
     ],
     "l10": [
-     5,
+     7,
      10
     ],
     "l15": [
-     8,
+     9,
      15
     ]
    },
-   "conf": 38.7,
-   "win_raw": 53.4,
-   "win_chance": 49.5,
-   "edge": -0.6,
-   "side": "Under",
+   "conf": 42.6,
+   "win_raw": 55.3,
+   "win_chance": 50.6,
+   "edge": 0.4,
+   "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     3,
+     1,
      4
     ],
     "mid": [
-     3,
+     2,
      4
     ],
     "soft": [
-     3,
+     7,
      9
     ]
    }
@@ -2191,13 +2183,13 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.588,
-   "dk": 10.5,
-   "over": -101,
-   "under": -131,
-   "best_under": [
-    -130,
-    "betparx"
+   "p_over": 0.641,
+   "dk": 9.5,
+   "over": -126,
+   "under": -104,
+   "best_over": [
+    -118,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -2213,10 +2205,10 @@
      15
     ]
    },
-   "conf": 56.8,
-   "win_raw": 56.6,
-   "win_chance": 51.3,
-   "edge": 1.6,
+   "conf": 74.3,
+   "win_raw": 59.8,
+   "win_chance": 51.8,
+   "edge": 2.6,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -2231,68 +2223,6 @@
     "soft": [
      2,
      5
-    ]
-   }
-  },
-  {
-   "player": "Jalen Johnson",
-   "team": "ATL",
-   "opp": "PHI",
-   "game": "PHI@ATL",
-   "stat": "PR",
-   "model": 32.1,
-   "base": 31.6,
-   "matchup": 0.5,
-   "injury": 3.2,
-   "inj_out": [
-    "CJ McCollum"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "p_over": 0.431,
-   "dk": 33.5,
-   "over": -112,
-   "under": -117,
-   "best_over": [
-    -108,
-    "fanduel"
-   ],
-   "best_under": [
-    -115,
-    "hardrockbet"
-   ],
-   "hits": {
-    "l5": [
-     1,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "conf": 32.3,
-   "win_raw": 58.1,
-   "win_chance": 51.8,
-   "edge": -1.4,
-   "side": "Under",
-   "tiers": {
-    "tonight": "mid",
-    "tough": [
-     4,
-     4
-    ],
-    "mid": [
-     3,
-     8
-    ],
-    "soft": [
-     3,
-     6
     ]
    }
   },
@@ -2314,14 +2244,14 @@
    "sched_notes": [],
    "p_over": 0.409,
    "dk": 33.5,
-   "over": -112,
-   "under": -117,
+   "over": -116,
+   "under": -113,
    "best_over": [
-    -104,
+    -113,
     "fanduel"
    ],
    "best_under": [
-    -111,
+    -105,
     "betmgm"
    ],
    "hits": {
@@ -2360,6 +2290,64 @@
    }
   },
   {
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "opp": "PHI",
+   "game": "PHI@ATL",
+   "stat": "PR",
+   "model": 32.1,
+   "base": 31.6,
+   "matchup": 0.5,
+   "injury": 3.2,
+   "inj_out": [
+    "CJ McCollum"
+   ],
+   "sched": 0.0,
+   "sched_notes": [],
+   "p_over": 0.431,
+   "dk": 33.5,
+   "over": -114,
+   "under": -115,
+   "best_over": [
+    -105,
+    "betmgm"
+   ],
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "conf": 32.3,
+   "win_raw": 58.1,
+   "win_chance": 51.8,
+   "edge": -1.4,
+   "side": "Under",
+   "tiers": {
+    "tonight": "mid",
+    "tough": [
+     4,
+     4
+    ],
+    "mid": [
+     3,
+     8
+    ],
+    "soft": [
+     3,
+     6
+    ]
+   }
+  },
+  {
    "player": "Tyrese Maxey",
    "team": "PHI",
    "opp": "ATL",
@@ -2379,12 +2367,8 @@
    "dk": 28.5,
    "over": -113,
    "under": -116,
-   "best_over": [
-    100,
-    "betparx"
-   ],
    "best_under": [
-    -106,
+    -108,
     "fanduel"
    ],
    "hits": {
@@ -2442,9 +2426,13 @@
    "dk": 25.5,
    "over": -115,
    "under": -115,
+   "best_over": [
+    -111,
+    "fanduel"
+   ],
    "best_under": [
-    -105,
-    "hardrockbet"
+    -110,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -2496,41 +2484,41 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.298,
-   "dk": 24.5,
-   "over": -113,
-   "under": -116,
+   "p_over": 0.352,
+   "dk": 23.5,
+   "over": -122,
+   "under": -108,
    "best_over": [
-    -106,
+    -111,
     "fanduel"
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
-     8,
+     6,
      10
     ],
     "l15": [
-     10,
+     8,
      15
     ]
    },
-   "conf": 67.9,
-   "win_raw": 68.8,
+   "conf": 51.2,
+   "win_raw": 60.2,
    "win_chance": 51.8,
-   "edge": -3.5,
+   "edge": -2.5,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     5,
+     4,
      7
     ],
     "mid": [
-     4,
+     3,
      8
     ],
     "soft": [
@@ -2556,11 +2544,11 @@
    "sched_notes": [],
    "p_over": 0.449,
    "dk": 22.5,
-   "over": -122,
-   "under": -108,
-   "best_over": [
-    -118,
-    "fanduel"
+   "over": -115,
+   "under": -114,
+   "best_under": [
+    -105,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -2615,11 +2603,11 @@
    "sched_notes": [],
    "p_over": 0.587,
    "dk": 20.5,
-   "over": -113,
-   "under": -116,
-   "best_over": [
-    -106,
-    "betparx"
+   "over": -104,
+   "under": -126,
+   "best_under": [
+    -125,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -2671,17 +2659,17 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.55,
-   "dk": 18.5,
-   "over": -127,
-   "under": -104,
+   "p_over": 0.467,
+   "dk": 19.5,
+   "over": -110,
+   "under": -120,
    "best_over": [
-    -125,
+    -105,
     "espnbet"
    ],
    "best_under": [
-    -102,
-    "fanduel"
+    -115,
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -2689,19 +2677,19 @@
      5
     ],
     "l10": [
-     6,
+     7,
      10
     ],
     "l15": [
-     9,
+     10,
      15
     ]
    },
-   "conf": 38.8,
-   "win_raw": 57.0,
-   "win_chance": 51.6,
-   "edge": 0.6,
-   "side": "Over",
+   "conf": 40.4,
+   "win_raw": 58.6,
+   "win_chance": 51.8,
+   "edge": -0.4,
+   "side": "Under",
    "tiers": {
     "tonight": "soft",
     "tough": [
@@ -2713,7 +2701,7 @@
      8
     ],
     "soft": [
-     4,
+     5,
      6
     ]
    }
@@ -2738,10 +2726,6 @@
    "dk": 15.5,
    "over": -104,
    "under": -127,
-   "best_under": [
-    -115,
-    "betparx"
-   ],
    "hits": {
     "l5": [
      4,
@@ -2794,12 +2778,8 @@
    "sched_notes": [],
    "p_over": 0.586,
    "dk": 14.5,
-   "over": -106,
-   "under": -124,
-   "best_over": [
-    100,
-    "betparx"
-   ],
+   "over": -109,
+   "under": -121,
    "hits": {
     "l5": [
      3,
@@ -2850,13 +2830,17 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.643,
-   "dk": 12.5,
-   "over": -126,
-   "under": -105,
+   "p_over": 0.597,
+   "dk": 13.5,
+   "over": -103,
+   "under": -128,
    "best_over": [
-    -125,
-    "espnbet"
+    102,
+    "fanduel"
+   ],
+   "best_under": [
+    -118,
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -2872,15 +2856,15 @@
      15
     ]
    },
-   "conf": 75.3,
-   "win_raw": 59.9,
-   "win_chance": 51.8,
-   "edge": 3.0,
+   "conf": 58.8,
+   "win_raw": 57.2,
+   "win_chance": 51.6,
+   "edge": 2.0,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     5,
+     4,
      7
     ],
     "mid": [
@@ -2911,8 +2895,8 @@
    "sched_notes": [],
    "p_over": 0.562,
    "dk": 10.5,
-   "over": -111,
-   "under": -118,
+   "over": -116,
+   "under": -114,
    "best_over": [
     -105,
     "espnbet"
@@ -2969,11 +2953,11 @@
    "sched_notes": [],
    "p_over": 0.556,
    "dk": 9.5,
-   "over": -132,
-   "under": 100,
-   "best_over": [
-    -130,
-    "fanduel"
+   "over": -121,
+   "under": -109,
+   "best_under": [
+    100,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -3028,12 +3012,8 @@
    "sched_notes": [],
    "p_over": 0.809,
    "dk": 6.5,
-   "over": -131,
-   "under": 100,
-   "best_over": [
-    -130,
-    "espnbet"
-   ],
+   "over": -133,
+   "under": 101,
    "hits": {
     "l5": [
      4,
@@ -3086,14 +3066,10 @@
    "sched_notes": [],
    "p_over": 0.366,
    "dk": 40.5,
-   "over": -113,
-   "under": -116,
+   "over": -117,
+   "under": -113,
    "best_over": [
     -110,
-    "fanduel"
-   ],
-   "best_under": [
-    -115,
     "espnbet"
    ],
    "hits": {
@@ -3149,14 +3125,14 @@
    "sched_notes": [],
    "p_over": 0.416,
    "dk": 38.5,
-   "over": -108,
-   "under": -122,
+   "over": -114,
+   "under": -116,
    "best_over": [
-    -105,
-    "fanatics"
+    -106,
+    "fanduel"
    ],
    "best_under": [
-    -115,
+    -110,
     "betmgm"
    ],
    "hits": {
@@ -3212,15 +3188,15 @@
    "sched_notes": [],
    "p_over": 0.486,
    "dk": 34.5,
-   "over": -115,
-   "under": -115,
+   "over": -111,
+   "under": -119,
    "best_over": [
-    -106,
-    "betparx"
+    -110,
+    "espnbet"
    ],
    "best_under": [
-    -102,
-    "fanduel"
+    -110,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -3273,32 +3249,36 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.597,
-   "dk": 33.5,
-   "over": -105,
-   "under": -125,
+   "p_over": 0.64,
+   "dk": 32.5,
+   "over": -126,
+   "under": -105,
+   "best_over": [
+    -122,
+    "fanduel"
+   ],
    "best_under": [
-    -115,
-    "betmgm"
+    -104,
+    "fanduel"
    ],
    "hits": {
     "l5": [
-     3,
+     4,
      5
     ],
     "l10": [
-     3,
+     5,
      10
     ],
     "l15": [
-     4,
+     6,
      15
     ]
    },
-   "conf": 32.0,
-   "win_raw": 46.5,
-   "win_chance": 50.4,
-   "edge": 2.2,
+   "conf": 48.0,
+   "win_raw": 54.4,
+   "win_chance": 50.1,
+   "edge": 3.2,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
@@ -3307,11 +3287,11 @@
      2
     ],
     "mid": [
-     1,
+     2,
      8
     ],
     "soft": [
-     2,
+     3,
      7
     ]
    }
@@ -3331,104 +3311,50 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.322,
-   "dk": 27.5,
-   "over": -111,
-   "under": -118,
+   "p_over": 0.375,
+   "dk": 26.5,
+   "over": -120,
+   "under": -109,
    "best_over": [
-    -102,
+    -111,
     "fanduel"
+   ],
+   "best_under": [
+    -105,
+    "betmgm"
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
-     6,
+     5,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 55.8,
-   "win_raw": 62.0,
-   "win_chance": 51.8,
-   "edge": -3.2,
+   "conf": 43.4,
+   "win_raw": 56.2,
+   "win_chance": 51.1,
+   "edge": -2.2,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     4,
+     3,
      7
     ],
     "mid": [
-     5,
+     3,
      6
     ],
     "soft": [
      3,
      8
-    ]
-   }
-  },
-  {
-   "player": "Onyeka Okongwu",
-   "team": "ATL",
-   "opp": "PHI",
-   "game": "PHI@ATL",
-   "stat": "PRA",
-   "model": 23.4,
-   "base": 24.2,
-   "matchup": -0.4,
-   "injury": 3.1,
-   "inj_out": [
-    "CJ McCollum"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "p_over": 0.383,
-   "dk": 25.5,
-   "over": -113,
-   "under": -116,
-   "best_under": [
-    -115,
-    "espnbet"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "conf": 49.7,
-   "win_raw": 58.4,
-   "win_chance": 51.8,
-   "edge": -2.1,
-   "side": "Under",
-   "tiers": {
-    "tonight": "mid",
-    "tough": [
-     3,
-     4
-    ],
-    "mid": [
-     5,
-     7
-    ],
-    "soft": [
-     5,
-     10
     ]
    }
   },
@@ -3449,11 +3375,11 @@
    "sched_notes": [],
    "p_over": 0.487,
    "dk": 25.5,
-   "over": -103,
-   "under": -127,
-   "best_under": [
-    -115,
-    "betmgm"
+   "over": -116,
+   "under": -113,
+   "best_over": [
+    100,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -3491,6 +3417,64 @@
    }
   },
   {
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "opp": "PHI",
+   "game": "PHI@ATL",
+   "stat": "PRA",
+   "model": 23.4,
+   "base": 24.2,
+   "matchup": -0.4,
+   "injury": 3.1,
+   "inj_out": [
+    "CJ McCollum"
+   ],
+   "sched": 0.0,
+   "sched_notes": [],
+   "p_over": 0.383,
+   "dk": 25.5,
+   "over": -108,
+   "under": -121,
+   "best_under": [
+    -115,
+    "betmgm"
+   ],
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "conf": 49.7,
+   "win_raw": 58.4,
+   "win_chance": 51.8,
+   "edge": -2.1,
+   "side": "Under",
+   "tiers": {
+    "tonight": "mid",
+    "tough": [
+     3,
+     4
+    ],
+    "mid": [
+     5,
+     7
+    ],
+    "soft": [
+     5,
+     10
+    ]
+   }
+  },
+  {
    "player": "VJ Edgecombe",
    "team": "PHI",
    "opp": "ATL",
@@ -3506,41 +3490,41 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.64,
-   "dk": 25.5,
-   "over": -103,
-   "under": -127,
+   "p_over": 0.691,
+   "dk": 24.5,
+   "over": -117,
+   "under": -112,
    "best_over": [
-    100,
+    -108,
     "betparx"
    ],
    "best_under": [
-    -125,
-    "espnbet"
+    -105,
+    "betmgm"
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     5,
+     7,
      10
     ],
     "l15": [
-     6,
+     8,
      15
     ]
    },
-   "conf": 42.4,
-   "win_raw": 54.4,
-   "win_chance": 50.1,
-   "edge": 2.5,
+   "conf": 60.5,
+   "win_raw": 62.8,
+   "win_chance": 51.8,
+   "edge": 3.5,
    "side": "Over",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
+     4,
      7
     ],
     "mid": [
@@ -3548,7 +3532,7 @@
      9
     ],
     "soft": [
-     2,
+     3,
      6
     ]
    }
@@ -3570,10 +3554,10 @@
    "sched_notes": [],
    "p_over": 0.589,
    "dk": 16.5,
-   "over": -107,
-   "under": -123,
+   "over": -110,
+   "under": -119,
    "best_over": [
-    100,
+    -107,
     "betparx"
    ],
    "hits": {
@@ -3628,12 +3612,8 @@
    "sched_notes": [],
    "p_over": 0.574,
    "dk": 14.5,
-   "over": -106,
-   "under": -124,
-   "best_over": [
-    -105,
-    "espnbet"
-   ],
+   "over": -110,
+   "under": -119,
    "hits": {
     "l5": [
      4,
@@ -3684,17 +3664,21 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.49,
-   "dk": 14.5,
-   "over": -105,
-   "under": -126,
-   "best_under": [
+   "p_over": 0.54,
+   "dk": 13.5,
+   "over": -123,
+   "under": -107,
+   "best_over": [
     -120,
-    "betparx"
+    "espnbet"
+   ],
+   "best_under": [
+    100,
+    "fanduel"
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -3702,27 +3686,27 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 31.8,
-   "win_raw": 51.9,
-   "win_chance": 48.7,
-   "edge": -0.2,
-   "side": "Under",
+   "conf": 36.3,
+   "win_raw": 51.1,
+   "win_chance": 48.8,
+   "edge": 0.8,
+   "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     4,
+     2,
      6
     ],
     "mid": [
-     3,
+     2,
      5
     ],
     "soft": [
-     2,
+     4,
      6
     ]
    }
@@ -3748,7 +3732,7 @@
    "over": -125,
    "under": -105,
    "best_over": [
-    -102,
+    -104,
     "fanduel"
    ],
    "hits": {
@@ -3803,15 +3787,15 @@
    "sched_notes": [],
    "p_over": 0.465,
    "dk": 9.5,
-   "over": -141,
-   "under": 107,
+   "over": -137,
+   "under": 104,
    "best_over": [
-    -140,
-    "espnbet"
+    -136,
+    "fanduel"
    ],
    "best_under": [
     110,
-    "fanduel"
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -3866,15 +3850,11 @@
    "sched_notes": [],
    "p_over": 0.504,
    "dk": 9.5,
-   "over": -130,
-   "under": -101,
+   "over": -135,
+   "under": 102,
    "best_over": [
-    -127,
-    "williamhill_us"
-   ],
-   "best_under": [
-    100,
-    "espnbet"
+    -120,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -3928,10 +3908,14 @@
    "sched_notes": [],
    "p_over": 0.644,
    "dk": 8.5,
-   "over": 105,
-   "under": -139,
+   "over": 101,
+   "under": -133,
+   "best_over": [
+    106,
+    "fanduel"
+   ],
    "best_under": [
-    -120,
+    -117,
     "betparx"
    ],
    "hits": {
@@ -3986,15 +3970,11 @@
    "sched_notes": [],
    "p_over": 0.352,
    "dk": 8.5,
-   "over": 106,
-   "under": -140,
-   "best_over": [
-    108,
-    "fanduel"
-   ],
+   "over": 110,
+   "under": -145,
    "best_under": [
-    -125,
-    "betparx"
+    -120,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -4049,11 +4029,11 @@
    "sched_notes": [],
    "p_over": 0.446,
    "dk": 7.5,
-   "over": 111,
-   "under": -146,
+   "over": 106,
+   "under": -140,
    "best_under": [
-    -117,
-    "betparx"
+    -128,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -4106,41 +4086,45 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.314,
-   "dk": 6.5,
-   "over": 106,
-   "under": -139,
+   "p_over": 0.471,
+   "dk": 5.5,
+   "over": -148,
+   "under": 112,
    "best_over": [
+    -137,
+    "williamhill_us"
+   ],
+   "best_under": [
     115,
-    "espnbet"
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
-     5,
+     3,
      5
     ],
     "l10": [
-     7,
+     5,
      10
     ],
     "l15": [
-     11,
+     7,
      15
     ]
    },
-   "conf": 70.8,
-   "win_raw": 70.5,
-   "win_chance": 51.8,
-   "edge": -1.0,
+   "conf": 28.4,
+   "win_raw": 50.4,
+   "win_chance": 49.5,
+   "edge": 0.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
+     1,
      5
     ],
     "mid": [
-     8,
+     6,
      11
     ],
     "soft": [
@@ -4167,15 +4151,11 @@
    "sched_notes": [],
    "p_over": 0.712,
    "dk": 5.5,
-   "over": -138,
-   "under": 104,
+   "over": -144,
+   "under": 109,
    "best_over": [
-    -115,
+    -125,
     "betmgm"
-   ],
-   "best_under": [
-    105,
-    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -4230,14 +4210,14 @@
    "sched_notes": [],
    "p_over": 0.485,
    "dk": 3.5,
-   "over": -124,
-   "under": -106,
+   "over": -123,
+   "under": -107,
    "best_over": [
-    -120,
-    "fanduel"
+    -111,
+    "betmgm"
    ],
    "best_under": [
-    100,
+    106,
     "betparx"
    ],
    "hits": {
@@ -4276,68 +4256,6 @@
    }
   },
   {
-   "player": "Luguentz Dort",
-   "team": "ATL",
-   "opp": "PHI",
-   "game": "PHI@ATL",
-   "stat": "REB",
-   "model": 3.7,
-   "base": 3.8,
-   "matchup": 7.7,
-   "injury": 4.2,
-   "inj_out": [
-    "CJ McCollum"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "p_over": 0.506,
-   "dk": 3.5,
-   "over": 117,
-   "under": -154,
-   "best_over": [
-    122,
-    "fanduel"
-   ],
-   "best_under": [
-    -150,
-    "espnbet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     5,
-     15
-    ]
-   },
-   "conf": 34.1,
-   "win_raw": 43.7,
-   "win_chance": 48.8,
-   "edge": 0.2,
-   "side": "Over",
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     1,
-     5
-    ],
-    "mid": [
-     2,
-     9
-    ],
-    "soft": [
-     4,
-     7
-    ]
-   }
-  },
-  {
    "player": "Nickeil Alexander-Walker",
    "team": "ATL",
    "opp": "PHI",
@@ -4354,8 +4272,8 @@
    "sched_notes": [],
    "p_over": 0.463,
    "dk": 3.5,
-   "over": 117,
-   "under": -154,
+   "over": 116,
+   "under": -153,
    "best_over": [
     125,
     "betmgm"
@@ -4400,6 +4318,68 @@
    }
   },
   {
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "opp": "PHI",
+   "game": "PHI@ATL",
+   "stat": "REB",
+   "model": 3.7,
+   "base": 3.8,
+   "matchup": 7.7,
+   "injury": 4.2,
+   "inj_out": [
+    "CJ McCollum"
+   ],
+   "sched": 0.0,
+   "sched_notes": [],
+   "p_over": 0.506,
+   "dk": 3.5,
+   "over": 117,
+   "under": -154,
+   "best_over": [
+    124,
+    "fanduel"
+   ],
+   "best_under": [
+    -150,
+    "espnbet"
+   ],
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     5,
+     15
+    ]
+   },
+   "conf": 34.1,
+   "win_raw": 43.7,
+   "win_chance": 48.8,
+   "edge": 0.2,
+   "side": "Over",
+   "tiers": {
+    "tonight": "soft",
+    "tough": [
+     1,
+     5
+    ],
+    "mid": [
+     2,
+     9
+    ],
+    "soft": [
+     4,
+     7
+    ]
+   }
+  },
+  {
    "player": "Aaron Wiggins",
    "team": "ATL",
    "opp": "PHI",
@@ -4416,15 +4396,11 @@
    "sched_notes": [],
    "p_over": 0.577,
    "dk": 2.5,
-   "over": -154,
-   "under": 117,
+   "over": -160,
+   "under": 121,
    "best_over": [
-    -136,
+    -130,
     "fanduel"
-   ],
-   "best_under": [
-    118,
-    "betparx"
    ],
    "hits": {
     "l5": [
@@ -4478,10 +4454,14 @@
    "sched_notes": [],
    "p_over": 0.66,
    "dk": 2.5,
-   "over": -125,
-   "under": -105,
+   "over": -131,
+   "under": 100,
+   "best_over": [
+    -130,
+    "fanduel"
+   ],
    "best_under": [
-    107,
+    112,
     "betparx"
    ],
    "hits": {
@@ -4537,10 +4517,10 @@
    "sched_notes": [],
    "p_over": 0.62,
    "dk": 2.5,
-   "over": 118,
-   "under": -156,
+   "over": 114,
+   "under": -151,
    "best_under": [
-    -130,
+    -128,
     "fanduel"
    ],
    "hits": {
@@ -4598,7 +4578,7 @@
    "over": -133,
    "under": 101,
    "best_over": [
-    -125,
+    -113,
     "fanduel"
    ],
    "hits": {
@@ -4657,12 +4637,8 @@
    "over": -120,
    "under": -109,
    "best_over": [
-    -104,
+    102,
     "fanduel"
-   ],
-   "best_under": [
-    -108,
-    "betparx"
    ],
    "hits": {
     "l5": [
@@ -4717,8 +4693,8 @@
    "sched_notes": [],
    "p_over": 0.462,
    "dk": 14.5,
-   "over": -110,
-   "under": -120,
+   "over": -114,
+   "under": -115,
    "best_under": [
     -104,
     "fanduel"
@@ -4775,10 +4751,14 @@
    "sched_notes": [],
    "p_over": 0.642,
    "dk": 14.5,
-   "over": -102,
-   "under": -129,
+   "over": -106,
+   "under": -124,
+   "best_over": [
+    -104,
+    "fanduel"
+   ],
    "best_under": [
-    -108,
+    -107,
     "betparx"
    ],
    "hits": {
@@ -4833,11 +4813,11 @@
    "sched_notes": [],
    "p_over": 0.369,
    "dk": 10.5,
-   "over": -123,
-   "under": -107,
+   "over": -120,
+   "under": -110,
    "best_under": [
-    105,
-    "betmgm"
+    100,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -4892,10 +4872,10 @@
    "sched_notes": [],
    "p_over": 0.67,
    "dk": 10.5,
-   "over": -118,
-   "under": -111,
+   "over": -106,
+   "under": -124,
    "best_under": [
-    100,
+    -105,
     "betmgm"
    ],
    "hits": {
@@ -4952,14 +4932,10 @@
    "p_over": 0.604,
    "dk": 9.5,
    "over": -115,
-   "under": -115,
+   "under": -114,
    "best_over": [
-    -110,
-    "hardrockbet"
-   ],
-   "best_under": [
-    104,
-    "betparx"
+    -104,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -5015,13 +4991,9 @@
    "dk": 6.5,
    "over": -122,
    "under": -108,
-   "best_over": [
-    -120,
-    "betmgm"
-   ],
    "best_under": [
     105,
-    "hardrockbet"
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5075,15 +5047,15 @@
    "sched_notes": [],
    "p_over": 0.549,
    "dk": 6.5,
-   "over": 115,
+   "over": 114,
    "under": -151,
    "best_over": [
-    120,
+    115,
     "betparx"
    ],
    "best_under": [
-    -140,
-    "espnbet"
+    -138,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -5137,10 +5109,10 @@
    "sched_notes": [],
    "p_over": 0.618,
    "dk": 4.5,
-   "over": -138,
-   "under": 105,
+   "over": -142,
+   "under": 108,
    "best_over": [
-    -114,
+    -106,
     "fanduel"
    ],
    "hits": {
@@ -5195,11 +5167,11 @@
    "sched_notes": [],
    "p_over": 0.161,
    "dk": 3.5,
-   "over": 116,
-   "under": -153,
+   "over": 112,
+   "under": -147,
    "best_under": [
-    -138,
-    "fanduel"
+    -140,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5254,14 +5226,14 @@
    "sched_notes": [],
    "p_over": 0.296,
    "dk": 2.5,
-   "over": 120,
-   "under": -159,
+   "over": 124,
+   "under": -164,
    "best_over": [
     135,
     "espnbet"
    ],
    "best_under": [
-    -148,
+    -137,
     "betparx"
    ],
    "hits": {
@@ -5314,45 +5286,45 @@
    ],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.669,
-   "dk": 1.5,
-   "over": -190,
-   "under": 143,
-   "best_over": [
-    -180,
-    "hardrockbet"
+   "p_over": 0.404,
+   "dk": 2.5,
+   "over": 144,
+   "under": -191,
+   "best_under": [
+    -175,
+    "betparx"
    ],
    "hits": {
     "l5": [
-     4,
+     2,
      5
     ],
     "l10": [
-     7,
+     4,
      10
     ],
     "l15": [
-     11,
+     6,
      15
     ]
    },
-   "conf": 85.3,
-   "win_raw": 69.5,
-   "win_chance": 51.8,
-   "edge": 0.8,
-   "side": "Over",
+   "conf": 36.4,
+   "win_raw": 51.8,
+   "win_chance": 48.6,
+   "edge": -0.2,
+   "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     1,
      3
     ],
     "mid": [
-     7,
+     3,
      8
     ],
     "soft": [
-     8,
+     4,
      10
     ]
    }
@@ -5375,15 +5347,15 @@
    "sched_notes": [],
    "p_over": 0.62,
    "dk": 1.5,
-   "over": -176,
-   "under": 133,
+   "over": -183,
+   "under": 138,
    "best_over": [
     -175,
     "hardrockbet"
    ],
    "best_under": [
-    136,
-    "williamhill_us"
+    140,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5437,11 +5409,15 @@
    "sched_notes": [],
    "p_over": 0.537,
    "dk": 1.5,
-   "over": -162,
-   "under": 123,
+   "over": -167,
+   "under": 127,
    "best_over": [
     -140,
     "fanatics"
+   ],
+   "best_under": [
+    130,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5495,11 +5471,15 @@
    "sched_notes": [],
    "p_over": 0.442,
    "dk": 1.5,
-   "over": -120,
-   "under": -110,
+   "over": -124,
+   "under": -106,
    "best_over": [
-    -115,
-    "betmgm"
+    -118,
+    "betparx"
+   ],
+   "best_under": [
+    -105,
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -5554,11 +5534,11 @@
    "sched_notes": [],
    "p_over": 0.537,
    "dk": 1.5,
-   "over": -120,
-   "under": -109,
+   "over": -119,
+   "under": -111,
    "best_under": [
-    -102,
-    "fanduel"
+    100,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5616,8 +5596,12 @@
    "over": 103,
    "under": -136,
    "best_over": [
-    110,
+    112,
     "fanduel"
+   ],
+   "best_under": [
+    -130,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5671,11 +5655,15 @@
    "sched_notes": [],
    "p_over": 0.264,
    "dk": 1.5,
-   "over": 128,
-   "under": -169,
+   "over": 123,
+   "under": -162,
+   "best_over": [
+    125,
+    "hardrockbet"
+   ],
    "best_under": [
-    -155,
-    "betmgm"
+    -150,
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -5730,11 +5718,11 @@
    "sched_notes": [],
    "p_over": 0.777,
    "dk": 0.5,
-   "over": -228,
-   "under": 170,
+   "over": -225,
+   "under": 169,
    "best_over": [
-    -220,
-    "hardrockbet"
+    -218,
+    "williamhill_us"
    ],
    "hits": {
     "l5": [
@@ -5789,15 +5777,11 @@
    "sched_notes": [],
    "p_over": 0.33,
    "dk": 0.5,
-   "over": -195,
-   "under": 147,
+   "over": -201,
+   "under": 151,
    "best_over": [
-    -182,
-    "williamhill_us"
-   ],
-   "best_under": [
-    170,
-    "betparx"
+    -165,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5851,15 +5835,11 @@
    "sched_notes": [],
    "p_over": 0.33,
    "dk": 0.5,
-   "over": -108,
-   "under": -121,
-   "best_over": [
-    101,
-    "williamhill_us"
-   ],
+   "over": 130,
+   "under": -173,
    "best_under": [
-    -120,
-    "betparx"
+    -140,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -5955,6 +5935,68 @@
    }
   },
   {
+   "player": "Stephon Castle",
+   "team": "SAS",
+   "opp": "DAL",
+   "game": "SAS@DAL",
+   "stat": "AST",
+   "model": 9.1,
+   "base": 9.0,
+   "matchup": 1.5,
+   "injury": 0.0,
+   "inj_out": [],
+   "sched": -0.2,
+   "sched_notes": [
+    "blowout risk (8.5-pt spread) -0.25%"
+   ],
+   "p_over": 0.802,
+   "dk": 6.5,
+   "over": -101,
+   "under": -131,
+   "best_over": [
+    107,
+    "betrivers"
+   ],
+   "best_under": [
+    -120,
+    "betmgm"
+   ],
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "conf": 89.9,
+   "win_raw": 74.8,
+   "win_chance": 51.8,
+   "edge": 2.6,
+   "side": "Over",
+   "tiers": {
+    "tonight": "soft",
+    "tough": [
+     4,
+     10
+    ],
+    "mid": [
+     3,
+     4
+    ],
+    "soft": [
+     5,
+     8
+    ]
+   }
+  },
+  {
    "player": "Cooper Flagg",
    "team": "DAL",
    "opp": "SAS",
@@ -5971,14 +6013,14 @@
    ],
    "p_over": 0.565,
    "dk": 6.5,
-   "over": -104,
-   "under": -126,
+   "over": 103,
+   "under": -135,
    "best_over": [
-    -102,
-    "fanduel"
+    111,
+    "williamhill_us"
    ],
    "best_under": [
-    -124,
+    -120,
     "betrivers"
    ],
    "hits": {
@@ -6013,68 +6055,6 @@
     "soft": [
      6,
      6
-    ]
-   }
-  },
-  {
-   "player": "Stephon Castle",
-   "team": "SAS",
-   "opp": "DAL",
-   "game": "SAS@DAL",
-   "stat": "AST",
-   "model": 9.1,
-   "base": 9.0,
-   "matchup": 1.5,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -0.2,
-   "sched_notes": [
-    "blowout risk (8.5-pt spread) -0.25%"
-   ],
-   "p_over": 0.802,
-   "dk": 6.5,
-   "over": 103,
-   "under": -136,
-   "best_over": [
-    110,
-    "hardrockbet"
-   ],
-   "best_under": [
-    -130,
-    "espnbet"
-   ],
-   "hits": {
-    "l5": [
-     5,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
-    "l15": [
-     10,
-     15
-    ]
-   },
-   "conf": 89.9,
-   "win_raw": 74.8,
-   "win_chance": 51.8,
-   "edge": 2.6,
-   "side": "Over",
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     4,
-     10
-    ],
-    "mid": [
-     3,
-     4
-    ],
-    "soft": [
-     5,
-     8
     ]
    }
   },
@@ -6157,11 +6137,15 @@
    ],
    "p_over": 0.542,
    "dk": 4.5,
-   "over": -139,
-   "under": 106,
+   "over": -147,
+   "under": 111,
+   "best_over": [
+    -138,
+    "fanduel"
+   ],
    "best_under": [
-    110,
-    "espnbet"
+    120,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -6215,11 +6199,11 @@
    ],
    "p_over": 0.449,
    "dk": 4.5,
-   "over": -111,
-   "under": -119,
+   "over": -110,
+   "under": -120,
    "best_over": [
-    -106,
-    "betparx"
+    105,
+    "betmgm"
    ],
    "best_under": [
     -115,
@@ -6280,11 +6264,11 @@
    "over": -147,
    "under": 112,
    "best_over": [
-    -135,
-    "betmgm"
+    -145,
+    "espnbet"
    ],
    "best_under": [
-    116,
+    118,
     "fanduel"
    ],
    "hits": {
@@ -6337,15 +6321,15 @@
    "sched_notes": [],
    "p_over": 0.456,
    "dk": 2.5,
-   "over": -137,
-   "under": 104,
+   "over": -143,
+   "under": 108,
    "best_over": [
-    -127,
-    "betrivers"
+    -125,
+    "betparx"
    ],
    "best_under": [
-    110,
-    "hardrockbet"
+    112,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -6399,11 +6383,11 @@
    ],
    "p_over": 0.62,
    "dk": 2.5,
-   "over": -119,
-   "under": -110,
+   "over": -116,
+   "under": -113,
    "best_under": [
     -105,
-    "espnbet"
+    "betrivers"
    ],
    "hits": {
     "l5": [
@@ -6455,11 +6439,11 @@
    "sched_notes": [],
    "p_over": 0.301,
    "dk": 1.5,
-   "over": 102,
-   "under": -135,
+   "over": 103,
+   "under": -136,
    "best_over": [
-    125,
-    "betmgm"
+    110,
+    "hardrockbet"
    ],
    "best_under": [
     -130,
@@ -6520,8 +6504,8 @@
    "over": 107,
    "under": -141,
    "best_under": [
-    -132,
-    "fanduel"
+    -135,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -6575,10 +6559,10 @@
    ],
    "p_over": 0.636,
    "dk": 30.5,
-   "over": -113,
-   "under": -113,
+   "over": -117,
+   "under": -109,
    "best_over": [
-    -106,
+    -108,
     "fanduel"
    ],
    "hits": {
@@ -6631,36 +6615,32 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.404,
-   "dk": 24.5,
-   "over": -103,
-   "under": -124,
+   "p_over": 0.451,
+   "dk": 23.5,
+   "over": -124,
+   "under": -102,
    "best_over": [
-    107,
-    "williamhill_us"
-   ],
-   "best_under": [
     -120,
-    "hardrockbet"
+    "ballybet"
    ],
    "hits": {
     "l5": [
-     2,
+     1,
      5
     ],
     "l10": [
-     6,
+     5,
      10
     ],
     "l15": [
-     9,
+     8,
      15
     ]
    },
-   "conf": 44.9,
-   "win_raw": 59.8,
-   "win_chance": 51.8,
-   "edge": -2.0,
+   "conf": 31.5,
+   "win_raw": 54.3,
+   "win_chance": 50.0,
+   "edge": -1.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -6673,7 +6653,7 @@
      7
     ],
     "soft": [
-     2,
+     1,
      5
     ]
    }
@@ -6693,18 +6673,10 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.34,
-   "dk": 22.5,
-   "over": -103,
-   "under": -124,
-   "best_over": [
-    100,
-    "williamhill_us"
-   ],
-   "best_under": [
-    -120,
-    "hardrockbet"
-   ],
+   "p_over": 0.383,
+   "dk": 21.5,
+   "over": -114,
+   "under": -111,
    "hits": {
     "l5": [
      4,
@@ -6719,10 +6691,10 @@
      15
     ]
    },
-   "conf": 68.2,
-   "win_raw": 66.3,
+   "conf": 61.2,
+   "win_raw": 63.7,
    "win_chance": 51.8,
-   "edge": -3.6,
+   "edge": -2.6,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -6755,37 +6727,45 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.58,
-   "dk": 18.5,
-   "over": -101,
-   "under": -126,
+   "p_over": 0.64,
+   "dk": 17.5,
+   "over": -120,
+   "under": -106,
+   "best_over": [
+    -105,
+    "betmgm"
+   ],
+   "best_under": [
+    -105,
+    "espnbet"
+   ],
    "hits": {
     "l5": [
      4,
      5
     ],
     "l10": [
-     5,
+     6,
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 43.8,
-   "win_raw": 53.5,
-   "win_chance": 49.5,
-   "edge": 1.3,
+   "conf": 58.5,
+   "win_raw": 59.7,
+   "win_chance": 51.8,
+   "edge": 2.3,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     3,
+     4,
      5
     ],
     "mid": [
-     2,
+     3,
      5
     ],
     "soft": [
@@ -6809,41 +6789,41 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.758,
-   "dk": 17.5,
-   "over": -103,
-   "under": -124,
+   "p_over": 0.798,
+   "dk": 16.5,
+   "over": -123,
+   "under": -104,
    "best_over": [
-    100,
-    "fanduel"
+    -113,
+    "ballybet"
    ],
    "hits": {
     "l5": [
-     4,
+     5,
      5
     ],
     "l10": [
-     8,
+     9,
      10
     ],
     "l15": [
-     9,
+     11,
      15
     ]
    },
-   "conf": 86.2,
-   "win_raw": 69.5,
+   "conf": 93.6,
+   "win_raw": 77.2,
    "win_chance": 51.8,
-   "edge": 5.2,
+   "edge": 6.2,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
     "tough": [
-     2,
+     3,
      5
     ],
     "mid": [
-     4,
+     5,
      7
     ],
     "soft": [
@@ -6865,17 +6845,17 @@
    "inj_out": [],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.439,
-   "dk": 12.5,
-   "over": -121,
-   "under": -106,
+   "p_over": 0.379,
+   "dk": 13.5,
+   "over": -105,
+   "under": -122,
    "best_over": [
-    -107,
-    "betparx"
+    -104,
+    "fanduel"
    ],
    "best_under": [
-    100,
-    "fanduel"
+    -111,
+    "williamhill_us"
    ],
    "hits": {
     "l5": [
@@ -6883,18 +6863,18 @@
      5
     ],
     "l10": [
-     6,
+     7,
      10
     ],
     "l15": [
-     8,
+     9,
      15
     ]
    },
-   "conf": 43.7,
-   "win_raw": 55.0,
-   "win_chance": 50.4,
-   "edge": -1.0,
+   "conf": 59.7,
+   "win_raw": 61.3,
+   "win_chance": 51.8,
+   "edge": -2.0,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -6903,7 +6883,7 @@
      8
     ],
     "mid": [
-     3,
+     4,
      6
     ],
     "soft": [
@@ -6929,8 +6909,8 @@
    ],
    "p_over": 0.416,
    "dk": 12.5,
-   "over": -114,
-   "under": -112,
+   "over": -108,
+   "under": -118,
    "best_over": [
     -105,
     "betmgm"
@@ -6990,7 +6970,7 @@
    "over": -104,
    "under": -123,
    "best_under": [
-    -122,
+    -120,
     "williamhill_us"
    ],
    "hits": {
@@ -7043,10 +7023,10 @@
    "sched_notes": [],
    "p_over": 0.366,
    "dk": 10.5,
-   "over": -107,
-   "under": -119,
+   "over": -105,
+   "under": -121,
    "best_over": [
-    -102,
+    100,
     "fanduel"
    ],
    "hits": {
@@ -7101,12 +7081,8 @@
    ],
    "p_over": 0.716,
    "dk": 9.5,
-   "over": 100,
-   "under": -127,
-   "best_under": [
-    -115,
-    "betmgm"
-   ],
+   "over": -104,
+   "under": -123,
    "hits": {
     "l5": [
      3,
@@ -7161,7 +7137,7 @@
    "under": 100,
    "best_over": [
     -125,
-    "williamhill_us"
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -7213,15 +7189,11 @@
    "sched_notes": [],
    "p_over": 0.532,
    "dk": 7.5,
-   "over": -112,
-   "under": -114,
+   "over": -109,
+   "under": -117,
    "best_over": [
-    -103,
-    "ballybet"
-   ],
-   "best_under": [
-    -110,
-    "betmgm"
+    -102,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -7271,13 +7243,17 @@
    "inj_out": [],
    "sched": 0.0,
    "sched_notes": [],
-   "p_over": 0.522,
-   "dk": 6.5,
-   "over": -123,
-   "under": -104,
+   "p_over": 0.449,
+   "dk": 7.5,
+   "over": -104,
+   "under": -123,
+   "best_under": [
+    -110,
+    "espnbet"
+   ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -7285,19 +7261,19 @@
      10
     ],
     "l15": [
-     9,
+     7,
      15
     ]
    },
-   "conf": 38.6,
-   "win_raw": 55.3,
-   "win_chance": 50.6,
-   "edge": 0.3,
-   "side": "Over",
+   "conf": 42.5,
+   "win_raw": 51.7,
+   "win_chance": 48.5,
+   "edge": -0.7,
+   "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     6,
+     4,
      9
     ],
     "mid": [
@@ -7305,7 +7281,7 @@
      7
     ],
     "soft": [
-     3,
+     2,
      5
     ]
    }
@@ -7327,10 +7303,10 @@
    ],
    "p_over": 0.636,
    "dk": 5.5,
-   "over": -132,
-   "under": 103,
+   "over": -130,
+   "under": 102,
    "best_over": [
-    -130,
+    -125,
     "espnbet"
    ],
    "hits": {
@@ -7385,14 +7361,14 @@
    ],
    "p_over": 0.5,
    "dk": 5.5,
-   "over": -106,
-   "under": -120,
+   "over": -105,
+   "under": -121,
    "best_over": [
-    102,
+    -102,
     "fanduel"
    ],
    "best_under": [
-    -110,
+    -120,
     "betmgm"
    ],
    "hits": {
@@ -7447,10 +7423,10 @@
    ],
    "p_over": 0.674,
    "dk": 33.5,
-   "over": -115,
-   "under": -114,
+   "over": -118,
+   "under": -112,
    "best_over": [
-    -104,
+    -110,
     "fanduel"
    ],
    "hits": {
@@ -7505,15 +7481,15 @@
    ],
    "p_over": 0.463,
    "dk": 30.5,
-   "over": -120,
-   "under": -110,
+   "over": -115,
+   "under": -114,
    "best_over": [
-    -114,
+    -112,
     "fanduel"
    ],
    "best_under": [
-    -105,
-    "betmgm"
+    -110,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -7565,13 +7541,13 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.345,
-   "dk": 27.5,
-   "over": -111,
-   "under": -119,
-   "best_over": [
-    -105,
-    "betmgm"
+   "p_over": 0.386,
+   "dk": 26.5,
+   "over": -122,
+   "under": -108,
+   "best_under": [
+    -104,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -7587,10 +7563,10 @@
      15
     ]
    },
-   "conf": 63.6,
-   "win_raw": 66.0,
+   "conf": 57.8,
+   "win_raw": 63.5,
    "win_chance": 51.8,
-   "edge": -3.7,
+   "edge": -2.7,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
@@ -7599,7 +7575,7 @@
      5
     ],
     "mid": [
-     5,
+     4,
      7
     ],
     "soft": [
@@ -7628,8 +7604,12 @@
    "over": -116,
    "under": -113,
    "best_over": [
-    -114,
-    "fanduel"
+    -103,
+    "ballybet"
+   ],
+   "best_under": [
+    -110,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -7683,10 +7663,10 @@
    ],
    "p_over": 0.602,
    "dk": 22.5,
-   "over": -122,
-   "under": -108,
+   "over": -117,
+   "under": -112,
    "best_over": [
-    -104,
+    100,
     "ballybet"
    ],
    "hits": {
@@ -7739,17 +7719,17 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.364,
-   "dk": 18.5,
-   "over": -104,
-   "under": -127,
+   "p_over": 0.42,
+   "dk": 17.5,
+   "over": -125,
+   "under": -105,
    "best_over": [
-    106,
-    "ballybet"
+    -115,
+    "betmgm"
    ],
    "best_under": [
-    -125,
-    "espnbet"
+    -102,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -7765,10 +7745,10 @@
      15
     ]
    },
-   "conf": 57.3,
-   "win_raw": 64.8,
+   "conf": 48.3,
+   "win_raw": 61.5,
    "win_chance": 51.8,
-   "edge": -2.4,
+   "edge": -1.4,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -7777,7 +7757,7 @@
      6
     ],
     "mid": [
-     3,
+     2,
      8
     ],
     "soft": [
@@ -7801,10 +7781,14 @@
    "sched_notes": [],
    "p_over": 0.393,
    "dk": 14.5,
-   "over": -109,
-   "under": -120,
+   "over": -122,
+   "under": -107,
+   "best_over": [
+    -120,
+    "espnbet"
+   ],
    "best_under": [
-    -112,
+    -106,
     "fanduel"
    ],
    "hits": {
@@ -7857,13 +7841,17 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.547,
-   "dk": 14.5,
-   "over": -103,
-   "under": -128,
-   "best_under": [
+   "p_over": 0.612,
+   "dk": 13.5,
+   "over": -128,
+   "under": -102,
+   "best_over": [
     -125,
     "espnbet"
+   ],
+   "best_under": [
+    100,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -7879,10 +7867,10 @@
      15
     ]
    },
-   "conf": 40.8,
-   "win_raw": 54.2,
-   "win_chance": 49.9,
-   "edge": 0.7,
+   "conf": 54.7,
+   "win_raw": 58.1,
+   "win_chance": 51.8,
+   "edge": 1.7,
    "side": "Over",
    "tiers": {
     "tonight": "mid",
@@ -7915,11 +7903,15 @@
    "sched_notes": [],
    "p_over": 0.34,
    "dk": 13.5,
-   "over": -110,
-   "under": -119,
+   "over": -107,
+   "under": -123,
    "best_over": [
-    -102,
+    -104,
     "fanduel"
+   ],
+   "best_under": [
+    -120,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -7976,7 +7968,7 @@
    "over": -124,
    "under": -106,
    "best_under": [
-    -102,
+    100,
     "fanduel"
    ],
    "hits": {
@@ -8088,7 +8080,11 @@
    "p_over": 0.63,
    "dk": 43.5,
    "over": -111,
-   "under": -118,
+   "under": -119,
+   "best_over": [
+    -106,
+    "ballybet"
+   ],
    "hits": {
     "l5": [
      4,
@@ -8139,41 +8135,41 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.372,
-   "dk": 31.5,
-   "over": -106,
-   "under": -124,
+   "p_over": 0.415,
+   "dk": 30.5,
+   "over": -125,
+   "under": -106,
    "best_over": [
+    -120,
+    "espnbet"
+   ],
+   "best_under": [
     -105,
     "hardrockbet"
    ],
-   "best_under": [
-    -122,
-    "betparx"
-   ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     7,
+     6,
      10
     ],
     "l15": [
-     11,
+     9,
      15
     ]
    },
-   "conf": 54.2,
-   "win_raw": 67.0,
+   "conf": 41.5,
+   "win_raw": 59.1,
    "win_chance": 51.8,
-   "edge": -2.9,
+   "edge": -1.9,
    "side": "Under",
    "tiers": {
     "tonight": "tough",
     "tough": [
-     5,
+     3,
      6
     ],
     "mid": [
@@ -8181,7 +8177,7 @@
      8
     ],
     "soft": [
-     4,
+     3,
      6
     ]
    }
@@ -8201,10 +8197,14 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.345,
-   "dk": 26.5,
-   "over": -105,
-   "under": -125,
+   "p_over": 0.385,
+   "dk": 25.5,
+   "over": -116,
+   "under": -113,
+   "best_under": [
+    -102,
+    "fanduel"
+   ],
    "hits": {
     "l5": [
      4,
@@ -8219,10 +8219,10 @@
      15
     ]
    },
-   "conf": 64.5,
-   "win_raw": 66.0,
+   "conf": 58.5,
+   "win_raw": 63.6,
    "win_chance": 51.8,
-   "edge": -3.7,
+   "edge": -2.7,
    "side": "Under",
    "tiers": {
     "tonight": "soft",
@@ -8255,10 +8255,18 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.577,
-   "dk": 23.5,
-   "over": -110,
-   "under": -120,
+   "p_over": 0.631,
+   "dk": 22.5,
+   "over": -123,
+   "under": -107,
+   "best_over": [
+    -108,
+    "ballybet"
+   ],
+   "best_under": [
+    -105,
+    "espnbet"
+   ],
    "hits": {
     "l5": [
      4,
@@ -8273,15 +8281,15 @@
      15
     ]
    },
-   "conf": 42.8,
-   "win_raw": 56.0,
-   "win_chance": 51.0,
-   "edge": 1.4,
+   "conf": 51.3,
+   "win_raw": 59.2,
+   "win_chance": 51.8,
+   "edge": 2.4,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     4,
+     5,
      7
     ],
     "mid": [
@@ -8311,8 +8319,12 @@
    ],
    "p_over": 0.759,
    "dk": 22.5,
-   "over": -114,
-   "under": -115,
+   "over": -108,
+   "under": -121,
+   "best_over": [
+    -106,
+    "ballybet"
+   ],
    "best_under": [
     -114,
     "fanduel"
@@ -8367,10 +8379,10 @@
    "sched_notes": [],
    "p_over": 0.396,
    "dk": 19.5,
-   "over": -114,
-   "under": -115,
-   "best_under": [
-    -114,
+   "over": -126,
+   "under": -105,
+   "best_over": [
+    -118,
     "fanduel"
    ],
    "hits": {
@@ -8425,10 +8437,14 @@
    ],
    "p_over": 0.425,
    "dk": 16.5,
-   "over": -107,
-   "under": -123,
+   "over": -104,
+   "under": -127,
    "best_over": [
-    -105,
+    100,
+    "hardrockbet"
+   ],
+   "best_under": [
+    -125,
     "espnbet"
    ],
    "hits": {
@@ -8483,11 +8499,11 @@
    ],
    "p_over": 0.565,
    "dk": 15.5,
-   "over": -116,
-   "under": -114,
+   "over": -111,
+   "under": -119,
    "best_over": [
-    -108,
-    "fanduel"
+    -107,
+    "ballybet"
    ],
    "hits": {
     "l5": [
@@ -8539,13 +8555,13 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.768,
-   "dk": 13.5,
-   "over": -130,
-   "under": -101,
-   "best_over": [
+   "p_over": 0.725,
+   "dk": 14.5,
+   "over": -102,
+   "under": -129,
+   "best_under": [
     -125,
-    "fanduel"
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -8557,19 +8573,19 @@
      10
     ],
     "l15": [
-     10,
+     9,
      15
     ]
    },
-   "conf": 78.9,
-   "win_raw": 72.7,
+   "conf": 78.0,
+   "win_raw": 67.5,
    "win_chance": 51.8,
-   "edge": 5.5,
+   "edge": 4.5,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
     "tough": [
-     5,
+     3,
      9
     ],
     "mid": [
@@ -8597,10 +8613,14 @@
    "sched_notes": [],
    "p_over": 0.436,
    "dk": 13.5,
-   "over": -109,
-   "under": -121,
+   "over": -114,
+   "under": -116,
+   "best_over": [
+    -110,
+    "espnbet"
+   ],
    "best_under": [
-    -114,
+    -106,
     "fanduel"
    ],
    "hits": {
@@ -8653,12 +8673,8 @@
    "sched_notes": [],
    "p_over": 0.324,
    "dk": 13.5,
-   "over": -107,
-   "under": -123,
-   "best_over": [
-    -105,
-    "espnbet"
-   ],
+   "over": -104,
+   "under": -127,
    "best_under": [
     -120,
     "hardrockbet"
@@ -8713,10 +8729,10 @@
    "sched_notes": [],
    "p_over": 0.598,
    "dk": 12.5,
-   "over": -119,
-   "under": -110,
+   "over": -123,
+   "under": -107,
    "best_over": [
-    -114,
+    -112,
     "fanduel"
    ],
    "best_under": [
@@ -8773,15 +8789,15 @@
    "sched_notes": [],
    "p_over": 0.587,
    "dk": 11.5,
-   "over": -116,
-   "under": -113,
+   "over": -110,
+   "under": -119,
    "best_over": [
-    -108,
+    -106,
     "ballybet"
    ],
    "best_under": [
-    100,
-    "betmgm"
+    -114,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -8836,9 +8852,13 @@
    "p_over": 0.528,
    "dk": 9.5,
    "over": -109,
-   "under": -120,
+   "under": -121,
    "best_over": [
-    -104,
+    -105,
+    "betmgm"
+   ],
+   "best_under": [
+    -118,
     "fanduel"
    ],
    "hits": {
@@ -8893,8 +8913,12 @@
    ],
    "p_over": 0.66,
    "dk": 46.5,
-   "over": -111,
-   "under": -118,
+   "over": -115,
+   "under": -114,
+   "best_over": [
+    -110,
+    "espnbet"
+   ],
    "hits": {
     "l5": [
      4,
@@ -8947,14 +8971,14 @@
    ],
    "p_over": 0.43,
    "dk": 37.5,
-   "over": -118,
-   "under": -111,
+   "over": -114,
+   "under": -116,
    "best_over": [
     -112,
     "fanduel"
    ],
    "best_under": [
-    -110,
+    -105,
     "betmgm"
    ],
    "hits": {
@@ -9007,13 +9031,13 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.35,
-   "dk": 31.5,
-   "over": -111,
-   "under": -119,
-   "best_over": [
-    -106,
-    "ballybet"
+   "p_over": 0.388,
+   "dk": 30.5,
+   "over": -119,
+   "under": -110,
+   "best_under": [
+    -105,
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -9029,10 +9053,10 @@
      15
     ]
    },
-   "conf": 61.1,
-   "win_raw": 65.7,
+   "conf": 55.9,
+   "win_raw": 63.4,
    "win_chance": 51.8,
-   "edge": -3.8,
+   "edge": -2.8,
    "side": "Under",
    "tiers": {
     "tonight": "mid",
@@ -9065,13 +9089,13 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.796,
-   "dk": 29.5,
-   "over": -105,
-   "under": -125,
+   "p_over": 0.823,
+   "dk": 28.5,
+   "over": -122,
+   "under": -108,
    "best_over": [
-    -102,
-    "fanduel"
+    -115,
+    "ballybet"
    ],
    "hits": {
     "l5": [
@@ -9083,14 +9107,14 @@
      10
     ],
     "l15": [
-     9,
+     10,
      15
     ]
    },
-   "conf": 89.0,
-   "win_raw": 71.8,
+   "conf": 89.9,
+   "win_raw": 76.0,
    "win_chance": 51.8,
-   "edge": 8.1,
+   "edge": 9.1,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -9103,7 +9127,7 @@
      6
     ],
     "soft": [
-     6,
+     7,
      8
     ]
    }
@@ -9123,10 +9147,14 @@
    "sched_notes": [
     "blowout risk (8.5-pt spread) -0.25%"
    ],
-   "p_over": 0.542,
-   "dk": 28.5,
-   "over": -105,
-   "under": -125,
+   "p_over": 0.594,
+   "dk": 27.5,
+   "over": -119,
+   "under": -110,
+   "best_over": [
+    100,
+    "ballybet"
+   ],
    "hits": {
     "l5": [
      3,
@@ -9141,10 +9169,10 @@
      15
     ]
    },
-   "conf": 29.8,
-   "win_raw": 48.5,
-   "win_chance": 51.6,
-   "edge": 0.8,
+   "conf": 36.5,
+   "win_raw": 51.6,
+   "win_chance": 48.5,
+   "edge": 1.8,
    "side": "Over",
    "tiers": {
     "tonight": "soft",
@@ -9179,14 +9207,14 @@
    ],
    "p_over": 0.426,
    "dk": 21.5,
-   "over": -121,
-   "under": -109,
+   "over": -116,
+   "under": -113,
    "best_over": [
-    -110,
+    100,
     "betmgm"
    ],
    "best_under": [
-    -106,
+    -112,
     "fanduel"
    ],
    "hits": {
@@ -9239,11 +9267,15 @@
    "sched_notes": [],
    "p_over": 0.347,
    "dk": 21.5,
-   "over": -104,
-   "under": -126,
+   "over": -112,
+   "under": -117,
+   "best_over": [
+    -108,
+    "fanduel"
+   ],
    "best_under": [
-    -125,
-    "espnbet"
+    -115,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -9297,11 +9329,11 @@
    ],
    "p_over": 0.563,
    "dk": 18.5,
-   "over": -110,
-   "under": -120,
-   "best_over": [
-    -102,
-    "fanduel"
+   "over": -102,
+   "under": -129,
+   "best_under": [
+    -125,
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -9353,8 +9385,8 @@
    "sched_notes": [],
    "p_over": 0.293,
    "dk": 16.5,
-   "over": -105,
-   "under": -125,
+   "over": -104,
+   "under": -127,
    "best_over": [
     -102,
     "fanduel"
@@ -9418,7 +9450,7 @@
    "over": -118,
    "under": -111,
    "best_over": [
-    -112,
+    -114,
     "fanduel"
    ],
    "best_under": [
@@ -9533,11 +9565,11 @@
    ],
    "p_over": 0.601,
    "dk": 12.5,
-   "over": -114,
+   "over": -115,
    "under": -115,
    "best_over": [
-    -105,
-    "betmgm"
+    -106,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -9591,11 +9623,11 @@
    ],
    "p_over": 0.41,
    "dk": 6.5,
-   "over": -125,
-   "under": -105,
+   "over": -130,
+   "under": -101,
    "best_over": [
     -120,
-    "fanduel"
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -9647,11 +9679,11 @@
    "sched_notes": [],
    "p_over": 0.41,
    "dk": 6.5,
-   "over": -106,
-   "under": -124,
+   "over": -110,
+   "under": -119,
    "best_over": [
-    110,
-    "hardrockbet"
+    108,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -9710,8 +9742,8 @@
     "hardrockbet"
    ],
    "best_under": [
-    -135,
-    "betmgm"
+    -145,
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -9765,15 +9797,15 @@
    ],
    "p_over": 0.538,
    "dk": 5.5,
-   "over": 110,
-   "under": -144,
+   "over": 113,
+   "under": -149,
    "best_over": [
-    115,
+    120,
     "espnbet"
    ],
    "best_under": [
     -127,
-    "betrivers"
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -9827,11 +9859,15 @@
    ],
    "p_over": 0.56,
    "dk": 4.5,
-   "over": -159,
-   "under": 120,
+   "over": -145,
+   "under": 110,
    "best_over": [
-    -129,
+    -127,
     "ballybet"
+   ],
+   "best_under": [
+    115,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -9883,15 +9919,11 @@
    "sched_notes": [],
    "p_over": 0.487,
    "dk": 4.5,
-   "over": -118,
-   "under": -111,
+   "over": -122,
+   "under": -107,
    "best_over": [
     -110,
     "fanatics"
-   ],
-   "best_under": [
-    -108,
-    "betrivers"
    ],
    "hits": {
     "l5": [
@@ -9949,7 +9981,7 @@
    "under": -112,
    "best_over": [
     100,
-    "betmgm"
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -10006,8 +10038,8 @@
    "over": -168,
    "under": 127,
    "best_over": [
-    -145,
-    "espnbet"
+    -140,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -10059,15 +10091,15 @@
    "sched_notes": [],
    "p_over": 0.706,
    "dk": 3.5,
-   "over": -149,
-   "under": 113,
+   "over": -152,
+   "under": 115,
    "best_over": [
-    -148,
-    "ballybet"
+    -150,
+    "espnbet"
    ],
    "best_under": [
-    120,
-    "hardrockbet"
+    124,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -10105,64 +10137,6 @@
    }
   },
   {
-   "player": "Kyrie Irving",
-   "team": "DAL",
-   "opp": "SAS",
-   "game": "SAS@DAL",
-   "stat": "REB",
-   "model": 3.9,
-   "base": 3.9,
-   "matchup": 6.2,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -0.2,
-   "sched_notes": [
-    "blowout risk (8.5-pt spread) -0.25%"
-   ],
-   "p_over": 0.547,
-   "dk": 3.5,
-   "over": -145,
-   "under": 110,
-   "best_over": [
-    -130,
-    "ballybet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "conf": 49.9,
-   "win_raw": 54.2,
-   "win_chance": 49.9,
-   "edge": 0.4,
-   "side": "Over",
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     4,
-     5
-    ],
-    "mid": [
-     2,
-     8
-    ],
-    "soft": [
-     3,
-     4
-    ]
-   }
-  },
-  {
    "player": "Morez Johnson Jr.",
    "team": "DAL",
    "opp": "SAS",
@@ -10179,11 +10153,15 @@
    ],
    "p_over": 0.658,
    "dk": 3.5,
-   "over": -143,
-   "under": 109,
-   "best_under": [
-    120,
+   "over": -146,
+   "under": 111,
+   "best_over": [
+    -135,
     "betmgm"
+   ],
+   "best_under": [
+    115,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -10221,6 +10199,68 @@
    }
   },
   {
+   "player": "Kyrie Irving",
+   "team": "DAL",
+   "opp": "SAS",
+   "game": "SAS@DAL",
+   "stat": "REB",
+   "model": 3.9,
+   "base": 3.9,
+   "matchup": 6.2,
+   "injury": 0.0,
+   "inj_out": [],
+   "sched": -0.2,
+   "sched_notes": [
+    "blowout risk (8.5-pt spread) -0.25%"
+   ],
+   "p_over": 0.547,
+   "dk": 3.5,
+   "over": -140,
+   "under": 106,
+   "best_over": [
+    -127,
+    "ballybet"
+   ],
+   "best_under": [
+    115,
+    "betmgm"
+   ],
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "conf": 49.9,
+   "win_raw": 54.2,
+   "win_chance": 49.9,
+   "edge": 0.4,
+   "side": "Over",
+   "tiers": {
+    "tonight": "soft",
+    "tough": [
+     4,
+     5
+    ],
+    "mid": [
+     2,
+     8
+    ],
+    "soft": [
+     3,
+     4
+    ]
+   }
+  },
+  {
    "player": "De'Aaron Fox",
    "team": "SAS",
    "opp": "DAL",
@@ -10237,14 +10277,14 @@
    ],
    "p_over": 0.506,
    "dk": 3.5,
-   "over": -113,
+   "over": -112,
    "under": -117,
    "best_over": [
-    -110,
-    "hardrockbet"
+    100,
+    "betmgm"
    ],
    "best_under": [
-    -112,
+    -114,
     "fanduel"
    ],
    "hits": {
@@ -10299,9 +10339,13 @@
    "dk": 2.5,
    "over": -123,
    "under": -107,
+   "best_over": [
+    -115,
+    "betmgm"
+   ],
    "best_under": [
-    105,
-    "hardrockbet"
+    102,
+    "betrivers"
    ],
    "hits": {
     "l5": [
@@ -10355,11 +10399,15 @@
    ],
    "p_over": 0.676,
    "dk": 15.5,
-   "over": -118,
-   "under": -112,
+   "over": -113,
+   "under": -117,
    "best_over": [
     -108,
     "fanduel"
+   ],
+   "best_under": [
+    -115,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -10413,10 +10461,10 @@
    ],
    "p_over": 0.467,
    "dk": 13.5,
-   "over": -103,
-   "under": -128,
+   "over": -101,
+   "under": -131,
    "best_over": [
-    100,
+    104,
     "fanduel"
    ],
    "best_under": [
@@ -10475,11 +10523,11 @@
    ],
    "p_over": 0.798,
    "dk": 11.5,
-   "over": -117,
+   "over": -116,
    "under": -113,
    "best_under": [
-    -106,
-    "fanduel"
+    100,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -10533,10 +10581,10 @@
    ],
    "p_over": 0.489,
    "dk": 9.5,
-   "over": -122,
-   "under": -108,
+   "over": -114,
+   "under": -115,
    "best_over": [
-    -104,
+    -103,
     "ballybet"
    ],
    "hits": {
@@ -10598,7 +10646,7 @@
     "espnbet"
    ],
    "best_under": [
-    112,
+    110,
     "fanduel"
    ],
    "hits": {
@@ -10653,11 +10701,11 @@
    ],
    "p_over": 0.54,
    "dk": 8.5,
-   "over": -129,
-   "under": -102,
+   "over": -134,
+   "under": 102,
    "best_over": [
     -122,
-    "fanduel"
+    "ballybet"
    ],
    "hits": {
     "l5": [
@@ -10709,11 +10757,11 @@
    "sched_notes": [],
    "p_over": 0.438,
    "dk": 7.5,
-   "over": -139,
-   "under": 105,
+   "over": -140,
+   "under": 106,
    "best_over": [
-    -125,
-    "hardrockbet"
+    -130,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -10770,8 +10818,12 @@
    "over": -127,
    "under": -103,
    "best_over": [
-    -122,
+    -118,
     "fanduel"
+   ],
+   "best_under": [
+    100,
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -10885,8 +10937,12 @@
    "sched_notes": [],
    "p_over": 0.515,
    "dk": 5.5,
-   "over": -130,
-   "under": -101,
+   "over": -135,
+   "under": 103,
+   "best_over": [
+    -130,
+    "espnbet"
+   ],
    "best_under": [
     105,
     "hardrockbet"
@@ -10941,8 +10997,8 @@
    "sched_notes": [],
    "p_over": 0.347,
    "dk": 5.5,
-   "over": -114,
-   "under": -115,
+   "over": -116,
+   "under": -114,
    "best_under": [
     -110,
     "espnbet"
@@ -10999,15 +11055,11 @@
    ],
    "p_over": 0.264,
    "dk": 3.5,
-   "over": 129,
-   "under": -171,
+   "over": 124,
+   "under": -164,
    "best_over": [
-    140,
+    135,
     "espnbet"
-   ],
-   "best_under": [
-    -165,
-    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -11064,7 +11116,7 @@
    "over": 120,
    "under": -158,
    "best_over": [
-    143,
+    145,
     "ballybet"
    ],
    "best_under": [
@@ -11181,15 +11233,15 @@
    ],
    "p_over": 0.864,
    "dk": 1.5,
-   "over": -179,
+   "over": -178,
    "under": 135,
    "best_over": [
-    -160,
+    -175,
     "betmgm"
    ],
    "best_under": [
-    145,
-    "betrivers"
+    150,
+    "hardrockbet"
    ],
    "hits": {
     "l5": [
@@ -11241,11 +11293,15 @@
    "sched_notes": [],
    "p_over": 0.537,
    "dk": 1.5,
-   "over": -169,
-   "under": 128,
+   "over": -166,
+   "under": 126,
    "best_over": [
     -140,
     "fanduel"
+   ],
+   "best_under": [
+    130,
+    "betrivers"
    ],
    "hits": {
     "l5": [
@@ -11299,15 +11355,15 @@
    ],
    "p_over": 0.669,
    "dk": 1.5,
-   "over": -151,
-   "under": 114,
+   "over": -149,
+   "under": 113,
    "best_over": [
     -140,
     "betmgm"
    ],
    "best_under": [
-    117,
-    "betrivers"
+    118,
+    "fanduel"
    ],
    "hits": {
     "l5": [
@@ -11361,11 +11417,11 @@
    ],
    "p_over": 0.442,
    "dk": 1.5,
-   "over": -123,
-   "under": -107,
-   "best_over": [
-    -112,
-    "fanduel"
+   "over": -113,
+   "under": -117,
+   "best_under": [
+    -109,
+    "williamhill_us"
    ],
    "hits": {
     "l5": [
@@ -11419,8 +11475,8 @@
    ],
    "p_over": 0.475,
    "dk": 1.5,
-   "over": 122,
-   "under": -161,
+   "over": 121,
+   "under": -160,
    "best_over": [
     125,
     "espnbet"
@@ -11465,64 +11521,6 @@
    }
   },
   {
-   "player": "De'Aaron Fox",
-   "team": "SAS",
-   "opp": "DAL",
-   "game": "SAS@DAL",
-   "stat": "3PM",
-   "model": 0.7,
-   "base": 0.7,
-   "matchup": 1.7,
-   "injury": 0.0,
-   "inj_out": [],
-   "sched": -0.2,
-   "sched_notes": [
-    "blowout risk (8.5-pt spread) -0.25%"
-   ],
-   "p_over": 0.156,
-   "dk": 1.5,
-   "over": 169,
-   "under": -226,
-   "best_over": [
-    200,
-    "betmgm"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     12,
-     15
-    ]
-   },
-   "conf": 86.2,
-   "win_raw": 82.6,
-   "win_chance": 51.8,
-   "edge": -0.8,
-   "side": "Under",
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     6,
-     7
-    ],
-    "mid": [
-     4,
-     6
-    ],
-    "soft": [
-     4,
-     7
-    ]
-   }
-  },
-  {
    "player": "Dylan Harper",
    "team": "SAS",
    "opp": "DAL",
@@ -11539,14 +11537,14 @@
    ],
    "p_over": 0.264,
    "dk": 1.5,
-   "over": 172,
-   "under": -230,
+   "over": 166,
+   "under": -222,
    "best_over": [
     175,
     "hardrockbet"
    ],
    "best_under": [
-    -220,
+    -200,
     "betmgm"
    ],
    "hits": {
@@ -11581,6 +11579,68 @@
     "soft": [
      5,
      6
+    ]
+   }
+  },
+  {
+   "player": "De'Aaron Fox",
+   "team": "SAS",
+   "opp": "DAL",
+   "game": "SAS@DAL",
+   "stat": "3PM",
+   "model": 0.7,
+   "base": 0.7,
+   "matchup": 1.7,
+   "injury": 0.0,
+   "inj_out": [],
+   "sched": -0.2,
+   "sched_notes": [
+    "blowout risk (8.5-pt spread) -0.25%"
+   ],
+   "p_over": 0.156,
+   "dk": 1.5,
+   "over": 171,
+   "under": -229,
+   "best_over": [
+    188,
+    "fanduel"
+   ],
+   "best_under": [
+    -225,
+    "espnbet"
+   ],
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "conf": 86.2,
+   "win_raw": 82.6,
+   "win_chance": 51.8,
+   "edge": -0.8,
+   "side": "Under",
+   "tiers": {
+    "tonight": "soft",
+    "tough": [
+     6,
+     7
+    ],
+    "mid": [
+     4,
+     6
+    ],
+    "soft": [
+     4,
+     7
     ]
    }
   },
@@ -11878,7 +11938,7 @@
    "game": "SAS@DAL"
   }
  ],
- "injuries_updated": "12/04 02:00 PM ET",
+ "injuries_updated": "12/04 05:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -14087,295 +14147,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-25T10:00",
-   "games": [
-    {
-     "id": "MIA@PHI",
-     "matchup": "MIA @ PHI",
-     "model_spread": -2.5,
-     "model_total": 231.9,
-     "dk_spread": "-1.5",
-     "dk_total": 237.5
-    },
-    {
-     "id": "CHI@CHA",
-     "matchup": "CHI @ CHA",
-     "model_spread": -1.1,
-     "model_total": 226.4,
-     "dk_spread": "-3.5",
-     "dk_total": 220.5
-    },
-    {
-     "id": "CLE@NYK",
-     "matchup": "CLE @ NYK",
-     "model_spread": -3.7,
-     "model_total": 224.7,
-     "dk_spread": "-3.5",
-     "dk_total": 218.5
-    },
-    {
-     "id": "MIN@OKC",
-     "matchup": "MIN @ OKC",
-     "model_spread": 0.3,
-     "model_total": 224.1,
-     "dk_spread": "-1.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "LAC@MEM",
-     "matchup": "LAC @ MEM",
-     "model_spread": -7.6,
-     "model_total": 229.0,
-     "dk_spread": "-7.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "BKN@MIL",
-     "matchup": "BKN @ MIL",
-     "model_spread": -1.4,
-     "model_total": 229.8,
-     "dk_spread": "-1.5",
-     "dk_total": 232.5
-    },
-    {
-     "id": "PHX@HOU",
-     "matchup": "PHX @ HOU",
-     "model_spread": -5.2,
-     "model_total": 228.2,
-     "dk_spread": "-9.5",
-     "dk_total": 223.5
-    },
-    {
-     "id": "SAC@GSW",
-     "matchup": "SAC @ GSW",
-     "model_spread": -6.3,
-     "model_total": 225.4,
-     "dk_spread": "-6.5",
-     "dk_total": 217.5
-    },
-    {
-     "id": "SAS@POR",
-     "matchup": "SAS @ POR",
-     "model_spread": -0.3,
-     "model_total": 225.7,
-     "dk_spread": "+2.5",
-     "dk_total": 225.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Cam Spencer",
-     "stat": "PA",
-     "model": 24.5,
-     "dk": 14.5,
-     "edge": 10.0
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PRA",
-     "model": 27.1,
-     "dk": 17.5,
-     "edge": 9.6
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PRA",
-     "model": 46.6,
-     "dk": 38.5,
-     "edge": 8.1
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PTS",
-     "model": 17.4,
-     "dk": 9.5,
-     "edge": 7.9
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PR",
-     "model": 20.1,
-     "dk": 12.5,
-     "edge": 7.6
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PR",
-     "model": 41.6,
-     "dk": 34.5,
-     "edge": 7.1
-    },
-    {
-     "player": "Taylor Hendricks",
-     "stat": "PR",
-     "model": 19.2,
-     "dk": 12.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PR",
-     "model": 48.9,
-     "dk": 42.5,
-     "edge": 6.4
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PA",
-     "model": 30.4,
-     "dk": 24.5,
-     "edge": 5.9
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PRA",
-     "model": 52.2,
-     "dk": 46.5,
-     "edge": 5.7
-    },
-    {
-     "player": "James Harden",
-     "stat": "PR",
-     "model": 27.1,
-     "dk": 21.5,
-     "edge": 5.6
-    },
-    {
-     "player": "De'Aaron Fox",
-     "stat": "PA",
-     "model": 15.9,
-     "dk": 21.5,
-     "edge": -5.6
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PR",
-     "model": 23.0,
-     "dk": 17.5,
-     "edge": 5.5
-    },
-    {
-     "player": "De'Anthony Melton",
-     "stat": "PTS",
-     "model": 7.0,
-     "dk": 12.5,
-     "edge": -5.5
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PRA",
-     "model": 42.8,
-     "dk": 37.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Cedric Coward",
-     "stat": "PRA",
-     "model": 33.8,
-     "dk": 28.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PRA",
-     "model": 47.7,
-     "dk": 42.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PTS",
-     "model": 18.6,
-     "dk": 13.5,
-     "edge": 5.1
-    },
-    {
-     "player": "James Harden",
-     "stat": "PRA",
-     "model": 33.6,
-     "dk": 28.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Collin Gillespie",
-     "stat": "PRA",
-     "model": 19.6,
-     "dk": 14.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PTS",
-     "model": 37.5,
-     "dk": 32.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Collin Gillespie",
-     "stat": "PTS",
-     "model": 13.5,
-     "dk": 8.5,
-     "edge": 5.0
-    },
-    {
-     "player": "De'Aaron Fox",
-     "stat": "PRA",
-     "model": 19.5,
-     "dk": 24.5,
-     "edge": -5.0
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PRA",
-     "model": 24.4,
-     "dk": 19.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Josh Giddey",
-     "stat": "RA",
-     "model": 19.4,
-     "dk": 14.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "RA",
-     "model": 21.4,
-     "dk": 16.5,
-     "edge": 4.9
-    },
-    {
-     "player": "James Harden",
-     "stat": "PA",
-     "model": 28.3,
-     "dk": 23.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Josh Hart",
-     "stat": "PR",
-     "model": 12.7,
-     "dk": 17.5,
-     "edge": -4.8
-    },
-    {
-     "player": "Collin Gillespie",
-     "stat": "PR",
-     "model": 16.3,
-     "dk": 11.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PR",
-     "model": 42.2,
-     "dk": 37.5,
-     "edge": 4.7
-    }
-   ]
-  },
   {
    "timestamp": "2026-11-25T14:00",
    "games": [
@@ -31670,6 +31441,255 @@
      "model": 15.5,
      "dk": 12.5,
      "edge": 3.0
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-04T17:00",
+   "games": [
+    {
+     "id": "PHI@ATL",
+     "matchup": "PHI @ ATL",
+     "model_spread": -2.6,
+     "model_total": 226.0,
+     "dk_spread": "+1.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "SAS@DAL",
+     "matchup": "SAS @ DAL",
+     "model_spread": 1.8,
+     "model_total": 224.2,
+     "dk_spread": "+8.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "BOS@DET",
+     "matchup": "BOS @ DET",
+     "model_spread": -1.5,
+     "model_total": 218.2,
+     "dk_spread": "+2.5",
+     "dk_total": 207.5
+    },
+    {
+     "id": "MEM@POR",
+     "matchup": "MEM @ POR",
+     "model_spread": -2.0,
+     "model_total": 225.6,
+     "dk_spread": "-5.5",
+     "dk_total": 224.5
+    }
+   ],
+   "props": [
+    {
+     "player": "Stephon Castle",
+     "stat": "PRA",
+     "model": 37.6,
+     "dk": 28.5,
+     "edge": 9.1
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PA",
+     "model": 31.6,
+     "dk": 23.5,
+     "edge": 8.1
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PTS",
+     "model": 22.7,
+     "dk": 16.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PR",
+     "model": 28.5,
+     "dk": 22.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 52.1,
+     "dk": 46.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PRA",
+     "model": 20.9,
+     "dk": 15.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "PR",
+     "model": 20.8,
+     "dk": 15.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "PTS",
+     "model": 13.6,
+     "dk": 8.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PA",
+     "model": 15.5,
+     "dk": 10.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PA",
+     "model": 38.4,
+     "dk": 33.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PR",
+     "model": 48.3,
+     "dk": 43.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PR",
+     "model": 19.0,
+     "dk": 14.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "PR",
+     "model": 10.9,
+     "dk": 6.5,
+     "edge": 4.4
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PA",
+     "model": 22.6,
+     "dk": 18.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PTS",
+     "model": 34.6,
+     "dk": 30.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PTS",
+     "model": 13.5,
+     "dk": 9.5,
+     "edge": 4.0
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PRA",
+     "model": 28.0,
+     "dk": 24.5,
+     "edge": 3.5
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PR",
+     "model": 28.9,
+     "dk": 25.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "RA",
+     "model": 14.9,
+     "dk": 11.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Jalen Johnson",
+     "stat": "PRA",
+     "model": 37.3,
+     "dk": 40.5,
+     "edge": -3.2
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PRA",
+     "model": 35.7,
+     "dk": 32.5,
+     "edge": 3.2
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PTS",
+     "model": 21.6,
+     "dk": 18.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "PTS",
+     "model": 7.6,
+     "dk": 4.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Naji Marshall",
+     "stat": "PRA",
+     "model": 13.4,
+     "dk": 16.5,
+     "edge": -3.1
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "stat": "PTS",
+     "model": 17.5,
+     "dk": 20.5,
+     "edge": -3.0
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PA",
+     "model": 28.4,
+     "dk": 25.5,
+     "edge": 2.9
+    },
+    {
+     "player": "P.J. Washington",
+     "stat": "PRA",
+     "model": 18.6,
+     "dk": 21.5,
+     "edge": -2.9
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PTS",
+     "model": 16.3,
+     "dk": 13.5,
+     "edge": 2.8
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "stat": "PA",
+     "model": 20.7,
+     "dk": 23.5,
+     "edge": -2.8
+    },
+    {
+     "player": "Kyrie Irving",
+     "stat": "PRA",
+     "model": 27.7,
+     "dk": 30.5,
+     "edge": -2.8
     }
    ]
   }
@@ -52777,14 +52797,14 @@
    "stat": "AST",
    "side": "Over",
    "line": 6.5,
-   "price": 103,
+   "price": -101,
    "model": 9.1,
    "edge": 2.6,
    "edge_pct": 40.0,
    "label": "Stephon Castle Over 6.5 AST",
    "best": [
-    110,
-    "hardrockbet"
+    107,
+    "betrivers"
    ],
    "hits": {
     "l5": [
@@ -52832,32 +52852,32 @@
    "score": 89.9,
    "reasons": [
     "Model projects 9.1 AST vs a line of 6.5 (+2.6, 40% edge)",
-    "Win chance 51.3% vs 49% implied by +103: +4.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge)",
+    "Win chance 51.3% vs 50% implied by -101: +2.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge)",
     "Went over the line in 8 of his last 10 games (5/5 in the last 5)",
     "Averaging 9.2 over the last 5 and 7.4 over the last 15",
     "Minutes steady: 35 per game over the last 5 (32 over the last 15)",
     "Matchup vs DAL: +1.5% to his AST projection from their defense and pace (helps the over)",
     "DAL ranks among the bottom-10 defenses for AST; he went over 6.5 in 5 of 8 games against that tier",
-    "Best price: +110 at Hard Rock (DraftKings +103; the record is graded at DraftKings)",
-    "Not on the injury report at pick time",
-    "Replaced the earlier pick (Onyeka Okongwu Under 2.5 AST), which is no longer playable"
+    "Best price: +107 at BetRivers (DraftKings -101; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 80.2,
    "p_win_raw": 74.8,
    "p_honest": 51.8,
    "p_win": 51.3,
-   "ev": 4.1,
-   "picked_at": "2026-12-04 02:00 PM ET",
+   "ev": 2.1,
+   "picked_at": "2026-12-04 05:00 PM ET",
    "open_line": 6.5,
    "open_price": 103,
+   "first_picked_at": "2026-12-04 02:00 PM ET",
    "close_line": 6.5,
-   "close_price": 103,
-   "close_at": "2026-12-04 02:00 PM ET",
+   "close_price": -101,
+   "close_at": "2026-12-04 05:00 PM ET",
    "clv": {
     "line": 0.0,
-    "price": 0.0,
-    "beat": false,
+    "price": 1.0,
+    "beat": true,
     "final": false
    }
   },
@@ -55538,7 +55558,7 @@
    "stat": "AST",
    "side": "Over",
    "line": 4.5,
-   "price": 106,
+   "price": 112,
    "model": 6.3,
    "edge": 1.8,
    "edge_pct": 40.0,
@@ -55598,12 +55618,12 @@
     "Teammate injury boost: Dean Wade, Jaylen Brown out, +7.2% to his AST projection (extra minutes and usage)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 75.3,
    "p_win_raw": 71.9,
    "p_honest": 51.8,
    "p_win": 51.1,
-   "ev": 5.3
+   "ev": 8.3
   },
   {
    "date": "2026-12-04",
@@ -55682,7 +55702,7 @@
     "Best price: +100 at betPARX (DraftKings -127; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 73.1,
    "p_win_raw": 70.5,
    "p_honest": 51.8,
@@ -55702,14 +55722,14 @@
    "stat": "3PM",
    "side": "Under",
    "line": 3.5,
-   "price": -153,
+   "price": -147,
    "model": 2.1,
    "edge": -1.4,
    "edge_pct": 40.0,
    "label": "Nickeil Alexander-Walker Under 3.5 3PM",
    "best": [
-    -138,
-    "fanduel"
+    -140,
+    "betmgm"
    ],
    "hits": {
     "l5": [
@@ -55763,15 +55783,15 @@
     "Matchup vs PHI: -9.3% to his 3PM projection from their defense and pace (helps the under)",
     "PHI ranks among the top-10 defenses for 3PM; he went under 3.5 in 0 of 3 games against that tier",
     "Teammate injury boost: CJ McCollum out, +5.3% to his 3PM projection (extra minutes and usage)",
-    "Best price: -138 at FanDuel (DraftKings -153; the record is graded at DraftKings)",
+    "Best price: -140 at BetMGM (DraftKings -147; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 83.9,
    "p_win_raw": 77.0,
    "p_honest": 51.8,
    "p_win": 51.4,
-   "ev": -15.0
+   "ev": -13.6
   },
   {
    "date": "2026-12-04",
@@ -55786,14 +55806,14 @@
    "stat": "REB",
    "side": "Over",
    "line": 3.5,
-   "price": -149,
+   "price": -152,
    "model": 4.8,
    "edge": 1.3,
    "edge_pct": 37.1,
    "label": "Keldon Johnson Over 3.5 REB",
    "best": [
-    -148,
-    "ballybet"
+    -150,
+    "espnbet"
    ],
    "hits": {
     "l5": [
@@ -55846,15 +55866,15 @@
     "Minutes steady: 22 per game over the last 5 (24 over the last 15)",
     "Matchup vs DAL: neutral for REB (defense and pace about league average)",
     "DAL ranks among the bottom-10 defenses for REB; he went over 3.5 in 6 of 8 games against that tier",
-    "Best price: -148 at Bally Bet (DraftKings -149; the record is graded at DraftKings)",
+    "Best price: -150 at ESPN BET (DraftKings -152; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 70.6,
    "p_win_raw": 74.3,
    "p_honest": 51.8,
    "p_win": 51.2,
-   "ev": -14.4
+   "ev": -15.1
   },
   {
    "date": "2026-12-04",
@@ -55869,7 +55889,7 @@
    "stat": "AST",
    "side": "Under",
    "line": 1.5,
-   "price": -135,
+   "price": -136,
    "model": 1.1,
    "edge": -0.4,
    "edge_pct": 26.7,
@@ -55929,15 +55949,15 @@
     "Minutes steady: 28 per game over the last 5 (29 over the last 15)",
     "Matchup vs SAS: neutral for AST (defense and pace about league average)",
     "SAS ranks among the middle-10 defenses for AST; he went under 1.5 in 6 of 11 games against that tier",
-    "Best price: -130 at ESPN BET (DraftKings -135; the record is graded at DraftKings)",
+    "Best price: -130 at ESPN BET (DraftKings -136; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
+   "candidates_considered": 85,
    "p_model": 69.9,
    "p_win_raw": 71.3,
    "p_honest": 51.8,
    "p_win": 51.1,
-   "ev": -11.0
+   "ev": -11.3
   },
   {
    "date": "2026-12-04",
@@ -55947,23 +55967,23 @@
    "home": "ATL",
    "away": "PHI",
    "type": "Prop",
-   "player": "Tyrese Maxey",
+   "player": "Anfernee Simons",
    "team": "PHI",
-   "stat": "3PM",
-   "side": "Under",
-   "line": 2.5,
-   "price": -159,
-   "model": 1.9,
-   "edge": -0.6,
-   "edge_pct": 24.0,
-   "label": "Tyrese Maxey Under 2.5 3PM",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 8.5,
+   "price": -113,
+   "model": 10.7,
+   "edge": 2.2,
+   "edge_pct": 25.9,
+   "label": "Anfernee Simons Over 8.5 PTS",
    "best": [
-    -148,
-    "betparx"
+    -106,
+    "fanduel"
    ],
    "hits": {
     "l5": [
-     4,
+     3,
      5
     ],
     "l10": [
@@ -55977,24 +55997,24 @@
    },
    "chart": {
     "vals": [
-     1.0,
-     5.0,
-     4.0,
-     0.0,
-     2.0,
+     12.0,
+     9.0,
+     18.0,
+     18.0,
      3.0,
+     6.0,
+     19.0,
+     9.0,
      0.0,
-     2.0,
-     2.0,
-     1.0
+     13.0
     ],
-    "line": 2.5,
-    "side": "Under",
-    "label": "3PM",
+    "line": 8.5,
+    "side": "Over",
+    "label": "PTS",
     "opps": [
-     "TOR",
      "IND",
      "BKN",
+     "ORL",
      "MIL",
      "POR",
      "MIA",
@@ -56004,31 +56024,31 @@
      "DEN"
     ]
    },
-   "score": 81.7,
+   "score": 80.8,
    "reasons": [
-    "Model projects 1.9 3PM vs a line of 2.5 (-0.6, 24% edge)",
-    "Went under the line in 7 of his last 10 games (4/5 in the last 5)",
-    "Averaging 1.6 over the last 5 and 2.1 over the last 15",
-    "Minutes steady: 33 per game over the last 5 (34 over the last 15)",
-    "Matchup vs ATL: -7.6% to his 3PM projection from their defense and pace (helps the under)",
-    "ATL ranks among the top-10 defenses for 3PM; he went under 2.5 in 4 of 5 games against that tier",
-    "Teammate injury boost: Dean Wade, Jaylen Brown out, +9.3% to his 3PM projection (extra minutes and usage)",
-    "Best price: -148 at betPARX (DraftKings -159; the record is graded at DraftKings)",
+    "Model projects 10.7 PTS vs a line of 8.5 (+2.2, 26% edge)",
+    "Went over the line in 7 of his last 10 games (3/5 in the last 5)",
+    "Averaging 9.4 over the last 5 and 10.0 over the last 15",
+    "Minutes steady: 20 per game over the last 5 (21 over the last 15)",
+    "Matchup vs ATL: -2.8% to his PTS projection from their defense and pace (works against the over)",
+    "ATL ranks among the top-10 defenses for PTS; he went over 8.5 in 3 of 5 games against that tier",
+    "Teammate injury boost: Dean Wade, Jaylen Brown out, +9.1% to his PTS projection (extra minutes and usage)",
+    "Best price: -106 at FanDuel (DraftKings -113; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 84,
-   "p_model": 70.4,
-   "p_win_raw": 66.2,
+   "candidates_considered": 85,
+   "p_model": 63.2,
+   "p_win_raw": 61.9,
    "p_honest": 51.8,
-   "p_win": 50.8,
-   "ev": -17.3
+   "p_win": 50.6,
+   "ev": -4.6
   }
  ],
  "board": {
   "date": "2026-12-04",
-  "qualified": 84,
-  "positive": 9,
-  "top_win": 51.4,
+  "qualified": 85,
+  "positive": 8,
+  "top_win": 51.5,
   "trust": {
    "s": 0.05065286632180117,
    "n": 54,
@@ -56136,101 +56156,41 @@
     "tpm": 2.0
    }
   ],
-  "Nickeil Alexander-Walker|PHI": [
-   {
-    "date": "2026-03-07",
-    "season": "2025-26 Regular Season",
-    "home": true,
-    "min": 36.0,
-    "pts": 24.0,
-    "reb": 2.0,
-    "ast": 6.0,
-    "stl": 1.0,
-    "blk": 0.0,
-    "tpm": 4.0
-   },
+  "VJ Edgecombe|ATL": [
    {
     "date": "2026-02-19",
     "season": "2025-26 Regular Season",
-    "home": false,
-    "min": 33.0,
-    "pts": 14.0,
-    "reb": 3.0,
-    "ast": 4.0,
-    "stl": 3.0,
-    "blk": 0.0,
-    "tpm": 2.0
+    "home": true,
+    "min": 34.0,
+    "pts": 20.0,
+    "reb": 9.0,
+    "ast": 0.0,
+    "stl": 1.0,
+    "blk": 1.0,
+    "tpm": 3.0
    },
    {
     "date": "2025-12-14",
     "season": "2025-26 Regular Season",
-    "home": true,
-    "min": 34.0,
-    "pts": 12.0,
-    "reb": 7.0,
-    "ast": 6.0,
-    "stl": 1.0,
-    "blk": 0.0,
-    "tpm": 2.0
+    "home": false,
+    "min": 39.0,
+    "pts": 26.0,
+    "reb": 6.0,
+    "ast": 2.0,
+    "stl": 0.0,
+    "blk": 1.0,
+    "tpm": 4.0
    },
    {
     "date": "2025-11-30",
     "season": "2025-26 Regular Season",
-    "home": false,
-    "min": 44.0,
-    "pts": 34.0,
-    "reb": 8.0,
-    "ast": 7.0,
-    "stl": 1.0,
-    "blk": 1.0,
-    "tpm": 6.0
-   },
-   {
-    "date": "2025-04-05",
-    "season": "2024-25 Regular Season",
-    "home": false,
-    "min": 27.0,
-    "pts": 7.0,
-    "reb": 2.0,
-    "ast": 5.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "tpm": 0.0
-   },
-   {
-    "date": "2025-03-04",
-    "season": "2024-25 Regular Season",
     "home": true,
-    "min": 27.0,
-    "pts": 20.0,
-    "reb": 3.0,
-    "ast": 3.0,
-    "stl": 2.0,
-    "blk": 0.0,
-    "tpm": 3.0
-   },
-   {
-    "date": "2023-12-20",
-    "season": "2023-24 Regular Season",
-    "home": false,
-    "min": 16.0,
-    "pts": 4.0,
+    "min": 21.0,
+    "pts": 7.0,
     "reb": 2.0,
     "ast": 2.0,
-    "stl": 0.0,
-    "blk": 1.0,
-    "tpm": 0.0
-   },
-   {
-    "date": "2023-11-22",
-    "season": "2023-24 Regular Season",
-    "home": true,
-    "min": 29.0,
-    "pts": 7.0,
-    "reb": 6.0,
-    "ast": 4.0,
-    "stl": 0.0,
-    "blk": 1.0,
+    "stl": 2.0,
+    "blk": 0.0,
     "tpm": 1.0
    }
   ],
@@ -56862,44 +56822,6 @@
     "tpm": 1.0
    }
   ],
-  "VJ Edgecombe|ATL": [
-   {
-    "date": "2026-02-19",
-    "season": "2025-26 Regular Season",
-    "home": true,
-    "min": 34.0,
-    "pts": 20.0,
-    "reb": 9.0,
-    "ast": 0.0,
-    "stl": 1.0,
-    "blk": 1.0,
-    "tpm": 3.0
-   },
-   {
-    "date": "2025-12-14",
-    "season": "2025-26 Regular Season",
-    "home": false,
-    "min": 39.0,
-    "pts": 26.0,
-    "reb": 6.0,
-    "ast": 2.0,
-    "stl": 0.0,
-    "blk": 1.0,
-    "tpm": 4.0
-   },
-   {
-    "date": "2025-11-30",
-    "season": "2025-26 Regular Season",
-    "home": true,
-    "min": 21.0,
-    "pts": 7.0,
-    "reb": 2.0,
-    "ast": 2.0,
-    "stl": 2.0,
-    "blk": 0.0,
-    "tpm": 1.0
-   }
-  ],
   "Zaccharie Risacher|SAS": [
    {
     "date": "2026-11-04",
@@ -57441,6 +57363,104 @@
     "blk": 1.0,
     "tpm": 0.0
    }
+  ],
+  "Nickeil Alexander-Walker|PHI": [
+   {
+    "date": "2026-03-07",
+    "season": "2025-26 Regular Season",
+    "home": true,
+    "min": 36.0,
+    "pts": 24.0,
+    "reb": 2.0,
+    "ast": 6.0,
+    "stl": 1.0,
+    "blk": 0.0,
+    "tpm": 4.0
+   },
+   {
+    "date": "2026-02-19",
+    "season": "2025-26 Regular Season",
+    "home": false,
+    "min": 33.0,
+    "pts": 14.0,
+    "reb": 3.0,
+    "ast": 4.0,
+    "stl": 3.0,
+    "blk": 0.0,
+    "tpm": 2.0
+   },
+   {
+    "date": "2025-12-14",
+    "season": "2025-26 Regular Season",
+    "home": true,
+    "min": 34.0,
+    "pts": 12.0,
+    "reb": 7.0,
+    "ast": 6.0,
+    "stl": 1.0,
+    "blk": 0.0,
+    "tpm": 2.0
+   },
+   {
+    "date": "2025-11-30",
+    "season": "2025-26 Regular Season",
+    "home": false,
+    "min": 44.0,
+    "pts": 34.0,
+    "reb": 8.0,
+    "ast": 7.0,
+    "stl": 1.0,
+    "blk": 1.0,
+    "tpm": 6.0
+   },
+   {
+    "date": "2025-04-05",
+    "season": "2024-25 Regular Season",
+    "home": false,
+    "min": 27.0,
+    "pts": 7.0,
+    "reb": 2.0,
+    "ast": 5.0,
+    "stl": 0.0,
+    "blk": 0.0,
+    "tpm": 0.0
+   },
+   {
+    "date": "2025-03-04",
+    "season": "2024-25 Regular Season",
+    "home": true,
+    "min": 27.0,
+    "pts": 20.0,
+    "reb": 3.0,
+    "ast": 3.0,
+    "stl": 2.0,
+    "blk": 0.0,
+    "tpm": 3.0
+   },
+   {
+    "date": "2023-12-20",
+    "season": "2023-24 Regular Season",
+    "home": false,
+    "min": 16.0,
+    "pts": 4.0,
+    "reb": 2.0,
+    "ast": 2.0,
+    "stl": 0.0,
+    "blk": 1.0,
+    "tpm": 0.0
+   },
+   {
+    "date": "2023-11-22",
+    "season": "2023-24 Regular Season",
+    "home": true,
+    "min": 29.0,
+    "pts": 7.0,
+    "reb": 6.0,
+    "ast": 4.0,
+    "stl": 0.0,
+    "blk": 1.0,
+    "tpm": 1.0
+   }
   ]
  },
  "ladder": {
@@ -57566,91 +57586,91 @@
   "steps": [
    {
     "type": "Prop",
-    "label": "Nickeil Alexander-Walker Under 20.5 PTS",
+    "label": "VJ Edgecombe Over 4.5 AST",
     "game": "PHI@ATL",
     "eid": "401909450",
     "time": "7:00 PM ET",
     "home": "ATL",
     "away": "PHI",
-    "side": "Under",
-    "line": 20.5,
-    "price": -103,
-    "model": 17.5,
-    "edge": -3.0,
-    "edge_pct": 14.6,
+    "side": "Over",
+    "line": 4.5,
+    "price": 112,
+    "model": 6.3,
+    "edge": 1.8,
+    "edge_pct": 40.0,
     "hits": {
      "l5": [
       4,
       5
      ],
      "l10": [
-      9,
+      8,
       10
      ],
      "l15": [
-      11,
+      10,
       15
      ]
     },
     "chart": {
      "vals": [
-      20.0,
-      16.0,
-      20.0,
-      19.0,
-      17.0,
-      27.0,
-      20.0,
-      19.0,
-      17.0,
-      9.0
+      6.0,
+      4.0,
+      6.0,
+      6.0,
+      7.0,
+      5.0,
+      7.0,
+      7.0,
+      7.0,
+      4.0
      ],
-     "line": 20.5,
-     "side": "Under",
-     "label": "PTS",
+     "line": 4.5,
+     "side": "Over",
+     "label": "AST",
      "opps": [
-      "LAL",
-      "CHI",
+      "IND",
+      "BKN",
+      "ORL",
       "MIL",
-      "OKC",
-      "CHA",
-      "DET",
-      "BOS",
-      "NYK",
+      "POR",
       "MIA",
-      "IND"
+      "IND",
+      "HOU",
+      "MEM",
+      "DEN"
      ]
     },
     "reasons": [
-     "Model projects 17.5 PTS vs a line of 20.5 (-3, 15% edge)",
-     "Went under the line in 9 of his last 10 games (4/5 in the last 5)",
-     "Averaging 18.4 over the last 5 and 20.3 over the last 15",
-     "Minutes steady: 30 per game over the last 5 (32 over the last 15)",
-     "Matchup vs PHI: -1.8% to his PTS projection from their defense and pace (helps the under)",
-     "PHI ranks among the top-10 defenses for PTS; he went under 20.5 in 2 of 6 games against that tier",
-     "Teammate injury boost: CJ McCollum out, +6% to his PTS projection (extra minutes and usage)",
+     "Model projects 6.3 AST vs a line of 4.5 (+1.8, 40% edge)",
+     "Went over the line in 8 of his last 10 games (4/5 in the last 5)",
+     "Averaging 6.0 over the last 5 and 5.3 over the last 15",
+     "Minutes steady: 33 per game over the last 5 (34 over the last 15)",
+     "Matchup vs ATL: +2.7% to his AST projection from their defense and pace (helps the over)",
+     "ATL ranks among the middle-10 defenses for AST; he went over 4.5 in 6 of 11 games against that tier",
+     "Teammate injury boost: Dean Wade, Jaylen Brown out, +7.2% to his AST projection (extra minutes and usage)",
      "Not on the injury report at pick time"
     ],
-    "p_win": 51.2,
-    "p_model": 74.9,
-    "ev": 0.9,
-    "score": 72.2,
+    "p_win": 51.1,
+    "p_model": 75.3,
+    "ev": 8.3,
+    "score": 87.2,
     "best": null,
-    "player": "Nickeil Alexander-Walker",
-    "team": "ATL",
-    "stat": "PTS",
+    "player": "VJ Edgecombe",
+    "team": "PHI",
+    "stat": "AST",
     "date": "2026-12-04",
     "attempt": 15,
     "day": 1,
     "stake": 10,
-    "to_win": 9.71,
-    "picked_at": "2026-12-04 02:00 PM ET",
-    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 51.2% to win, +0.9% expected value Replaced the earlier pick (De'Aaron Fox Under 12.5 PTS), which is no longer playable.",
-    "open_line": 20.5,
-    "open_price": -103,
-    "close_line": 20.5,
-    "close_price": -103,
-    "close_at": "2026-12-04 02:00 PM ET",
+    "to_win": 11.2,
+    "picked_at": "2026-12-04 05:00 PM ET",
+    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 51.1% to win, +8.3% expected value Replaced the earlier pick (Nickeil Alexander-Walker Under 20.5 PTS), which is no longer playable.",
+    "open_line": 4.5,
+    "open_price": 112,
+    "close_line": 4.5,
+    "close_price": 112,
+    "close_at": "2026-12-04 05:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 0.0,
@@ -67627,22 +67647,12 @@
  },
  "credits": {
   "limit": 250,
-  "used_today": 55,
-  "remaining": 18736,
-  "allowed_now": 122,
+  "used_today": 74,
+  "remaining": 18653,
+  "allowed_now": 103,
   "skipped": [],
-  "slot": "morning",
+  "slot": "pretip",
   "calls": [
-   {
-    "time": "10:00 AM",
-    "call": "balance check",
-    "cost": 0
-   },
-   {
-    "time": "10:00 AM",
-    "call": "game lines",
-    "cost": 3
-   },
    {
     "time": "10:00 AM",
     "call": "event list",
@@ -67717,12 +67727,37 @@
     "time": "02:00 PM",
     "call": "alt lines PHI@ATL",
     "cost": 4
+   },
+   {
+    "time": "05:00 PM",
+    "call": "balance check",
+    "cost": 0
+   },
+   {
+    "time": "05:00 PM",
+    "call": "game lines",
+    "cost": 3
+   },
+   {
+    "time": "05:00 PM",
+    "call": "event list",
+    "cost": 0
+   },
+   {
+    "time": "05:00 PM",
+    "call": "props PHI@ATL",
+    "cost": 8
+   },
+   {
+    "time": "05:00 PM",
+    "call": "props SAS@DAL",
+    "cost": 8
    }
   ],
   "history": [
    {
     "date": "2026-12-04",
-    "used": 28,
+    "used": 55,
     "limit": 250
    },
    {
@@ -67792,7 +67827,7 @@
    }
   ],
   "days_to_reset": 31,
-  "month_used": 55,
+  "month_used": 74,
   "month_limit": 5500
  },
  "futures": {
@@ -67986,11 +68021,11 @@
   "summary": {
    "All": {
     "Model bet": {
-     "bets": 6806,
+     "bets": 6805,
      "won": 3275,
      "lost": 3376,
      "push": 90,
-     "pending": 65,
+     "pending": 64,
      "units": -563.82
     },
     "Pick of the Day": {
@@ -68028,11 +68063,11 @@
    },
    "2026-12": {
     "Model bet": {
-     "bets": 781,
+     "bets": 780,
      "won": 376,
      "lost": 332,
      "push": 8,
-     "pending": 65,
+     "pending": 64,
      "units": -4.84
     },
     "Pick of the Day": {
@@ -68171,16 +68206,16 @@
     "game": "MEM @ POR",
     "market": "Spread",
     "type": "Spread",
-    "pick": "MEM +4.5",
+    "pick": "MEM +5.5",
     "player": null,
     "team": "MEM",
     "opp": "POR",
     "stat": "Spread",
     "dir": "Cover",
-    "line": 4.5,
-    "price": -105,
+    "line": 5.5,
+    "price": -119,
     "model": -2.0,
-    "edge": -2.5,
+    "edge": -3.5,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -68188,7 +68223,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model -2.0 vs DraftKings 4.5 (edge -2.5)"
+    "why": "Model -2.0 vs DraftKings 5.5 (edge -3.5)"
    },
    {
     "id": "model|2026-12-05|MEM @ POR|Total",
@@ -68230,7 +68265,7 @@
     "stat": "AST",
     "dir": "Over",
     "line": 6.5,
-    "price": 103,
+    "price": -101,
     "model": 9.1,
     "edge": 2.6,
     "edge_pct": 40.0,
@@ -68241,13 +68276,13 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model projects 9.1 AST vs a line of 6.5 (+2.6, 40% edge) | Win chance 51.3% vs 49% implied by +103: +4.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge) | Went over the line in 8 of his last 10 games (5/5 in the last 5) | Averaging 9.2 over the last 5 and 7.4 over the last 15 | Minutes steady: 35 per game over the last 5 (32 over the last 15) | Matchup vs DAL: +1.5% to his AST projection from their defense and pace (helps the over) | DAL ranks among the bottom-10 defenses for AST; he went over 6.5 in 5 of 8 games against that tier | Best price: +110 at Hard Rock (DraftKings +103; the record is graded at DraftKings) | Not on the injury report at pick time | Replaced the earlier pick (Onyeka Okongwu Under 2.5 AST), which is no longer playable",
-    "picked_at": "2026-12-04 02:00 PM ET",
+    "why": "Model projects 9.1 AST vs a line of 6.5 (+2.6, 40% edge) | Win chance 51.3% vs 50% implied by -101: +2.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge) | Went over the line in 8 of his last 10 games (5/5 in the last 5) | Averaging 9.2 over the last 5 and 7.4 over the last 15 | Minutes steady: 35 per game over the last 5 (32 over the last 15) | Matchup vs DAL: +1.5% to his AST projection from their defense and pace (helps the over) | DAL ranks among the bottom-10 defenses for AST; he went over 6.5 in 5 of 8 games against that tier | Best price: +107 at BetRivers (DraftKings -101; the record is graded at DraftKings) | Not on the injury report at pick time",
+    "picked_at": "2026-12-04 05:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
-     "price": 0.0,
-     "beat": false,
+     "price": 1.0,
+     "beat": true,
      "final": false
     },
     "open": [
@@ -68256,7 +68291,7 @@
     ],
     "close": [
      6.5,
-     103
+     -101
     ]
    },
    {
@@ -68265,32 +68300,32 @@
     "date": "2026-12-04",
     "game": "PHI@ATL",
     "market": "Prop",
-    "pick": "Nickeil Alexander-Walker Under 20.5 PTS",
+    "pick": "VJ Edgecombe Over 4.5 AST",
     "type": "Prop",
-    "player": "Nickeil Alexander-Walker",
-    "team": "ATL",
-    "opp": "PHI",
-    "stat": "PTS",
-    "dir": "Under",
-    "line": 20.5,
-    "price": -103,
-    "model": 17.5,
-    "edge": -3.0,
-    "edge_pct": 14.6,
+    "player": "VJ Edgecombe",
+    "team": "PHI",
+    "opp": "ATL",
+    "stat": "AST",
+    "dir": "Over",
+    "line": 4.5,
+    "price": 112,
+    "model": 6.3,
+    "edge": 1.8,
+    "edge_pct": 40.0,
     "best": null,
-    "confidence": 72.2,
+    "confidence": 87.2,
     "attempt": 15,
     "day": 1,
     "stake": 10,
-    "to_win": 9.71,
+    "to_win": 11.2,
     "bankroll_after": null,
-    "win_chance": 51.2,
+    "win_chance": 51.1,
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Highest win chance on the board at a ladder-friendly price: 51.2% to win, +0.9% expected value Replaced the earlier pick (De'Aaron Fox Under 12.5 PTS), which is no longer playable. | Model projects 17.5 PTS vs a line of 20.5 (-3, 15% edge) | Went under the line in 9 of his last 10 games (4/5 in the last 5) | Averaging 18.4 over the last 5 and 20.3 over the last 15 | Minutes steady: 30 per game over the last 5 (32 over the last 15) | Matchup vs PHI: -1.8% to his PTS projection from their defense and pace (helps the under) | PHI ranks among the top-10 defenses for PTS; he went under 20.5 in 2 of 6 games against that tier | Teammate injury boost: CJ McCollum out, +6% to his PTS projection (extra minutes and usage) | Not on the injury report at pick time",
-    "picked_at": "2026-12-04 02:00 PM ET",
+    "why": "Highest win chance on the board at a ladder-friendly price: 51.1% to win, +8.3% expected value Replaced the earlier pick (Nickeil Alexander-Walker Under 20.5 PTS), which is no longer playable. | Model projects 6.3 AST vs a line of 4.5 (+1.8, 40% edge) | Went over the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 6.0 over the last 5 and 5.3 over the last 15 | Minutes steady: 33 per game over the last 5 (34 over the last 15) | Matchup vs ATL: +2.7% to his AST projection from their defense and pace (helps the over) | ATL ranks among the middle-10 defenses for AST; he went over 4.5 in 6 of 11 games against that tier | Teammate injury boost: Dean Wade, Jaylen Brown out, +7.2% to his AST projection (extra minutes and usage) | Not on the injury report at pick time",
+    "picked_at": "2026-12-04 05:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -68299,12 +68334,12 @@
      "final": false
     },
     "open": [
-     20.5,
-     -103
+     4.5,
+     112
     ],
     "close": [
-     20.5,
-     -103
+     4.5,
+     112
     ]
    },
    {
@@ -68555,7 +68590,7 @@
     "stat": "Spread",
     "dir": "Cover",
     "line": 1.5,
-    "price": -115,
+    "price": -119,
     "model": 2.6,
     "edge": 4.1,
     "confidence": null,
@@ -68633,7 +68668,7 @@
     "stat": "AST",
     "dir": "Over",
     "line": 5.5,
-    "price": -139,
+    "price": -133,
     "model": 6.6,
     "edge": 1.1,
     "confidence": 75.4,
@@ -68659,7 +68694,7 @@
     "stat": "PTS",
     "dir": "Under",
     "line": 20.5,
-    "price": -103,
+    "price": -117,
     "model": 17.5,
     "edge": -3.0,
     "confidence": 72.2,
@@ -68685,7 +68720,7 @@
     "stat": "PTS",
     "dir": "Over",
     "line": 18.5,
-    "price": -106,
+    "price": -102,
     "model": 21.6,
     "edge": 3.1,
     "confidence": 70.5,
@@ -68704,24 +68739,24 @@
     "game": "PHI @ ATL",
     "market": "Player Prop",
     "type": "Prop",
-    "pick": "VJ Edgecombe Over 14.5 PTS",
+    "pick": "VJ Edgecombe Over 13.5 PTS",
     "player": "VJ Edgecombe",
     "team": "PHI",
     "opp": "ATL",
     "stat": "PTS",
     "dir": "Over",
-    "line": 14.5,
-    "price": 100,
+    "line": 13.5,
+    "price": -127,
     "model": 16.3,
-    "edge": 1.8,
-    "confidence": 44.3,
-    "win_chance": 49.9,
+    "edge": 2.8,
+    "confidence": 69.4,
+    "win_chance": 51.8,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 16.3 vs DraftKings 14.5 (edge 1.8)"
+    "why": "Model 16.3 vs DraftKings 13.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-04|PHI @ ATL|Aaron Wiggins|PTS",
@@ -68737,7 +68772,7 @@
     "stat": "PTS",
     "dir": "Over",
     "line": 11.5,
-    "price": 101,
+    "price": -103,
     "model": 12.5,
     "edge": 1.0,
     "confidence": 42.2,
@@ -68763,7 +68798,7 @@
     "stat": "PTS",
     "dir": "Over",
     "line": 9.5,
-    "price": -113,
+    "price": -120,
     "model": 11.8,
     "edge": 2.3,
     "confidence": 79.3,
@@ -68789,7 +68824,7 @@
     "stat": "PTS",
     "dir": "Over",
     "line": 8.5,
-    "price": -111,
+    "price": -113,
     "model": 10.7,
     "edge": 2.2,
     "confidence": 80.8,
@@ -68815,7 +68850,7 @@
     "stat": "PA",
     "dir": "Over",
     "line": 18.5,
-    "price": -116,
+    "price": -112,
     "model": 22.6,
     "edge": 4.1,
     "confidence": 72.0,
@@ -68841,7 +68876,7 @@
     "stat": "PA",
     "dir": "Over",
     "line": 13.5,
-    "price": -102,
+    "price": -107,
     "model": 14.7,
     "edge": 1.2,
     "confidence": 42.6,
@@ -68860,24 +68895,24 @@
     "game": "PHI @ ATL",
     "market": "Player Prop",
     "type": "Prop",
-    "pick": "Anfernee Simons Over 10.5 PA",
+    "pick": "Anfernee Simons Over 9.5 PA",
     "player": "Anfernee Simons",
     "team": "PHI",
     "opp": "ATL",
     "stat": "PA",
     "dir": "Over",
-    "line": 10.5,
-    "price": -101,
+    "line": 9.5,
+    "price": -126,
     "model": 12.1,
-    "edge": 1.6,
-    "confidence": 56.8,
-    "win_chance": 51.3,
+    "edge": 2.6,
+    "confidence": 74.3,
+    "win_chance": 51.8,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 12.1 vs DraftKings 10.5 (edge 1.6)"
+    "why": "Model 12.1 vs DraftKings 9.5 (edge 2.6)"
    },
    {
     "id": "model|2026-12-04|PHI @ ATL|LeBron James|PR",
@@ -68904,32 +68939,6 @@
     "actual": null,
     "units": null,
     "why": "Model 28.9 vs DraftKings 25.5 (edge 3.4)"
-   },
-   {
-    "id": "model|2026-12-04|PHI @ ATL|Nickeil Alexander-Walker|PR",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "PHI @ ATL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Nickeil Alexander-Walker Under 24.5 PR",
-    "player": "Nickeil Alexander-Walker",
-    "team": "ATL",
-    "opp": "PHI",
-    "stat": "PR",
-    "dir": "Under",
-    "line": 24.5,
-    "price": -116,
-    "model": 21.0,
-    "edge": -3.5,
-    "confidence": 67.9,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 21.0 vs DraftKings 24.5 (edge -3.5)"
    },
    {
     "id": "model|2026-12-04|PHI @ ATL|Dominick Barlow|PR",
@@ -68964,24 +68973,24 @@
     "game": "PHI @ ATL",
     "market": "Player Prop",
     "type": "Prop",
-    "pick": "Luguentz Dort Over 12.5 PR",
+    "pick": "Luguentz Dort Over 13.5 PR",
     "player": "Luguentz Dort",
     "team": "ATL",
     "opp": "PHI",
     "stat": "PR",
     "dir": "Over",
-    "line": 12.5,
-    "price": -126,
+    "line": 13.5,
+    "price": -103,
     "model": 15.5,
-    "edge": 3.0,
-    "confidence": 75.3,
-    "win_chance": 51.8,
+    "edge": 2.0,
+    "confidence": 58.8,
+    "win_chance": 51.6,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 15.5 vs DraftKings 12.5 (edge 3.0)"
+    "why": "Model 15.5 vs DraftKings 13.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-04|PHI @ ATL|VJ Edgecombe|PRA",
@@ -68990,24 +68999,24 @@
     "game": "PHI @ ATL",
     "market": "Player Prop",
     "type": "Prop",
-    "pick": "VJ Edgecombe Over 25.5 PRA",
+    "pick": "VJ Edgecombe Over 24.5 PRA",
     "player": "VJ Edgecombe",
     "team": "PHI",
     "opp": "ATL",
     "stat": "PRA",
     "dir": "Over",
-    "line": 25.5,
-    "price": -103,
+    "line": 24.5,
+    "price": -117,
     "model": 28.0,
-    "edge": 2.5,
-    "confidence": 42.4,
-    "win_chance": 50.1,
+    "edge": 3.5,
+    "confidence": 60.5,
+    "win_chance": 51.8,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 28.0 vs DraftKings 25.5 (edge 2.5)"
+    "why": "Model 28.0 vs DraftKings 24.5 (edge 3.5)"
    },
    {
     "id": "model|2026-12-04|PHI @ ATL|Dyson Daniels|REB",
@@ -69023,7 +69032,7 @@
     "stat": "REB",
     "dir": "Over",
     "line": 8.5,
-    "price": 105,
+    "price": 101,
     "model": 9.8,
     "edge": 1.3,
     "confidence": 61.4,
@@ -69049,7 +69058,7 @@
     "stat": "RA",
     "dir": "Over",
     "line": 14.5,
-    "price": -102,
+    "price": -106,
     "model": 16.1,
     "edge": 1.6,
     "confidence": 49.2,
@@ -69075,7 +69084,7 @@
     "stat": "RA",
     "dir": "Over",
     "line": 10.5,
-    "price": -118,
+    "price": -106,
     "model": 11.8,
     "edge": 1.3,
     "confidence": 59.9,
@@ -69127,7 +69136,7 @@
     "stat": "PTS",
     "dir": "Over",
     "line": 30.5,
-    "price": -113,
+    "price": -117,
     "model": 34.6,
     "edge": 4.1,
     "confidence": 59.0,
@@ -69146,24 +69155,24 @@
     "game": "SAS @ DAL",
     "market": "Player Prop",
     "type": "Prop",
-    "pick": "Kyrie Irving Under 22.5 PTS",
+    "pick": "Kyrie Irving Under 21.5 PTS",
     "player": "Kyrie Irving",
     "team": "DAL",
     "opp": "SAS",
     "stat": "PTS",
     "dir": "Under",
-    "line": 22.5,
-    "price": -124,
+    "line": 21.5,
+    "price": -111,
     "model": 18.9,
-    "edge": -3.6,
-    "confidence": 68.2,
+    "edge": -2.6,
+    "confidence": 61.2,
     "win_chance": 51.8,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 18.9 vs DraftKings 22.5 (edge -3.6)"
+    "why": "Model 18.9 vs DraftKings 21.5 (edge -2.6)"
    },
    {
     "id": "model|2026-12-04|SAS @ DAL|Naji Marshall|PTS",
@@ -69179,7 +69188,7 @@
     "stat": "PTS",
     "dir": "Under",
     "line": 10.5,
-    "price": -119,
+    "price": -121,
     "model": 8.8,
     "edge": -1.7,
     "confidence": 55.7,
@@ -69231,7 +69240,7 @@
     "stat": "PA",
     "dir": "Over",
     "line": 33.5,
-    "price": -115,
+    "price": -118,
     "model": 38.4,
     "edge": 4.9,
     "confidence": 57.5,
@@ -69242,58 +69251,6 @@
     "actual": null,
     "units": null,
     "why": "Model 38.4 vs DraftKings 33.5 (edge 4.9)"
-   },
-   {
-    "id": "model|2026-12-04|SAS @ DAL|Kyrie Irving|PA",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "SAS @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 27.5 PA",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "SAS",
-    "stat": "PA",
-    "dir": "Under",
-    "line": 27.5,
-    "price": -119,
-    "model": 23.8,
-    "edge": -3.7,
-    "confidence": 63.6,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 23.8 vs DraftKings 27.5 (edge -3.7)"
-   },
-   {
-    "id": "model|2026-12-04|SAS @ DAL|De'Aaron Fox|PA",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "SAS @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "De'Aaron Fox Under 18.5 PA",
-    "player": "De'Aaron Fox",
-    "team": "SAS",
-    "opp": "DAL",
-    "stat": "PA",
-    "dir": "Under",
-    "line": 18.5,
-    "price": -127,
-    "model": 16.1,
-    "edge": -2.4,
-    "confidence": 57.3,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 16.1 vs DraftKings 18.5 (edge -2.4)"
    },
    {
     "id": "model|2026-12-04|SAS @ DAL|Naji Marshall|PA",
@@ -69309,7 +69266,7 @@
     "stat": "PA",
     "dir": "Under",
     "line": 13.5,
-    "price": -119,
+    "price": -123,
     "model": 11.3,
     "edge": -2.2,
     "confidence": 55.9,
@@ -69374,32 +69331,6 @@
     "why": "Model 48.3 vs DraftKings 43.5 (edge 4.8)"
    },
    {
-    "id": "model|2026-12-04|SAS @ DAL|Kyrie Irving|PR",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "SAS @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 26.5 PR",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "SAS",
-    "stat": "PR",
-    "dir": "Under",
-    "line": 26.5,
-    "price": -125,
-    "model": 22.8,
-    "edge": -3.7,
-    "confidence": 64.5,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 22.8 vs DraftKings 26.5 (edge -3.7)"
-   },
-   {
     "id": "model|2026-12-04|SAS @ DAL|Stephon Castle|PR",
     "source": "Model bet",
     "date": "2026-12-04",
@@ -69413,7 +69344,7 @@
     "stat": "PR",
     "dir": "Over",
     "line": 22.5,
-    "price": -114,
+    "price": -108,
     "model": 28.5,
     "edge": 6.0,
     "confidence": 82.6,
@@ -69439,7 +69370,7 @@
     "stat": "PR",
     "dir": "Under",
     "line": 13.5,
-    "price": -123,
+    "price": -127,
     "model": 11.0,
     "edge": -2.5,
     "confidence": 59.9,
@@ -69465,7 +69396,7 @@
     "stat": "PR",
     "dir": "Over",
     "line": 11.5,
-    "price": -116,
+    "price": -110,
     "model": 12.7,
     "edge": 1.2,
     "confidence": 49.0,
@@ -69491,7 +69422,7 @@
     "stat": "PRA",
     "dir": "Over",
     "line": 46.5,
-    "price": -111,
+    "price": -115,
     "model": 52.1,
     "edge": 5.6,
     "confidence": 52.8,
@@ -69504,56 +69435,30 @@
     "why": "Model 52.1 vs DraftKings 46.5 (edge 5.6)"
    },
    {
-    "id": "model|2026-12-04|SAS @ DAL|Kyrie Irving|PRA",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "SAS @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kyrie Irving Under 31.5 PRA",
-    "player": "Kyrie Irving",
-    "team": "DAL",
-    "opp": "SAS",
-    "stat": "PRA",
-    "dir": "Under",
-    "line": 31.5,
-    "price": -119,
-    "model": 27.7,
-    "edge": -3.8,
-    "confidence": 61.1,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 27.7 vs DraftKings 31.5 (edge -3.8)"
-   },
-   {
     "id": "model|2026-12-04|SAS @ DAL|Stephon Castle|PRA",
     "source": "Model bet",
     "date": "2026-12-04",
     "game": "SAS @ DAL",
     "market": "Player Prop",
     "type": "Prop",
-    "pick": "Stephon Castle Over 29.5 PRA",
+    "pick": "Stephon Castle Over 28.5 PRA",
     "player": "Stephon Castle",
     "team": "SAS",
     "opp": "DAL",
     "stat": "PRA",
     "dir": "Over",
-    "line": 29.5,
-    "price": -105,
+    "line": 28.5,
+    "price": -122,
     "model": 37.6,
-    "edge": 8.1,
-    "confidence": 89.0,
+    "edge": 9.1,
+    "confidence": 89.9,
     "win_chance": 51.8,
     "price_book": "draftkings",
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 37.6 vs DraftKings 29.5 (edge 8.1)"
+    "why": "Model 37.6 vs DraftKings 28.5 (edge 9.1)"
    },
    {
     "id": "model|2026-12-04|SAS @ DAL|Naji Marshall|PRA",
@@ -69569,7 +69474,7 @@
     "stat": "PRA",
     "dir": "Under",
     "line": 16.5,
-    "price": -125,
+    "price": -127,
     "model": 13.4,
     "edge": -3.1,
     "confidence": 60.4,
@@ -69647,7 +69552,7 @@
     "stat": "REB",
     "dir": "Over",
     "line": 12.5,
-    "price": -114,
+    "price": -115,
     "model": 13.6,
     "edge": 1.1,
     "confidence": 40.6,
@@ -69699,7 +69604,7 @@
     "stat": "REB",
     "dir": "Over",
     "line": 3.5,
-    "price": -143,
+    "price": -146,
     "model": 4.5,
     "edge": 1.0,
     "confidence": 79.8,
@@ -69725,7 +69630,7 @@
     "stat": "RA",
     "dir": "Over",
     "line": 15.5,
-    "price": -118,
+    "price": -113,
     "model": 17.5,
     "edge": 2.0,
     "confidence": 62.6,
@@ -69751,7 +69656,7 @@
     "stat": "RA",
     "dir": "Over",
     "line": 11.5,
-    "price": -117,
+    "price": -116,
     "model": 14.9,
     "edge": 3.4,
     "confidence": 87.2,
@@ -69803,7 +69708,7 @@
     "stat": "RA",
     "dir": "Under",
     "line": 5.5,
-    "price": -115,
+    "price": -114,
     "model": 4.6,
     "edge": -0.9,
     "confidence": 60.6,
@@ -69829,7 +69734,7 @@
     "stat": "3PM",
     "dir": "Under",
     "line": 3.5,
-    "price": -171,
+    "price": -164,
     "model": 2.6,
     "edge": -0.9,
     "confidence": 84.4,
@@ -69840,32 +69745,6 @@
     "actual": null,
     "units": null,
     "why": "Model 2.6 vs DraftKings 3.5 (edge -0.9)"
-   },
-   {
-    "id": "model|2026-12-04|PHI @ ATL|Total",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "PHI @ ATL",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Under 227.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Under",
-    "line": 227.5,
-    "price": -112,
-    "model": 226.0,
-    "edge": -1.5,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 226.0 vs DraftKings 227.5 (edge -1.5)"
    },
    {
     "id": "model|2026-12-04|PHI @ ATL|LeBron James|PA",
@@ -69907,7 +69786,7 @@
     "stat": "PR",
     "dir": "Over",
     "line": 10.5,
-    "price": -111,
+    "price": -116,
     "model": 11.6,
     "edge": 1.1,
     "confidence": 44.5,
@@ -69933,7 +69812,7 @@
     "stat": "PR",
     "dir": "Over",
     "line": 9.5,
-    "price": -132,
+    "price": -121,
     "model": 10.5,
     "edge": 1.0,
     "confidence": 48.3,
@@ -69959,7 +69838,7 @@
     "stat": "PRA",
     "dir": "Over",
     "line": 14.5,
-    "price": -106,
+    "price": -110,
     "model": 16.1,
     "edge": 1.6,
     "confidence": 51.0,
@@ -69985,7 +69864,7 @@
     "stat": "REB",
     "dir": "Over",
     "line": 5.5,
-    "price": -138,
+    "price": -144,
     "model": 7.1,
     "edge": 1.6,
     "confidence": 78.0,
@@ -69996,32 +69875,6 @@
     "actual": null,
     "units": null,
     "why": "Model 7.1 vs DraftKings 5.5 (edge 1.6)"
-   },
-   {
-    "id": "model|2026-12-04|SAS @ DAL|Stephon Castle|PTS",
-    "source": "Model bet",
-    "date": "2026-12-04",
-    "game": "SAS @ DAL",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Stephon Castle Over 17.5 PTS",
-    "player": "Stephon Castle",
-    "team": "SAS",
-    "opp": "DAL",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 17.5,
-    "price": -103,
-    "model": 22.7,
-    "edge": 5.2,
-    "confidence": 86.2,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 22.7 vs DraftKings 17.5 (edge 5.2)"
    },
    {
     "id": "model|2026-12-04|SAS @ DAL|Stephon Castle|PA",
@@ -70063,7 +69916,7 @@
     "stat": "PA",
     "dir": "Under",
     "line": 14.5,
-    "price": -120,
+    "price": -107,
     "model": 12.7,
     "edge": -1.8,
     "confidence": 61.8,
@@ -70089,7 +69942,7 @@
     "stat": "PR",
     "dir": "Over",
     "line": 12.5,
-    "price": -119,
+    "price": -123,
     "model": 14.5,
     "edge": 2.0,
     "confidence": 60.0,
@@ -70115,7 +69968,7 @@
     "stat": "PRA",
     "dir": "Under",
     "line": 21.5,
-    "price": -126,
+    "price": -117,
     "model": 18.6,
     "edge": -2.9,
     "confidence": 60.0,
@@ -70126,6 +69979,162 @@
     "actual": null,
     "units": null,
     "why": "Model 18.6 vs DraftKings 21.5 (edge -2.9)"
+   },
+   {
+    "id": "model|2026-12-04|PHI @ ATL|LeBron James|PRA",
+    "source": "Model bet",
+    "date": "2026-12-04",
+    "game": "PHI @ ATL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "LeBron James Over 32.5 PRA",
+    "player": "LeBron James",
+    "team": "PHI",
+    "opp": "ATL",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 32.5,
+    "price": -126,
+    "model": 35.7,
+    "edge": 3.2,
+    "confidence": 48.0,
+    "win_chance": 50.1,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 35.7 vs DraftKings 32.5 (edge 3.2)"
+   },
+   {
+    "id": "model|2026-12-04|SAS @ DAL|Dylan Harper|PTS",
+    "source": "Model bet",
+    "date": "2026-12-04",
+    "game": "SAS @ DAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Dylan Harper Over 17.5 PTS",
+    "player": "Dylan Harper",
+    "team": "SAS",
+    "opp": "DAL",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 17.5,
+    "price": -120,
+    "model": 19.8,
+    "edge": 2.3,
+    "confidence": 58.5,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 19.8 vs DraftKings 17.5 (edge 2.3)"
+   },
+   {
+    "id": "model|2026-12-04|SAS @ DAL|P.J. Washington|PTS",
+    "source": "Model bet",
+    "date": "2026-12-04",
+    "game": "SAS @ DAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "P.J. Washington Under 13.5 PTS",
+    "player": "P.J. Washington",
+    "team": "DAL",
+    "opp": "SAS",
+    "stat": "PTS",
+    "dir": "Under",
+    "line": 13.5,
+    "price": -122,
+    "model": 11.5,
+    "edge": -2.0,
+    "confidence": 59.7,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 11.5 vs DraftKings 13.5 (edge -2.0)"
+   },
+   {
+    "id": "model|2026-12-04|SAS @ DAL|Devin Vassell|PA",
+    "source": "Model bet",
+    "date": "2026-12-04",
+    "game": "SAS @ DAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Devin Vassell Over 13.5 PA",
+    "player": "Devin Vassell",
+    "team": "SAS",
+    "opp": "DAL",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 13.5,
+    "price": -128,
+    "model": 15.2,
+    "edge": 1.7,
+    "confidence": 54.7,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 15.2 vs DraftKings 13.5 (edge 1.7)"
+   },
+   {
+    "id": "model|2026-12-04|SAS @ DAL|Dylan Harper|PR",
+    "source": "Model bet",
+    "date": "2026-12-04",
+    "game": "SAS @ DAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Dylan Harper Over 22.5 PR",
+    "player": "Dylan Harper",
+    "team": "SAS",
+    "opp": "DAL",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 22.5,
+    "price": -123,
+    "model": 24.9,
+    "edge": 2.4,
+    "confidence": 51.3,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 24.9 vs DraftKings 22.5 (edge 2.4)"
+   },
+   {
+    "id": "model|2026-12-04|SAS @ DAL|Julian Champagnie|PR",
+    "source": "Model bet",
+    "date": "2026-12-04",
+    "game": "SAS @ DAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Julian Champagnie Over 14.5 PR",
+    "player": "Julian Champagnie",
+    "team": "SAS",
+    "opp": "DAL",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 14.5,
+    "price": -102,
+    "model": 19.0,
+    "edge": 4.5,
+    "confidence": 78.0,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 19.0 vs DraftKings 14.5 (edge 4.5)"
    },
    {
     "id": "potd|2026-12-03",
@@ -77336,6 +77345,32 @@
     "actual": "6 PR",
     "units": -1.0,
     "why": "Model 12.8 vs DraftKings 10.5 (edge 2.3)"
+   },
+   {
+    "id": "model|2026-12-02|LAL @ NOP|Matisse Thybulle|PR",
+    "source": "Model bet",
+    "date": "2026-12-02",
+    "game": "LAL @ NOP",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Matisse Thybulle Over 8.5 PR",
+    "player": "Matisse Thybulle",
+    "team": "LAL",
+    "opp": "NOP",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 8.5,
+    "price": -103,
+    "model": 10.9,
+    "edge": 2.4,
+    "confidence": 75.2,
+    "win_chance": 50.1,
+    "price_book": "draftkings",
+    "result": "L",
+    "status": "Lost",
+    "actual": "3 PR",
+    "units": -1.0,
+    "why": "Model 10.9 vs DraftKings 8.5 (edge 2.4)"
    },
    {
     "id": "potd|2026-12-01",
