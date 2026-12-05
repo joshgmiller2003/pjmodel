@@ -1,6 +1,6 @@
 {
- "date": "2026-12-04",
- "used_today": 74,
+ "date": "2026-12-05",
+ "used_today": 28,
  "calls": [
   {
    "time": "10:00 AM",
@@ -19,12 +19,12 @@
   },
   {
    "time": "10:00 AM",
-   "call": "props PHI@ATL",
+   "call": "props BOS@DET",
    "cost": 8
   },
   {
    "time": "10:00 AM",
-   "call": "props SAS@DAL",
+   "call": "props MEM@POR",
    "cost": 8
   },
   {
@@ -39,82 +39,22 @@
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines SAS@DAL",
+   "call": "alt lines BOS@DET",
    "cost": 4
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines PHI@ATL",
+   "call": "alt lines MEM@POR",
    "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props PHI@ATL",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props SAS@DAL",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines SAS@DAL",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines PHI@ATL",
-   "cost": 4
-  },
-  {
-   "time": "05:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "05:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props PHI@ATL",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props SAS@DAL",
-   "cost": 8
   }
  ],
- "remaining": 18653,
+ "remaining": 18390,
  "history": [
+  {
+   "date": "2026-12-05",
+   "used": 28,
+   "limit": 250
+  },
   {
    "date": "2026-12-04",
    "used": 74,
@@ -273,7 +213,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 31,
- "month_used": 74,
+ "days_to_reset": 30,
+ "month_used": 102,
  "month_limit": 5500
 }

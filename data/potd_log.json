@@ -2,6 +2,81 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-12-05",
+   "eid": "401909452",
+   "game": "BOS@DET",
+   "time": "7:30 PM ET",
+   "home": "DET",
+   "away": "BOS",
+   "type": "Moneyline",
+   "team": "DET",
+   "side": "Win",
+   "line": 0,
+   "price": 181,
+   "model": 55.0,
+   "edge": 19.4,
+   "edge_pct": null,
+   "label": "DET ML",
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     -20,
+     12,
+     13,
+     -3,
+     -10,
+     18,
+     15,
+     -7,
+     13,
+     8
+    ],
+    "line": 0,
+    "side": "Over",
+    "label": "DET margin"
+   },
+   "score": 80.8,
+   "reasons": [
+    "Model gives DET a 55% chance to win; +181 implies 36% (19.4-point edge)",
+    "Win chance 50.2% vs 36% implied by +181: +41.1% expected value (raw model said 57%; past picks went 26-29, so it trusts 3% of the model's edge)",
+    "Expected value: +54.6% per unit at +181",
+    "DET won 6 of their last 10 (4/5 in the last 5)",
+    "BOS on 2 days rest",
+    "DET on 2 days rest"
+   ],
+   "candidates_considered": 57,
+   "p_model": 55.0,
+   "p_win_raw": 57.0,
+   "p_honest": 50.0,
+   "p_win": 50.2,
+   "ev": 41.1,
+   "picked_at": "2026-12-05 10:00 AM ET",
+   "open_line": 0,
+   "open_price": 181,
+   "close_line": 0,
+   "close_price": 181,
+   "close_at": "2026-12-05 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-12-04",
    "eid": "401909451",
    "game": "SAS@DAL",
@@ -95,8 +170,12 @@
     "line": 0.0,
     "price": 1.0,
     "beat": true,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "L",
+   "actual": "4 AST",
+   "units": -1.0,
+   "graded_at": "2026-12-05 10:00 AM ET"
   },
   {
    "date": "2026-12-03",

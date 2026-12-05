@@ -2,8 +2,105 @@
  "start": 10,
  "goal": 1000,
  "attempt": 15,
- "bankroll": 10,
+ "bankroll": 21.2,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Sam Hauser Over 6.5 PTS",
+   "game": "BOS@DET",
+   "eid": "401909452",
+   "time": "7:30 PM ET",
+   "home": "DET",
+   "away": "BOS",
+   "side": "Over",
+   "line": 6.5,
+   "price": -102,
+   "model": 7.7,
+   "edge": 1.2,
+   "edge_pct": 18.5,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     8.0,
+     12.0,
+     9.0,
+     14.0,
+     3.0,
+     4.0,
+     8.0,
+     8.0,
+     6.0,
+     9.0
+    ],
+    "line": 6.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "DAL",
+     "ORL",
+     "DEN",
+     "SAC",
+     "GSW",
+     "WAS",
+     "ATL",
+     "SAS",
+     "DAL",
+     "CHA"
+    ]
+   },
+   "reasons": [
+    "Model projects 7.7 PTS vs a line of 6.5 (+1.2, 18% edge)",
+    "Went over the line in 7 of his last 10 games (3/5 in the last 5)",
+    "Averaging 7.0 over the last 5 and 8.5 over the last 15",
+    "Minutes steady: 21 per game over the last 5 (22 over the last 15)",
+    "Matchup vs DET: -3.5% to his PTS projection from their defense and pace (works against the over)",
+    "DET ranks among the middle-10 defenses for PTS; he went over 6.5 in 4 of 6 games against that tier",
+    "Best price: +100 at Hard Rock (DraftKings -102; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 50.6,
+   "p_model": 64.1,
+   "ev": 0.2,
+   "score": 71.7,
+   "best": [
+    100,
+    "hardrockbet"
+   ],
+   "player": "Sam Hauser",
+   "team": "BOS",
+   "stat": "PTS",
+   "date": "2026-12-05",
+   "attempt": 15,
+   "day": 2,
+   "stake": 21.2,
+   "to_win": 20.78,
+   "picked_at": "2026-12-05 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 50.6% to win, +0.2% expected value",
+   "open_line": 6.5,
+   "open_price": -102,
+   "close_line": 6.5,
+   "close_price": -102,
+   "close_at": "2026-12-05 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "VJ Edgecombe Over 4.5 AST",
@@ -98,7 +195,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-04 08:30 PM ET"
+   "locked_at": "2026-12-04 08:30 PM ET",
+   "result": "W",
+   "actual": "6 AST",
+   "units": 1.12,
+   "graded_at": "2026-12-05 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 21.2
   },
   {
    "type": "Prop",
