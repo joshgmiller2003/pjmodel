@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:00:37Z",
+ "generated_at": "2026-12-05T00:00:37Z",
  "season": "2026-27",
  "games": [
   {
@@ -11805,10 +11805,10 @@
    "game": "SAS@DAL"
   },
   {
-   "player": "Jalen Duren",
+   "player": "Ebuka Okorie",
    "team": "DET",
    "status": "Out",
-   "reason": "Left Ankle",
+   "reason": "Left Oblique",
    "game": "BOS@DET"
   },
   {
@@ -11819,10 +11819,10 @@
    "game": "BOS@DET"
   },
   {
-   "player": "Ebuka Okorie",
+   "player": "Jalen Duren",
    "team": "DET",
    "status": "Out",
-   "reason": "Left Oblique",
+   "reason": "Left Ankle",
    "game": "BOS@DET"
   },
   {
@@ -11938,7 +11938,7 @@
    "game": "SAS@DAL"
   }
  ],
- "injuries_updated": "12/04 05:00 PM ET",
+ "injuries_updated": "12/04 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -14147,295 +14147,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-25T14:00",
-   "games": [
-    {
-     "id": "MIA@PHI",
-     "matchup": "MIA @ PHI",
-     "model_spread": -2.5,
-     "model_total": 231.9,
-     "dk_spread": "-1.5",
-     "dk_total": 237.5
-    },
-    {
-     "id": "CHI@CHA",
-     "matchup": "CHI @ CHA",
-     "model_spread": -1.1,
-     "model_total": 226.4,
-     "dk_spread": "-3.5",
-     "dk_total": 219.5
-    },
-    {
-     "id": "CLE@NYK",
-     "matchup": "CLE @ NYK",
-     "model_spread": -3.7,
-     "model_total": 224.7,
-     "dk_spread": "-1.5",
-     "dk_total": 216.5
-    },
-    {
-     "id": "MIN@OKC",
-     "matchup": "MIN @ OKC",
-     "model_spread": 0.3,
-     "model_total": 224.1,
-     "dk_spread": "-1.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "LAC@MEM",
-     "matchup": "LAC @ MEM",
-     "model_spread": -7.6,
-     "model_total": 229.0,
-     "dk_spread": "-7.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "BKN@MIL",
-     "matchup": "BKN @ MIL",
-     "model_spread": -1.4,
-     "model_total": 229.8,
-     "dk_spread": "-1.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "PHX@HOU",
-     "matchup": "PHX @ HOU",
-     "model_spread": -5.2,
-     "model_total": 228.2,
-     "dk_spread": "-9.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "SAC@GSW",
-     "matchup": "SAC @ GSW",
-     "model_spread": -6.3,
-     "model_total": 225.4,
-     "dk_spread": "-6.5",
-     "dk_total": 216.5
-    },
-    {
-     "id": "SAS@POR",
-     "matchup": "SAS @ POR",
-     "model_spread": -0.3,
-     "model_total": 225.7,
-     "dk_spread": "+2.5",
-     "dk_total": 225.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Cam Spencer",
-     "stat": "PA",
-     "model": 24.5,
-     "dk": 14.5,
-     "edge": 10.0
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PRA",
-     "model": 27.1,
-     "dk": 17.5,
-     "edge": 9.6
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PTS",
-     "model": 17.4,
-     "dk": 9.5,
-     "edge": 7.9
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PR",
-     "model": 20.1,
-     "dk": 12.5,
-     "edge": 7.6
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PRA",
-     "model": 42.8,
-     "dk": 35.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Taylor Hendricks",
-     "stat": "PR",
-     "model": 19.2,
-     "dk": 12.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PRA",
-     "model": 52.2,
-     "dk": 45.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PA",
-     "model": 39.0,
-     "dk": 32.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PR",
-     "model": 48.9,
-     "dk": 42.5,
-     "edge": 6.4
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PRA",
-     "model": 28.6,
-     "dk": 22.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PRA",
-     "model": 47.5,
-     "dk": 41.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PR",
-     "model": 35.1,
-     "dk": 29.5,
-     "edge": 5.6
-    },
-    {
-     "player": "James Harden",
-     "stat": "PR",
-     "model": 27.1,
-     "dk": 21.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PR",
-     "model": 23.0,
-     "dk": 17.5,
-     "edge": 5.5
-    },
-    {
-     "player": "De'Anthony Melton",
-     "stat": "PTS",
-     "model": 7.0,
-     "dk": 12.5,
-     "edge": -5.5
-    },
-    {
-     "player": "James Harden",
-     "stat": "PTS",
-     "model": 21.9,
-     "dk": 16.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PR",
-     "model": 25.8,
-     "dk": 20.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "RA",
-     "model": 21.8,
-     "dk": 16.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Cedric Coward",
-     "stat": "PRA",
-     "model": 33.8,
-     "dk": 28.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PRA",
-     "model": 47.7,
-     "dk": 42.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PTS",
-     "model": 18.6,
-     "dk": 13.5,
-     "edge": 5.1
-    },
-    {
-     "player": "James Harden",
-     "stat": "PRA",
-     "model": 33.6,
-     "dk": 28.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Collin Gillespie",
-     "stat": "PRA",
-     "model": 19.6,
-     "dk": 14.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PTS",
-     "model": 37.5,
-     "dk": 32.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Collin Gillespie",
-     "stat": "PTS",
-     "model": 13.5,
-     "dk": 8.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PRA",
-     "model": 24.4,
-     "dk": 19.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PR",
-     "model": 42.4,
-     "dk": 37.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Josh Hart",
-     "stat": "PR",
-     "model": 13.6,
-     "dk": 18.5,
-     "edge": -4.9
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PTS",
-     "model": 31.3,
-     "dk": 26.5,
-     "edge": 4.8
-    },
-    {
-     "player": "James Harden",
-     "stat": "PA",
-     "model": 28.3,
-     "dk": 23.5,
-     "edge": 4.8
-    }
-   ]
-  },
   {
    "timestamp": "2026-11-25T17:00",
    "games": [
@@ -31446,6 +31157,255 @@
   },
   {
    "timestamp": "2026-12-04T17:00",
+   "games": [
+    {
+     "id": "PHI@ATL",
+     "matchup": "PHI @ ATL",
+     "model_spread": -2.6,
+     "model_total": 226.0,
+     "dk_spread": "+1.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "SAS@DAL",
+     "matchup": "SAS @ DAL",
+     "model_spread": 1.8,
+     "model_total": 224.2,
+     "dk_spread": "+8.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "BOS@DET",
+     "matchup": "BOS @ DET",
+     "model_spread": -1.5,
+     "model_total": 218.2,
+     "dk_spread": "+2.5",
+     "dk_total": 207.5
+    },
+    {
+     "id": "MEM@POR",
+     "matchup": "MEM @ POR",
+     "model_spread": -2.0,
+     "model_total": 225.6,
+     "dk_spread": "-5.5",
+     "dk_total": 224.5
+    }
+   ],
+   "props": [
+    {
+     "player": "Stephon Castle",
+     "stat": "PRA",
+     "model": 37.6,
+     "dk": 28.5,
+     "edge": 9.1
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PA",
+     "model": 31.6,
+     "dk": 23.5,
+     "edge": 8.1
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PTS",
+     "model": 22.7,
+     "dk": 16.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PR",
+     "model": 28.5,
+     "dk": 22.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 52.1,
+     "dk": 46.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PRA",
+     "model": 20.9,
+     "dk": 15.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "PR",
+     "model": 20.8,
+     "dk": 15.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "PTS",
+     "model": 13.6,
+     "dk": 8.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PA",
+     "model": 15.5,
+     "dk": 10.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PA",
+     "model": 38.4,
+     "dk": 33.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PR",
+     "model": 48.3,
+     "dk": 43.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PR",
+     "model": 19.0,
+     "dk": 14.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "PR",
+     "model": 10.9,
+     "dk": 6.5,
+     "edge": 4.4
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PA",
+     "model": 22.6,
+     "dk": 18.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PTS",
+     "model": 34.6,
+     "dk": 30.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PTS",
+     "model": 13.5,
+     "dk": 9.5,
+     "edge": 4.0
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PRA",
+     "model": 28.0,
+     "dk": 24.5,
+     "edge": 3.5
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PR",
+     "model": 28.9,
+     "dk": 25.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "RA",
+     "model": 14.9,
+     "dk": 11.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Jalen Johnson",
+     "stat": "PRA",
+     "model": 37.3,
+     "dk": 40.5,
+     "edge": -3.2
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PRA",
+     "model": 35.7,
+     "dk": 32.5,
+     "edge": 3.2
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PTS",
+     "model": 21.6,
+     "dk": 18.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "PTS",
+     "model": 7.6,
+     "dk": 4.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Naji Marshall",
+     "stat": "PRA",
+     "model": 13.4,
+     "dk": 16.5,
+     "edge": -3.1
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "stat": "PTS",
+     "model": 17.5,
+     "dk": 20.5,
+     "edge": -3.0
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PA",
+     "model": 28.4,
+     "dk": 25.5,
+     "edge": 2.9
+    },
+    {
+     "player": "P.J. Washington",
+     "stat": "PRA",
+     "model": 18.6,
+     "dk": 21.5,
+     "edge": -2.9
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PTS",
+     "model": 16.3,
+     "dk": 13.5,
+     "edge": 2.8
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "stat": "PA",
+     "model": 20.7,
+     "dk": 23.5,
+     "edge": -2.8
+    },
+    {
+     "player": "Kyrie Irving",
+     "stat": "PRA",
+     "model": 27.7,
+     "dk": 30.5,
+     "edge": -2.8
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-04T19:00",
    "games": [
     {
      "id": "PHI@ATL",
@@ -52867,13 +52827,13 @@
    "p_honest": 51.8,
    "p_win": 51.3,
    "ev": 2.1,
-   "picked_at": "2026-12-04 05:00 PM ET",
+   "picked_at": "2026-12-04 07:00 PM ET",
    "open_line": 6.5,
    "open_price": 103,
    "first_picked_at": "2026-12-04 02:00 PM ET",
    "close_line": 6.5,
    "close_price": -101,
-   "close_at": "2026-12-04 05:00 PM ET",
+   "close_at": "2026-12-04 07:00 PM ET",
    "clv": {
     "line": 0.0,
     "price": 1.0,
@@ -57664,13 +57624,14 @@
     "day": 1,
     "stake": 10,
     "to_win": 11.2,
-    "picked_at": "2026-12-04 05:00 PM ET",
-    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 51.1% to win, +8.3% expected value Replaced the earlier pick (Nickeil Alexander-Walker Under 20.5 PTS), which is no longer playable.",
+    "picked_at": "2026-12-04 07:00 PM ET",
+    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 51.1% to win, +8.3% expected value",
     "open_line": 4.5,
     "open_price": 112,
+    "first_picked_at": "2026-12-04 05:00 PM ET",
     "close_line": 4.5,
     "close_price": 112,
-    "close_at": "2026-12-04 05:00 PM ET",
+    "close_at": "2026-12-04 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 0.0,
@@ -67651,7 +67612,7 @@
   "remaining": 18653,
   "allowed_now": 103,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "10:00 AM",
@@ -67757,7 +67718,7 @@
   "history": [
    {
     "date": "2026-12-04",
-    "used": 55,
+    "used": 74,
     "limit": 250
    },
    {
@@ -68277,7 +68238,7 @@
     "actual": null,
     "units": null,
     "why": "Model projects 9.1 AST vs a line of 6.5 (+2.6, 40% edge) | Win chance 51.3% vs 50% implied by -101: +2.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge) | Went over the line in 8 of his last 10 games (5/5 in the last 5) | Averaging 9.2 over the last 5 and 7.4 over the last 15 | Minutes steady: 35 per game over the last 5 (32 over the last 15) | Matchup vs DAL: +1.5% to his AST projection from their defense and pace (helps the over) | DAL ranks among the bottom-10 defenses for AST; he went over 6.5 in 5 of 8 games against that tier | Best price: +107 at BetRivers (DraftKings -101; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-04 05:00 PM ET",
+    "picked_at": "2026-12-04 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -68324,8 +68285,8 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Highest win chance on the board at a ladder-friendly price: 51.1% to win, +8.3% expected value Replaced the earlier pick (Nickeil Alexander-Walker Under 20.5 PTS), which is no longer playable. | Model projects 6.3 AST vs a line of 4.5 (+1.8, 40% edge) | Went over the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 6.0 over the last 5 and 5.3 over the last 15 | Minutes steady: 33 per game over the last 5 (34 over the last 15) | Matchup vs ATL: +2.7% to his AST projection from their defense and pace (helps the over) | ATL ranks among the middle-10 defenses for AST; he went over 4.5 in 6 of 11 games against that tier | Teammate injury boost: Dean Wade, Jaylen Brown out, +7.2% to his AST projection (extra minutes and usage) | Not on the injury report at pick time",
-    "picked_at": "2026-12-04 05:00 PM ET",
+    "why": "Highest win chance on the board at a ladder-friendly price: 51.1% to win, +8.3% expected value | Model projects 6.3 AST vs a line of 4.5 (+1.8, 40% edge) | Went over the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 6.0 over the last 5 and 5.3 over the last 15 | Minutes steady: 33 per game over the last 5 (34 over the last 15) | Matchup vs ATL: +2.7% to his AST projection from their defense and pace (helps the over) | ATL ranks among the middle-10 defenses for AST; he went over 4.5 in 6 of 11 games against that tier | Teammate injury boost: Dean Wade, Jaylen Brown out, +7.2% to his AST projection (extra minutes and usage) | Not on the injury report at pick time",
+    "picked_at": "2026-12-04 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
