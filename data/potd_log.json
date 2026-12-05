@@ -14,15 +14,12 @@
    "stat": "PTS",
    "side": "Over",
    "line": 9.5,
-   "price": -102,
+   "price": 100,
    "model": 12.0,
    "edge": 2.5,
    "edge_pct": 26.3,
    "label": "Neemias Queta Over 9.5 PTS",
-   "best": [
-    100,
-    "fanduel"
-   ],
+   "best": null,
    "hits": {
     "l5": [
      5,
@@ -69,31 +66,30 @@
    "score": 89.9,
    "reasons": [
     "Model projects 12 PTS vs a line of 9.5 (+2.5, 26% edge)",
-    "Win chance 51% vs 50% implied by -102: +1% expected value (raw model said 69.8%; past picks went 27-29, so it trusts 5% of the model's edge)",
+    "Win chance 51% vs 50% implied by +100: +2% expected value (raw model said 69.8%; past picks went 27-29, so it trusts 5% of the model's edge)",
     "Went over the line in 8 of his last 10 games (5/5 in the last 5)",
     "Averaging 13.6 over the last 5 and 11.4 over the last 15",
     "Minutes steady: 25 per game over the last 5 (25 over the last 15)",
     "Matchup vs DET: -3.7% to his PTS projection from their defense and pace (works against the over)",
     "DET ranks among the top-10 defenses for PTS; he went over 9.5 in 3 of 7 games against that tier",
-    "Best price: +100 at FanDuel (DraftKings -102; the record is graded at DraftKings)",
-    "Not on the injury report at pick time",
-    "Replaced the earlier pick (DET ML) because this one scores clearly higher"
+    "Not on the injury report at pick time"
    ],
-   "candidates_considered": 60,
+   "candidates_considered": 57,
    "p_model": 71.9,
    "p_win_raw": 69.8,
    "p_honest": 51.8,
    "p_win": 51.0,
-   "ev": 1.0,
-   "picked_at": "2026-12-05 02:00 PM ET",
+   "ev": 2.0,
+   "picked_at": "2026-12-05 05:00 PM ET",
    "open_line": 9.5,
    "open_price": -102,
+   "first_picked_at": "2026-12-05 02:00 PM ET",
    "close_line": 9.5,
-   "close_price": -102,
-   "close_at": "2026-12-05 02:00 PM ET",
+   "close_price": 100,
+   "close_at": "2026-12-05 05:00 PM ET",
    "clv": {
     "line": 0.0,
-    "price": 0.0,
+    "price": -0.5,
     "beat": false,
     "final": false
    }

@@ -6,7 +6,7 @@
  "steps": [
   {
    "type": "Parlay",
-   "label": "Paul Reed Jr 6+ PTS + Jrue Holiday 10+ PTS",
+   "label": "Paul Reed Jr 4+ REB + Donovan Clingan 10+ REB",
    "game": "BOS@DET / MEM@POR",
    "eid": "401909452",
    "time": "7:30 PM ET",
@@ -14,44 +14,44 @@
    "away": "BOS",
    "side": null,
    "line": null,
-   "price": -188,
+   "price": -176,
    "reasons": [
-    "Leg 1: Paul Reed Jr 6+ PTS (-462): 90.2% to win. Alt line 6+ PTS at -462: our chance 90.2% vs the book's 82.2% (+9.8% expected value)",
-    "Leg 2: Jrue Holiday 10+ PTS (-385): 82.7% to win. Alt line 10+ PTS at -385: our chance 82.7% vs the book's 79.4% (+4.2% expected value)"
+    "Leg 1: Paul Reed Jr 4+ REB (-574): 90.5% to win. Alt line 4+ REB at -574: our chance 90.5% vs the book's 85.2% (+6.3% expected value)",
+    "Leg 2: Donovan Clingan 10+ REB (-297): 76% to win. Alt line 10+ REB at -297: our chance 76% vs the book's 74.8% (+1.6% expected value)"
    ],
-   "p_win": 74.6,
-   "p_model": 74.6,
-   "ev": 14.3,
-   "score": 82.7,
+   "p_win": 68.8,
+   "p_model": 68.8,
+   "ev": 8.0,
+   "score": 76.0,
    "legs": [
     {
      "type": "Prop",
-     "label": "Paul Reed Jr 6+ PTS",
+     "label": "Paul Reed Jr 4+ REB",
      "game": "BOS@DET",
      "eid": "401909452",
      "time": "7:30 PM ET",
      "home": "DET",
      "away": "BOS",
      "side": "Over",
-     "line": 5.5,
-     "price": -462,
-     "model": 10.7,
+     "line": 3.5,
+     "price": -574,
+     "model": 6.7,
      "chart": {
       "vals": [
-       13.0,
+       11.0,
        9.0,
-       10.0,
-       17.0,
-       8.0,
-       16.0,
-       9.0,
-       14.0,
-       16.0,
-       9.0
+       6.0,
+       7.0,
+       7.0,
+       5.0,
+       6.0,
+       7.0,
+       4.0,
+       7.0
       ],
-      "line": 5.5,
+      "line": 3.5,
       "side": "Over",
-      "label": "PTS",
+      "label": "REB",
       "opps": [
        "WAS",
        "MIA",
@@ -66,21 +66,21 @@
       ]
      },
      "reasons": [
-      "Alt line 6+ PTS at -462: our chance 90.2% vs the book's 82.2% (+9.8% expected value)",
-      "Cleared 6+ in 14 of his last 15 games",
-      "We project 10.7 PTS (DraftKings main line 9.5)"
+      "Alt line 4+ REB at -574: our chance 90.5% vs the book's 85.2% (+6.3% expected value)",
+      "Cleared 4+ in 15 of his last 15 games",
+      "We project 6.7 REB (DraftKings main line 6.5)"
      ],
-     "p_win": 90.2,
-     "p_model": 90.2,
-     "ev": 9.8,
-     "score": 90.2,
+     "p_win": 90.5,
+     "p_model": 90.5,
+     "ev": 6.3,
+     "score": 90.5,
      "player": "Paul Reed Jr",
      "team": "DET",
-     "stat": "PTS"
+     "stat": "REB"
     },
     {
      "type": "Prop",
-     "label": "Jrue Holiday 10+ PTS",
+     "label": "Donovan Clingan 10+ REB",
      "game": "MEM@POR",
      "eid": "401909453",
      "time": "10:00 PM ET",
@@ -88,24 +88,24 @@
      "away": "MEM",
      "side": "Over",
      "line": 9.5,
-     "price": -385,
-     "model": 15.4,
+     "price": -297,
+     "model": 12.8,
      "chart": {
       "vals": [
        10.0,
-       23.0,
-       22.0,
+       12.0,
+       13.0,
        13.0,
        18.0,
-       11.0,
+       8.0,
        12.0,
-       20.0,
-       10.0,
-       12.0
+       13.0,
+       13.0,
+       14.0
       ],
       "line": 9.5,
       "side": "Over",
-      "label": "PTS",
+      "label": "REB",
       "opps": [
        "MIN",
        "MIN",
@@ -120,27 +120,26 @@
       ]
      },
      "reasons": [
-      "Alt line 10+ PTS at -385: our chance 82.7% vs the book's 79.4% (+4.2% expected value)",
-      "Cleared 10+ in 14 of his last 15 games",
-      "We project 15.4 PTS (DraftKings main line 13.5)"
+      "Alt line 10+ REB at -297: our chance 76% vs the book's 74.8% (+1.6% expected value)",
+      "Cleared 10+ in 13 of his last 15 games",
+      "We project 12.8 REB (DraftKings main line 11.5)"
      ],
-     "p_win": 82.7,
-     "p_model": 82.7,
-     "ev": 4.2,
-     "score": 82.7,
-     "player": "Jrue Holiday",
+     "p_win": 76.0,
+     "p_model": 76.0,
+     "ev": 1.6,
+     "score": 76.0,
+     "player": "Donovan Clingan",
      "team": "POR",
-     "stat": "PTS"
+     "stat": "REB"
     }
    ],
    "date": "2026-12-05",
    "attempt": 5,
    "day": 8,
    "stake": 246.47,
-   "to_win": 131.1,
-   "picked_at": "2026-12-05 02:00 PM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 75% to hit by our numbers (75% trusting only half our edge) at -188. The most likely winner on today's alt lines at a ladder price",
-   "first_picked_at": "2026-12-05 10:00 AM ET"
+   "to_win": 140.04,
+   "picked_at": "2026-12-05 05:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 69% to hit by our numbers (69% trusting only half our edge) at -176. The most likely winner on today's alt lines at a ladder price Replaced the earlier pick (Paul Reed Jr 6+ PTS + Jrue Holiday 10+ PTS), which is no longer playable."
   },
   {
    "type": "Parlay",
