@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:00:37Z",
+ "generated_at": "2026-12-05T01:30:35Z",
  "season": "2026-27",
  "games": [
   {
@@ -24,14 +24,18 @@
     "over_px": -107,
     "under_px": -113
    },
-   "status": "Upcoming",
+   "status": "Live",
    "rest": {
     "away": 1,
     "home": 1
    },
    "spread_edge": 4.1,
    "total_edge": -0.5,
-   "note": "Model ATL -2.6, total 226; leans ATL vs the market spread."
+   "note": "Model ATL -2.6, total 226; leans ATL vs the market spread.",
+   "score": {
+    "away": 59,
+    "home": 51
+   }
   },
   {
    "id": "SAS@DAL",
@@ -11735,6 +11739,13 @@
  },
  "injuries": [
   {
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "status": "Day-To-Day",
+   "reason": "Left Shoulder",
+   "game": "PHI@ATL"
+  },
+  {
    "player": "Asa Newell",
    "team": "ATL",
    "status": "Out",
@@ -11889,6 +11900,13 @@
    "game": "PHI@ATL"
   },
   {
+   "player": "Yang Hansen",
+   "team": "POR",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "MEM@POR"
+  },
+  {
    "player": "Robert Williams III",
    "team": "POR",
    "status": "Out",
@@ -11896,10 +11914,10 @@
    "game": "MEM@POR"
   },
   {
-   "player": "Yang Hansen",
+   "player": "Jrue Holiday",
    "team": "POR",
-   "status": "Out",
-   "reason": "Left Ankle",
+   "status": "Day-To-Day",
+   "reason": "Left Shoulder",
    "game": "MEM@POR"
   },
   {
@@ -11938,7 +11956,7 @@
    "game": "SAS@DAL"
   }
  ],
- "injuries_updated": "12/04 07:00 PM ET",
+ "injuries_updated": "12/04 08:30 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -14147,295 +14165,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-25T17:00",
-   "games": [
-    {
-     "id": "MIA@PHI",
-     "matchup": "MIA @ PHI",
-     "model_spread": -2.5,
-     "model_total": 231.9,
-     "dk_spread": "+1.5",
-     "dk_total": 237.5
-    },
-    {
-     "id": "CHI@CHA",
-     "matchup": "CHI @ CHA",
-     "model_spread": -1.1,
-     "model_total": 226.4,
-     "dk_spread": "-3.5",
-     "dk_total": 218.5
-    },
-    {
-     "id": "CLE@NYK",
-     "matchup": "CLE @ NYK",
-     "model_spread": -3.7,
-     "model_total": 224.7,
-     "dk_spread": "-3.5",
-     "dk_total": 219.5
-    },
-    {
-     "id": "MIN@OKC",
-     "matchup": "MIN @ OKC",
-     "model_spread": 0.3,
-     "model_total": 224.1,
-     "dk_spread": "-1.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "LAC@MEM",
-     "matchup": "LAC @ MEM",
-     "model_spread": -7.6,
-     "model_total": 229.0,
-     "dk_spread": "-7.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "BKN@MIL",
-     "matchup": "BKN @ MIL",
-     "model_spread": -1.4,
-     "model_total": 229.8,
-     "dk_spread": "-1.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "PHX@HOU",
-     "matchup": "PHX @ HOU",
-     "model_spread": -5.2,
-     "model_total": 228.2,
-     "dk_spread": "-9.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "SAC@GSW",
-     "matchup": "SAC @ GSW",
-     "model_spread": -6.3,
-     "model_total": 225.4,
-     "dk_spread": "-7.5",
-     "dk_total": 215.5
-    },
-    {
-     "id": "SAS@POR",
-     "matchup": "SAS @ POR",
-     "model_spread": -0.3,
-     "model_total": 225.7,
-     "dk_spread": "+3.5",
-     "dk_total": 225.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Cam Spencer",
-     "stat": "PA",
-     "model": 24.5,
-     "dk": 14.5,
-     "edge": 10.0
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PRA",
-     "model": 27.1,
-     "dk": 17.5,
-     "edge": 9.6
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PRA",
-     "model": 47.5,
-     "dk": 39.5,
-     "edge": 8.0
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PTS",
-     "model": 17.4,
-     "dk": 9.5,
-     "edge": 7.9
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PR",
-     "model": 20.1,
-     "dk": 12.5,
-     "edge": 7.6
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PRA",
-     "model": 42.8,
-     "dk": 35.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "PR",
-     "model": 42.4,
-     "dk": 35.5,
-     "edge": 6.9
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PRA",
-     "model": 52.2,
-     "dk": 45.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PA",
-     "model": 39.0,
-     "dk": 32.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PR",
-     "model": 48.9,
-     "dk": 42.5,
-     "edge": 6.4
-    },
-    {
-     "player": "Cedric Coward",
-     "stat": "PRA",
-     "model": 33.8,
-     "dk": 27.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PRA",
-     "model": 28.6,
-     "dk": 22.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Taylor Hendricks",
-     "stat": "PR",
-     "model": 19.2,
-     "dk": 13.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PR",
-     "model": 35.1,
-     "dk": 29.5,
-     "edge": 5.6
-    },
-    {
-     "player": "James Harden",
-     "stat": "PR",
-     "model": 27.1,
-     "dk": 21.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PR",
-     "model": 23.0,
-     "dk": 17.5,
-     "edge": 5.5
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "PRA",
-     "model": 29.9,
-     "dk": 24.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PR",
-     "model": 25.8,
-     "dk": 20.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Karl-Anthony Towns",
-     "stat": "RA",
-     "model": 21.8,
-     "dk": 16.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PRA",
-     "model": 47.7,
-     "dk": 42.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PTS",
-     "model": 18.6,
-     "dk": 13.5,
-     "edge": 5.1
-    },
-    {
-     "player": "James Harden",
-     "stat": "PRA",
-     "model": 33.6,
-     "dk": 28.5,
-     "edge": 5.1
-    },
-    {
-     "player": "De'Anthony Melton",
-     "stat": "PRA",
-     "model": 14.4,
-     "dk": 19.5,
-     "edge": -5.1
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PA",
-     "model": 37.6,
-     "dk": 32.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PTS",
-     "model": 37.5,
-     "dk": 32.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PRA",
-     "model": 24.4,
-     "dk": 19.5,
-     "edge": 4.9
-    },
-    {
-     "player": "De'Anthony Melton",
-     "stat": "PR",
-     "model": 10.6,
-     "dk": 15.5,
-     "edge": -4.9
-    },
-    {
-     "player": "Jabari Walker",
-     "stat": "PRA",
-     "model": 18.3,
-     "dk": 13.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PTS",
-     "model": 31.3,
-     "dk": 26.5,
-     "edge": 4.8
-    },
-    {
-     "player": "James Harden",
-     "stat": "PA",
-     "model": 28.3,
-     "dk": 23.5,
-     "edge": 4.8
-    }
-   ]
-  },
   {
    "timestamp": "2026-11-25T19:00",
    "games": [
@@ -31406,6 +31135,255 @@
   },
   {
    "timestamp": "2026-12-04T19:00",
+   "games": [
+    {
+     "id": "PHI@ATL",
+     "matchup": "PHI @ ATL",
+     "model_spread": -2.6,
+     "model_total": 226.0,
+     "dk_spread": "+1.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "SAS@DAL",
+     "matchup": "SAS @ DAL",
+     "model_spread": 1.8,
+     "model_total": 224.2,
+     "dk_spread": "+8.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "BOS@DET",
+     "matchup": "BOS @ DET",
+     "model_spread": -1.5,
+     "model_total": 218.2,
+     "dk_spread": "+2.5",
+     "dk_total": 207.5
+    },
+    {
+     "id": "MEM@POR",
+     "matchup": "MEM @ POR",
+     "model_spread": -2.0,
+     "model_total": 225.6,
+     "dk_spread": "-5.5",
+     "dk_total": 224.5
+    }
+   ],
+   "props": [
+    {
+     "player": "Stephon Castle",
+     "stat": "PRA",
+     "model": 37.6,
+     "dk": 28.5,
+     "edge": 9.1
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PA",
+     "model": 31.6,
+     "dk": 23.5,
+     "edge": 8.1
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PTS",
+     "model": 22.7,
+     "dk": 16.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PR",
+     "model": 28.5,
+     "dk": 22.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 52.1,
+     "dk": 46.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PRA",
+     "model": 20.9,
+     "dk": 15.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "PR",
+     "model": 20.8,
+     "dk": 15.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Dominick Barlow",
+     "stat": "PTS",
+     "model": 13.6,
+     "dk": 8.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PA",
+     "model": 15.5,
+     "dk": 10.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PA",
+     "model": 38.4,
+     "dk": 33.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PR",
+     "model": 48.3,
+     "dk": 43.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PR",
+     "model": 19.0,
+     "dk": 14.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "PR",
+     "model": 10.9,
+     "dk": 6.5,
+     "edge": 4.4
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PA",
+     "model": 22.6,
+     "dk": 18.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PTS",
+     "model": 34.6,
+     "dk": 30.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Julian Champagnie",
+     "stat": "PTS",
+     "model": 13.5,
+     "dk": 9.5,
+     "edge": 4.0
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PRA",
+     "model": 28.0,
+     "dk": 24.5,
+     "edge": 3.5
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PR",
+     "model": 28.9,
+     "dk": 25.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "RA",
+     "model": 14.9,
+     "dk": 11.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Jalen Johnson",
+     "stat": "PRA",
+     "model": 37.3,
+     "dk": 40.5,
+     "edge": -3.2
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PRA",
+     "model": 35.7,
+     "dk": 32.5,
+     "edge": 3.2
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PTS",
+     "model": 21.6,
+     "dk": 18.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Kentavious Caldwell-Pope",
+     "stat": "PTS",
+     "model": 7.6,
+     "dk": 4.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Naji Marshall",
+     "stat": "PRA",
+     "model": 13.4,
+     "dk": 16.5,
+     "edge": -3.1
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "stat": "PTS",
+     "model": 17.5,
+     "dk": 20.5,
+     "edge": -3.0
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PA",
+     "model": 28.4,
+     "dk": 25.5,
+     "edge": 2.9
+    },
+    {
+     "player": "P.J. Washington",
+     "stat": "PRA",
+     "model": 18.6,
+     "dk": 21.5,
+     "edge": -2.9
+    },
+    {
+     "player": "VJ Edgecombe",
+     "stat": "PTS",
+     "model": 16.3,
+     "dk": 13.5,
+     "edge": 2.8
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "stat": "PA",
+     "model": 20.7,
+     "dk": 23.5,
+     "edge": -2.8
+    },
+    {
+     "player": "Kyrie Irving",
+     "stat": "PRA",
+     "model": 27.7,
+     "dk": 30.5,
+     "edge": -2.8
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-04T20:30",
    "games": [
     {
      "id": "PHI@ATL",
@@ -52821,19 +52799,19 @@
     "Best price: +107 at BetRivers (DraftKings -101; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 85,
+   "candidates_considered": 42,
    "p_model": 80.2,
    "p_win_raw": 74.8,
    "p_honest": 51.8,
    "p_win": 51.3,
    "ev": 2.1,
-   "picked_at": "2026-12-04 07:00 PM ET",
+   "picked_at": "2026-12-04 08:30 PM ET",
    "open_line": 6.5,
    "open_price": 103,
    "first_picked_at": "2026-12-04 02:00 PM ET",
    "close_line": 6.5,
    "close_price": -101,
-   "close_at": "2026-12-04 07:00 PM ET",
+   "close_at": "2026-12-04 08:30 PM ET",
    "clv": {
     "line": 0.0,
     "price": 1.0,
@@ -55507,254 +55485,6 @@
  "potd_alts": [
   {
    "date": "2026-12-04",
-   "eid": "401909450",
-   "game": "PHI@ATL",
-   "time": "7:00 PM ET",
-   "home": "ATL",
-   "away": "PHI",
-   "type": "Prop",
-   "player": "VJ Edgecombe",
-   "team": "PHI",
-   "stat": "AST",
-   "side": "Over",
-   "line": 4.5,
-   "price": 112,
-   "model": 6.3,
-   "edge": 1.8,
-   "edge_pct": 40.0,
-   "label": "VJ Edgecombe Over 4.5 AST",
-   "best": null,
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
-    "l15": [
-     10,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     6.0,
-     4.0,
-     6.0,
-     6.0,
-     7.0,
-     5.0,
-     7.0,
-     7.0,
-     7.0,
-     4.0
-    ],
-    "line": 4.5,
-    "side": "Over",
-    "label": "AST",
-    "opps": [
-     "IND",
-     "BKN",
-     "ORL",
-     "MIL",
-     "POR",
-     "MIA",
-     "IND",
-     "HOU",
-     "MEM",
-     "DEN"
-    ]
-   },
-   "score": 87.2,
-   "reasons": [
-    "Model projects 6.3 AST vs a line of 4.5 (+1.8, 40% edge)",
-    "Went over the line in 8 of his last 10 games (4/5 in the last 5)",
-    "Averaging 6.0 over the last 5 and 5.3 over the last 15",
-    "Minutes steady: 33 per game over the last 5 (34 over the last 15)",
-    "Matchup vs ATL: +2.7% to his AST projection from their defense and pace (helps the over)",
-    "ATL ranks among the middle-10 defenses for AST; he went over 4.5 in 6 of 11 games against that tier",
-    "Teammate injury boost: Dean Wade, Jaylen Brown out, +7.2% to his AST projection (extra minutes and usage)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 85,
-   "p_model": 75.3,
-   "p_win_raw": 71.9,
-   "p_honest": 51.8,
-   "p_win": 51.1,
-   "ev": 8.3
-  },
-  {
-   "date": "2026-12-04",
-   "eid": "401909450",
-   "game": "PHI@ATL",
-   "time": "7:00 PM ET",
-   "home": "ATL",
-   "away": "PHI",
-   "type": "Prop",
-   "player": "Onyeka Okongwu",
-   "team": "ATL",
-   "stat": "AST",
-   "side": "Under",
-   "line": 2.5,
-   "price": -127,
-   "model": 1.8,
-   "edge": -0.7,
-   "edge_pct": 28.0,
-   "label": "Onyeka Okongwu Under 2.5 AST",
-   "best": [
-    100,
-    "betparx"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
-    "l15": [
-     10,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     3.0,
-     1.0,
-     0.0,
-     2.0,
-     1.0,
-     2.0,
-     2.0,
-     5.0,
-     2.0,
-     1.0
-    ],
-    "line": 2.5,
-    "side": "Under",
-    "label": "AST",
-    "opps": [
-     "LAL",
-     "CHI",
-     "MIL",
-     "OKC",
-     "CHA",
-     "DET",
-     "BOS",
-     "NYK",
-     "MIA",
-     "IND"
-    ]
-   },
-   "score": 87.2,
-   "reasons": [
-    "Model projects 1.8 AST vs a line of 2.5 (-0.7, 28% edge)",
-    "Went under the line in 8 of his last 10 games (4/5 in the last 5)",
-    "Averaging 2.4 over the last 5 and 2.2 over the last 15",
-    "Minutes steady: 31 per game over the last 5 (32 over the last 15)",
-    "Matchup vs PHI: -4.7% to his AST projection from their defense and pace (helps the under)",
-    "PHI ranks among the top-10 defenses for AST; he went under 2.5 in 2 of 3 games against that tier",
-    "Teammate injury boost: CJ McCollum out, +2.7% to his AST projection (extra minutes and usage)",
-    "Best price: +100 at betPARX (DraftKings -127; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 85,
-   "p_model": 73.1,
-   "p_win_raw": 70.5,
-   "p_honest": 51.8,
-   "p_win": 51.0,
-   "ev": -8.8
-  },
-  {
-   "date": "2026-12-04",
-   "eid": "401909450",
-   "game": "PHI@ATL",
-   "time": "7:00 PM ET",
-   "home": "ATL",
-   "away": "PHI",
-   "type": "Prop",
-   "player": "Nickeil Alexander-Walker",
-   "team": "ATL",
-   "stat": "3PM",
-   "side": "Under",
-   "line": 3.5,
-   "price": -147,
-   "model": 2.1,
-   "edge": -1.4,
-   "edge_pct": 40.0,
-   "label": "Nickeil Alexander-Walker Under 3.5 3PM",
-   "best": [
-    -140,
-    "betmgm"
-   ],
-   "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
-    "l15": [
-     10,
-     15
-    ]
-   },
-   "chart": {
-    "vals": [
-     4.0,
-     1.0,
-     2.0,
-     3.0,
-     2.0,
-     6.0,
-     2.0,
-     3.0,
-     2.0,
-     0.0
-    ],
-    "line": 3.5,
-    "side": "Under",
-    "label": "3PM",
-    "opps": [
-     "LAL",
-     "CHI",
-     "MIL",
-     "OKC",
-     "CHA",
-     "DET",
-     "BOS",
-     "NYK",
-     "MIA",
-     "IND"
-    ]
-   },
-   "score": 87.2,
-   "reasons": [
-    "Model projects 2.1 3PM vs a line of 3.5 (-1.4, 40% edge)",
-    "Went under the line in 8 of his last 10 games (4/5 in the last 5)",
-    "Averaging 2.6 over the last 5 and 3.1 over the last 15",
-    "Minutes steady: 30 per game over the last 5 (32 over the last 15)",
-    "Matchup vs PHI: -9.3% to his 3PM projection from their defense and pace (helps the under)",
-    "PHI ranks among the top-10 defenses for 3PM; he went under 3.5 in 0 of 3 games against that tier",
-    "Teammate injury boost: CJ McCollum out, +5.3% to his 3PM projection (extra minutes and usage)",
-    "Best price: -140 at BetMGM (DraftKings -147; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 85,
-   "p_model": 83.9,
-   "p_win_raw": 77.0,
-   "p_honest": 51.8,
-   "p_win": 51.4,
-   "ev": -13.6
-  },
-  {
-   "date": "2026-12-04",
    "eid": "401909451",
    "game": "SAS@DAL",
    "time": "9:30 PM ET",
@@ -55829,7 +55559,7 @@
     "Best price: -150 at ESPN BET (DraftKings -152; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 85,
+   "candidates_considered": 42,
    "p_model": 70.6,
    "p_win_raw": 74.3,
    "p_honest": 51.8,
@@ -55912,7 +55642,7 @@
     "Best price: -130 at ESPN BET (DraftKings -136; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 85,
+   "candidates_considered": 42,
    "p_model": 69.9,
    "p_win_raw": 71.3,
    "p_honest": 51.8,
@@ -55921,24 +55651,186 @@
   },
   {
    "date": "2026-12-04",
-   "eid": "401909450",
-   "game": "PHI@ATL",
-   "time": "7:00 PM ET",
-   "home": "ATL",
-   "away": "PHI",
+   "eid": "401909451",
+   "game": "SAS@DAL",
+   "time": "9:30 PM ET",
+   "home": "DAL",
+   "away": "SAS",
    "type": "Prop",
-   "player": "Anfernee Simons",
-   "team": "PHI",
-   "stat": "PTS",
+   "player": "Devin Vassell",
+   "team": "SAS",
+   "stat": "AST",
    "side": "Over",
-   "line": 8.5,
-   "price": -113,
-   "model": 10.7,
-   "edge": 2.2,
-   "edge_pct": 25.9,
-   "label": "Anfernee Simons Over 8.5 PTS",
+   "line": 2.5,
+   "price": -116,
+   "model": 3.2,
+   "edge": 0.7,
+   "edge_pct": 28.0,
+   "label": "Devin Vassell Over 2.5 AST",
+   "best": null,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     1.0,
+     4.0,
+     4.0,
+     2.0,
+     2.0,
+     1.0,
+     3.0,
+     3.0,
+     9.0,
+     3.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "UTA",
+     "DET",
+     "LAC",
+     "NOP",
+     "SAC",
+     "POR",
+     "LAL",
+     "BOS",
+     "MIL",
+     "TOR"
+    ]
+   },
+   "score": 79.8,
+   "reasons": [
+    "Model projects 3.2 AST vs a line of 2.5 (+0.7, 28% edge)",
+    "Went over the line in 6 of his last 10 games (4/5 in the last 5)",
+    "Averaging 3.8 over the last 5 and 2.9 over the last 15",
+    "Minutes steady: 33 per game over the last 5 (30 over the last 15)",
+    "Matchup vs DAL: +2.1% to his AST projection from their defense and pace (helps the over)",
+    "DAL ranks among the bottom-10 defenses for AST; he went over 2.5 in 5 of 8 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 42,
+   "p_model": 62.0,
+   "p_win_raw": 58.5,
+   "p_honest": 51.8,
+   "p_win": 50.4,
+   "ev": -6.2
+  },
+  {
+   "date": "2026-12-04",
+   "eid": "401909451",
+   "game": "SAS@DAL",
+   "time": "9:30 PM ET",
+   "home": "DAL",
+   "away": "SAS",
+   "type": "Prop",
+   "player": "Morez Johnson Jr.",
+   "team": "DAL",
+   "stat": "REB",
+   "side": "Over",
+   "line": 3.5,
+   "price": -146,
+   "model": 4.5,
+   "edge": 1.0,
+   "edge_pct": 28.6,
+   "label": "Morez Johnson Jr. Over 3.5 REB",
    "best": [
-    -106,
+    -135,
+    "betmgm"
+   ],
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     2.0,
+     6.0,
+     1.0,
+     7.0,
+     6.0,
+     10.0,
+     4.0,
+     4.0,
+     3.0
+    ],
+    "line": 3.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "MIN",
+     "CLE",
+     "BOS",
+     "GSW",
+     "LAC",
+     "UTA",
+     "DEN",
+     "PHX",
+     "BOS",
+     "ORL"
+    ]
+   },
+   "score": 79.8,
+   "reasons": [
+    "Model projects 4.5 REB vs a line of 3.5 (+1, 29% edge)",
+    "Went over the line in 6 of his last 10 games (4/5 in the last 5)",
+    "Averaging 5.4 over the last 5 and 5.2 over the last 15",
+    "Minutes steady: 21 per game over the last 5 (19 over the last 15)",
+    "Matchup vs SAS: -2.1% to his REB projection from their defense and pace (works against the over)",
+    "SAS ranks among the top-10 defenses for REB; he went over 3.5 in 3 of 8 games against that tier",
+    "Best price: -135 at BetMGM (DraftKings -146; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 42,
+   "p_model": 65.8,
+   "p_win_raw": 60.8,
+   "p_honest": 51.8,
+   "p_win": 50.5,
+   "ev": -14.9
+  },
+  {
+   "date": "2026-12-04",
+   "eid": "401909451",
+   "game": "SAS@DAL",
+   "time": "9:30 PM ET",
+   "home": "DAL",
+   "away": "SAS",
+   "type": "Prop",
+   "player": "Julian Champagnie",
+   "team": "SAS",
+   "stat": "PRA",
+   "side": "Over",
+   "line": 15.5,
+   "price": -118,
+   "model": 20.9,
+   "edge": 5.4,
+   "edge_pct": 34.8,
+   "label": "Julian Champagnie Over 15.5 PRA",
+   "best": [
+    -114,
     "fanduel"
    ],
    "hits": {
@@ -55947,67 +55839,149 @@
      5
     ],
     "l10": [
-     7,
+     6,
      10
     ],
     "l15": [
-     9,
+     10,
      15
     ]
    },
    "chart": {
     "vals": [
-     12.0,
-     9.0,
-     18.0,
+     10.0,
+     20.0,
+     25.0,
+     15.0,
+     32.0,
+     16.0,
+     14.0,
+     24.0,
+     36.0,
+     7.0
+    ],
+    "line": 15.5,
+    "side": "Over",
+    "label": "PRA",
+    "opps": [
+     "UTA",
+     "DET",
+     "LAC",
+     "NOP",
+     "SAC",
+     "POR",
+     "LAL",
+     "BOS",
+     "MIL",
+     "TOR"
+    ]
+   },
+   "score": 78.9,
+   "reasons": [
+    "Model projects 20.9 PRA vs a line of 15.5 (+5.4, 35% edge)",
+    "Went over the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 19.4 over the last 5 and 18.8 over the last 15",
+    "Minutes steady: 32 per game over the last 5 (28 over the last 15)",
+    "Matchup vs DAL: +3.1% to his PRA projection from their defense and pace (helps the over)",
+    "DAL ranks among the bottom-10 defenses for PRA; he went over 15.5 in 3 of 6 games against that tier",
+    "Best price: -114 at FanDuel (DraftKings -118; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 42,
+   "p_model": 71.8,
+   "p_win_raw": 69.8,
+   "p_honest": 51.8,
+   "p_win": 51.0,
+   "ev": -5.8
+  },
+  {
+   "date": "2026-12-04",
+   "eid": "401909451",
+   "game": "SAS@DAL",
+   "time": "9:30 PM ET",
+   "home": "DAL",
+   "away": "SAS",
+   "type": "Prop",
+   "player": "Zaccharie Risacher",
+   "team": "DAL",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 7.5,
+   "price": -127,
+   "model": 9.9,
+   "edge": 2.4,
+   "edge_pct": 32.0,
+   "label": "Zaccharie Risacher Over 7.5 PTS",
+   "best": [
+    -125,
+    "fanduel"
+   ],
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     22.0,
+     5.0,
      18.0,
      3.0,
-     6.0,
-     19.0,
-     9.0,
-     0.0,
-     13.0
+     11.0,
+     15.0,
+     12.0,
+     10.0,
+     3.0,
+     6.0
     ],
-    "line": 8.5,
+    "line": 7.5,
     "side": "Over",
     "label": "PTS",
     "opps": [
-     "IND",
-     "BKN",
-     "ORL",
-     "MIL",
-     "POR",
-     "MIA",
-     "IND",
-     "HOU",
-     "MEM",
-     "DEN"
+     "MIN",
+     "CLE",
+     "BOS",
+     "GSW",
+     "LAC",
+     "UTA",
+     "DEN",
+     "PHX",
+     "BOS",
+     "ORL"
     ]
    },
-   "score": 80.8,
+   "score": 76.2,
    "reasons": [
-    "Model projects 10.7 PTS vs a line of 8.5 (+2.2, 26% edge)",
-    "Went over the line in 7 of his last 10 games (3/5 in the last 5)",
-    "Averaging 9.4 over the last 5 and 10.0 over the last 15",
-    "Minutes steady: 20 per game over the last 5 (21 over the last 15)",
-    "Matchup vs ATL: -2.8% to his PTS projection from their defense and pace (works against the over)",
-    "ATL ranks among the top-10 defenses for PTS; he went over 8.5 in 3 of 5 games against that tier",
-    "Teammate injury boost: Dean Wade, Jaylen Brown out, +9.1% to his PTS projection (extra minutes and usage)",
-    "Best price: -106 at FanDuel (DraftKings -113; the record is graded at DraftKings)",
+    "Model projects 9.9 PTS vs a line of 7.5 (+2.4, 32% edge)",
+    "Went over the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 9.2 over the last 5 and 8.4 over the last 15",
+    "Minutes steady: 25 per game over the last 5 (22 over the last 15)",
+    "Matchup vs SAS: -5.2% to his PTS projection from their defense and pace (works against the over)",
+    "SAS ranks among the top-10 defenses for PTS; he went over 7.5 in 5 of 9 games against that tier",
+    "Best price: -125 at FanDuel (DraftKings -127; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 85,
-   "p_model": 63.2,
-   "p_win_raw": 61.9,
+   "candidates_considered": 42,
+   "p_model": 64.5,
+   "p_win_raw": 57.4,
    "p_honest": 51.8,
-   "p_win": 50.6,
-   "ev": -4.6
+   "p_win": 50.4,
+   "ev": -9.9
   }
  ],
  "board": {
   "date": "2026-12-04",
-  "qualified": 85,
-  "positive": 8,
+  "qualified": 42,
+  "positive": 2,
   "top_win": 51.5,
   "trust": {
    "s": 0.05065286632180117,
@@ -57636,8 +57610,9 @@
      "line": 0.0,
      "price": 0.0,
      "beat": false,
-     "final": false
-    }
+     "final": true
+    },
+    "locked_at": "2026-12-04 08:30 PM ET"
    },
    {
     "type": "Prop",
@@ -67594,13 +67569,13 @@
    "avg_price": 0.29
   },
   "ladder": {
-   "bets": 27,
+   "bets": 28,
    "beat": 5,
    "avg_line": 0.0,
-   "avg_price": 0.22
+   "avg_price": 0.21
   },
   "all": {
-   "bets": 54,
+   "bets": 55,
    "beat": 11,
    "avg_line": 0.0,
    "avg_price": 0.25
@@ -68238,7 +68213,7 @@
     "actual": null,
     "units": null,
     "why": "Model projects 9.1 AST vs a line of 6.5 (+2.6, 40% edge) | Win chance 51.3% vs 50% implied by -101: +2.1% expected value (raw model said 74.8%; past picks went 26-28, so it trusts 5% of the model's edge) | Went over the line in 8 of his last 10 games (5/5 in the last 5) | Averaging 9.2 over the last 5 and 7.4 over the last 15 | Minutes steady: 35 per game over the last 5 (32 over the last 15) | Matchup vs DAL: +1.5% to his AST projection from their defense and pace (helps the over) | DAL ranks among the bottom-10 defenses for AST; he went over 6.5 in 5 of 8 games against that tier | Best price: +107 at BetRivers (DraftKings -101; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-04 07:00 PM ET",
+    "picked_at": "2026-12-04 08:30 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -68292,7 +68267,7 @@
      "line": 0.0,
      "price": 0.0,
      "beat": false,
-     "final": false
+     "final": true
     },
     "open": [
      4.5,
