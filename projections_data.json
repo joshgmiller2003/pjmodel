@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:30:34Z",
+ "generated_at": "2026-12-06T02:30:40Z",
  "season": "2026-27",
  "games": [
   {
@@ -33,8 +33,8 @@
    "total_edge": 11.7,
    "note": "Model DET -1.5, total 218.2; leans DET vs the market spread.",
    "score": {
-    "away": 37,
-    "home": 43
+    "away": 91,
+    "home": 84
    }
   },
   {
@@ -11149,6 +11149,20 @@
    "game": "SAC@DEN"
   },
   {
+   "player": "Paul Reed",
+   "team": "DET",
+   "status": "Day-To-Day",
+   "reason": "Right Ankle",
+   "game": "BOS@DET"
+  },
+  {
+   "player": "Javonte Green",
+   "team": "DET",
+   "status": "Out",
+   "reason": "Left Groin",
+   "game": "BOS@DET"
+  },
+  {
    "player": "Cade Cunningham",
    "team": "DET",
    "status": "Out",
@@ -11188,27 +11202,6 @@
    "team": "LAC",
    "status": "Out",
    "reason": "Right Toe",
-   "game": "LAC@MIN"
-  },
-  {
-   "player": "Darius Garland",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Right Groin",
-   "game": "LAC@MIN"
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Achilles",
-   "game": "LAC@MIN"
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Hamstring",
    "game": "LAC@MIN"
   },
   {
@@ -11513,7 +11506,7 @@
    "game": "WAS@NYK"
   }
  ],
- "injuries_updated": "12/05 08:30 PM ET",
+ "injuries_updated": "12/05 09:30 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -13722,100 +13715,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-26T10:00",
-   "games": [
-    {
-     "id": "MIA@NYK",
-     "matchup": "MIA @ NYK",
-     "model_spread": -4.3,
-     "model_total": 225.9,
-     "dk_spread": "-3.5",
-     "dk_total": 224.5
-    },
-    {
-     "id": "MIL@DET",
-     "matchup": "MIL @ DET",
-     "model_spread": -8.1,
-     "model_total": 225.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "PHI@IND",
-     "matchup": "PHI @ IND",
-     "model_spread": -0.4,
-     "model_total": 227.6,
-     "dk_spread": "+4.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "BKN@TOR",
-     "matchup": "BKN @ TOR",
-     "model_spread": -5.0,
-     "model_total": 226.5,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "ATL@BOS",
-     "matchup": "ATL @ BOS",
-     "model_spread": -4.5,
-     "model_total": 223.9,
-     "dk_spread": "-9.5",
-     "dk_total": 221.5
-    },
-    {
-     "id": "MEM@MIN",
-     "matchup": "MEM @ MIN",
-     "model_spread": -2.7,
-     "model_total": 226.4,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DAL@PHX",
-     "matchup": "DAL @ PHX",
-     "model_spread": -1.5,
-     "model_total": 226.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "LAL@SAS",
-     "matchup": "LAL @ SAS",
-     "model_spread": -4.0,
-     "model_total": 227.3,
-     "dk_spread": "-6.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "DEN@UTA",
-     "matchup": "DEN @ UTA",
-     "model_spread": 0.5,
-     "model_total": 227.0,
-     "dk_spread": "+9.5",
-     "dk_total": 228.5
-    },
-    {
-     "id": "NOP@LAC",
-     "matchup": "NOP @ LAC",
-     "model_spread": -2.6,
-     "model_total": 230.5,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "GSW@POR",
-     "matchup": "GSW @ POR",
-     "model_spread": -4.4,
-     "model_total": 225.9,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": []
-  },
   {
    "timestamp": "2026-11-26T14:00",
    "games": [
@@ -30957,6 +30856,295 @@
   },
   {
    "timestamp": "2026-12-05T20:30",
+   "games": [
+    {
+     "id": "BOS@DET",
+     "matchup": "BOS @ DET",
+     "model_spread": -1.5,
+     "model_total": 218.2,
+     "dk_spread": "+5.5",
+     "dk_total": 206.5
+    },
+    {
+     "id": "MEM@POR",
+     "matchup": "MEM @ POR",
+     "model_spread": -2.0,
+     "model_total": 225.6,
+     "dk_spread": "-3.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "PHX@HOU",
+     "matchup": "PHX @ HOU",
+     "model_spread": -6.1,
+     "model_total": 226.3,
+     "dk_spread": "-9.5",
+     "dk_total": 219.5
+    },
+    {
+     "id": "MIL@UTA",
+     "matchup": "MIL @ UTA",
+     "model_spread": -3.1,
+     "model_total": 226.0,
+     "dk_spread": "-3.5",
+     "dk_total": 229.5
+    },
+    {
+     "id": "ORL@CLE",
+     "matchup": "ORL @ CLE",
+     "model_spread": -3.0,
+     "model_total": 225.7,
+     "dk_spread": "-2.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "WAS@NYK",
+     "matchup": "WAS @ NYK",
+     "model_spread": -6.0,
+     "model_total": 222.1,
+     "dk_spread": "-11.5",
+     "dk_total": 216.5
+    },
+    {
+     "id": "LAC@MIN",
+     "matchup": "LAC @ MIN",
+     "model_spread": -8.0,
+     "model_total": 224.2,
+     "dk_spread": "-7.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "LAL@OKC",
+     "matchup": "LAL @ OKC",
+     "model_spread": -0.9,
+     "model_total": 226.0,
+     "dk_spread": "+2.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "SAC@DEN",
+     "matchup": "SAC @ DEN",
+     "model_spread": -6.6,
+     "model_total": 226.8,
+     "dk_spread": "-14.5",
+     "dk_total": 228.5
+    }
+   ],
+   "props": [
+    {
+     "player": "Scoot Henderson",
+     "stat": "PR",
+     "model": 24.6,
+     "dk": 18.5,
+     "edge": 6.1
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PRA",
+     "model": 27.6,
+     "dk": 22.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PA",
+     "model": 23.3,
+     "dk": 18.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Neemias Queta",
+     "stat": "PR",
+     "model": 21.1,
+     "dk": 16.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PTS",
+     "model": 19.9,
+     "dk": 15.5,
+     "edge": 4.4
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PA",
+     "model": 21.8,
+     "dk": 17.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Neemias Queta",
+     "stat": "PRA",
+     "model": 22.7,
+     "dk": 18.5,
+     "edge": 4.2
+    },
+    {
+     "player": "Ty Jerome",
+     "stat": "PA",
+     "model": 21.6,
+     "dk": 25.5,
+     "edge": -3.9
+    },
+    {
+     "player": "Ty Jerome",
+     "stat": "PRA",
+     "model": 24.8,
+     "dk": 28.5,
+     "edge": -3.7
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "PRA",
+     "model": 32.1,
+     "dk": 28.5,
+     "edge": 3.6
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PRA",
+     "model": 25.0,
+     "dk": 21.5,
+     "edge": 3.5
+    },
+    {
+     "player": "Kevin Huerter",
+     "stat": "PRA",
+     "model": 17.9,
+     "dk": 14.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Cam Spencer",
+     "stat": "PA",
+     "model": 20.9,
+     "dk": 17.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "RA",
+     "model": 17.8,
+     "dk": 14.5,
+     "edge": 3.3
+    },
+    {
+     "player": "Ausar Thompson",
+     "stat": "PA",
+     "model": 18.6,
+     "dk": 15.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "PR",
+     "model": 28.6,
+     "dk": 25.5,
+     "edge": 3.1
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PTS",
+     "model": 18.4,
+     "dk": 15.5,
+     "edge": 2.9
+    },
+    {
+     "player": "Ty Jerome",
+     "stat": "PTS",
+     "model": 17.6,
+     "dk": 20.5,
+     "edge": -2.9
+    },
+    {
+     "player": "Cam Spencer",
+     "stat": "PR",
+     "model": 18.4,
+     "dk": 15.5,
+     "edge": 2.9
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PR",
+     "model": 21.3,
+     "dk": 18.5,
+     "edge": 2.8
+    },
+    {
+     "player": "Kevin Huerter",
+     "stat": "PA",
+     "model": 14.2,
+     "dk": 11.5,
+     "edge": 2.7
+    },
+    {
+     "player": "John Collins",
+     "stat": "PR",
+     "model": 18.2,
+     "dk": 15.5,
+     "edge": 2.7
+    },
+    {
+     "player": "Cam Spencer",
+     "stat": "PTS",
+     "model": 15.2,
+     "dk": 12.5,
+     "edge": 2.7
+    },
+    {
+     "player": "Ty Jerome",
+     "stat": "PR",
+     "model": 20.8,
+     "dk": 23.5,
+     "edge": -2.7
+    },
+    {
+     "player": "Sidy Cissoko",
+     "stat": "PR",
+     "model": 14.2,
+     "dk": 11.5,
+     "edge": 2.7
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PRA",
+     "model": 22.2,
+     "dk": 19.5,
+     "edge": 2.7
+    },
+    {
+     "player": "John Collins",
+     "stat": "PTS",
+     "model": 13.1,
+     "dk": 10.5,
+     "edge": 2.6
+    },
+    {
+     "player": "Ausar Thompson",
+     "stat": "PTS",
+     "model": 12.1,
+     "dk": 9.5,
+     "edge": 2.6
+    },
+    {
+     "player": "Neemias Queta",
+     "stat": "REB",
+     "model": 9.1,
+     "dk": 6.5,
+     "edge": 2.6
+    },
+    {
+     "player": "Cam Spencer",
+     "stat": "PRA",
+     "model": 24.1,
+     "dk": 21.5,
+     "edge": 2.6
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-05T21:30",
    "games": [
     {
      "id": "BOS@DET",
