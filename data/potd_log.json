@@ -2,6 +2,104 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-12-06",
+   "eid": "401937101",
+   "game": "LAL@OKC",
+   "time": "7:00 PM ET",
+   "home": "OKC",
+   "away": "LAL",
+   "type": "Prop",
+   "player": "Aday Mara",
+   "team": "OKC",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 9.5,
+   "price": -105,
+   "model": 13.0,
+   "edge": 3.5,
+   "edge_pct": 36.8,
+   "label": "Aday Mara Over 9.5 PTS",
+   "best": [
+    -104,
+    "williamhill_us"
+   ],
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     9.0,
+     9.0,
+     18.0,
+     10.0,
+     11.0,
+     10.0,
+     16.0,
+     10.0,
+     22.0,
+     12.0
+    ],
+    "line": 9.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "CLE",
+     "MEM",
+     "WAS",
+     "POR",
+     "POR",
+     "LAC",
+     "SAC",
+     "ATL",
+     "NOP",
+     "BKN"
+    ]
+   },
+   "score": 89.9,
+   "reasons": [
+    "Model projects 13 PTS vs a line of 9.5 (+3.5, 37% edge)",
+    "Win chance 51.7% vs 51% implied by -105: +0.9% expected value (raw model said 73.7%; past picks went 28-29, so it trusts 7% of the model's edge)",
+    "Went over the line in 8 of his last 10 games (5/5 in the last 5)",
+    "Averaging 14.0 over the last 5 and 10.9 over the last 15",
+    "Minutes steady: 25 per game over the last 5 (24 over the last 15)",
+    "Matchup vs LAL: -4.2% to his PTS projection from their defense and pace (works against the over)",
+    "LAL ranks among the middle-10 defenses for PTS; he went over 9.5 in 4 of 7 games against that tier",
+    "Teammate injury boost: Jaylin Williams out, +1.6% to his PTS projection (extra minutes and usage)",
+    "Game script / rest: 3 days rest +1% (net +1%)",
+    "Best price: -104 at Caesars (DraftKings -105; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 225,
+   "p_model": 78.4,
+   "p_win_raw": 73.7,
+   "p_honest": 52.0,
+   "p_win": 51.7,
+   "ev": 0.9,
+   "picked_at": "2026-12-06 10:00 AM ET",
+   "open_line": 9.5,
+   "open_price": -105,
+   "close_line": 9.5,
+   "close_price": -105,
+   "close_at": "2026-12-06 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-12-05",
    "eid": "401909452",
    "game": "BOS@DET",
@@ -93,7 +191,11 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-05 08:30 PM ET"
+   "locked_at": "2026-12-05 08:30 PM ET",
+   "result": "W",
+   "actual": "10 PTS",
+   "units": 1.0,
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "date": "2026-12-04",

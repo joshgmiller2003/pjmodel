@@ -1,9 +1,146 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 5,
- "bankroll": 246.47,
+ "attempt": 6,
+ "bankroll": 10.0,
  "steps": [
+  {
+   "type": "Parlay",
+   "label": "Desmond Bane 15+ PTS + Walker Kessler 8+ PTS",
+   "game": "ORL@CLE / LAL@OKC",
+   "eid": "401937098",
+   "time": "6:00 PM ET",
+   "home": "CLE",
+   "away": "ORL",
+   "side": null,
+   "line": null,
+   "price": -167,
+   "reasons": [
+    "Leg 1: Desmond Bane 15+ PTS (-279): 77.3% to win. Alt line 15+ PTS at -279: our chance 77.3% vs the book's 73.6% (+5% expected value)",
+    "Leg 2: Walker Kessler 8+ PTS (-569): 92.1% to win. Alt line 8+ PTS at -569: our chance 92.1% vs the book's 85.1% (+8.3% expected value)"
+   ],
+   "p_win": 71.2,
+   "p_model": 71.2,
+   "ev": 13.7,
+   "score": 77.3,
+   "legs": [
+    {
+     "type": "Prop",
+     "label": "Desmond Bane 15+ PTS",
+     "game": "ORL@CLE",
+     "eid": "401937098",
+     "time": "6:00 PM ET",
+     "home": "CLE",
+     "away": "ORL",
+     "side": "Over",
+     "line": 14.5,
+     "price": -279,
+     "model": 19.6,
+     "chart": {
+      "vals": [
+       25.0,
+       21.0,
+       24.0,
+       15.0,
+       21.0,
+       17.0,
+       21.0,
+       7.0,
+       27.0,
+       22.0
+      ],
+      "line": 14.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "UTA",
+       "MIL",
+       "BOS",
+       "PHI",
+       "BKN",
+       "WAS",
+       "DET",
+       "WAS",
+       "DET",
+       "DAL"
+      ]
+     },
+     "reasons": [
+      "Alt line 15+ PTS at -279: our chance 77.3% vs the book's 73.6% (+5% expected value)",
+      "Cleared 15+ in 14 of his last 15 games",
+      "We project 19.6 PTS (DraftKings main line 18.5)"
+     ],
+     "p_win": 77.3,
+     "p_model": 77.3,
+     "ev": 5.0,
+     "score": 77.3,
+     "player": "Desmond Bane",
+     "team": "ORL",
+     "stat": "PTS"
+    },
+    {
+     "type": "Prop",
+     "label": "Walker Kessler 8+ PTS",
+     "game": "LAL@OKC",
+     "eid": "401937101",
+     "time": "7:00 PM ET",
+     "home": "OKC",
+     "away": "LAL",
+     "side": "Over",
+     "line": 7.5,
+     "price": -569,
+     "model": 12.1,
+     "chart": {
+      "vals": [
+       21.0,
+       10.0,
+       14.0,
+       10.0,
+       15.0,
+       10.0,
+       10.0,
+       11.0,
+       10.0,
+       11.0
+      ],
+      "line": 7.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "ATL",
+       "MIL",
+       "PHX",
+       "UTA",
+       "SAC",
+       "UTA",
+       "SAS",
+       "MEM",
+       "HOU",
+       "NOP"
+      ]
+     },
+     "reasons": [
+      "Alt line 8+ PTS at -569: our chance 92.1% vs the book's 85.1% (+8.3% expected value)",
+      "Cleared 8+ in 15 of his last 15 games",
+      "We project 12.1 PTS (DraftKings main line 11.5)"
+     ],
+     "p_win": 92.1,
+     "p_model": 92.1,
+     "ev": 8.3,
+     "score": 92.1,
+     "player": "Walker Kessler",
+     "team": "LAL",
+     "stat": "PTS"
+    }
+   ],
+   "date": "2026-12-06",
+   "attempt": 6,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.99,
+   "picked_at": "2026-12-06 10:00 AM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 71% to hit by our numbers (71% trusting only half our edge) at -167. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Paul Reed Jr 4+ REB + Donovan Clingan 10+ REB",
@@ -76,7 +213,11 @@
      "score": 90.5,
      "player": "Paul Reed Jr",
      "team": "DET",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "L",
+     "actual": "1 REB",
+     "units": -1.0,
+     "graded_at": "2026-12-06 10:00 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +271,11 @@
      "score": 76.0,
      "player": "Donovan Clingan",
      "team": "POR",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "L",
+     "actual": "6 REB",
+     "units": -1.0,
+     "graded_at": "2026-12-06 10:00 AM ET"
     }
    ],
    "date": "2026-12-05",
@@ -141,7 +286,12 @@
    "picked_at": "2026-12-05 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 69% to hit by our numbers (69% trusting only half our edge) at -176. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-05 05:00 PM ET",
-   "locked_at": "2026-12-05 08:30 PM ET"
+   "locked_at": "2026-12-05 08:30 PM ET",
+   "result": "L",
+   "actual": "Paul Reed Jr 4+ REB: 1 REB \u2717 \u00b7 Donovan Clingan 10+ REB: 6 REB \u2717",
+   "graded_at": "2026-12-06 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Parlay",
@@ -2890,6 +3040,14 @@
  ],
  "attempts": [
   {
+   "attempt": 5,
+   "start": "2026-11-27",
+   "end": "2026-12-05",
+   "days": 8,
+   "peak": 246.47,
+   "result": "Busted"
+  },
+  {
    "attempt": 4,
    "start": "2026-11-20",
    "end": "2026-11-25",
@@ -2922,5 +3080,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-11-27"
+ "attempt_started": "2026-12-06"
 }

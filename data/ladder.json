@@ -1,9 +1,108 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 15,
- "bankroll": 21.2,
+ "attempt": 16,
+ "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Brayden Burries Over 7.5 RA",
+   "game": "MIL@UTA",
+   "eid": "401937097",
+   "time": "5:00 PM ET",
+   "home": "UTA",
+   "away": "MIL",
+   "side": "Over",
+   "line": 7.5,
+   "price": 101,
+   "model": 10.2,
+   "edge": 2.7,
+   "edge_pct": 36.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     12.0,
+     8.0,
+     6.0,
+     12.0,
+     14.0,
+     6.0,
+     7.0,
+     12.0,
+     8.0,
+     10.0
+    ],
+    "line": 7.5,
+    "side": "Over",
+    "label": "RA",
+    "opps": [
+     "ATL",
+     "MIA",
+     "POR",
+     "PHI",
+     "TOR",
+     "BKN",
+     "DET",
+     "OKC",
+     "SAS",
+     "NYK"
+    ]
+   },
+   "reasons": [
+    "Model projects 10.2 RA vs a line of 7.5 (+2.7, 36% edge)",
+    "Went over the line in 7 of his last 10 games (3/5 in the last 5)",
+    "Averaging 8.6 over the last 5 and 9.5 over the last 15",
+    "Minutes steady: 24 per game over the last 5 (26 over the last 15)",
+    "Matchup vs UTA: neutral for RA (defense and pace about league average)",
+    "UTA ranks among the top-10 defenses for RA; he went over 7.5 in 3 of 7 games against that tier",
+    "Teammate injury boost: Kasparas Jakucionis, Myles Turner out, +13.6% to his RA projection (extra minutes and usage)",
+    "Game script / rest: 3 days rest +1% (net +1%)",
+    "Best price: +102 at FanDuel (DraftKings +101; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 51.7,
+   "p_model": 82.6,
+   "ev": 3.9,
+   "score": 80.8,
+   "best": [
+    102,
+    "fanduel"
+   ],
+   "player": "Brayden Burries",
+   "team": "MIL",
+   "stat": "RA",
+   "date": "2026-12-06",
+   "attempt": 16,
+   "day": 1,
+   "stake": 10,
+   "to_win": 10.1,
+   "picked_at": "2026-12-06 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 51.7% to win, +3.9% expected value",
+   "open_line": 7.5,
+   "open_price": 101,
+   "close_line": 7.5,
+   "close_price": 101,
+   "close_at": "2026-12-06 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Sam Hauser Over 6.5 PTS",
@@ -97,7 +196,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-05 08:30 PM ET"
+   "locked_at": "2026-12-05 08:30 PM ET",
+   "result": "L",
+   "actual": "2 PTS",
+   "units": -1.0,
+   "graded_at": "2026-12-06 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -2945,6 +3050,14 @@
  ],
  "attempts": [
   {
+   "attempt": 15,
+   "start": "2026-12-04",
+   "end": "2026-12-05",
+   "days": 2,
+   "peak": 21.2,
+   "result": "Busted"
+  },
+  {
    "attempt": 14,
    "start": "2026-12-02",
    "end": "2026-12-03",
@@ -3057,5 +3170,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-04"
+ "attempt_started": "2026-12-06"
 }

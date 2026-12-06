@@ -2,6 +2,1256 @@
  "note": "Every suggested alt-line ladder: 1 unit split across its rungs (50/30/20, or 60/40), graded after the game. Never trimmed.",
  "ladders": [
   {
+   "id": "2026-12-06|Tristan da Silva|PTS",
+   "date": "2026-12-06",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "stat": "PTS",
+   "game": "ORL@CLE",
+   "eid": "401937098",
+   "time": "6:00 PM ET",
+   "main_line": 12.5,
+   "model": 13.8,
+   "rungs": [
+    {
+     "line": 11.5,
+     "price": -140,
+     "p": 64.0,
+     "stake": 0.5
+    },
+    {
+     "line": 14.5,
+     "price": 154,
+     "p": 40.0,
+     "stake": 0.3
+    },
+    {
+     "line": 17.5,
+     "price": 305,
+     "p": 25.4,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -491,
+     88.2
+    ],
+    [
+     9.5,
+     -248,
+     78.0
+    ],
+    [
+     11.5,
+     -140,
+     67.3
+    ],
+    [
+     12.5,
+     -109,
+     59.0
+    ],
+    [
+     14.5,
+     154,
+     46.8
+    ],
+    [
+     17.5,
+     305,
+     30.5
+    ],
+    [
+     19.5,
+     486,
+     18.2
+    ],
+    [
+     24.5,
+     1440,
+     2.2
+    ],
+    [
+     29.5,
+     3000,
+     0.2
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Trey Lyles|PTS",
+   "date": "2026-12-06",
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "stat": "PTS",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 6.5,
+   "model": 7.3,
+   "rungs": [
+    {
+     "line": 5.5,
+     "price": -169,
+     "p": 65.8,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -169,
+     69.9
+    ],
+    [
+     6.5,
+     -119,
+     59.8
+    ],
+    [
+     7.5,
+     115,
+     48.5
+    ],
+    [
+     9.5,
+     216,
+     17.1
+    ],
+    [
+     11.5,
+     390,
+     4.3
+    ],
+    [
+     14.5,
+     900,
+     0.3
+    ],
+    [
+     17.5,
+     1760,
+     0.0
+    ],
+    [
+     19.5,
+     2600,
+     0.0
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Terrence Shannon Jr.|AST",
+   "date": "2026-12-06",
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "stat": "AST",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 3.5,
+   "model": 3.8,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": -179,
+     "p": 66.0,
+     "stake": 0.6
+    },
+    {
+     "line": 3.5,
+     "price": 136,
+     "p": 43.0,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -179,
+     70.9
+    ],
+    [
+     3.5,
+     136,
+     50.4
+    ],
+    [
+     4.5,
+     306,
+     27.7
+    ],
+    [
+     5.5,
+     650,
+     15.1
+    ],
+    [
+     6.5,
+     1240,
+     6.6
+    ],
+    [
+     7.5,
+     2300,
+     2.9
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Shai Gilgeous-Alexander|PTS",
+   "date": "2026-12-06",
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "stat": "PTS",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 31.5,
+   "model": 33.1,
+   "rungs": [
+    {
+     "line": 29.5,
+     "price": -153,
+     "p": 66.2,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     24.5,
+     -436,
+     88.7
+    ],
+    [
+     29.5,
+     -153,
+     71.6
+    ],
+    [
+     31.5,
+     -104,
+     58.2
+    ],
+    [
+     34.5,
+     162,
+     42.5
+    ],
+    [
+     39.5,
+     413,
+     23.1
+    ],
+    [
+     44.5,
+     990,
+     6.4
+    ],
+    [
+     49.5,
+     2200,
+     1.8
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Rui Hachimura|PTS",
+   "date": "2026-12-06",
+   "player": "Rui Hachimura",
+   "team": "LAC",
+   "stat": "PTS",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 13.5,
+   "model": 14.9,
+   "rungs": [
+    {
+     "line": 11.5,
+     "price": -187,
+     "p": 69.5,
+     "stake": 0.6
+    },
+    {
+     "line": 13.5,
+     "price": -111,
+     "p": 53.7,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     7.5,
+     -700,
+     90.6
+    ],
+    [
+     9.5,
+     -343,
+     85.1
+    ],
+    [
+     11.5,
+     -187,
+     77.0
+    ],
+    [
+     13.5,
+     -111,
+     63.5
+    ],
+    [
+     14.5,
+     115,
+     53.1
+    ],
+    [
+     17.5,
+     235,
+     33.3
+    ],
+    [
+     19.5,
+     369,
+     19.5
+    ],
+    [
+     24.5,
+     1120,
+     2.7
+    ],
+    [
+     29.5,
+     2700,
+     0.2
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Rui Hachimura|REB",
+   "date": "2026-12-06",
+   "player": "Rui Hachimura",
+   "team": "LAC",
+   "stat": "REB",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 5.5,
+   "model": 6.1,
+   "rungs": [
+    {
+     "line": 4.5,
+     "price": -185,
+     "p": 66.6,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -398,
+     82.8
+    ],
+    [
+     4.5,
+     -185,
+     72.9
+    ],
+    [
+     5.5,
+     101,
+     56.1
+    ],
+    [
+     6.5,
+     180,
+     43.9
+    ],
+    [
+     7.5,
+     319,
+     26.9
+    ],
+    [
+     8.5,
+     562,
+     17.2
+    ],
+    [
+     9.5,
+     940,
+     10.1
+    ],
+    [
+     10.5,
+     1520,
+     6.8
+    ],
+    [
+     11.5,
+     2300,
+     3.3
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Quentin Grimes|AST",
+   "date": "2026-12-06",
+   "player": "Quentin Grimes",
+   "team": "LAL",
+   "stat": "AST",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 2.5,
+   "model": 2.9,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": 135,
+     "p": 47.4,
+     "stake": 0.6
+    },
+    {
+     "line": 3.5,
+     "price": 333,
+     "p": 28.1,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     135,
+     56.5
+    ],
+    [
+     3.5,
+     333,
+     36.3
+    ],
+    [
+     4.5,
+     760,
+     16.0
+    ],
+    [
+     5.5,
+     1620,
+     8.8
+    ],
+    [
+     6.5,
+     2700,
+     5.4
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Kenrich Williams|PTS",
+   "date": "2026-12-06",
+   "player": "Kenrich Williams",
+   "team": "OKC",
+   "stat": "PTS",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 8.5,
+   "model": 9.3,
+   "rungs": [
+    {
+     "line": 7.5,
+     "price": -151,
+     "p": 65.8,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -293,
+     83.4
+    ],
+    [
+     7.5,
+     -151,
+     70.2
+    ],
+    [
+     8.5,
+     -105,
+     59.9
+    ],
+    [
+     9.5,
+     126,
+     49.3
+    ],
+    [
+     11.5,
+     222,
+     28.8
+    ],
+    [
+     14.5,
+     498,
+     9.3
+    ],
+    [
+     17.5,
+     1060,
+     3.3
+    ],
+    [
+     19.5,
+     1660,
+     2.1
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|James Harden|3PM",
+   "date": "2026-12-06",
+   "player": "James Harden",
+   "team": "CLE",
+   "stat": "3PM",
+   "game": "ORL@CLE",
+   "eid": "401937098",
+   "time": "6:00 PM ET",
+   "main_line": 2.5,
+   "model": 2.9,
+   "rungs": [
+    {
+     "line": 1.5,
+     "price": -211,
+     "p": 72.8,
+     "stake": 0.5
+    },
+    {
+     "line": 2.5,
+     "price": 139,
+     "p": 46.7,
+     "stake": 0.3
+    },
+    {
+     "line": 3.5,
+     "price": 347,
+     "p": 24.2,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     1.5,
+     -211,
+     79.9
+    ],
+    [
+     2.5,
+     139,
+     55.6
+    ],
+    [
+     3.5,
+     347,
+     29.1
+    ],
+    [
+     4.5,
+     810,
+     15.4
+    ],
+    [
+     5.5,
+     1740,
+     6.9
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|James Harden|PTS",
+   "date": "2026-12-06",
+   "player": "James Harden",
+   "team": "CLE",
+   "stat": "PTS",
+   "game": "ORL@CLE",
+   "eid": "401937098",
+   "time": "6:00 PM ET",
+   "main_line": 17.5,
+   "model": 19.9,
+   "rungs": [
+    {
+     "line": 19.5,
+     "price": 147,
+     "p": 42.0,
+     "stake": 0.6
+    },
+    {
+     "line": 24.5,
+     "price": 447,
+     "p": 25.4,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     11.5,
+     -569,
+     78.5
+    ],
+    [
+     14.5,
+     -230,
+     66.9
+    ],
+    [
+     17.5,
+     -109,
+     57.5
+    ],
+    [
+     19.5,
+     147,
+     48.8
+    ],
+    [
+     24.5,
+     447,
+     30.5
+    ],
+    [
+     29.5,
+     1220,
+     17.7
+    ],
+    [
+     34.5,
+     2700,
+     8.6
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Jake LaRavia|REB",
+   "date": "2026-12-06",
+   "player": "Jake LaRavia",
+   "team": "LAL",
+   "stat": "REB",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 4.5,
+   "model": 5.2,
+   "rungs": [
+    {
+     "line": 3.5,
+     "price": -185,
+     "p": 66.3,
+     "stake": 0.6
+    },
+    {
+     "line": 6.5,
+     "price": 386,
+     "p": 22.1,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -439,
+     88.5
+    ],
+    [
+     3.5,
+     -185,
+     72.3
+    ],
+    [
+     4.5,
+     108,
+     56.3
+    ],
+    [
+     5.5,
+     205,
+     41.5
+    ],
+    [
+     6.5,
+     386,
+     26.7
+    ],
+    [
+     7.5,
+     700,
+     16.6
+    ],
+    [
+     8.5,
+     1220,
+     9.4
+    ],
+    [
+     9.5,
+     1960,
+     4.6
+    ],
+    [
+     10.5,
+     2800,
+     1.3
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Jaden McDaniels|REB",
+   "date": "2026-12-06",
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "stat": "REB",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 6.5,
+   "model": 7.0,
+   "rungs": [
+    {
+     "line": 5.5,
+     "price": -180,
+     "p": 65.7,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -770,
+     90.8
+    ],
+    [
+     4.5,
+     -345,
+     84.0
+    ],
+    [
+     5.5,
+     -180,
+     69.6
+    ],
+    [
+     6.5,
+     102,
+     53.6
+    ],
+    [
+     7.5,
+     181,
+     40.7
+    ],
+    [
+     8.5,
+     307,
+     27.5
+    ],
+    [
+     9.5,
+     526,
+     18.1
+    ],
+    [
+     10.5,
+     860,
+     9.4
+    ],
+    [
+     11.5,
+     1380,
+     5.8
+    ],
+    [
+     12.5,
+     2100,
+     2.2
+    ],
+    [
+     13.5,
+     2900,
+     1.0
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Isaiah Hartenstein|REB",
+   "date": "2026-12-06",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "stat": "REB",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 10.5,
+   "model": 11.6,
+   "rungs": [
+    {
+     "line": 8.5,
+     "price": -237,
+     "p": 74.1,
+     "stake": 0.6
+    },
+    {
+     "line": 9.5,
+     "price": -151,
+     "p": 65.9,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     6.5,
+     -690,
+     93.9
+    ],
+    [
+     7.5,
+     -389,
+     90.0
+    ],
+    [
+     8.5,
+     -237,
+     81.0
+    ],
+    [
+     9.5,
+     -151,
+     70.4
+    ],
+    [
+     10.5,
+     100,
+     61.9
+    ],
+    [
+     11.5,
+     151,
+     48.1
+    ],
+    [
+     12.5,
+     224,
+     36.3
+    ],
+    [
+     13.5,
+     325,
+     27.1
+    ],
+    [
+     14.5,
+     474,
+     19.2
+    ],
+    [
+     15.5,
+     680,
+     14.3
+    ],
+    [
+     16.5,
+     1000,
+     7.6
+    ],
+    [
+     17.5,
+     1440,
+     3.6
+    ],
+    [
+     18.5,
+     2000,
+     2.1
+    ],
+    [
+     19.5,
+     2600,
+     1.1
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Isaiah Hartenstein|PTS",
+   "date": "2026-12-06",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "stat": "PTS",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 7.5,
+   "model": 7.1,
+   "rungs": [
+    {
+     "line": 14.5,
+     "price": 900,
+     "p": 10.7,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -303,
+     56.3
+    ],
+    [
+     7.5,
+     -128,
+     42.6
+    ],
+    [
+     9.5,
+     165,
+     32.3
+    ],
+    [
+     11.5,
+     327,
+     24.5
+    ],
+    [
+     14.5,
+     900,
+     15.3
+    ],
+    [
+     17.5,
+     1900,
+     9.6
+    ],
+    [
+     19.5,
+     3000,
+     5.8
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Desmond Bane|PTS",
+   "date": "2026-12-06",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "stat": "PTS",
+   "game": "ORL@CLE",
+   "eid": "401937098",
+   "time": "6:00 PM ET",
+   "main_line": 18.5,
+   "model": 19.6,
+   "rungs": [
+    {
+     "line": 17.5,
+     "price": -136,
+     "p": 58.8,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     11.5,
+     -650,
+     93.2
+    ],
+    [
+     14.5,
+     -279,
+     85.2
+    ],
+    [
+     17.5,
+     -136,
+     65.4
+    ],
+    [
+     18.5,
+     -110,
+     60.1
+    ],
+    [
+     19.5,
+     113,
+     53.0
+    ],
+    [
+     24.5,
+     320,
+     18.8
+    ],
+    [
+     29.5,
+     880,
+     2.6
+    ],
+    [
+     34.5,
+     2000,
+     0.2
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Brandon Ingram|REB",
+   "date": "2026-12-06",
+   "player": "Brandon Ingram",
+   "team": "LAC",
+   "stat": "REB",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 5.5,
+   "model": 5.8,
+   "rungs": [
+    {
+     "line": 4.5,
+     "price": -195,
+     "p": 67.0,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -436,
+     85.7
+    ],
+    [
+     4.5,
+     -195,
+     73.5
+    ],
+    [
+     5.5,
+     -103,
+     53.9
+    ],
+    [
+     6.5,
+     179,
+     37.4
+    ],
+    [
+     7.5,
+     322,
+     20.4
+    ],
+    [
+     8.5,
+     566,
+     11.9
+    ],
+    [
+     9.5,
+     980,
+     6.4
+    ],
+    [
+     10.5,
+     1620,
+     3.2
+    ],
+    [
+     11.5,
+     2300,
+     1.5
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Ayo Dosunmu|3PM",
+   "date": "2026-12-06",
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "stat": "3PM",
+   "game": "LAC@MIN",
+   "eid": "401937100",
+   "time": "7:00 PM ET",
+   "main_line": 2.5,
+   "model": 2.8,
+   "rungs": [
+    {
+     "line": 1.5,
+     "price": -203,
+     "p": 67.2,
+     "stake": 0.5
+    },
+    {
+     "line": 2.5,
+     "price": 147,
+     "p": 43.2,
+     "stake": 0.3
+    },
+    {
+     "line": 3.5,
+     "price": 375,
+     "p": 27.4,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     1.5,
+     -203,
+     73.8
+    ],
+    [
+     2.5,
+     147,
+     50.6
+    ],
+    [
+     3.5,
+     375,
+     33.8
+    ],
+    [
+     4.5,
+     910,
+     12.6
+    ],
+    [
+     5.5,
+     1920,
+     6.2
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-06|Aday Mara|REB",
+   "date": "2026-12-06",
+   "player": "Aday Mara",
+   "team": "OKC",
+   "stat": "REB",
+   "game": "LAL@OKC",
+   "eid": "401937101",
+   "time": "7:00 PM ET",
+   "main_line": 6.5,
+   "model": 7.5,
+   "rungs": [
+    {
+     "line": 5.5,
+     "price": -200,
+     "p": 68.6,
+     "stake": 0.6
+    },
+    {
+     "line": 7.5,
+     "price": 145,
+     "p": 42.4,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -830,
+     90.9
+    ],
+    [
+     4.5,
+     -371,
+     85.4
+    ],
+    [
+     5.5,
+     -200,
+     75.7
+    ],
+    [
+     6.5,
+     -116,
+     62.2
+    ],
+    [
+     7.5,
+     145,
+     49.5
+    ],
+    [
+     8.5,
+     233,
+     35.8
+    ],
+    [
+     9.5,
+     368,
+     23.8
+    ],
+    [
+     10.5,
+     580,
+     14.0
+    ],
+    [
+     11.5,
+     890,
+     9.4
+    ],
+    [
+     12.5,
+     1360,
+     6.6
+    ],
+    [
+     13.5,
+     1940,
+     3.3
+    ],
+    [
+     14.5,
+     2700,
+     2.4
+    ]
+   ],
+   "saved_at": "2026-12-06 10:00 AM ET",
+   "updated_at": "2026-12-06 10:00 AM ET"
+  },
+  {
    "id": "2026-12-05|Sidy Cissoko|PTS",
    "date": "2026-12-05",
    "player": "Sidy Cissoko",
@@ -64,7 +1314,13 @@
     ]
    ],
    "saved_at": "2026-12-05 02:00 PM ET",
-   "updated_at": "2026-12-05 09:30 PM ET"
+   "updated_at": "2026-12-05 09:30 PM ET",
+   "value": 2.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "2 PTS \u00b7 0 of 2 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Scoot Henderson|PTS",
@@ -134,7 +1390,13 @@
     ]
    ],
    "saved_at": "2026-12-05 02:00 PM ET",
-   "updated_at": "2026-12-05 09:30 PM ET"
+   "updated_at": "2026-12-05 09:30 PM ET",
+   "value": 15.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "15 PTS \u00b7 0 of 2 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Sam Hauser|PTS",
@@ -204,7 +1466,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 2.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "2 PTS \u00b7 0 of 2 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Paul Reed Jr|PTS",
@@ -263,7 +1531,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 2.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "2 PTS \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Paul Reed Jr|REB",
@@ -347,7 +1621,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 1.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "1 REB \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Neemias Queta|PTS",
@@ -412,7 +1692,13 @@
     ]
    ],
    "saved_at": "2026-12-05 02:00 PM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 10.0,
+   "hit": 1,
+   "units": -0.1,
+   "result": "L",
+   "actual": "10 PTS \u00b7 1 of 2 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Kevin Huerter|PTS",
@@ -476,7 +1762,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 9.0,
+   "hit": 1,
+   "units": 0.64,
+   "result": "W",
+   "actual": "9 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|John Collins|PTS",
@@ -551,7 +1843,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 14.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "14 PTS \u00b7 0 of 2 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Jaylen Wells|REB",
@@ -610,7 +1908,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 09:30 PM ET"
+   "updated_at": "2026-12-05 09:30 PM ET",
+   "value": 6.0,
+   "hit": 1,
+   "units": 0.55,
+   "result": "W",
+   "actual": "6 REB \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Isaiah Joe|PTS",
@@ -674,7 +1978,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 21.0,
+   "hit": 1,
+   "units": 0.41,
+   "result": "W",
+   "actual": "21 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Duncan Robinson|PTS",
@@ -743,7 +2053,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 10.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "10 PTS \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Donovan Clingan|REB",
@@ -832,7 +2148,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 09:30 PM ET"
+   "updated_at": "2026-12-05 09:30 PM ET",
+   "value": 6.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "6 REB \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Cedric Coward|3PM",
@@ -886,7 +2208,13 @@
     ]
    ],
    "saved_at": "2026-12-05 02:00 PM ET",
-   "updated_at": "2026-12-05 09:30 PM ET"
+   "updated_at": "2026-12-05 09:30 PM ET",
+   "value": 1.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "1 3PM \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-05|Ausar Thompson|PTS",
@@ -950,7 +2278,13 @@
     ]
    ],
    "saved_at": "2026-12-05 10:00 AM ET",
-   "updated_at": "2026-12-05 07:00 PM ET"
+   "updated_at": "2026-12-05 07:00 PM ET",
+   "value": 18.0,
+   "hit": 1,
+   "units": 0.7,
+   "result": "W",
+   "actual": "18 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-06 10:00 AM ET"
   },
   {
    "id": "2026-12-04|Victor Wembanyama|PTS",

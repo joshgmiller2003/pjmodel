@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "used_today": 74,
+ "date": "2026-12-06",
+ "used_today": 72,
  "calls": [
   {
    "time": "10:00 AM",
@@ -19,12 +19,37 @@
   },
   {
    "time": "10:00 AM",
-   "call": "props BOS@DET",
+   "call": "props PHX@HOU",
    "cost": 8
   },
   {
    "time": "10:00 AM",
-   "call": "props MEM@POR",
+   "call": "props MIL@UTA",
+   "cost": 8
+  },
+  {
+   "time": "10:00 AM",
+   "call": "props ORL@CLE",
+   "cost": 8
+  },
+  {
+   "time": "10:00 AM",
+   "call": "props WAS@NYK",
+   "cost": 8
+  },
+  {
+   "time": "10:00 AM",
+   "call": "props LAC@MIN",
+   "cost": 8
+  },
+  {
+   "time": "10:00 AM",
+   "call": "props LAL@OKC",
+   "cost": 8
+  },
+  {
+   "time": "10:00 AM",
+   "call": "props SAC@DEN",
    "cost": 8
   },
   {
@@ -39,82 +64,27 @@
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines BOS@DET",
+   "call": "alt lines ORL@CLE",
    "cost": 4
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines MEM@POR",
+   "call": "alt lines LAL@OKC",
    "cost": 4
   },
   {
-   "time": "02:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props BOS@DET",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props MEM@POR",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines BOS@DET",
+   "time": "10:00 AM",
+   "call": "alt lines LAC@MIN",
    "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines MEM@POR",
-   "cost": 4
-  },
-  {
-   "time": "05:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "05:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props BOS@DET",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props MEM@POR",
-   "cost": 8
   }
  ],
- "remaining": 18182,
+ "remaining": 17319,
  "history": [
+  {
+   "date": "2026-12-06",
+   "used": 72,
+   "limit": 250
+  },
   {
    "date": "2026-12-05",
    "used": 74,
@@ -278,7 +248,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 30,
- "month_used": 148,
+ "days_to_reset": 29,
+ "month_used": 220,
  "month_limit": 5500
 }
