@@ -1175,6 +1175,218 @@ STAT_VAL = {"PTS": lambda r: r["pts"], "REB": lambda r: r["reb"], "AST": lambda 
             "PR": lambda r: r["pts"] + r["reb"], "PA": lambda r: r["pts"] + r["ast"], "RA": lambda r: r["reb"] + r["ast"]}
 
 
+# ------------------------------------------------------------------ Hot & Cold (streaks, and whether they're real)
+# For every rotation player on tonight's slate: last 5 / 10 / 15 averages by stat, plus two kinds of streaks:
+#   line streaks:      over (or under) TONIGHT's DraftKings line in N straight games (4+)
+#   threshold streaks: a round number (20+ points, 10+ rebounds...) in N straight games (5+)
+# Each player gets an "is it real?" read from what's behind the numbers: minutes, usage, starter role and tracking
+# chances (a real role change) vs shooting well above his season (likely to cool). Cold players whose minutes,
+# usage and chances held steady while their shots stopped falling are tagged Buy low. Every featured streak is
+# saved to data/streak_log.json and graded after the game, so each kind of streak builds its own record.
+HC_STATS = ["PTS", "REB", "AST", "3PM", "PR", "PA", "RA", "PRA", "MIN"]
+HC_VAL = {**STAT_VAL, "MIN": lambda r: r["min"]}
+HC_MIN_AVG = {"PTS": 6, "REB": 3, "AST": 2, "3PM": 0.8, "PR": 9, "PA": 8, "RA": 5, "PRA": 12, "MIN": 12}
+HC_THRESH = {"PTS": [10, 15, 20, 25, 30, 35], "REB": [5, 6, 8, 10, 12, 15], "AST": [3, 4, 6, 8, 10, 12], "3PM": [2, 3, 4, 5],
+             "PR": [15, 20, 25, 30, 35, 40], "PA": [15, 20, 25, 30, 35, 40], "RA": [6, 8, 10, 12, 15, 18],
+             "PRA": [20, 25, 30, 35, 40, 45, 50], "MIN": [24, 28, 32, 36]}
+HC_LINE_MIN, HC_THRESH_MIN = 4, 5
+STREAK_LOG = ROOT / "data" / "streak_log.json"
+TRACK_FOR = {"AST": "POTENTIAL_AST", "PA": "POTENTIAL_AST", "RA": "REB_CHANCES", "REB": "REB_CHANCES", "PR": "REB_CHANCES",
+             "PTS": "TOUCHES", "PRA": "TOUCHES", "3PM": "TOUCHES"}
+
+
+def _ts(rows):
+    a = sum(r.get("fga", 0) + 0.44 * r.get("fta", 0) for r in rows)
+    return 100 * sum(r["pts"] for r in rows) / (2 * a) if a else None
+
+
+def _avg(rows, f):
+    return sum(f(r) for r in rows) / len(rows) if rows else 0.0
+
+
+def hc_read(rs, stat):
+    """Why is he hot or cold? Returns (signals_up, signals_down, luck, notes). rs = his games, newest first."""
+    up, down, notes = 0, 0, []
+    m5, m15 = _avg(rs[:5], lambda r: r["min"]), _avg(rs[:15], lambda r: r["min"])
+    if m5 >= m15 + 3:
+        up += 1; notes.append(f"Minutes up: {m5:.0f} last 5 vs {m15:.0f}")
+    elif m5 <= m15 - 3:
+        down += 1; notes.append(f"Minutes down: {m5:.0f} last 5 vs {m15:.0f}")
+    u = [r.get("usg") for r in rs[:15] if r.get("usg") and r["min"] >= 10]
+    if len(u) >= 8:
+        u5, u15 = sum(u[:5]) / 5, sum(u) / len(u)
+        if stat in ("PTS", "PR", "PA", "PRA", "3PM"):
+            if u5 >= u15 + 3:
+                up += 1; notes.append(f"Usage up: {u5:.0f}% last 5 vs {u15:.0f}%")
+            elif u5 <= u15 - 3:
+                down += 1; notes.append(f"Usage down: {u5:.0f}% last 5 vs {u15:.0f}%")
+    rsft = role_shift(rs)
+    if rsft > 0:
+        up += 1; notes.append("Moved into the starting lineup")
+    elif rsft < 0:
+        down += 1; notes.append("Moved to the bench")
+    tk, key = TRACK.get(norm(rs[0]["n"])) if rs else None, TRACK_FOR.get(stat)
+    if tk and key and (tk.get("l10") or {}).get(key) and (tk.get("szn") or {}).get(key):
+        a, b = tk["l10"][key], tk["szn"][key]
+        lbl = {"POTENTIAL_AST": "potential assists", "REB_CHANCES": "rebound chances", "TOUCHES": "touches"}[key]
+        if a >= b * 1.10:
+            up += 1; notes.append(f"More {lbl}: {a:.1f} last 10 vs {b:.1f} season")
+        elif a <= b * 0.90:
+            down += 1; notes.append(f"Fewer {lbl}: {a:.1f} last 10 vs {b:.1f} season")
+        else:
+            notes.append(f"{lbl.capitalize()} steady: {a:.1f} last 10 vs {b:.1f} season")
+    luck = 0
+    if stat in ("PTS", "PR", "PA", "PRA", "3PM"):
+        t5, tsz = _ts(rs[:5]), _ts(rs)
+        if t5 is not None and tsz is not None:
+            if t5 >= tsz + 6:
+                luck = 1; notes.append(f"Shooting hot: {t5:.0f}% true shooting last 5 vs {tsz:.0f}% season")
+            elif t5 <= tsz - 6:
+                luck = -1; notes.append(f"Shooting cold: {t5:.0f}% true shooting last 5 vs {tsz:.0f}% season")
+    return up, down, luck, notes
+
+
+def hc_tag(hot, up, down, luck):
+    if hot:
+        if up >= 1 and up > down:
+            return "Real role change"
+        if luck > 0:
+            return "Shooting luck"
+        return "No clear cause"
+    if down >= 1 and down > up:
+        return "Real drop"
+    if luck < 0 or (down == 0):
+        return "Buy low"
+    return "No clear cause"
+
+
+def _streak(vals, ok):
+    n = 0
+    for v in vals:
+        if not ok(v):
+            break
+        n += 1
+    return n
+
+
+def build_hot_cold(idx, slate, props, t_iso, now):
+    teams = {}
+    for g in slate:
+        if g["status"] == "Upcoming" and g["date"] == t_iso:
+            teams[g["home"]] = g; teams[g["away"]] = g
+    by_prop = {(norm(p["player"]), p["stat"]): p for p in props if p.get("dk")}
+    players, streaks = [], []
+    for key, games in idx.items():
+        g = teams.get(games[-1]["t"])
+        if not g:
+            continue
+        rs = [r for r in games if r["min"] >= 5][::-1]
+        if len(rs) < 8 or _avg(rs[:5], lambda r: r["min"]) < 12:
+            continue
+        name, team = rs[0]["n"], rs[0]["t"]
+        opp = g["away"] if team == g["home"] else g["home"]
+        stats = {}
+        for st in HC_STATS:
+            f = HC_VAL[st]
+            vals = [f(r) for r in rs[:15]]
+            l5, l10, l15 = _avg(rs[:5], f), _avg(rs[:10], f), _avg(rs[:15], f)
+            if l15 < HC_MIN_AVG[st]:
+                continue
+            up, down, luck, notes = hc_read(rs, st)
+            hot = l5 >= l15
+            row = {"l5": rnd(l5), "l10": rnd(l10), "l15": rnd(l15), "pct": rnd((l5 - l15) / l15 * 100, 1) if l15 else 0.0,
+                   "tag": hc_tag(hot, up, down, luck), "why": notes}
+            pr = by_prop.get((key, st))
+            if pr:
+                ctx = {"line": pr["dk"], "over": pr.get("over"), "under": pr.get("under"), "tier": (pr.get("tiers") or {}).get("tonight"),
+                       "inj_out": pr.get("inj_out") or [], "model": pr.get("model")}
+                for side, px in (("Over", pr.get("over")), ("Under", pr.get("under"))):
+                    if px is None or pr.get("p_over") is None:
+                        continue
+                    pm = pr["p_over"] if side == "Over" else 1 - pr["p_over"]
+                    hr = sum(1 for v in vals[:10] if (v > pr["dk"] if side == "Over" else v < pr["dk"])) / len(vals[:10])
+                    b = brain_prob(brain_x("main", implied(px), pm, hr, side == "Under", st in ("PR", "PA", "RA", "PRA"),
+                                           (_avg(rs[:5], lambda r: r["min"]) - _avg(rs[:15], lambda r: r["min"])) / 10,
+                                           usage_trend(rs), role_shift(rs))) if BRAIN.get("w") else None
+                    if b is not None:
+                        ctx["win_" + side.lower()] = rnd(b * 100, 1)
+                row["tonight"] = ctx
+                # line streak vs tonight's line
+                ov = _streak(vals, lambda v: v > pr["dk"]); un = _streak(vals, lambda v: v < pr["dk"])
+                for side, n in (("Over", ov), ("Under", un)):
+                    if n >= HC_LINE_MIN:
+                        hit10 = sum(1 for v in vals[:10] if (v > pr["dk"] if side == "Over" else v < pr["dk"]))
+                        streaks.append({"player": name, "team": team, "opp": opp, "game": g["id"], "eid": g["event_id"], "time": g["time"],
+                                        "stat": st, "kind": "line", "side": side, "line": pr["dk"], "n": n, "hit10": hit10,
+                                        "price": pr.get("over" if side == "Over" else "under"),
+                                        "win": ctx.get("win_" + side.lower()), "tag": hc_tag(side == "Over", up, down, luck) if side == "Over"
+                                        else ("Real drop" if down > up else "No clear cause"),
+                                        "label": f"{side} {pr['dk']:g} {st} in {n} straight"})
+            # threshold streak: highest round number reached in HC_THRESH_MIN+ straight games
+            best = None
+            for th in HC_THRESH[st]:
+                if th < 0.85 * l15:                     # only numbers at or above his usual: 10+ points means nothing for a 25-a-game scorer
+                    continue
+                n = _streak(vals, lambda v: v >= th)
+                if n >= HC_THRESH_MIN:
+                    best = (th, n)
+            if best and not (pr and any(s["player"] == name and s["stat"] == st for s in streaks)):
+                th, n = best
+                streaks.append({"player": name, "team": team, "opp": opp, "game": g["id"], "eid": g["event_id"], "time": g["time"],
+                                "stat": st, "kind": "threshold", "side": "Over", "line": th - 0.5, "n": n,
+                                "hit10": sum(1 for v in vals[:10] if v >= th), "price": None, "win": None,
+                                "tag": hc_tag(True, up, down, luck), "label": f"{th}+ {'minutes' if st == 'MIN' else st} in {n} straight"})
+            stats[st] = row
+        if stats:
+            players.append({"player": name, "team": team, "opp": opp, "game": g["id"], "time": g["time"],
+                            "min5": rnd(_avg(rs[:5], lambda r: r["min"])), "min15": rnd(_avg(rs[:15], lambda r: r["min"])),
+                            "usg5": rnd(_avg(rs[:5], lambda r: r.get("usg", 0)), 1), "usg15": rnd(_avg(rs[:15], lambda r: r.get("usg", 0)), 1),
+                            "stats": stats})
+    for s in streaks:
+        s["why"] = next((p["stats"][s["stat"]]["why"] for p in players if p["player"] == s["player"] and s["stat"] in p["stats"]), [])
+    streaks.sort(key=lambda s: (s["kind"] != "line", -s["n"], -(s.get("win") or 0)))
+    return {"date": t_iso, "players": players, "streaks": streaks}
+
+
+def track_streaks(hc, slate, plog, now):
+    """Save every featured streak (until its game tips) and grade it after the game: did the streak continue?"""
+    store = load(STREAK_LOG, {"note": "Every featured Hot & Cold streak, graded after the game (did it continue?).", "streaks": []})
+    L = store["streaks"]
+    status = {g["event_id"]: g["status"] for g in slate}
+    by_id = {x["id"]: x for x in L}
+    for s in (hc or {}).get("streaks", []):
+        sid = f"{hc['date']}|{s['player']}|{s['stat']}|{s['kind']}|{s['side']}"
+        cur = by_id.get(sid)
+        if cur and status.get(cur.get("eid"), "Final") != "Upcoming":
+            continue                                    # locked at tip-off
+        rec = {k: s[k] for k in ("player", "team", "game", "eid", "stat", "kind", "side", "line", "n", "tag", "price", "win")}
+        rec.update(id=sid, date=hc["date"])
+        if cur:
+            cur.update(rec)
+        else:
+            L.append(rec); by_id[sid] = rec
+    for x in L:
+        if x.get("result") or x.get("eid") not in plog["games"]:
+            continue
+        row = next((r for r in plog["games"][x["eid"]]["players"] if norm(r["n"]) == norm(x["player"])), None)
+        if row is None or row["min"] <= 0:
+            x["result"], x["actual"] = "P", "Did not play"
+            continue
+        v = HC_VAL[x["stat"]](row)
+        x["actual"] = v
+        x["result"] = "P" if v == x["line"] else ("W" if (v > x["line"]) == (x["side"] == "Over") else "L")
+    save(STREAK_LOG, store)
+    rec = {}
+    for x in L:
+        if x.get("result") not in ("W", "L"):
+            continue
+        for k in (f"{x['kind']}|{x['tag']}", f"{x['kind']}|All", f"All|{x['tag']}", "All|All"):
+            r = rec.setdefault(k, {"w": 0, "l": 0})
+            r["w" if x["result"] == "W" else "l"] += 1
+    recent = sorted([x for x in L if x.get("result")], key=lambda x: x["date"], reverse=True)[:60]
+    return {"record": rec, "recent": recent, "total": len(L)}
+
+
 def units_for(res, price):
     if res == "W":
         return rnd(price / 100 if price and price > 0 else 100 / -price if price else WIN_UNITS, 2)
@@ -3401,6 +3613,13 @@ def main():
     streaks = streaks_and_badges(potd_hist, ladder, (prev.get("streaks") or {}).get("badges"))
 
     alt_log = track_alt_ladders(alt_ladders, alt_date, slate, plog, now, cal)
+    try:                                                     # Hot & Cold: free, never allowed to break the run
+        hotcold = build_hot_cold(idx, slate, props, t_iso, now)
+        hotcold["tracked"] = track_streaks(hotcold, slate, plog, now)
+        log(f"hot & cold: {len(hotcold['players'])} players, {len(hotcold['streaks'])} streaks featured")
+    except Exception as e:
+        log(f"hot & cold failed: {e}")
+        hotcold = prev.get("hotcold") or {}
     opp_of = lambda x: (x.get("away") if x.get("team") == x.get("home") else x.get("home")) if x.get("team") else None
     h2h_for = []
     potd_t = next((h for h in potd_hist if h["date"] == t_iso), None)
@@ -3455,7 +3674,7 @@ def main():
             "prediction_history": state["prediction_history"], "notes": note,
             "settled_bets": state["settled_bets"], "record": state["record"],
             "accuracy": state["accuracy"], "standings": standings,
-            "potd_history": potd_hist[:400], "potd_alts": potd_alts, "board": board, "h2h": h2h,
+            "potd_history": potd_hist[:400], "potd_alts": potd_alts, "board": board, "h2h": h2h, "hotcold": hotcold,
             "ladder": {**{k: v for k, v in ladder.items() if k != "steps"}, "steps": ladder["steps"][:120]},
             "alt_ladder": {**{k: v for k, v in alt_lad.items() if k != "steps"}, "steps": alt_lad["steps"][:120]},
             "alt_ladders": alt_ladders, "alt_date": alt_date,

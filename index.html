@@ -306,6 +306,18 @@ tbody tr:hover td { background: rgba(255,255,255,0.025); }
 .kpi .l { font-size: 10.5px; text-transform: uppercase; letter-spacing: .7px; color: var(--faint); font-weight: 700; }
 .kpi .v { font-size: 24px; font-weight: 800; margin-top: 4px; font-variant-numeric: tabular-nums; letter-spacing: -0.5px; }
 .kpi .s { font-size: 12px; color: var(--muted); margin-top: 2px; }
+.hc-feature { background: linear-gradient(90deg, rgba(255,122,26,.22), rgba(245,196,81,.18)); border: 1px solid rgba(255,122,26,.55); color: var(--ink); border-radius: 999px; padding: 7px 15px; font: 700 13px "Inter", system-ui, sans-serif; cursor: pointer; margin-left: auto; }
+.hc-feature:hover { border-color: var(--accent); }
+.hc-tag { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; background: var(--surface-2); color: var(--muted); cursor: help; }
+.hc-tag.t-real { background: rgba(52,211,153,.15); color: var(--good); }
+.hc-tag.t-luck { background: rgba(245,196,81,.15); color: var(--gold); }
+.hc-tag.t-buy { background: rgba(92,200,255,.15); color: var(--accent2); }
+.hc-tag.t-drop { background: rgba(248,113,113,.15); color: var(--bad); }
+.st-ov { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow-y: auto; }
+.st-wrap { max-width: 1400px; margin: 0 auto; padding: 22px 22px 60px; }
+.st-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 2; }
+.st-card .big { font-size: 19px; font-weight: 800; margin: 6px 0 2px; }
+.st-card ul { margin: 6px 0 0 16px; padding: 0; font-size: 12px; color: var(--muted); }
 .badge { display: inline-block; font-size: 10.5px; font-weight: 700; padding: 2px 7px; border-radius: 999px; letter-spacing: .3px; }
 .badge.b2b { background: var(--bad-soft); color: var(--bad); }
 .badge.rest { background: var(--good-soft); color: var(--good); }
@@ -616,14 +628,28 @@ nav button:first-child { margin-left: -13px; }
   </section>
 
   <section id="hotcold" class="tab" style="display:none;">
-    <div class="section-title">Hot &amp; Cold <small>Last 5 games vs last 15, players on tonight's slate</small></div>
+    <div class="section-title" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">Hot &amp; Cold <small>Last 5, 10 and 15 games · players on tonight's slate</small>
+      <button class="hc-feature" onclick="openStreaks()">🔥 Streaks <span id="hc-streak-n"></span> ›</button></div>
     <div class="filters" id="hc-stats"></div>
-    <div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(600px,1fr));">
+    <div class="filters" id="hc-tags" style="margin-top:-6px;"></div>
+    <div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(640px,1fr));">
       <div class="card table-wrap"><div style="padding:16px 18px 4px;font-weight:700;color:var(--good);">Heating up</div><table id="hc-hot"></table></div>
       <div class="card table-wrap"><div style="padding:16px 18px 4px;font-weight:700;color:var(--bad);">Cooling off</div><table id="hc-cold"></table></div>
     </div>
-    <p class="note" style="margin-top:12px;">Change = average over the last 5 games minus average over the last 15. Minutes trend shows whether a role is growing or shrinking. Click a player for the full game log.</p>
+    <p class="note" style="margin-top:12px;">Change = last 5 vs last 15. <strong>Why</strong> reads what's behind the numbers: <span class="hc-tag t-real">Real role change</span> (minutes, usage, starting role or tracking chances up), <span class="hc-tag t-luck">Shooting luck</span> (shooting well above his season with the same role, likely to cool), <span class="hc-tag t-buy">Buy low</span> (cold, but his role and chances held steady), <span class="hc-tag t-drop">Real drop</span> (minutes, usage or chances down). Hover a tag for the details. <strong>Tonight</strong> shows DraftKings' line and the learned win chance for each side. Click a player for his full game log.</p>
   </section>
+  <div id="streak-overlay" class="st-ov" style="display:none;" role="dialog" aria-modal="true" aria-label="Streaks">
+    <div class="st-wrap">
+      <div class="st-head"><div><div style="font-size:24px;font-weight:800;">🔥 Streaks</div><div class="note" style="margin:2px 0 0;">Players on tonight's slate who keep clearing the same number, and whether it looks real</div></div>
+        <button class="btn" onclick="closeStreaks()" aria-label="Close">✕ Close</button></div>
+      <div class="filters" id="st-stats"></div>
+      <div class="filters" id="st-kinds" style="margin-top:-6px;"></div>
+      <div class="filters" id="st-tags" style="margin-top:-6px;"></div>
+      <div class="game-grid" id="st-cards" style="grid-template-columns:repeat(auto-fill,minmax(330px,1fr));"></div>
+      <div class="section-title" style="font-size:16px;margin-top:26px;">Streak record <small>every featured streak, graded after the game: did it keep going?</small></div>
+      <div id="st-record"></div>
+    </div>
+  </div>
 
   <section id="standings" class="tab" style="display:none;">
     <div class="section-title">Standings &amp; Futures <small id="standings-meta"></small></div>
@@ -1778,35 +1804,84 @@ function renderStandings() {
 }
 
 // ---------- Hot & Cold ----------
-var hcStat = "PTS";
+var hcStat = "PTS", hcTagF = "All", stStat = "All", stKind = "All", stTag = "All";
+const HC_STATS = ["PTS", "REB", "AST", "3PM", "PR", "PA", "RA", "PRA", "MIN"];
+const HC_TAGS = ["Real role change", "Shooting luck", "Buy low", "Real drop", "No clear cause"];
+const hcName = s => s === "MIN" ? "Minutes" : (STAT_NAMES[s] || s);
+const hcCls = t => ({"Real role change": "t-real", "Shooting luck": "t-luck", "Buy low": "t-buy", "Real drop": "t-drop"}[t] || "");
+const hcEsc = v => String(v == null ? "" : v).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+function hcTagHtml(t, why) { return `<span class="hc-tag ${hcCls(t)}" title="${hcEsc((why || []).join(" · ") || "Nothing unusual behind the numbers")}">${t}</span>`; }
+function hcButtons(id, list, cur, label, set) {
+  const el = document.getElementById(id); if (!el) return;
+  el.innerHTML = list.map(x => `<button data-v="${hcEsc(x)}" class="${x === cur ? "active" : ""}">${label(x)}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => set(b.dataset.v));
+}
+function hcTonight(t) {
+  if (!t) return '<span class="team">–</span>';
+  const w = (side, v) => v == null ? "" : `<div class="team" style="font-size:11px;">${side} ${v}%</div>`;
+  return `<span class="stat-tag">${t.line}</span>${w("Over", t.win_over)}${w("Under", t.win_under)}`;
+}
 function renderHotCold() {
-  const P = window.PLAYER_GAMES;
+  const H = DATA.hotcold;
   const hot = document.getElementById("hc-hot"), cold = document.getElementById("hc-cold");
   if (!hot) return;
-  const stats = ["PTS","REB","AST","3PM","PRA","MIN"];
-  document.getElementById("hc-stats").innerHTML = stats.map(s => `<button data-s="${s}" class="${s === hcStat ? "active" : ""}">${s === "MIN" ? "Minutes" : (STAT_NAMES[s] || s)}</button>`).join("");
-  document.querySelectorAll("#hc-stats button").forEach(b => b.onclick = () => { hcStat = b.dataset.s; renderHotCold(); });
-  if (!P || !P.players) { hot.innerHTML = cold.innerHTML = '<tbody><tr><td class="note" style="padding:18px;">Loading player data…</td></tr></tbody>'; return; }
-  const f = hcStat === "MIN" ? (r => r.min) : STAT_FN[hcStat];
-  const rows = [];
-  Object.keys(P.players).forEach(n => {
-    const rs = playerRows(n); if (!rs || rs.length < 8) return;
-    const a = (k, fn) => rs.slice(0, k).reduce((t, r) => t + fn(r), 0) / Math.min(k, rs.length);
-    const l5 = a(5, f), l15 = a(15, f);
-    if (l15 < (hcStat === "MIN" ? 10 : hcStat === "3PM" ? 0.8 : 3)) return;
-    const prop = DATA.props.find(p => p.player === n && p.stat === hcStat);
-    rows.push({n, team: P.players[n].team, l5, l15, d: l5 - l15, pct: (l5 - l15) / l15 * 100, min5: a(5, r => r.min), min15: a(15, r => r.min), prop});
-  });
-  const table = list => `<thead><tr><th>Player</th><th>L5</th><th>L15</th><th>Change</th><th>Minutes L5 / L15</th><th>Tonight</th></tr></thead><tbody>` + list.map(r => `
-    <tr><td><div class="player clickable" data-name="${r.n}" style="cursor:pointer;">${r.n}</div><div class="team">${r.team}</div></td>
-    <td class="stat"><strong>${r.l5.toFixed(1)}</strong></td><td class="stat team">${r.l15.toFixed(1)}</td>
-    <td class="stat ${r.d >= 0 ? "positive" : "negative"}" style="white-space:nowrap;">${r.d >= 0 ? "+" : ""}${r.d.toFixed(1)} <span class="team">(${r.pct >= 0 ? "+" : ""}${Math.round(r.pct)}%)</span></td>
-    <td class="stat team">${r.min5.toFixed(0)} / ${r.min15.toFixed(0)}</td>
-    <td style="white-space:nowrap;">${r.prop ? `<span class="stat-tag">${r.prop.stat} ${r.prop.dk}</span> <span class="pill ${r.prop.edge >= 0.4 ? "over" : r.prop.edge <= -0.4 ? "under" : "pass"}">${r.prop.edge >= 0.4 ? "Over" : r.prop.edge <= -0.4 ? "Under" : "Pass"}</span>` : '<span class="team">–</span>'}</td></tr>`).join("") + "</tbody>";
+  hcButtons("hc-stats", HC_STATS, hcStat, hcName, v => { hcStat = v; renderHotCold(); });
+  hcButtons("hc-tags", ["All"].concat(HC_TAGS), hcTagF, x => x === "All" ? "Every reason" : x, v => { hcTagF = v; renderHotCold(); });
+  const nEl = document.getElementById("hc-streak-n"); if (nEl) nEl.textContent = H && H.streaks ? "(" + H.streaks.length + ")" : "";
+  if (!H || !H.players) { hot.innerHTML = cold.innerHTML = '<tbody><tr><td class="note" style="padding:18px;">Hot &amp; Cold fills in on the next update.</td></tr></tbody>'; return; }
+  const rows = H.players.filter(p => p.stats[hcStat]).map(p => Object.assign({p}, p.stats[hcStat]));
+  const table = list => `<thead><tr><th>Player</th><th>L5</th><th>L10</th><th>L15</th><th>Change</th><th>Min L5 / L15</th><th>Why</th><th>Tonight</th></tr></thead><tbody>` + (list.length ? list.map(r => `
+    <tr><td><div class="player clickable" data-name="${hcEsc(r.p.player)}" style="cursor:pointer;">${hcEsc(r.p.player)}</div><div class="team">${r.p.team} vs ${r.p.opp} · ${r.p.time}</div></td>
+    <td class="stat"><strong>${r.l5.toFixed(1)}</strong></td><td class="stat">${r.l10.toFixed(1)}</td><td class="stat team">${r.l15.toFixed(1)}</td>
+    <td class="stat ${r.pct >= 0 ? "positive" : "negative"}" style="white-space:nowrap;">${r.l5 - r.l15 >= 0 ? "+" : ""}${(r.l5 - r.l15).toFixed(1)} <span class="team">(${r.pct >= 0 ? "+" : ""}${Math.round(r.pct)}%)</span></td>
+    <td class="stat team">${r.p.min5.toFixed(0)} / ${r.p.min15.toFixed(0)}</td>
+    <td>${hcTagHtml(r.tag, r.why)}${r.why && r.why[0] ? `<div class="team" style="font-size:11px;margin-top:3px;">${hcEsc(r.why[0])}</div>` : ""}</td>
+    <td style="white-space:nowrap;">${hcStat === "MIN" ? '<span class="team">–</span>' : hcTonight(r.tonight)}</td></tr>`).join("")
+    : '<tr><td colspan="8" class="note" style="padding:18px;">Nobody here with this reason tonight.</td></tr>') + "</tbody>";
+  const keep = r => hcTagF === "All" || r.tag === hcTagF;
   const sorted = rows.slice().sort((a, b) => b.pct - a.pct);
-  hot.innerHTML = table(sorted.slice(0, 15));
-  cold.innerHTML = table(sorted.slice(-15).reverse());
+  hot.innerHTML = table(sorted.filter(r => r.pct > 0 && keep(r)).slice(0, 15));
+  cold.innerHTML = table(sorted.filter(r => r.pct < 0 && keep(r)).reverse().slice(0, 15));
   document.querySelectorAll("#hotcold .player.clickable").forEach(el => el.onclick = () => openGameLog(el.dataset.name));
+}
+// ---------- Streaks (full screen) ----------
+function hcBars(name, stat, line, side) {
+  const rs = (typeof playerRows === "function" && window.PLAYER_GAMES) ? playerRows(name) : null;
+  if (!rs || !rs.length) return "";
+  const f = stat === "MIN" ? (r => r.min) : STAT_FN[stat], seq = rs.slice(0, 15).reverse(), vals = seq.map(f);
+  const W = 300, H = 92, base = 74, top = 12, mx = Math.max.apply(null, vals.concat([line, 1])) * 1.12, bw = W / seq.length, y = v => base - (base - top) * v / mx;
+  let c = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;margin-top:8px;">`;
+  seq.forEach((r, i) => { const v = vals[i], ok = side === "Under" ? v < line : v > line;
+    c += `<rect x="${i * bw + bw * .15}" y="${y(v)}" width="${bw * .7}" height="${base - y(v)}" rx="2" fill="${ok ? "var(--good)" : "var(--bad)"}" opacity=".85"><title>${r.date} ${r.home ? "vs" : "@"} ${r.opp}: ${v}</title></rect>`; });
+  return c + `<line x1="0" x2="${W}" y1="${y(line)}" y2="${y(line)}" stroke="var(--gold)" stroke-dasharray="4 3"/><text x="${W}" y="${H - 4}" fill="var(--muted)" font-size="9" text-anchor="end">last ${seq.length} games · line ${line}</text></svg>`;
+}
+function openStreaks() { const o = document.getElementById("streak-overlay"); if (!o) return; o.style.display = "block"; document.body.style.overflow = "hidden"; renderStreaks(); }
+function closeStreaks() { const o = document.getElementById("streak-overlay"); if (!o) return; o.style.display = "none"; document.body.style.overflow = ""; }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeStreaks(); });
+function renderStreaks() {
+  const H = DATA.hotcold || {}, all = H.streaks || [];
+  hcButtons("st-stats", ["All"].concat(HC_STATS), stStat, x => x === "All" ? "All stats" : hcName(x), v => { stStat = v; renderStreaks(); });
+  hcButtons("st-kinds", ["All", "line", "threshold"], stKind, x => ({All: "All streaks", line: "Vs tonight's line", threshold: "Milestones (20+, 10+...)"}[x]), v => { stKind = v; renderStreaks(); });
+  hcButtons("st-tags", ["All"].concat(HC_TAGS), stTag, x => x === "All" ? "Every reason" : x, v => { stTag = v; renderStreaks(); });
+  const list = all.filter(s => (stStat === "All" || s.stat === stStat) && (stKind === "All" || s.kind === stKind) && (stTag === "All" || s.tag === stTag));
+  const px = v => v == null ? "" : (v > 0 ? "+" : "") + v;
+  document.getElementById("st-cards").innerHTML = list.length ? list.map(s => `
+    <div class="card st-card" style="padding:14px 16px;">
+      <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
+        <div><div class="player clickable" data-name="${hcEsc(s.player)}" style="cursor:pointer;font-weight:700;">${hcEsc(s.player)}</div><div class="team">${s.team} vs ${s.opp} · ${s.time}</div></div>
+        ${hcTagHtml(s.tag, s.why)}</div>
+      <div class="big">${hcEsc(s.label)}</div>
+      <div class="team" style="font-size:12px;">${s.hit10}/10 in his last 10 · ${s.kind === "line" ? `tonight's line at ${px(s.price)}${s.win != null ? ` · learned win chance <strong style="color:var(--ink);">${s.win}%</strong>` : ""}` : "milestone streak"}</div>
+      ${hcBars(s.player, s.stat, s.line, s.side)}
+      ${s.why && s.why.length ? `<ul>${s.why.map(w => `<li>${hcEsc(w)}</li>`).join("")}</ul>` : `<div class="team" style="font-size:12px;margin-top:6px;">Nothing unusual behind it: same minutes, usage and chances.</div>`}
+    </div>`).join("") : '<div class="note" style="padding:18px;">No streaks match these filters tonight.</div>';
+  document.querySelectorAll("#st-cards .player.clickable").forEach(el => el.onclick = () => { closeStreaks(); openGameLog(el.dataset.name); });
+  const T = H.tracked || {}, R = T.record || {};
+  const cell = k => { const r = R[k]; if (!r) return '<td class="team">–</td>'; const n = r.w + r.l; return `<td class="stat"><strong>${r.w}-${r.l}</strong> <span class="team">${n ? Math.round(100 * r.w / n) : 0}%</span></td>`; };
+  const tags = ["All"].concat(HC_TAGS);
+  document.getElementById("st-record").innerHTML = `<div class="card table-wrap"><table><thead><tr><th>Kind</th>${tags.map(t => `<th>${t === "All" ? "All" : hcTagHtml(t)}</th>`).join("")}</tr></thead><tbody>` +
+    [["line", "Vs tonight's line"], ["threshold", "Milestones"], ["All", "All streaks"]].map(([k, l]) => `<tr><td><strong>${l}</strong></td>${tags.map(t => cell(k + "|" + t)).join("")}</tr>`).join("") +
+    `</tbody></table><p class="note" style="margin:10px 12px;">${T.total || 0} streaks featured so far. A streak wins if it kept going that night (cleared the same number again). This record shows which kinds of streaks are worth following: if "Real role change" streaks keep going and "Shooting luck" ones don't, that's the tag to trust.</p></div>`;
 }
 
 // ---------- Pick of the Day ----------
