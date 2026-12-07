@@ -315,6 +315,7 @@ tbody tr:hover td { background: rgba(255,255,255,0.025); }
 .hc-tag.t-drop { background: rgba(248,113,113,.15); color: var(--bad); }
 .st-ov { position: fixed; inset: 0; z-index: 1000; background: var(--bg); overflow-y: auto; }
 .st-wrap { max-width: 1400px; margin: 0 auto; padding: 22px 22px 60px; }
+@media (max-width: 700px) { .st-wrap { padding: 14px 12px 50px; } .hc-feature { margin-left: 0; } }
 .st-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 2; }
 .st-card .big { font-size: 19px; font-weight: 800; margin: 6px 0 2px; }
 .st-card ul { margin: 6px 0 0 16px; padding: 0; font-size: 12px; color: var(--muted); }
@@ -475,7 +476,7 @@ nav button:first-child { margin-left: -13px; }
     <div id="best-summary"></div>
     <div class="filters" id="best-kinds"></div>
     <div class="filters" id="best-stats" style="margin-top:-6px;"></div>
-    <div class="game-grid" id="best-board" style="grid-template-columns:repeat(auto-fill,minmax(360px,1fr));"></div>
+    <div class="game-grid" id="best-board" style="grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));"></div>
     <div class="section-title" style="font-size:16px;margin-top:26px;">Best Bets record <small>every bet as of tip-off, graded, and checked against the closing line</small></div>
     <div id="best-record"></div>
     <div class="section-title" style="font-size:16px;margin-top:26px;">Which books are sharpest <small>learned from every graded prop</small></div>
@@ -631,7 +632,7 @@ nav button:first-child { margin-left: -13px; }
       <button class="hc-feature" onclick="openStreaks()">🔥 Streaks <span id="hc-streak-n"></span> ›</button></div>
     <div class="filters" id="hc-stats"></div>
     <div class="filters" id="hc-tags" style="margin-top:-6px;"></div>
-    <div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(640px,1fr));">
+    <div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(min(640px,100%),1fr));">
       <div class="card table-wrap"><div style="padding:16px 18px 4px;font-weight:700;color:var(--good);">Heating up</div><table id="hc-hot"></table></div>
       <div class="card table-wrap"><div style="padding:16px 18px 4px;font-weight:700;color:var(--bad);">Cooling off</div><table id="hc-cold"></table></div>
     </div>
@@ -644,7 +645,7 @@ nav button:first-child { margin-left: -13px; }
       <div class="filters" id="st-stats"></div>
       <div class="filters" id="st-kinds" style="margin-top:-6px;"></div>
       <div class="filters" id="st-tags" style="margin-top:-6px;"></div>
-      <div class="game-grid" id="st-cards" style="grid-template-columns:repeat(auto-fill,minmax(330px,1fr));"></div>
+      <div class="game-grid" id="st-cards" style="grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));"></div>
       <div class="section-title" style="font-size:16px;margin-top:26px;">Streak record <small>every featured streak, graded after the game: did it keep going?</small></div>
       <div id="st-record"></div>
     </div>
@@ -815,7 +816,7 @@ function renderBestBets() {
     return `<div class="card" style="padding:14px 16px;">
       <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
         <div><div class="player clickable" data-name="${esc(b.player)}" style="cursor:pointer;font-weight:700;">${esc(b.player)}</div><div class="team">${esc(b.team || "")} · ${esc((b.game || "").replace("@", " @ "))} · ${esc(b.time)}</div></div>
-        <span class="hc-tag ${BB_CLS[b.kind] || ""}">${b.kind}</span></div>
+        <span>${b.check ? '<span class="hc-tag t-drop" title="Far from every other book: confirm the line first">Check the line</span> ' : ""}<span class="hc-tag ${BB_CLS[b.kind] || ""}">${b.kind}</span></span></div>
       <div style="font-size:19px;font-weight:800;margin:8px 0 2px;">${esc(b.label.replace(b.player + " ", ""))} <span style="color:var(--accent);">${bbPx(b.price)}</span></div>
       <div class="team" style="font-size:12px;">at ${esc(b.book_name)}${b.book !== "draftkings" && b.dk_price != null ? ` · DraftKings ${bbPx(b.dk_price)}` : ""}</div>
       <div style="display:flex;gap:16px;margin-top:10px;flex-wrap:wrap;">
@@ -973,6 +974,7 @@ const BOOK_NAMES = {draftkings: "DraftKings", fanduel: "FanDuel", betmgm: "BetMG
   fanatics: "Fanatics", betrivers: "BetRivers", hardrockbet: "Hard Rock", ballybet: "Bally Bet", betparx: "betPARX"};
 function bestPrice(p) {
   if (!p || p.price == null) return "";
+  if (p.book && p.book !== "draftkings") return ` <span class="best-px" title="Picked and graded at the best price across ~10 sportsbooks.">at ${BOOK_NAMES[p.book] || p.book}${p.dk_price != null ? " · DraftKings " + fmtPrice(p.dk_price) : ""}</span>`;
   let b = p.best;
   if (!b && p.player && p.stat) {
     const pr = (DATA.props || []).find(x => x.player === p.player && x.stat === p.stat && x.dk === p.line);
@@ -1793,7 +1795,7 @@ function renderStandings() {
 }
 
 // ---------- Hot & Cold ----------
-var hcStat = "PTS", hcTagF = "All", stStat = "All", stKind = "All", stTag = "All";
+var hcStat = "PTS", hcTagF = "Reason", stStat = "All", stKind = "All", stTag = "All";
 const HC_STATS = ["PTS", "REB", "AST", "3PM", "PR", "PA", "RA", "PRA", "MIN"];
 const HC_TAGS = ["Real role change", "Shooting luck", "Buy low", "Real drop", "No clear cause"];
 const hcName = s => s === "MIN" ? "Minutes" : (STAT_NAMES[s] || s);
@@ -1807,15 +1809,15 @@ function hcButtons(id, list, cur, label, set) {
 }
 function hcTonight(t) {
   if (!t) return '<span class="team">–</span>';
-  const w = (side, v) => v == null ? "" : `<div class="team" style="font-size:11px;">${side} ${v}%</div>`;
-  return `<span class="stat-tag">${t.line}</span>${w("Over", t.win_over)}${w("Under", t.win_under)}`;
+  const w = (side, v, b) => v == null ? "" : `<div class="team" style="font-size:11px;white-space:nowrap;">${side} ${v}%${b ? ` · ${b[0] > 0 ? "+" : ""}${b[0]} ${b[1]}` : ""}</div>`;
+  return `<span class="stat-tag">${t.line}</span>${w("O", t.win_over, t.best_over)}${w("U", t.win_under, t.best_under)}`;
 }
 function renderHotCold() {
   const H = DATA.hotcold;
   const hot = document.getElementById("hc-hot"), cold = document.getElementById("hc-cold");
   if (!hot) return;
   hcButtons("hc-stats", HC_STATS, hcStat, hcName, v => { hcStat = v; renderHotCold(); });
-  hcButtons("hc-tags", ["All"].concat(HC_TAGS), hcTagF, x => x === "All" ? "Every reason" : x, v => { hcTagF = v; renderHotCold(); });
+  hcButtons("hc-tags", ["Reason"].concat(HC_TAGS.slice(0, 4), ["All"]), hcTagF, x => x === "Reason" ? "Has a reason" : x === "All" ? "Everyone" : x, v => { hcTagF = v; renderHotCold(); });
   const nEl = document.getElementById("hc-streak-n"); if (nEl) nEl.textContent = H && H.streaks ? "(" + H.streaks.length + ")" : "";
   if (!H || !H.players) { hot.innerHTML = cold.innerHTML = '<tbody><tr><td class="note" style="padding:18px;">Hot &amp; Cold fills in on the next update.</td></tr></tbody>'; return; }
   const rows = H.players.filter(p => p.stats[hcStat]).map(p => Object.assign({p}, p.stats[hcStat]));
@@ -1827,7 +1829,7 @@ function renderHotCold() {
     <td>${hcTagHtml(r.tag, r.why)}${r.why && r.why[0] ? `<div class="team" style="font-size:11px;margin-top:3px;">${hcEsc(r.why[0])}</div>` : ""}</td>
     <td style="white-space:nowrap;">${hcStat === "MIN" ? '<span class="team">–</span>' : hcTonight(r.tonight)}</td></tr>`).join("")
     : '<tr><td colspan="8" class="note" style="padding:18px;">Nobody here with this reason tonight.</td></tr>') + "</tbody>";
-  const keep = r => hcTagF === "All" || r.tag === hcTagF;
+  const keep = r => hcTagF === "All" || (hcTagF === "Reason" ? r.tag !== "No clear cause" : r.tag === hcTagF);
   const sorted = rows.slice().sort((a, b) => b.pct - a.pct);
   hot.innerHTML = table(sorted.filter(r => r.pct > 0 && keep(r)).slice(0, 15));
   cold.innerHTML = table(sorted.filter(r => r.pct < 0 && keep(r)).reverse().slice(0, 15));
@@ -1860,7 +1862,7 @@ function renderStreaks() {
         <div><div class="player clickable" data-name="${hcEsc(s.player)}" style="cursor:pointer;font-weight:700;">${hcEsc(s.player)}</div><div class="team">${s.team} vs ${s.opp} · ${s.time}</div></div>
         ${hcTagHtml(s.tag, s.why)}</div>
       <div class="big">${hcEsc(s.label)}</div>
-      <div class="team" style="font-size:12px;">${s.hit10}/10 in his last 10 · ${s.kind === "line" ? `tonight's line at ${px(s.price)}${s.win != null ? ` · learned win chance <strong style="color:var(--ink);">${s.win}%</strong>` : ""}` : "milestone streak"}</div>
+      <div class="team" style="font-size:12px;">${s.hit10}/10 in his last 10 · ${s.kind === "line" ? `best price ${px(s.price)}${s.book ? " at " + hcEsc(s.book) : ""}${s.win != null ? ` · learned win chance <strong style="color:var(--ink);">${s.win}%</strong>` : ""}` : "milestone streak"}</div>
       ${hcBars(s.player, s.stat, s.line, s.side)}
       ${s.why && s.why.length ? `<ul>${s.why.map(w => `<li>${hcEsc(w)}</li>`).join("")}</ul>` : `<div class="team" style="font-size:12px;margin-top:6px;">Nothing unusual behind it: same minutes, usage and chances.</div>`}
     </div>`).join("") : '<div class="note" style="padding:18px;">No streaks match these filters tonight.</div>';
@@ -1944,7 +1946,7 @@ function potdTiles(p) {
   else if (p.type === "Total") { a = ["Model total", p.model, "line " + p.line]; b = ["Edge", p.edge + " pts", "vs the total"]; }
   else { a = ["Model win %", p.model + "%", "price " + fmtPrice(p.price)]; b = ["Edge", "+" + p.edge + " pts", "win prob over price"]; }
   const t = (x, cls) => `<div class="market"><label>${x[0]}</label><div class="proj ${cls || ""}">${x[1]}</div><div class="dk">${x[2]}</div></div>`;
-  return t(a) + t(b, "positive") + t(["Confidence", (p.p_win != null ? p.p_win : Math.round(p.score)) + (p.p_win != null ? "%" : ""), p.learned === false || p.p_win == null ? "score out of 100" : "learned win chance"]) +
+  return t(a) + t(b, "positive") + t(["Confidence", (p.p_win != null ? p.p_win : Math.round(p.score)) + (p.p_win != null ? "%" : ""), p.learned === false || p.p_win == null ? "score out of 100" : (p.p_fair != null ? "market fair " + p.p_fair + "%" + (p.p_adj ? (p.p_adj > 0 ? " +" : " ") + p.p_adj + " learned" : "") : "learned win chance")]) +
     ["l5", "l10", "l15"].map((k, i) => t([["Last 5", "Last 10", "Last 15"][i], hitTxt(p.hits && p.hits[k]), verb])).join("");
 }
 function potdTitle(p) {
@@ -2385,17 +2387,17 @@ function plJoint(legs) {
   }
   return Math.min(0.99, p);
 }
-function plLegs() { return (DATA.parlays.legs || []).filter(l => (plFilter === "all" || (plFilter === "edge" ? l.ev > 0 : plFilter === "alt" ? l.alt : true)) && (plStat === "All" || l.stat === plStat)); }
+function plLegs() { return (DATA.parlays.legs || []).filter(l => (plFilter === "all" || (plFilter === "edge" ? (l.edge ?? l.ev > 0) : plFilter === "alt" ? l.alt : true)) && (plStat === "All" || l.stat === plStat)); }
 function renderCustomBuilder(container) {
   const all = DATA.parlays.legs || [], pool = plLegs();
   const stats = ["All"].concat([...new Set(all.map(l => l.stat))]);
   container.innerHTML = `<div class="filters" id="pl-f1"></div><div class="filters" id="pl-f2" style="margin-top:-6px;"></div>
-    <div class="pb"><div><div class="note" style="margin-bottom:10px;">Tap legs to add them (up to 6). Green = the leg has an edge by itself at its best price.</div><div class="pb-legs">
+    <div class="pb"><div><div class="note" style="margin-bottom:10px;">Tap legs to add them (up to 6). Edge legs are good bets on their own at their best price; \"unchecked\" alt lines have no market price to verify them against.</div><div class="pb-legs">
       ${pool.map(l => { const on = selectedParlay.includes(l.id);
         return `<div class="pleg ${on ? "on" : ""}" data-id="${plEsc(l.id)}">
         <div class="pn">${plEsc(l.player)}</div><div class="pg">${plEsc(l.team || "")} · ${plEsc((l.game || "").replace("@", " @ "))} · ${plEsc(l.time)}</div>
         <div class="pl">${plEsc(l.label.replace(l.player + " ", ""))} <span class="price">${plPx(l.books[l.best])}</span></div>
-        <div class="note" style="margin-top:3px;">${l.p}% to hit · <span class="${l.ev > 0 ? "positive" : "negative"}">${l.ev > 0 ? "+" : ""}${l.ev}% EV</span> at ${plBook(l.best)}${l.alt ? " · alt line" : ""}</div></div>`; }).join("") || '<div class="note">No legs match these filters.</div>'}
+        <div class="note" style="margin-top:3px;">${l.p}% to hit · <span class="${l.ev > 0 ? "positive" : "negative"}">${l.ev > 0 ? "+" : ""}${l.ev}% EV</span> at ${plBook(l.best)}${l.alt ? (l.mkt ? " · alt line" : " · alt line, unchecked") : ""}</div></div>`; }).join("") || '<div class="note">No legs match these filters.</div>'}
     </div></div><div class="pb-slip" id="parlay-results-panel"></div></div>`;
   const b = (id, list, cur, lbl, set) => { const el = document.getElementById(id); el.innerHTML = list.map(x => `<button data-v="${x}" class="${x === cur ? "active" : ""}">${lbl(x)}</button>`).join("");
     el.querySelectorAll("button").forEach(bt => bt.onclick = () => { set(bt.dataset.v); renderCustomBuilder(container); }); };
@@ -2450,7 +2452,7 @@ function renderSuggestedParlays(container) {
       ${T[s.type] ? `<div class="team" style="font-size:11.5px;margin-top:8px;">${plEsc(s.type)} record: ${T[s.type].w}-${T[s.type].l} (${T[s.type].units >= 0 ? "+" : ""}${T[s.type].units} units)</div>` : ""}
       <button class="btn" style="margin-top:10px;" data-load="${plEsc(s.legs.map(l => l.id).join(","))}">Open in builder</button></div>`;
   const recRow = k => { const r = T[k]; return r ? `<tr><td><strong>${k === "All" ? "All suggested" : k}</strong></td><td class="stat"><strong>${r.w}-${r.l}${r.p ? "-" + r.p : ""}</strong></td><td class="stat ${r.units >= 0 ? "positive" : "negative"}">${r.units >= 0 ? "+" : ""}${r.units}</td></tr>` : `<tr><td><strong>${k === "All" ? "All suggested" : k}</strong></td><td colspan="2" class="team">no graded parlays yet</td></tr>`; };
-  container.innerHTML = `<div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr));">${S.length ? S.map(card).join("") :
+  container.innerHTML = `<div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));">${S.length ? S.map(card).join("") :
       '<div class="card" style="padding:16px;"><p class="note" style="margin:0;">Not enough legs with an edge from different games right now, so no suggestions. That\'s on purpose: a parlay of bad legs is a worse bet than any of them alone.</p></div>'}</div>
     <div class="section-title" style="font-size:16px;margin-top:22px;">Suggested parlay record <small>saved at tip-off, graded leg by leg, 1 unit each</small></div>
     <div class="card table-wrap"><table><thead><tr><th>Type</th><th>Record</th><th>Units</th></tr></thead><tbody>${["All", "Safest", "Best value", "Long shot", "Alt-line parlay"].map(recRow).join("")}</tbody></table></div>`;

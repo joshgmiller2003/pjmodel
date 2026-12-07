@@ -429,15 +429,46 @@ def player_index(plog):
     for g in sorted(plog["games"].values(), key=lambda x: x["date"]):
         tot = {}
         for p in g["players"]:
-            t = tot.setdefault(p["t"], [0.0, 0.0])
-            t[0] += p["min"]; t[1] += _plays(p)
+            t = tot.setdefault(p["t"], {"min": 0.0, "plays": 0.0, "miss": 0.0, "fgm": 0.0})
+            t["min"] += p["min"]; t["plays"] += _plays(p)
+            t["miss"] += p.get("fga", 0) - p.get("fgm", 0) + 0.25 * (p.get("fta", 0) - p.get("ftm", 0))
+            t["fgm"] += p.get("fgm", 0)
         for p in g["players"]:
             home = p["t"] == g["home"]
-            tm, tp = tot[p["t"]]
-            usg = rnd(100 * _plays(p) * (tm / 5) / (p["min"] * tp), 1) if p["min"] > 0 and tp > 0 else 0.0
-            idx.setdefault(norm(p["n"]), []).append({**p, "date": g["date"], "home": home, "usg": usg,
+            T = tot[p["t"]]
+            O = next((v for k, v in tot.items() if k != p["t"]), {"miss": 0.0})
+            share = p["min"] / (T["min"] / 5) if T["min"] > 0 else 0.0          # share of the game he was on the floor
+            usg = rnd(100 * _plays(p) / (share * T["plays"]), 1) if share > 0 and T["plays"] > 0 else 0.0
+            # chances from the box score: rebounds available while he was on the floor (both teams' misses) and
+            # teammates' made shots while he was on the floor (each one a possible assist)
+            rch = rnd((T["miss"] + O["miss"]) * share, 1)
+            ach = rnd(max(0.0, T["fgm"] - p.get("fgm", 0)) * share, 1)
+            idx.setdefault(norm(p["n"]), []).append({**p, "date": g["date"], "home": home, "usg": usg, "rch": rch, "ach": ach,
                                                      "opp": g["away"] if home else g["home"]})
     return idx
+
+
+def box_chances(games):
+    """Rebound and assist chances from box scores (works anywhere, unlike the NBA's tracking site).
+    Per-minute rate = his chances per minute (last 10, newest weighted most) x how often he converts them
+    (last 15, pulled toward his season so a hot or cold week doesn't swing it). Returns ({"reb","ast"}, notes, trends)."""
+    rs = [g for g in games if g["min"] >= 5 and g.get("rch") is not None][::-1]
+    if len(rs) < 8:
+        return {}, [], {}
+    out, notes, trend = {}, [], {}
+    for k, ch, lbl in (("reb", "rch", "rebound chances"), ("ast", "ach", "assist chances")):
+        tot_ch = sum(r[ch] for r in rs)
+        if tot_ch <= 0:
+            continue
+        season = sum(r[k] for r in rs) / tot_ch
+        c15 = sum(r[ch] for r in rs[:15])
+        conv = (sum(r[k] for r in rs[:15]) + 60 * season) / (c15 + 60)
+        per_min = wmean([r[ch] / r["min"] for r in rs[:10]], 0.85)
+        out[k] = per_min * conv
+        l10 = sum(r[ch] for r in rs[:10]) / len(rs[:10]); szn = tot_ch / len(rs)
+        trend[k] = rnd((l10 - szn) / szn, 3) if szn else 0.0
+        notes.append(f"{l10:.1f} {lbl} a game over his last 10 (season {szn:.1f}); turns {conv * 100:.0f}% into {'rebounds' if k == 'reb' else 'assists'}")
+    return out, notes, trend
 
 
 def role_shift(rs):
@@ -794,6 +825,8 @@ def project_player(games, dfn=None, opp=None, boost=None, sched=None):
         usg_note = f"Usage {sum(u[:5]) / 5:.0f}% over the last 5 ({sum(u) / len(u):.0f}% over the last {len(u)})"
     # Tracking: blend in the assists and rebounds his chances (potential assists, rebound chances) point to.
     trk, trk_notes = tracking_rates(recent[0]["n"])
+    if not trk:
+        trk, trk_notes, _ = box_chances(games)
     for k in ("ast", "reb"):
         if k in trk and rate[k] > 0:
             rate[k] = min(rate[k] * (1 + TRACK_CAP), max(rate[k] * (1 - TRACK_CAP), (1 - TRACK_BLEND) * rate[k] + TRACK_BLEND * trk[k]))
@@ -1144,7 +1177,7 @@ BESTBETS_LOG = ROOT / "data" / "bestbets_log.json"
 BOOK_W = {}                  # book -> weight in the fair price (learned; 1.0 until a book has a record)
 BOOK_PRIOR_N = 300           # graded props before a book's own record outweighs the equal-weight start
 BB_MIN_EV = 2.0              # % expected value at the best price vs our fair chance
-BB_MIN_BOOKS = 3             # books with both sides at the same line, needed for a fair price
+BB_MIN_BOOKS = 4             # OTHER books with both sides at the same line, needed for a fair price
 BB_TOP = 10
 BB_BANKROLL_CAP = 2.0        # never suggest more than 2% of the bankroll on one bet
 BB_KELLY = 0.25              # quarter Kelly: a quarter of the "mathematically optimal" stake (much safer)
@@ -1245,7 +1278,9 @@ def _kelly(p, dec):
     return rnd(min(BB_BANKROLL_CAP, max(0.0, f * BB_KELLY * 100)), 2)
 
 
-def build_best_bets(props, alt_ladders, slate, idx, injuries, t_iso, hotcold=None):
+def build_best_bets(props, alt_ladders, slate, idx, injuries, t_iso, hotcold=None, taken=()):
+    """taken: (player, stat, side) of today's Pick of the Day and ladder legs; never recommend the other side of those."""
+    taken = {(norm(a), b, c) for a, b, c in taken}
     st = {g["id"]: g for g in slate}
     tags = {(norm(p["player"]), k): v for p in (hotcold or {}).get("players", []) for k, v in p.get("stats", {}).items()}
     out_now = {norm(i["player"]) for i in injuries if i.get("status", "").lower() == "out"}
@@ -1265,26 +1300,28 @@ def build_best_bets(props, alt_ladders, slate, idx, injuries, t_iso, hotcold=Non
         first = mh[0] if mh else None
         for side in ("Over", "Under"):
             i = 0 if side == "Over" else 1
+            if (norm(p["player"]), p["stat"], "Under" if side == "Over" else "Over") in taken:
+                continue
             prices = [(px[i], bk) for bk, px in p["books"].items() if px[i] is not None]
             if not prices:
                 continue
             px, bk = max(prices)
             if not (-250 <= px <= 200):
                 continue
-            fair = fair_o if side == "Over" else 1 - fair_o
-            # what the pick brain has learned on top of the price (capped: the market stays the anchor)
-            adj = 0.0
-            if BRAIN.get("w") and p.get(side.lower()) is not None:
-                dk_imp = implied(p[side.lower()])
-                pm = (p.get("p_over") or 0.5) if side == "Over" else 1 - (p.get("p_over") or 0.5)
-                hr = sum(1 for v in vals[:10] if (v > p["dk"] if side == "Over" else v < p["dk"])) / len(vals[:10])
-                b = brain_prob(brain_x("main", dk_imp, pm, hr, side == "Under", p["stat"] in ("PR", "PA", "RA", "PRA"),
-                                       (_avg(hist[:5], lambda r: r["min"]) - _avg(hist[:15], lambda r: r["min"])) / 10,
-                                       usage_trend(hist), role_shift(hist)))
-                # only what the features add vs a plain bet at the same price (the brain's overall level is the price + cut)
-                b0 = brain_prob(brain_x("main", dk_imp, dk_imp, dk_imp, side == "Under", p["stat"] in ("PR", "PA", "RA", "PRA")))
-                adj = max(-0.04, min(0.04, b - b0))
-            pe = min(0.95, max(0.05, fair + adj))
+            # fair price from the OTHER books: a book's own price shouldn't count in the number it's judged against
+            fo2, n2 = market_fair(p["books"], skip=bk)
+            if fo2 is None or n2 < BB_MIN_BOOKS:
+                continue
+            fair = fo2 if side == "Over" else 1 - fo2
+            gap = fair - implied(px)
+            if gap > 0.12:
+                continue                                    # this far off every other book is almost always a different line or an error
+            pm = (p.get("p_over") or 0.5) if side == "Over" else 1 - (p.get("p_over") or 0.5)
+            hr = sum(1 for v in vals[:10] if (v > p["dk"] if side == "Over" else v < p["dk"])) / len(vals[:10])
+            sg = p.get("sig") or {}
+            pe, adj = learned_chance("main", px, fair, pm, hr, side == "Under", p["stat"] in ("PR", "PA", "RA", "PRA"),
+                                     sg.get("mt", 0), sg.get("usg_tr", 0), sg.get("role", 0), sg.get("ch_tr", 0))
+            nb = n2
             dec = decimal(px)
             ev = (pe * dec - 1) * 100
             kind, why_kind = "Market value", None
@@ -1304,8 +1341,9 @@ def build_best_bets(props, alt_ladders, slate, idx, injuries, t_iso, hotcold=Non
             if ev < BB_MIN_EV:
                 continue
             tg = tags.get((norm(p["player"]), p["stat"])) or {}
-            reasons = ([why_kind] if why_kind else []) + [
-                f"Fair price from {nb} books (sharper books count more): {side} {fair * 100:.1f}% ({fmt_px(american(1 / fair))})",
+            check = gap > 0.08
+            reasons = ([why_kind] if why_kind else []) + ([f"Check the line: {BOOK_NAMES.get(bk, bk)} is far from every other book, which sometimes means a different line or a mistake that gets fixed fast"] if check else []) + [
+                f"Fair price from the other {nb} books (sharper books count more): {side} {fair * 100:.1f}% ({fmt_px(american(1 / fair))})",
                 f"Best price: {BOOK_NAMES.get(bk, bk)} {fmt_px(px)} -> {ev:+.1f}% expected value"]
             if abs(adj) >= 0.005:
                 reasons.append(f"Learned from past results: {adj * 100:+.1f} points on top of the market")
@@ -1317,7 +1355,7 @@ def build_best_bets(props, alt_ladders, slate, idx, injuries, t_iso, hotcold=Non
             cands.append({"kind": kind, "player": p["player"], "team": p["team"], "opp": p.get("opp"), "game": p["game"], "eid": g["event_id"],
                           "time": g["time"], "stat": p["stat"], "side": side, "line": p["dk"], "book": bk, "book_name": BOOK_NAMES.get(bk, bk),
                           "price": px, "dk_price": p.get(side.lower()), "fair": rnd(fair * 100, 1), "p_est": rnd(pe * 100, 1), "ev": rnd(ev, 1),
-                          "stake": _kelly(pe, dec), "books_n": nb, "model": p.get("model"), "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}",
+                          "stake": _kelly(pe, dec), "books_n": nb, "check": check, "model": p.get("model"), "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}",
                           "move": [[x["t"], x.get("fair")] for x in mh], "reasons": reasons, "tag": tg.get("tag")})
     # Alt value: DraftKings alt lines vs the market's main-line fair price
     main = {(norm(p["player"]), p["stat"]): p for p in props if p.get("books")}
@@ -1475,13 +1513,19 @@ def leg_pool(props, alt_ladders, slate, idx, injuries, t_iso):
             books = {bk: px[i] for bk, px in (p.get("books") or {"draftkings": [p.get("over"), p.get("under")]}).items() if px[i] is not None}
             if not books:
                 continue
-            if fair_o is not None and nb >= BB_MIN_BOOKS:
-                pe, src = (fair_o if side == "Over" else 1 - fair_o), f"market fair from {nb} books"
+            if fair_o is not None and nb >= 3:
+                fair, src = (fair_o if side == "Over" else 1 - fair_o), f"market fair from {nb} books"
             elif p.get(side.lower()) is not None and p.get("over") is not None and p.get("under") is not None:
-                pe, src = novig(p[side.lower()], p["under" if side == "Over" else "over"]), "DraftKings price, cut removed"
+                fair, src = novig(p[side.lower()], p["under" if side == "Over" else "over"]), "DraftKings price, cut removed"
             else:
                 continue
             bk = max(books, key=books.get)
+            sg = p.get("sig") or {}
+            pe, adj = learned_chance("main", books[bk], fair, (p.get("p_over") or 0.5) if side == "Over" else 1 - (p.get("p_over") or 0.5),
+                                     None, side == "Under", p["stat"] in ("PR", "PA", "RA", "PRA"), sg.get("mt", 0), sg.get("usg_tr", 0),
+                                     sg.get("role", 0), sg.get("ch_tr", 0))
+            if abs(adj) >= 0.005:
+                src += f", {adj * 100:+.1f} learned"
             ev = (pe * decimal(books[bk]) - 1) * 100
             if not (-250 <= books[bk] <= 200):
                 continue
@@ -1489,34 +1533,23 @@ def leg_pool(props, alt_ladders, slate, idx, injuries, t_iso):
                          "eid": g["event_id"], "time": g["time"], "stat": p["stat"], "side": side, "line": p["dk"], "alt": False,
                          "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}", "p": rnd(pe * 100, 1), "src": src,
                          "books": books, "best": bk, "ev": rnd(ev, 1)})
-    main = {(norm(p["player"]), p["stat"]): p for p in props}
     for a in alt_ladders or []:
         g = st.get(a.get("game"))
         if not g or g["status"] != "Upcoming" or norm(a["player"]) in out_now:
             continue
-        p = main.get((norm(a["player"]), a["stat"]))
-        fair_o, nb = market_fair((p or {}).get("books"))
-        hist = [r for r in idx.get(norm(a["player"]), []) if r["min"] >= 5][::-1]
-        vals = [STAT_VAL[a["stat"]](r) for r in hist[:15]]
-        mu = sd = None
-        if p and fair_o is not None and nb >= BB_MIN_BOOKS and len(vals) >= 8:
-            m = sum(vals) / len(vals)
-            sd = max(math.sqrt(sum((v - m) ** 2 for v in vals) / (len(vals) - 1)), 0.25 * m, 2.0)
-            mu = _solve_mean(a["stat"], fair_o, p["dk"], sd)
+        mk = alt_market(a, props, idx)
         for r in a.get("rungs", []):
             if not (-400 <= r["price"] <= 250):
                 continue
-            if mu is not None:
-                pe = poisson_over(mu, r["line"]) if a["stat"] in COUNT_STATS else 1 - phi((r["line"] - mu) / sd)
-                pe = implied(r["price"]) + 0.5 * (pe - implied(r["price"]))  # trust half, like the Alt Parlay
-                src = f"market fair from the main line ({nb} books), half trusted"
+            if mk is not None:
+                pe, src = alt_fair(a["stat"], r["line"], r["price"], mk), f"market fair from the main line ({mk['n']} books), half trusted"
             else:
-                pe = alt_calibrate(r["p"] / 100) or r["p"] / 100
-                pe, src = implied(r["price"]) + 0.5 * (pe - implied(r["price"])), "our alt-line chance, half trusted"
+                q = alt_calibrate(r["p"] / 100) or r["p"] / 100
+                pe, src = implied(r["price"]) + 0.5 * (q - implied(r["price"])), "our alt-line chance, half trusted"
             need = math.ceil(r["line"])
             legs.append({"id": f"{norm(a['player'])}|{a['stat']}|Over|{r['line']}", "player": a["player"], "team": a.get("team"), "game": a["game"],
                          "eid": g["event_id"], "time": g["time"], "stat": a["stat"], "side": "Over", "line": r["line"], "alt": True,
-                         "label": f"{a['player']} {need}+ {a['stat']}", "p": rnd(pe * 100, 1), "src": src,
+                         "label": f"{a['player']} {need}+ {a['stat']}", "p": rnd(pe * 100, 1), "src": src, "mkt": mk is not None,
                          "books": {"draftkings": r["price"]}, "best": "draftkings", "ev": rnd((pe * decimal(r["price"]) - 1) * 100, 1)})
     # keep the legs worth looking at: every edge leg, then the most likely to hit
     seen = {}
@@ -1524,11 +1557,23 @@ def leg_pool(props, alt_ladders, slate, idx, injuries, t_iso):
         if l["id"] not in seen or l["ev"] > seen[l["id"]]["ev"]:
             seen[l["id"]] = l
     legs = list(seen.values())
-    edge = sorted([l for l in legs if l["ev"] > 0], key=lambda l: -l["ev"])
-    rest = sorted([l for l in legs if l["ev"] <= 0 and l["p"] >= 55], key=lambda l: (-l["p"], -l["ev"]))
+    for l in legs:                                  # an alt line only counts as an edge when the market backs its chance
+        l["edge"] = l["ev"] >= 1 and (not l["alt"] or l.get("mkt", False))
+    per, trimmed = {}, []
+    for l in sorted(legs, key=lambda l: (-l["edge"], -l["ev"])):
+        k = (norm(l["player"]), l["stat"])
+        per[k] = per.get(k, 0) + 1
+        if per[k] <= 2:                              # at most 2 lines per player and stat, so one player can't flood the list
+            trimmed.append(l)
+    legs = trimmed
+    edge = sorted([l for l in legs if l["edge"]], key=lambda l: -l["ev"])
+    rest = sorted([l for l in legs if not l["edge"] and l["p"] >= 55], key=lambda l: (-l["p"], -l["ev"]))
     pool = (edge + rest)[:PL_LEGS_MAX]
     have = {l["id"] for l in pool}
     pool += sorted([l for l in legs if l["alt"] and l["id"] not in have and l["p"] >= 60], key=lambda l: (-l["p"], -l["ev"]))[:20]
+    for l in pool:
+        if l["alt"] and not l.get("mkt"):
+            l["src"] += " (no market to check it against)"
     # how same-game legs move together, from our own box scores (games where both players played)
     corr = {}
     by_game = {}
@@ -1576,7 +1621,7 @@ def _book_price(legs):
 
 def suggest_parlays(pool, corr):
     from itertools import combinations
-    edge = [l for l in pool if l["ev"] > 0]
+    edge = [l for l in pool if l.get("edge")]          # every leg must be a good bet on its own (+1% or better, market-backed)
     def options(cands, sizes, lo, hi, cross_game=True):
         for n in sizes:
             for legs in combinations(cands, n):
@@ -1587,16 +1632,19 @@ def suggest_parlays(pool, corr):
                     continue
                 p = _joint(legs, corr)
                 yield legs, p, bp[0], bp[1], (p * bp[1] - 1) * 100
-    picks = []
+    picks, used = [], set()
     def pick(name, why, gen, key, need_ev=True):
         best = None
         for o in gen:
             if need_ev and o[4] <= 0:
                 continue
+            if frozenset(l["id"] for l in o[0]) in used:
+                continue                                    # each suggestion is a different parlay
             if best is None or key(o) > key(best):
                 best = o
         if best:
             legs, p, bk, dec, ev = best
+            used.add(frozenset(l["id"] for l in legs))
             f = (p * dec - 1) / (dec - 1) if dec > 1 else 0
             picks.append({"type": name, "why": why, "legs": [{k: l[k] for k in ("id", "player", "team", "game", "eid", "time", "stat", "side", "line",
                                                                                     "label", "p", "alt")} | {"price": l["books"][bk]} for l in legs],
@@ -1769,6 +1817,21 @@ def hc_read(rs, stat):
             down += 1; notes.append(f"Fewer {lbl}: {a:.1f} last 10 vs {b:.1f} season")
         else:
             notes.append(f"{lbl.capitalize()} steady: {a:.1f} last 10 vs {b:.1f} season")
+    steady_chances = False
+    if not (tk and key):                                   # no NBA tracking: chances from box scores
+        _, _, tr = box_chances(rs[::-1])
+        rs10, rsz = rs[:10], rs
+        for k, ch, lbl, stats_ in (("reb", "rch", "rebound chances", ("REB", "PR", "RA", "PRA")),
+                                   ("ast", "ach", "assist chances", ("AST", "PA", "RA", "PRA"))):
+            if stat not in stats_ or k not in tr:
+                continue
+            a = sum(r.get(ch, 0) for r in rs10) / len(rs10); b = sum(r.get(ch, 0) for r in rsz) / len(rsz)
+            if tr[k] >= 0.10:
+                up += 1; notes.append(f"More {lbl}: {a:.1f} a game last 10 vs {b:.1f} season")
+            elif tr[k] <= -0.10:
+                down += 1; notes.append(f"Fewer {lbl}: {a:.1f} a game last 10 vs {b:.1f} season")
+            else:
+                steady_chances = True; notes.append(f"{lbl.capitalize()} steady: {a:.1f} a game last 10 vs {b:.1f} season")
     luck = 0
     if stat in ("PTS", "PR", "PA", "PRA", "3PM"):
         t5, tsz = _ts(rs[:5]), _ts(rs)
@@ -1777,7 +1840,7 @@ def hc_read(rs, stat):
                 luck = 1; notes.append(f"Shooting hot: {t5:.0f}% true shooting last 5 vs {tsz:.0f}% season")
             elif t5 <= tsz - 6:
                 luck = -1; notes.append(f"Shooting cold: {t5:.0f}% true shooting last 5 vs {tsz:.0f}% season")
-    return up, down, luck, notes
+    return up, down, luck if luck else (-2 if steady_chances else 0), notes
 
 
 def hc_tag(hot, up, down, luck):
@@ -1789,7 +1852,7 @@ def hc_tag(hot, up, down, luck):
         return "No clear cause"
     if down >= 1 and down > up:
         return "Real drop"
-    if luck < 0 or (down == 0):
+    if down == 0 and luck < 0:                 # -1 = shooting cold, -2 = his chances held steady; role intact either way
         return "Buy low"
     return "No clear cause"
 
@@ -1828,20 +1891,35 @@ def build_hot_cold(idx, slate, props, t_iso, now):
                 continue
             up, down, luck, notes = hc_read(rs, st)
             hot = l5 >= l15
-            row = {"l5": rnd(l5), "l10": rnd(l10), "l15": rnd(l15), "pct": rnd((l5 - l15) / l15 * 100, 1) if l15 else 0.0,
-                   "tag": hc_tag(hot, up, down, luck), "why": notes}
+            pct = (l5 - l15) / l15 * 100 if l15 else 0.0
+            tag_ = hc_tag(hot, up, down, luck) if abs(pct) >= 10 else "No clear cause"
+            first = {"Shooting luck": "Shooting hot", "Buy low": ("Shooting cold", "steady"), "Real drop": ("down", "Fewer", "bench"),
+                     "Real role change": ("up", "More", "starting")}.get(tag_)
+            if first:
+                keys = first if isinstance(first, tuple) else (first,)
+                notes = sorted(notes, key=lambda n: not any(k in n for k in keys))
+            row = {"l5": rnd(l5), "l10": rnd(l10), "l15": rnd(l15), "pct": rnd(pct, 1),
+                   "tag": tag_,                                  # under 10% change isn't hot or cold
+                   "why": notes}
             pr = by_prop.get((key, st))
             if pr:
                 ctx = {"line": pr["dk"], "over": pr.get("over"), "under": pr.get("under"), "tier": (pr.get("tiers") or {}).get("tonight"),
                        "inj_out": pr.get("inj_out") or [], "model": pr.get("model")}
-                for side, px in (("Over", pr.get("over")), ("Under", pr.get("under"))):
-                    if px is None or pr.get("p_over") is None:
+                sg = pr.get("sig") or {}
+                for side, i in (("Over", 0), ("Under", 1)):
+                    books = pr.get("books") or {"draftkings": [pr.get("over"), pr.get("under")]}
+                    offers = {bk: px[i] for bk, px in books.items() if px[i] is not None}
+                    if not offers or pr.get("p_over") is None:
                         continue
+                    bk = max(offers, key=offers.get); px = offers[bk]
+                    ctx["best_" + side.lower()] = [px, BOOK_NAMES.get(bk, bk)]
+                    fair = side_fair(pr.get("books"), side) or (novig(pr.get("over"), pr.get("under")) if pr.get("over") and pr.get("under") else None)
+                    if fair is not None and side == "Under" and not pr.get("books"):
+                        fair = 1 - fair
                     pm = pr["p_over"] if side == "Over" else 1 - pr["p_over"]
                     hr = sum(1 for v in vals[:10] if (v > pr["dk"] if side == "Over" else v < pr["dk"])) / len(vals[:10])
-                    b = brain_prob(brain_x("main", implied(px), pm, hr, side == "Under", st in ("PR", "PA", "RA", "PRA"),
-                                           (_avg(rs[:5], lambda r: r["min"]) - _avg(rs[:15], lambda r: r["min"])) / 10,
-                                           usage_trend(rs), role_shift(rs))) if BRAIN.get("w") else None
+                    b, _ = learned_chance("main", px, fair, pm, hr, side == "Under", st in ("PR", "PA", "RA", "PRA"), sg.get("mt", 0),
+                                          sg.get("usg_tr", 0), sg.get("role", 0), sg.get("ch_tr", 0))
                     if b is not None:
                         ctx["win_" + side.lower()] = rnd(b * 100, 1)
                 row["tonight"] = ctx
@@ -1852,7 +1930,8 @@ def build_hot_cold(idx, slate, props, t_iso, now):
                         hit10 = sum(1 for v in vals[:10] if (v > pr["dk"] if side == "Over" else v < pr["dk"]))
                         streaks.append({"player": name, "team": team, "opp": opp, "game": g["id"], "eid": g["event_id"], "time": g["time"],
                                         "stat": st, "kind": "line", "side": side, "line": pr["dk"], "n": n, "hit10": hit10,
-                                        "price": pr.get("over" if side == "Over" else "under"),
+                                        "price": (ctx.get("best_" + side.lower()) or [pr.get("over" if side == "Over" else "under")])[0],
+                                        "book": (ctx.get("best_" + side.lower()) or [None, "DraftKings"])[1],
                                         "win": ctx.get("win_" + side.lower()), "tag": hc_tag(side == "Over", up, down, luck) if side == "Over"
                                         else ("Real drop" if down > up else "No clear cause"),
                                         "label": f"{side} {pr['dk']:g} {st} in {n} straight"})
@@ -2235,7 +2314,8 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
         cands.append({**base(g, row), "type": "Prop", "player": p["player"], "team": p["team"], "stat": p["stat"],
                       "side": side, "line": p["dk"], "price": price, "model": p["model"], "edge": p["edge"],
                       "edge_pct": rnd(epct * 100, 1), "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}", "mt": rnd((m5 - m15) / 10, 3),
-                      "role": role_shift(rs), "usg_tr": usage_trend(rs),
+                      "role": role_shift(rs), "usg_tr": usage_trend(rs), "books": p.get("books"), "sig": p.get("sig"),
+                      "opp_price": p.get("under") if over else p.get("over"),
                       "old_ok": price >= -160 and a10 / n10 >= 0.6 and epct >= 0.06,
                       "best": p.get("best_over" if over else "best_under"),
                       "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
@@ -2290,7 +2370,8 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             (a5, n5), (a10, n10), (a15, n15) = _rate(margins, ok, 5), _rate(margins, ok, 10), _rate(margins, ok, 15)
             if a10 / n10 >= 0.4 and price >= -250:
                 mm = model_margin if home_pick else -model_margin
-                cands.append({**base(g, row), "type": "Spread", "old_ok": a10 / n10 >= 0.6 and price >= -160, "team": team, "side": "Cover", "line": line, "price": price,
+                cands.append({**base(g, row), "type": "Spread", "old_ok": a10 / n10 >= 0.6 and price >= -160,
+                              "opp_price": dk.get("spread_px_away" if home_pick else "spread_px_home"), "team": team, "side": "Cover", "line": line, "price": price,
                               "model": rnd(mm), "edge": rnd(abs(se)), "edge_pct": None, "label": f"{team} {sgn(line)}",
                               "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                               "chart": {"vals": margins[:10][::-1], "line": -line, "side": "Over", "label": f"{team} margin"},
@@ -2315,7 +2396,8 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             if a10 / n10 >= 0.4 and price >= -250:
                 side = "Over" if over else "Under"
                 mixed = [round((x + y) / 2, 1) for x, y in zip(tot[:10], tot2[:10])][::-1]
-                cands.append({**base(g, row), "type": "Total", "old_ok": a10 / n10 >= 0.6 and price >= -160, "team": H, "side": side, "line": line, "price": price,
+                cands.append({**base(g, row), "type": "Total", "old_ok": a10 / n10 >= 0.6 and price >= -160,
+                              "opp_price": dk.get("under_px" if over else "over_px"), "team": H, "side": side, "line": line, "price": price,
                               "model": row["model"]["total"], "edge": rnd(abs(te)), "edge_pct": None, "label": f"{A} @ {H} {side} {line:g}",
                               "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                               "chart": {"vals": mixed, "line": line, "side": side, "label": "avg game total, both teams"},
@@ -2340,7 +2422,8 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             if a10 / n10 < 0.5:
                 continue
             evu = p_win * (px / 100 if px > 0 else 100 / -px) - (1 - p_win)
-            cands.append({**base(g, row), "type": "Moneyline", "old_ok": True, "team": team, "side": "Win", "line": 0, "price": px,
+            cands.append({**base(g, row), "type": "Moneyline", "old_ok": True,
+                          "opp_price": ml_num(dk.get("ml_away" if team == H else "ml_home")), "team": team, "side": "Win", "line": 0, "price": px,
                           "model": rnd(p_win * 100, 1), "edge": rnd(edge * 100, 1), "edge_pct": None, "label": f"{team} ML",
                           "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                           "chart": {"vals": wins[:10][::-1], "line": 0, "side": "Over", "label": f"{team} margin"},
@@ -2515,7 +2598,25 @@ def add_win_probs(cands):
         raw = 0.6 * pm + 0.4 * hr
         c["p_win_raw"] = rnd(raw * 100, 1)
         c["p_honest"] = rnd(calibrate(raw) * 100, 1)
-        b = brain_for(c)
+        fair = None
+        if c["type"] == "Prop" and c.get("books"):
+            i = 0 if c["side"] == "Over" else 1
+            offers = {bk: px[i] for bk, px in c["books"].items() if px[i] is not None and -250 <= px[i] <= 150}
+            if offers:
+                bk = max(offers, key=offers.get)
+                if offers[bk] > c["price"]:
+                    c["dk_price"], c["price"], c["book"] = c["price"], offers[bk], bk
+                    c["best"] = None
+            fair = side_fair(c["books"], c["side"])
+        if fair is None and c.get("opp_price") is not None:
+            fair = novig(c["price"] if not c.get("dk_price") else c["dk_price"], c["opp_price"])
+        h10 = c["hits"].get("l10") or [0, 0]
+        sg = c.get("sig") or {}
+        b, adj = learned_chance("game" if c["type"] != "Prop" else "main", c["price"], fair, pm, h10[0] / h10[1] if h10[1] else None,
+                                c.get("side") == "Under", c.get("stat") in ("PR", "PA", "RA", "PRA"), c.get("mt") or 0,
+                                c.get("usg_tr") or 0, c.get("role") or 0, sg.get("ch_tr", 0.0))
+        c["p_fair"] = rnd(fair * 100, 1) if fair is not None else None
+        c["p_adj"] = rnd(adj * 100, 1)
         c["p_win"] = rnd((b if b is not None else pick_chance(raw)) * 100, 1)
         c["learned"] = b is not None
         dec = 1 + (c["price"] / 100 if c["price"] > 0 else 100 / -c["price"])
@@ -2540,8 +2641,10 @@ def decimal(price):
 BRAIN_PATH = ROOT / "data" / "brain.json"
 BRAIN_FEATS = ["base", "price odds", "model edge (main lines)", "recent hit rate vs price (main lines)", "under",
                "alt line", "combo stat", "minutes trend", "model edge (alt lines)", "recent hit rate vs price (alt lines)",
-               "price odds (alt lines)", "game line", "usage trend", "starter shift"]
-BRAIN_PRIOR = [0.0, 1.0] + [0.0] * (len(BRAIN_FEATS) - 2)   # before any results: trust the book's price exactly
+               "price odds (alt lines)", "game line", "usage trend", "starter shift", "market fair vs price", "chance trend"]
+# Before any results: trust the price exactly, and where every book's prices are known, trust the market's fair
+# price (with the cut removed) fully; results then move each weight only as far as they justify.
+BRAIN_PRIOR = [0.0, 1.0] + [0.0] * (len(BRAIN_FEATS) - 4) + [1.0, 0.0]
 BRAIN_RIDGE = 20.0         # how many (recent-weighted) results the prior is worth, per feature
 BRAIN_HALF_LIFE = 30.0     # days: a result this old counts half as much as tonight's
 BRAIN_MIN_ROWS = 500       # graded bets needed before the brain is used (until then the old pick-trust chances are)
@@ -2565,7 +2668,30 @@ def _sig(z):
     return 1 / (1 + math.exp(-max(-30, min(30, z))))
 
 
-def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0, usg_tr=0.0, role=0):
+def prop_signals(games, stat):
+    """The newer signals, saved with every bet so the brain can learn from real results whether they matter."""
+    rs = [r for r in games if r["min"] >= 5][::-1]
+    if len(rs) < 6:
+        return {}
+    _, _, tr = box_chances(games)
+    ch = 0.0
+    if stat in ("REB", "PR", "RA", "PRA") and "reb" in tr:
+        ch += tr["reb"]
+    if stat in ("AST", "PA", "RA", "PRA") and "ast" in tr:
+        ch += tr["ast"]
+    return {"usg_tr": usage_trend(rs), "role": role_shift(rs), "ch_tr": rnd(ch, 3),
+            "mt": rnd((_avg(rs[:5], lambda r: r["min"]) - _avg(rs[:15], lambda r: r["min"])) / 10, 3)}
+
+
+def side_fair(books, side, skip=None):
+    """Market fair chance of one side (no-vig, sharper books weighted), or None."""
+    f, n = market_fair(books, skip)
+    if f is None or n < 3:
+        return None
+    return f if side == "Over" else 1 - f
+
+
+def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0, usg_tr=0.0, role=0, fair=None, ch_tr=0.0):
     """kind: 'main' (main-line prop), 'alt' (alt-line rung) or 'game' (spread/total/moneyline).
     imp = book's implied chance of the bet, pm = our model's chance, hr = recent hit rate of this exact bet."""
     li = _lg(imp)
@@ -2574,8 +2700,9 @@ def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0, usg_tr=0.0, role=0):
     a, g = int(kind == "alt"), int(kind == "game")
     m = 1 - a
     sgn_side = -1.0 if under else 1.0                          # usage up / new starter help an over, hurt an under
+    mvp = max(-1.0, min(1.0, _lg(fair) - li)) if fair is not None else 0.0     # market's fair price vs the price we'd get
     return [1.0, li, e * m, h * m, float(under), float(a), float(combo), max(-1.0, min(1.0, mt)), e * a, h * a, li * a, float(g),
-            sgn_side * max(-1.0, min(1.0, usg_tr or 0.0)), sgn_side * float(role or 0)]
+            sgn_side * max(-1.0, min(1.0, usg_tr or 0.0)), sgn_side * float(role or 0), mvp, sgn_side * max(-1.0, min(1.0, ch_tr or 0.0))]
 
 
 def brain_prob(x):
@@ -2608,8 +2735,9 @@ def brain_rows(idx, plog):
                 v10 = vals[:10]
                 r10 = sum(1 for v in v10 if (v > b["line"] if over else v < b["line"])) / len(v10)
                 m5 = sum(r["min"] for r in hist[:5]) / len(hist[:5]); m15 = sum(r["min"] for r in hist[:15]) / len(hist[:15])
+                sg = b.get("sig") or {}
                 rows.append((b["date"], brain_x("main", imp, po if over else 1 - po, r10, not over, b["stat"] in COMBO, (m5 - m15) / 10,
-                                                usage_trend(hist), role_shift(hist)), b["result"] == "W"))
+                                                usage_trend(hist), role_shift(hist), b.get("fair"), sg.get("ch_tr", 0.0)), b["result"] == "W"))
             elif b.get("type") in ("Spread", "Total") and b.get("edge") is not None:
                 pm = phi(abs(b["edge"]) / (GAME_SD if b["type"] == "Spread" else 17.0))
                 rows.append((b["date"], brain_x("game", imp, pm, None), b["result"] == "W"))
@@ -2675,6 +2803,22 @@ def learn_brain(idx, plog, today):
     log(f"brain: learned from {n} graded bets ({info['by_kind']}); weights " + ", ".join(f"{k} {v:+.2f}" for k, v in info["weights"].items()))
     save(BRAIN_PATH, info, indent=1)
     return info
+
+
+def learned_chance(kind, price, fair, pm, hr, under=False, combo=False, mt=0.0, usg_tr=0.0, role=0, ch_tr=0.0):
+    """Win chance used to pick: the market's fair chance (every book, cut removed) or, without it, DraftKings' price
+    with the cut removed, plus what the brain has learned the signals are worth on top of that (at most +/-5 points).
+    The brain's own overall level is left out: it was learned from prices with the cut still in."""
+    base = fair
+    if not BRAIN.get("w"):
+        return base, 0.0
+    imp = implied(price)
+    full = brain_prob(brain_x(kind, imp, pm, hr, under, combo, mt, usg_tr, role, fair, ch_tr))
+    plain = brain_prob(brain_x(kind, imp, imp, imp if hr is not None else None, under, combo, 0.0, 0.0, 0, fair, 0.0))
+    adj = max(-0.05, min(0.05, full - plain))
+    if base is None:
+        return full, adj
+    return min(0.97, max(0.03, base + adj)), adj
 
 
 def brain_for(c):
@@ -2832,7 +2976,7 @@ def ladder_parlay(cands, avoid, single):
 
 
 LEG_KEYS = ("type", "label", "game", "eid", "time", "home", "away", "side", "line", "price", "model", "edge", "edge_pct",
-            "hits", "chart", "reasons", "p_win", "p_model", "ev", "score", "player", "team", "stat", "best")
+            "hits", "chart", "reasons", "p_win", "p_model", "ev", "score", "player", "team", "stat", "best", "book", "dk_price", "p_fair")
 
 
 def grade_parlay(st, plog):
@@ -2859,7 +3003,7 @@ def ladder_pick(cands, avoid=(), avoid_games=()):
     Never the same play as today's Pick of the Day (avoid), and from a different game than the Pick of the Day
     whenever one qualifies (avoid_games), so one bad game can't sink both. Same game only as a fallback."""
     pool = [c for c in cands if -200 <= c["price"] <= 120 and c.get("ev", -100) >= PICK_EV_FLOOR and bet_key(c) not in avoid]
-    pool.sort(key=lambda c: (-c["p_win"], -c["ev"]))
+    pool.sort(key=lambda c: (c["ev"] < 0, -c["p_win"], -c["ev"]))      # value at the best price first, then win chance
     other = [c for c in pool if c.get("eid") not in avoid_games]
     return (other or pool or [None])[0]
 
@@ -2951,7 +3095,8 @@ def run_ladder(lad, plog, cands, slate, t_iso, now, avoid=(), avoid_games=(), ch
         day = 1 + sum(1 for x in lad["steps"] if x["attempt"] == lad["attempt"])
         stake = lad["bankroll"]
         step = {k: pick[k] for k in ("type", "label", "game", "eid", "time", "home", "away", "side", "line", "price",
-                                     "model", "edge", "edge_pct", "hits", "chart", "reasons", "p_win", "p_model", "ev", "score", "legs", "best")
+                                     "model", "edge", "edge_pct", "hits", "chart", "reasons", "p_win", "p_model", "ev", "score", "legs", "best",
+                                     "book", "dk_price", "p_fair")
                 if k in pick}
         for k in ("player", "team", "stat"):
             if k in pick:
@@ -2959,7 +3104,9 @@ def run_ladder(lad, plog, cands, slate, t_iso, now, avoid=(), avoid_games=(), ch
         step.update({"date": t_iso, "attempt": lad["attempt"], "day": day, "stake": stake,
                      "to_win": rnd(stake * (decimal(pick["price"]) - 1), 2), "picked_at": stamp,
                      "why_ladder": (pick.get("why_step") or (f"Multi-pick step. {pick['why_parlay']}: {pick['p_win']:g}% to win, {pick['ev']:+g}% expected value" if pick.get("legs") else
-                                    f"Highest win chance on the board at a ladder-friendly price: {pick['p_win']:g}% to win, {pick['ev']:+g}% expected value"))
+                                    f"Highest win chance on the board at a ladder-friendly price: {pick['p_win']:g}% to win, {pick['ev']:+g}% expected value"
+                                    + (f" (best price: {BOOK_NAMES.get(pick['book'], pick['book'])} {fmt_px(pick['price'])}, DraftKings {fmt_px(pick['dk_price'])})"
+                                       if pick.get("book") and pick.get("dk_price") is not None else "")))
                                    + pick.get("swap_note", "")})
         lad["steps"].insert(0, carry_open(step, prev_step))
         log(f"{tag}: attempt {lad['attempt']} day {day}, ${stake:g} on {pick['label']} ({fmt_px(pick['price'])})")
@@ -3002,11 +3149,33 @@ def alt_ladder_cands(alt_ladders, slate):
     return out
 
 
-def alt_potd_cands(alt_ladders, slate, idx=None):
+def alt_market(a, props, idx):
+    """For one player's alt ladder: the average the market's main line implies (and the spread to use), or None."""
+    p = next((x for x in props or [] if norm(x["player"]) == norm(a["player"]) and x["stat"] == a["stat"] and x.get("books")), None)
+    if not p:
+        return None
+    fair_o, nb = market_fair(p["books"])
+    vals = [STAT_VAL[a["stat"]](r) for r in [r for r in (idx or {}).get(norm(a["player"]), []) if r["min"] >= 5][::-1][:15]]
+    if fair_o is None or nb < BB_MIN_BOOKS or len(vals) < 8:
+        return None
+    m = sum(vals) / len(vals)
+    sd = max(math.sqrt(sum((v - m) ** 2 for v in vals) / (len(vals) - 1)), 0.25 * m, 2.0)
+    return {"mu": _solve_mean(a["stat"], fair_o, p["dk"], sd), "sd": sd, "n": nb, "main": p["dk"]}
+
+
+def alt_fair(stat, line, price, mk):
+    """Fair chance of an alt rung from the market's main line, trusting half of its gap to the price (the shape of
+    the distribution far from the main line is an estimate)."""
+    pf = poisson_over(mk["mu"], line) if stat in COUNT_STATS else 1 - phi((line - mk["mu"]) / mk["sd"])
+    return implied(price) + 0.5 * (pf - implied(price))
+
+
+def alt_potd_cands(alt_ladders, slate, idx=None, props=None):
     """Every alt rung with a high chance at a playable price, as a pickable bet (Over N.5 = N+). Chances come from
     the pick brain (learned from every graded alt rung and lean) once it is active."""
     gm = {g["event_id"]: g for g in slate}
     out = []
+    mks = {id(a): alt_market(a, props, idx) for a in alt_ladders or []}
     for a in alt_ladders or []:
         g = gm.get(a.get("eid")) or next((x for x in slate if x["id"] == a.get("game")), None)
         if not g or g["status"] != "Upcoming":
@@ -3022,19 +3191,29 @@ def alt_potd_cands(alt_ladders, slate, idx=None):
                  "model": a.get("model"), "edge": rnd((a.get("model") or 0) - r["line"]), "label": f"{a['player']} {need}+ {a['stat']}",
                  "hits": {"l15": r.get("hit")} if r.get("hit") else {},
                  "chart": {"vals": a.get("last10", []), "line": r["line"], "side": "Over", "label": a["stat"], "opps": a.get("last10_opps")}}
-            b = brain_for(c)
-            if b is None:                               # brain not active yet: the old rule
-                if r["ev"] <= 0 or r["p"] < ALT_LAD_LEG_MIN:
-                    continue
-                p, c["learned"] = r["p"], False
+            mk = mks.get(id(a))
+            if mk and BRAIN.get("w"):                   # same scale as main lines: market fair + learned signals
+                fair = alt_fair(a["stat"], r["line"], r["price"], mk)
+                h = r.get("hit") or [0, 0]
+                b, adj = learned_chance("alt", r["price"], fair, r["p"] / 100, h[0] / h[1] if h[1] else None, False,
+                                        a["stat"] in ("PR", "PA", "RA", "PRA"), 0.0, c.get("usg_tr") or 0, c.get("role") or 0)
+                c.update(p_fair=rnd(fair * 100, 1), p_adj=rnd(adj * 100, 1))
+            else:
+                b = None
+            if b is None:                               # no market for this player: the alt line's own chance, half trusted
+                if r["ev"] <= 0 or r["p"] < ALT_LAD_LEG_MIN or BRAIN.get("w"):
+                    continue                            # once the brain is on, only market-backed alt lines compete for Pick of the Day
+                q = alt_calibrate(r["p"] / 100) or r["p"] / 100
+                p, c["learned"] = rnd((implied(r["price"]) + 0.5 * (q - implied(r["price"]))) * 100, 1), False
             else:
                 p, c["learned"] = rnd(b * 100, 1), True
-                if p < POTD_ALT_MIN:
-                    continue
+            if p < POTD_ALT_MIN:
+                continue
             ev = rnd((p / 100 * decimal(r["price"]) - 1) * 100, 1)
             c.update(p_win=p, ev=ev, score=p,
-                     reasons=[f"Alt line {need}+ {a['stat']} at {fmt_px(r['price'])}: {p:g}% to hit by what bets like this have really done "
-                              f"(the book's price implies {r['implied']:g}%; our projection alone said {r['p']:g}%)",
+                     reasons=[f"Alt line {need}+ {a['stat']} at {fmt_px(r['price'])}: {p:g}% to hit "
+                              + (f"(the market's main line across {mks[id(a)]['n']} books implies {c['p_fair']:g}%, half trusted)" if c.get("p_fair") is not None
+                                 else f"(the book's price implies {r['implied']:g}%; our projection alone said {r['p']:g}%)"),
                               f"Cleared {need}+ in {r['hit'][0]} of his last {r['hit'][1]} games",
                               f"We project {a.get('model')} {a['stat']}" + (f" (DraftKings main line {a['main_line']:g})" if a.get("main_line") is not None else "")])
             out.append(c)
@@ -3399,7 +3578,7 @@ def model_row(b):
             "date": b["date"], "game": b["game"], "market": b.get("market"), "type": b.get("type") or ("Prop" if b.get("market") == "Player Prop" else b.get("market")),
             "pick": b["side"], **{k: b.get(k) for k in LEDGER_FIELDS},
             "confidence": b.get("confidence"), "win_chance": b.get("win_chance"), "price_book": b.get("price_book"),
-            "result": r, "status": _status(r), "actual": b.get("actual"), "units": b.get("units"),
+            "fair": b.get("fair"), "sig": b.get("sig"), "result": r, "status": _status(r), "actual": b.get("actual"), "units": b.get("units"),
             "why": f"Model {b.get('model')} vs DraftKings {b.get('line')} (edge {b.get('edge')})" if b.get("line") is not None else f"Model edge of {b.get('edge')} vs the DraftKings line"}
 
 
@@ -3622,6 +3801,8 @@ def prop_bet(p, label, date):
             "dir": "Over" if over else "Under", "line": p["dk"], "price": px, "price_book": book,
             "model": p["model"], "edge": rnd(p["model"] - p["dk"]),
             "confidence": p.get("conf"), "win_chance": p.get("win_chance"), "win_raw": p.get("win_raw"), "hits": p.get("hits"),
+            "fair": rnd(side_fair(p.get("books"), "Over" if over else "Under"), 4) if side_fair(p.get("books"), "Over" if over else "Under") is not None else None,
+            "sig": p.get("sig"),
             "side": f'{p["player"]} {"Over" if over else "Under"} {p["dk"]:g} {p["stat"]}'}
 
 
@@ -4031,7 +4212,7 @@ def main():
         for p in pending["props"].get(eid, []):
             prop_strength(p, idx.get(norm(p["player"])))
             e = rnd(p["model"] - p["dk"])
-            props.append({**p, "edge": e, "side": "Over" if e > 0 else "Under"})
+            props.append({**p, "edge": e, "side": "Over" if e > 0 else "Under", "sig": prop_signals(idx.get(norm(p["player"]), []), p["stat"])})
 
     add_tier_hits(props, idx, dfn)
 
@@ -4096,13 +4277,15 @@ def main():
                          slate, t_iso, now, choose=choose_alt_step, tag="alt parlay")
     alt_step = next((x for x in alt_lad.get("steps", []) if x["date"] == t_iso), None)
     alt_keys = step_keys(alt_step) if alt_step else set()
-    alt_cands = [c for c in alt_potd_cands(alt_today, slate, idx) if norm(c["player"]) not in out_set]
+    alt_cands = [c for c in alt_potd_cands(alt_today, slate, idx, props) if norm(c["player"]) not in out_set]
 
     lad_keys = locked_keys(LADDER_PATH) | alt_keys
     # The Pick of the Day: the bet with the highest LEARNED win chance on today's board (main lines, game lines and
     # alt lines), priced -250 to +150 and not far below fair. Confidence = that learned chance.
     pool = [c for c in all_cands + alt_cands if -250 <= c["price"] <= 150 and c["ev"] >= PICK_EV_FLOOR and bet_key(c) not in lad_keys]
-    pool.sort(key=lambda c: (-c["p_win"], -c["ev"]))
+    # Bets that aren't losing bets at the best available price come first; only if there are none does it fall back
+    # to the rest (a pick is always made). Highest win chance wins within each group.
+    pool.sort(key=lambda c: (c["ev"] < 0, -c["p_win"], -c["ev"]))
     pick = pool[0] if pool else None
     seen, new_alts = {bet_key(pick)} if pick else set(), []
     for c in pool[1:]:
@@ -4131,14 +4314,22 @@ def main():
         pick = dict(pick)
         new_alts = [c for c in new_alts if bet_key(c) != bet_key(pick)]
         imp = implied(pick["price"]) * 100
-        if pick.get("learned"):
+        if pick.get("learned") and pick.get("p_fair") is not None:
+            how = (f"Confidence {pick['p_win']:g}%: the market's fair chance is {pick['p_fair']:g}% (every book's price, cut removed, "
+                   f"sharper books counted more)" + (f", {pick['p_adj']:+g} points from what {BRAIN['n']:,} graded bets have taught it" if pick.get("p_adj") else "")
+                   + f". At {fmt_px(pick['price'])} that's {pick['ev']:+g}% expected value")
+        elif pick.get("learned"):
             how = (f"Confidence {pick['p_win']:g}%: how often bets like this have really won, learned from {BRAIN['n']:,} graded bets "
                    f"and re-learned after every game (the price {fmt_px(pick['price'])} implies {imp:.0f}%"
                    + (f"; our projection alone said {pick['p_model']:g}%" if pick.get("p_model") is not None else "") + ")")
         else:
             T = PICK_TRUST
             how = f"Win chance {pick['p_win']:g}% vs {imp:.0f}% implied by {fmt_px(pick['price'])} (past picks went {T['w']}-{T['n'] - T['w']})"
-        pick["reasons"] = pick["reasons"][:1] + [how, "Highest win chance on today's board at a price between -250 and +150"] + pick["reasons"][1:]
+        where = (f"Best price: {BOOK_NAMES.get(pick['book'], pick['book'])} {fmt_px(pick['price'])} (DraftKings {fmt_px(pick['dk_price'])})"
+                 if pick.get("book") and pick.get("dk_price") is not None else None)
+        pick["reasons"] = pick["reasons"][:1] + [how] + ([where] if where else []) + [
+            "Highest win chance on today's board among bets that aren't losing bets at their best price" if pick["ev"] >= 0
+            else "No bet on today's board has value at its best price, so this is the highest win chance anyway"] + pick["reasons"][1:]
         if potd_swap_note:
             pick["reasons"] = pick["reasons"] + [potd_swap_note]
     ev_ok = lambda c: c.get("ev", -1) > 0
@@ -4172,7 +4363,12 @@ def main():
         hotcold = prev.get("hotcold") or {}
     try:                                                     # Best Bets: market edges, free, never allowed to break the run
         snapshot_books(props, slate)
-        best_bets = build_best_bets(props, alt_ladders if alt_date == t_iso else [], slate, idx, injuries, t_iso, hotcold)
+        potd_x = next((h for h in potd_hist if h["date"] == t_iso), None)
+        step_x = next((x for x in ladder.get("steps", []) if x["date"] == t_iso), None)
+        mine = [x for x in ([potd_x] if potd_x else []) + ((step_x.get("legs") or [step_x]) if step_x else [])
+                + ((alt_step.get("legs") or [alt_step]) if alt_step else []) if x.get("player")]
+        best_bets = build_best_bets(props, alt_ladders if alt_date == t_iso else [], slate, idx, injuries, t_iso, hotcold,
+                                    taken=[(x["player"], x["stat"], x["side"]) for x in mine])
         best_bets["tracked"] = track_best_bets(best_bets, props, slate, plog)
         best_bets["books"] = book_info
         log(f"best bets: {best_bets['found']} with an edge ({best_bets['kinds']}); showing {len(best_bets['bets'])}")
