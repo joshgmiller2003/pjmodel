@@ -541,7 +541,8 @@ nav button:first-child { margin-left: -13px; }
     <div class="section-title" style="font-size:16px;margin-top:26px;">Pick log <small>Every pick, why it was made and how it finished · click a row for the reasons</small>
       <button class="btn" style="margin-left:auto;" onclick="downloadPotd()">Download CSV</button></div>
     <div class="card table-wrap"><table id="potd-history"></table></div>
-    <p class="note" style="margin-top:12px;">How it's picked: each update ranks every bet on today's board that hasn't tipped off, including player props, spreads, totals and moneylines. Every candidate must be backed by recent results (60%+ hit rate over the last 10 for props, spreads and totals; a winning record for moneylines), have a sane edge (props 6–40% of the line, spreads 1.5–6 pts, totals 3–12 pts, moneylines 4–20 points of win probability over the price), and a price no worse than -160 (-250 for moneylines). Props also need a healthy player with steady minutes. Score = 55% recent hit rate + 45% edge size. The pick locks at tip-off and is saved permanently in <code>data/potd_log.json</code> with its reasons and result.</p>
+    <p class="note" style="margin-top:12px;">How it's picked: each update looks at every bet on today's board that hasn't tipped off: player props, alt lines, spreads, totals and moneylines (props need a healthy player with steady minutes). Each one gets a <strong>learned win chance</strong>: how often bets like it have really won, learned from every graded bet on record (thousands of them) and re-learned after every game. It starts from the price, since the books are hard to beat, and only moves where real results have shown a pattern. The pick is the bet with the highest learned win chance priced between -250 and +150, and <strong>Confidence</strong> is that chance. The pick locks at tip-off and is saved permanently in <code>data/potd_log.json</code> with its reasons and result.</p>
+    <div id="potd-learn"></div>
   </section>
 
 <section id="monthly" class="tab" style="display:none;">
@@ -1003,7 +1004,7 @@ function renderTodayStrip() {
   const rec = DATA.record || {};
   const m = v => "$" + (Math.round(v * 100) / 100).toLocaleString();
   el.innerHTML = `
-    <div class="ts hl" onclick="goTab('potd')"><div class="l">Pick of the Day <em>›</em></div><div class="v">${potd ? (potd.label || potd.player) + " " + fmtPrice(potd.price) : "Posts at 11 AM ET"}</div><div class="s">${potd ? (potd.result ? (potd.result === "W" ? "Won" : potd.result === "L" ? "Lost" : "Push") + " · " + (potd.actual || "") : "Confidence " + Math.round(potd.score) + " · " + (potd.type || "Prop")) : "Best bet on the board"}</div></div>
+    <div class="ts hl" onclick="goTab('potd')"><div class="l">Pick of the Day <em>›</em></div><div class="v">${potd ? (potd.label || potd.player) + " " + fmtPrice(potd.price) : "Posts at 11 AM ET"}</div><div class="s">${potd ? (potd.result ? (potd.result === "W" ? "Won" : potd.result === "L" ? "Lost" : "Push") + " · " + (potd.actual || "") : "Confidence " + (potd.p_win != null ? potd.p_win + "%" : Math.round(potd.score)) + " · " + (potd.type || "Prop")) : "Best bet on the board"}</div></div>
     <div class="ts" onclick="goTab('ladders')"><div class="l">Ladder Challenge <em>›</em></div><div class="v">${L ? m(bank) + (step ? " · Day " + step.day : "") : "Starts with the next update"}</div><div class="s">${step ? step.label + " " + fmtPrice(step.price) : L ? "Attempt #" + L.attempt + " · goal " + m(L.goal) : "$10 → $1,000, one bet a day"}</div></div>
     ${(() => { const A = DATA.alt_ladder; if (!A) return ""; const st = (A.steps || []).find(x => x.date === today); const b = st && !st.result ? st.stake : A.bankroll;
       return `<div class="ts" onclick="goTab('altparlay')"><div class="l">Alt Parlay <em>›</em></div><div class="v">${m(b)}${st ? " · Day " + st.day : ""}</div><div class="s">${st ? st.label + " " + fmtPrice(st.price) : "Attempt #" + A.attempt + " · rest day"}</div></div>`; })()}
@@ -1879,7 +1880,7 @@ function potdTiles(p) {
   else if (p.type === "Total") { a = ["Model total", p.model, "line " + p.line]; b = ["Edge", p.edge + " pts", "vs the total"]; }
   else { a = ["Model win %", p.model + "%", "price " + fmtPrice(p.price)]; b = ["Edge", "+" + p.edge + " pts", "win prob over price"]; }
   const t = (x, cls) => `<div class="market"><label>${x[0]}</label><div class="proj ${cls || ""}">${x[1]}</div><div class="dk">${x[2]}</div></div>`;
-  return t(a) + t(b, "positive") + t(["Confidence", Math.round(p.score), "score out of 100"]) +
+  return t(a) + t(b, "positive") + t(["Confidence", (p.p_win != null ? p.p_win : Math.round(p.score)) + (p.p_win != null ? "%" : ""), p.learned === false || p.p_win == null ? "score out of 100" : "learned win chance"]) +
     ["l5", "l10", "l15"].map((k, i) => t([["Last 5", "Last 10", "Last 15"][i], hitTxt(p.hits && p.hits[k]), verb])).join("");
 }
 function potdTitle(p) {
@@ -1898,9 +1899,34 @@ function boardNote(what) {
   const B = DATA.board, today = new Date().toLocaleDateString("en-CA", {timeZone: "America/New_York"});
   if (!B || B.date !== today || !B.qualified) return "";
   if (B.note) return `<div class="note" style="margin-top:8px;">${B.note}</div>`;
+  if (B.brain && B.brain.active) return `<div class="note" style="margin-top:8px;">Tonight ${B.qualified} bet${B.qualified === 1 ? "" : "s"} passed the filters. Win chances are learned from ${(B.brain.n || 0).toLocaleString()} graded bets.</div>`;
   return `<div class="note" style="margin-top:8px;">Tonight ${B.qualified} bet${B.qualified === 1 ? "" : "s"} passed the filters and ${B.positive} ${B.positive === 1 ? "has" : "have"} positive expected value${B.positive ? "" : `, so there is no ${what} today. That's on purpose: no pick beats a losing pick`}.</div>`;
 }
+// How the pick brain is learning: refit after every game from every graded bet.
+const BRAIN_SAYS = {
+  "model edge (main lines)": ["Our projection's edge on main lines", "has held up", "hasn't held up, so it barely counts"],
+  "recent hit rate vs price (main lines)": ["A hot recent hit rate on main lines", "has kept hitting", "has NOT kept hitting (books already price streaks in), so it counts against a bet"],
+  "under": ["Unders", "have done better than their price", "have done worse than their price"],
+  "minutes trend": ["Players whose minutes just jumped", "have kept it up", "have hit less than their price (role bumps fade)"],
+  "model edge (alt lines)": ["Our projection's edge on alt lines", "has held up, so it counts", "hasn't held up"],
+  "game line": ["Spreads and totals", "have done better than their price", "have done worse than their price"]};
+function renderBrainLearn() {
+  const el = document.getElementById("potd-learn"); if (!el) return;
+  const B = (DATA.board || {}).brain;
+  if (!B || !B.active || !B.weights) { el.innerHTML = ""; return; }
+  const lessons = Object.entries(BRAIN_SAYS).map(([k, t]) => { const w = B.weights[k]; if (w == null || Math.abs(w) < 0.05) return null;
+    return `<li>${t[0]} ${w > 0 ? t[1] : t[2]}.</li>`; }).filter(Boolean);
+  const r = B.recent;
+  el.innerHTML = `<div class="section-title" style="font-size:16px;margin-top:22px;">Getting smarter <small>re-learned ${B.updated || ""}</small></div>
+    <div class="card" style="padding:14px 16px;"><div style="display:flex;gap:28px;flex-wrap:wrap;">
+      <div><div class="note" style="margin:0;">Graded bets learned from</div><div style="font-size:22px;font-weight:800;">${(B.n || 0).toLocaleString()}</div></div>
+      ${r ? `<div><div class="note" style="margin:0;">Last 14 days: it said</div><div style="font-size:22px;font-weight:800;">${r.said}%</div></div>
+      <div><div class="note" style="margin:0;">They actually hit</div><div style="font-size:22px;font-weight:800;">${r.hit}%</div></div>` : ""}</div>
+      ${lessons.length ? `<div class="note" style="margin-top:10px;">What it has learned so far:</div><ul class="note" style="margin:4px 0 0 18px;">${lessons.join("")}</ul>` : ""}
+      <p class="note" style="margin-top:10px;">Every update re-learns from all graded bets (newer games count more), so each finished game changes the next picks. The same win chances pick the Ladder. The Alt Parlay keeps its own alt-line chances, which also correct themselves after every game. Nothing is guaranteed: these are honest odds, not locks.</p></div>`;
+}
 function renderPotd() {
+  renderBrainLearn();
   const hist = (DATA.potd_history || []).map(potdNorm);
   const today = new Date().toLocaleDateString("en-CA", {timeZone: "America/New_York"});
   const p = hist.find(h => h.date === today);
@@ -2104,10 +2130,10 @@ function renderLadderView(L, pre, cfg) {
 }
 const LADDER_CFG = {title: "Ladder Challenge", board: true, empty: "The ladder challenge starts with the next update.",
   rest: "If nothing on the board is safe enough with a positive expected value, it's a rest day and the bankroll waits.",
-  rules: (start, goal) => `How it works: start with ${money(start)} and put the whole bankroll on one bet a day. A win rolls everything into the next day; a loss ends the attempt and the next one starts over at ${money(start)}; a push carries the bankroll forward. Each step is the bet with the highest win chance on today's board at a price between -200 and +120 with positive expected value, chosen from the same qualifying bets as Pick of the Day (never the Pick of the Day itself). Some days the step is 2-3 picks from different games instead, but only when that gives a better chance of finishing the ladder; every leg must win. The step can update until its game tips off, then it locks. Every step and attempt is saved permanently. Reaching ${money(goal)} completes the ladder.`};
+  rules: (start, goal) => `How it works: start with ${money(start)} and put the whole bankroll on one bet a day. A win rolls everything into the next day; a loss ends the attempt and the next one starts over at ${money(start)}; a push carries the bankroll forward. Each step is the bet with the highest learned win chance on today's board at a price between -200 and +120 (how often bets like it have really won, re-learned after every game), chosen from the same bets as Pick of the Day (never the Pick of the Day itself). Some days the step is 2-3 picks from different games instead, but only when that gives a better chance of finishing the ladder; every leg must win. The step can update until its game tips off, then it locks. Every step and attempt is saved permanently. Reaching ${money(goal)} completes the ladder.`};
 const ALT_PARLAY_CFG = {title: "Alt Parlay", board: false, empty: "The Alt Parlay ladder starts with the next update that has alt lines (11 AM ET).",
   rest: "Steps come only from today's alt lines (posted at the 11 AM ET update). If no alt line or alt-line parlay is likely enough to hit with positive value at a ladder price, it's a rest day and the bankroll waits.",
-  rules: (start, goal) => `How it works: the same challenge as the Ladder, kept completely separate. Start with ${money(start)} and put the whole bankroll on one play a day; a win rolls everything into the next day, a loss ends the attempt and the next one starts over at ${money(start)}, a push carries the bankroll forward. Every play comes from DraftKings alternate lines: either one alt line (like 8+ points) or a 2-3 leg parlay of alt lines from different games. It picks the play with the highest chance to hit whose total price is between -200 and +120 and that wins money on average, trusting only half of our edge over the book. Nothing is guaranteed: these are our estimates. The play can update until its first game tips off, then it locks. Every step and attempt is saved permanently and counted in Records. Reaching ${money(goal)} completes the ladder.`};
+  rules: (start, goal) => `How it works: the same challenge as the Ladder, kept completely separate. Start with ${money(start)} and put the whole bankroll on one play a day; a win rolls everything into the next day, a loss ends the attempt and the next one starts over at ${money(start)}, a push carries the bankroll forward. Every play comes from DraftKings alternate lines: either one alt line (like 8+ points) or a 2-3 leg parlay of alt lines from different games. It picks the play with the highest chance to hit whose total price is between -200 and +120 and that wins money on average, trusting only half of our edge over the book. It picks first each day, so the Pick of the Day and the Ladder never use its play. Nothing is guaranteed: these are our estimates. The play can update until its first game tips off, then it locks. Every step and attempt is saved permanently and counted in Records. Reaching ${money(goal)} completes the ladder.`};
 function renderLadderChallenge() { renderLadderView(DATA.ladder, "lad", LADDER_CFG); }
 function renderAltParlay() { renderLadderView(DATA.alt_ladder, "alp", ALT_PARLAY_CFG); renderAltLearning(); }
 // How the alt-line chances are correcting themselves: every graded rung, by the chance we gave it.

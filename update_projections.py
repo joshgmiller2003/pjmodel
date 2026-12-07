@@ -1242,7 +1242,7 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             continue
         over = p["edge"] > 0
         price = p.get("over") if over else p.get("under")
-        if price is None or price < -160:
+        if price is None or not (-250 <= price <= 150):
             continue
         hist = [r for r in idx.get(norm(p["player"]), []) if r["min"] >= 5]
         if len(hist) < 8:
@@ -1257,13 +1257,15 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
         # Very large edges usually mean the model is missing news. A teammate injury boost IS that news, so the
         # part of the edge it explains does not count against the 40% ceiling.
         inj = (p.get("injury") or 0) / 100 if over else 0.0
-        if a10 / n10 < 0.6 or not (0.06 <= epct <= 0.40 + inj) or m5 < 20 or m5 < m15 - 6:
+        # Loose on purpose: the learned win chance (see the pick brain) decides which of these is best. Hit-rate and
+        # edge rules used to do that and picked the bets the model was most wrong about.
+        if a10 / n10 < 0.4 or not (0.03 <= epct <= 0.40 + inj) or m5 < 20 or m5 < m15 - 6:
             continue
         side = "Over" if over else "Under"
         row = next(r for r in games if r["id"] == p["game"])
         cands.append({**base(g, row), "type": "Prop", "player": p["player"], "team": p["team"], "stat": p["stat"],
                       "side": side, "line": p["dk"], "price": price, "model": p["model"], "edge": p["edge"],
-                      "edge_pct": rnd(epct * 100, 1), "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}",
+                      "edge_pct": rnd(epct * 100, 1), "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}", "mt": rnd((m5 - m15) / 10, 3),
                       "best": p.get("best_over" if over else "best_under"),
                       "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                       "chart": {"vals": vals[:10][::-1], "line": p["dk"], "side": side, "label": p["stat"],
@@ -1311,7 +1313,7 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             margins = [f - a for _, f, a in (th if home_pick else ta)]
             ok = lambda m: m + line > 0
             (a5, n5), (a10, n10), (a15, n15) = _rate(margins, ok, 5), _rate(margins, ok, 10), _rate(margins, ok, 15)
-            if a10 / n10 >= 0.6 and price >= -160:
+            if a10 / n10 >= 0.4 and price >= -250:
                 mm = model_margin if home_pick else -model_margin
                 cands.append({**base(g, row), "type": "Spread", "team": team, "side": "Cover", "line": line, "price": price,
                               "model": rnd(mm), "edge": rnd(abs(se)), "edge_pct": None, "label": f"{team} {sgn(line)}",
@@ -1335,7 +1337,7 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
                 a1, n1 = _rate(tot, ok, n); a2, n2 = _rate(tot2, ok, n)
                 return a1 + a2, n1 + n2
             (a5, n5), (a10, n10), (a15, n15) = both(5), both(10), both(15)
-            if a10 / n10 >= 0.6 and price >= -160:
+            if a10 / n10 >= 0.4 and price >= -250:
                 side = "Over" if over else "Under"
                 mixed = [round((x + y) / 2, 1) for x, y in zip(tot[:10], tot2[:10])][::-1]
                 cands.append({**base(g, row), "type": "Total", "team": H, "side": side, "line": line, "price": price,
@@ -1538,13 +1540,180 @@ def add_win_probs(cands):
         raw = 0.6 * pm + 0.4 * hr
         c["p_win_raw"] = rnd(raw * 100, 1)
         c["p_honest"] = rnd(calibrate(raw) * 100, 1)
-        c["p_win"] = rnd(pick_chance(raw) * 100, 1)
-        dec =1 + (c["price"] / 100 if c["price"] > 0 else 100 / -c["price"])
+        b = brain_for(c)
+        c["p_win"] = rnd((b if b is not None else pick_chance(raw)) * 100, 1)
+        c["learned"] = b is not None
+        dec = 1 + (c["price"] / 100 if c["price"] > 0 else 100 / -c["price"])
         c["ev"] = rnd((c["p_win"] / 100 * dec - 1) * 100, 1)
+        c["score"] = c["p_win"]          # confidence = learned win chance (what bets like this have really hit)
 
 
 def decimal(price):
     return 1 + (price / 100 if price > 0 else 100 / -price)
+
+
+# ------------------------------------------------------------------ pick brain (learns after every game)
+# Every win chance used to choose and show Pick of the Day, the Ladder and the Alt Parlay comes from here.
+# Each run it re-learns, from every graded bet on record (thousands of model leans, every graded alt-line rung,
+# every graded spread and total), how often bets like each candidate have REALLY won. It starts from the price
+# (the book's own odds are the best single guide) and only moves away from it where results have shown a pattern:
+# how much of the model's edge has held up, whether recent hit rates matter, overs vs unders, alt lines vs main
+# lines, combo stats, minutes trends. Newer results count more (30-day half-life), and with few results it stays
+# close to the price. More graded games -> it trusts what it has learned more. Tested walk-forward on Nov 10-Dec 6
+# (each day predicted only from earlier days): it beat both the book's prices and the old win chances.
+BRAIN_PATH = ROOT / "data" / "brain.json"
+BRAIN_FEATS = ["base", "price odds", "model edge (main lines)", "recent hit rate vs price (main lines)", "under",
+               "alt line", "combo stat", "minutes trend", "model edge (alt lines)", "recent hit rate vs price (alt lines)",
+               "price odds (alt lines)", "game line"]
+BRAIN_PRIOR = [0.0, 1.0] + [0.0] * (len(BRAIN_FEATS) - 2)   # before any results: trust the book's price exactly
+BRAIN_RIDGE = 20.0         # how many (recent-weighted) results the prior is worth, per feature
+BRAIN_HALF_LIFE = 30.0     # days: a result this old counts half as much as tonight's
+BRAIN_MIN_ROWS = 500       # graded bets needed before the brain is used (until then the old pick-trust chances are)
+BRAIN = {"w": None, "n": 0}
+PICK_EV_FLOOR = -12.0      # never pick a bet the brain rates more than 12% worse than fair at its price
+
+
+def value_ok(p, dec):
+    """Playable price for a pick: the learned chance (0-1) times the payout isn't far below break-even.
+    Books are sharp, so almost nothing is truly +EV once chances are honest; requiring that made the pickers
+    chase the bets the model was most wrong about. Win chance now decides; this only blocks bad prices."""
+    return (p * dec - 1) * 100 >= PICK_EV_FLOOR
+
+
+def _lg(p):
+    p = min(0.98, max(0.02, p))
+    return math.log(p / (1 - p))
+
+
+def _sig(z):
+    return 1 / (1 + math.exp(-max(-30, min(30, z))))
+
+
+def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0):
+    """kind: 'main' (main-line prop), 'alt' (alt-line rung) or 'game' (spread/total/moneyline).
+    imp = book's implied chance of the bet, pm = our model's chance, hr = recent hit rate of this exact bet."""
+    li = _lg(imp)
+    e = max(-2.0, min(2.0, _lg(pm) - li)) if pm is not None else 0.0
+    h = (hr - imp) if hr is not None else 0.0
+    a, g = int(kind == "alt"), int(kind == "game")
+    m = 1 - a
+    return [1.0, li, e * m, h * m, float(under), float(a), float(combo), max(-1.0, min(1.0, mt)), e * a, h * a, li * a, float(g)]
+
+
+def brain_prob(x):
+    w = BRAIN.get("w")
+    return None if not w else _sig(sum(a * b for a, b in zip(w, x)))
+
+
+def _hist_before(idx, player, d):
+    return [r for r in idx.get(norm(player), []) if r["date"] < d and r["min"] >= 5][::-1]
+
+
+def brain_rows(idx, plog):
+    """Every graded bet we can learn from, as (date, features, won)."""
+    rows = []
+    COMBO = {"PR", "PA", "RA", "PRA"}
+    for f in sorted(RECORDS_DIR.glob("bets_*.json")):
+        for b in load(f, {}).get("bets", []):
+            if b.get("source") != "Model bet" or b.get("result") not in ("W", "L") or b.get("price") is None:
+                continue
+            imp = implied(b["price"])
+            if b.get("type") == "Prop":
+                if b.get("stat") not in STAT_VAL or b.get("model") is None or not b.get("line"):
+                    continue
+                hist = _hist_before(idx, b["player"], b["date"])
+                if len(hist) < 5:
+                    continue
+                vals = [STAT_VAL[b["stat"]](r) for r in hist]
+                over = b.get("dir") == "Over"
+                po = prob_over(b["stat"], b["model"], b["line"], vals[:15])
+                v10 = vals[:10]
+                r10 = sum(1 for v in v10 if (v > b["line"] if over else v < b["line"])) / len(v10)
+                m5 = sum(r["min"] for r in hist[:5]) / len(hist[:5]); m15 = sum(r["min"] for r in hist[:15]) / len(hist[:15])
+                rows.append((b["date"], brain_x("main", imp, po if over else 1 - po, r10, not over, b["stat"] in COMBO, (m5 - m15) / 10),
+                             b["result"] == "W"))
+            elif b.get("type") in ("Spread", "Total") and b.get("edge") is not None:
+                pm = phi(abs(b["edge"]) / (GAME_SD if b["type"] == "Spread" else 17.0))
+                rows.append((b["date"], brain_x("game", imp, pm, None), b["result"] == "W"))
+    for a in load(ALT_LOG, {}).get("ladders", []):
+        if a.get("value") is None or a.get("stat") not in STAT_VAL:
+            continue
+        hist = _hist_before(idx, a["player"], a["date"])
+        vals = [STAT_VAL[a["stat"]](r) for r in hist][:15]
+        for r in a.get("all_rungs") or []:
+            line, price, p = r[0], r[1], r[2]
+            imp = implied(price)
+            if not (0.30 <= imp <= 0.93) or not vals:
+                continue
+            hr = sum(1 for v in vals if v > line) / len(vals)
+            rows.append((a["date"], brain_x("alt", imp, p / 100, hr, 0, a["stat"] in COMBO), a["value"] > line))
+    return rows
+
+
+def learn_brain(idx, plog, today):
+    """Re-fit the brain on every graded bet so far (recent ones count more). Runs every update, so each newly
+    graded game changes tomorrow's chances. Saves what it learned to data/brain.json for the site."""
+    rows = brain_rows(idx, plog)
+    n = len(rows)
+    info = {"n": n, "updated": datetime.now(ET).strftime("%Y-%m-%d %I:%M %p ET"), "active": n >= BRAIN_MIN_ROWS}
+    if n < BRAIN_MIN_ROWS:
+        BRAIN.update(w=None, n=n)
+        log(f"brain: only {n} graded bets, not enough to learn from yet")
+        save(BRAIN_PATH, info, indent=1)
+        return info
+    W = [0.5 ** (max(0, (today - date.fromisoformat(d)).days) / BRAIN_HALF_LIFE) for d, _, _ in rows]
+    try:
+        import numpy as np
+        X = np.array([x for _, x, _ in rows]); Y = np.array([float(y) for _, _, y in rows]); Wt = np.array(W)
+        prior = np.array(BRAIN_PRIOR); w = prior.copy()
+        for _ in range(25):                                   # Newton steps on ridge logistic regression
+            p = 1 / (1 + np.exp(-np.clip(X @ w, -30, 30)))
+            g = X.T @ (Wt * (p - Y)) + BRAIN_RIDGE * (w - prior)
+            H = (X * (Wt * p * (1 - p))[:, None]).T @ X + BRAIN_RIDGE * np.eye(len(w))
+            step = np.linalg.solve(H, g)
+            w = w - step
+            if np.abs(step).max() < 1e-6:
+                break
+        w = [float(v) for v in w]
+    except ImportError:                                       # no numpy: plain gradient descent (slower)
+        w = BRAIN_PRIOR[:]
+        sw = sum(W)
+        for _ in range(300):
+            g = [0.0] * len(w)
+            for (_, x, y), wt in zip(rows, W):
+                e = (_sig(sum(a * b for a, b in zip(w, x))) - y) * wt
+                for j, v in enumerate(x):
+                    g[j] += e * v
+            w = [wj - 2.0 * (gj + BRAIN_RIDGE * (wj - pj)) / sw for wj, gj, pj in zip(w, g, BRAIN_PRIOR)]
+    BRAIN.update(w=w, n=n)
+    # how it has done lately: last 14 days, brain chance vs actual
+    recent = [(brain_prob(x), y) for d, x, y in rows if (today - date.fromisoformat(d)).days <= 14]
+    if recent:
+        info["recent"] = {"n": len(recent), "said": rnd(100 * sum(p for p, _ in recent) / len(recent), 1),
+                          "hit": rnd(100 * sum(1 for _, y in recent if y) / len(recent), 1)}
+    info["weights"] = {k: rnd(v, 3) for k, v in zip(BRAIN_FEATS, w)}
+    info["by_kind"] = {k: sum(1 for _, x, _ in rows if (x[5] == 1) == (k == "alt") and (x[11] == 1) == (k == "game"))
+                       for k in ("main", "alt", "game")}
+    log(f"brain: learned from {n} graded bets ({info['by_kind']}); weights " + ", ".join(f"{k} {v:+.2f}" for k, v in info["weights"].items()))
+    save(BRAIN_PATH, info, indent=1)
+    return info
+
+
+def brain_for(c):
+    """Learned win chance (0-1) for a candidate bet, or None when the brain isn't active yet."""
+    if not BRAIN.get("w") or c.get("price") is None:
+        return None
+    imp = implied(c["price"])
+    if c.get("kind") == "alt":
+        h = c.get("alt_hit") or [0, 0]
+        hr = h[0] / h[1] if h[1] else None
+        return brain_prob(brain_x("alt", imp, (c.get("p_model") or 50) / 100, hr, 0, c.get("stat") in ("PR", "PA", "RA", "PRA")))
+    h = (c.get("hits") or {}).get("l10") or [0, 0]
+    hr = h[0] / h[1] if h[1] else None
+    if c.get("type") == "Prop":
+        return brain_prob(brain_x("main", imp, c["p_model"] / 100, hr, c.get("side") == "Under", c.get("stat") in ("PR", "PA", "RA", "PRA"), c.get("mt") or 0))
+    return brain_prob(brain_x("game", imp, c["p_model"] / 100, None))
+
 
 
 # ------------------------------------------------------------------ ladder challenge
@@ -1570,7 +1739,7 @@ def step_eids(step):
 # Once today's Pick of the Day or ladder step is posted it stays put until its game tips, unless
 #   (a) one of its bets is gone: the player was ruled out, or the bet flipped sides or lost its value, or
 #   (b) a new pick clearly beats it on the same measure the picker uses (small shifts between refreshes don't count).
-POTD_SWAP_MARGIN = 5.0     # Pick of the Day: pick-score points (0-100) a new pick must win by
+POTD_SWAP_MARGIN = 3.0     # Pick of the Day: percentage points of learned win chance a new pick must win by
 STEP_SWAP_PTS = 3.0        # ladder singles and Alt Parlay steps: percentage points of win chance a new step must win by
 STEP_SWAP_EFF = 1.05       # ladder steps with a parlay on either side: 5% better ladder efficiency
 
@@ -1581,14 +1750,14 @@ def same_bet_key(b, with_line=False):
     return k + (b.get("line"),) if with_line else k
 
 
-def current_legs(prev, cands, with_line=False):
+def current_legs(prev, cands, with_line=False, strict=False):
     """Today's earlier pick as it stands on the board now: the current version of each of its bets, or None if any
     of them is gone (player ruled out, game started, bet flipped sides, or it no longer has positive value)."""
     by = {}
     for c in cands:
         by.setdefault(same_bet_key(c, with_line), c)
     cur = [by.get(same_bet_key(l, with_line)) for l in prev.get("legs") or [prev]]
-    if not cur or any(c is None or c.get("ev", -1) <= 0 for c in cur):
+    if not cur or any(c is None or (c.get("ev", -1) <= 0 if strict else c.get("ev", -100) < PICK_EV_FLOOR) for c in cur):
         return None
     return cur
 
@@ -1608,7 +1777,7 @@ def keep_step(prev, cur, alt):
         ok = -200 <= cur[0]["price"] <= 120
     else:
         p_s = math.prod(_shrunk(c["p_win"]) for c in cur)
-        ok = all(c["p_win"] >= PARLAY_LEG_MIN and -300 <= c["price"] <= 120 for c in cur) and p_s >= PARLAY_MIN_WIN and p_s * dec > 1
+        ok = all(c["p_win"] >= PARLAY_LEG_MIN and -300 <= c["price"] <= 120 for c in cur) and p_s >= PARLAY_MIN_WIN and value_ok(p_s, dec)
     if not ok:
         return None
     if len(cur) == 1:
@@ -1658,7 +1827,7 @@ def ladder_parlay(cands, avoid, single):
     from itertools import combinations
     best_leg = {}
     for c in cands:
-        if c.get("ev", -1) <= 0 or c.get("p_win", 0) < PARLAY_LEG_MIN or not (-300 <= c["price"] <= 120) or bet_key(c) in avoid:
+        if c.get("ev", -100) < PICK_EV_FLOOR or c.get("p_win", 0) < PARLAY_LEG_MIN or not (-300 <= c["price"] <= 120) or bet_key(c) in avoid:
             continue
         cur = best_leg.get(c["eid"])
         if cur is None or (c["p_win"], c["ev"]) > (cur["p_win"], cur["ev"]):
@@ -1669,7 +1838,7 @@ def ladder_parlay(cands, avoid, single):
         for legs in combinations(pool, n):
             p = math.prod(_shrunk(l["p_win"]) for l in legs)
             dec = math.prod(decimal(l["price"]) for l in legs)
-            if p < PARLAY_MIN_WIN or p * dec <= 1:
+            if p < PARLAY_MIN_WIN or not value_ok(p, dec):
                 continue
             e = ladder_efficiency(p, dec)
             if e > best_eff:
@@ -1706,10 +1875,10 @@ def grade_parlay(st, plog):
 
 
 def ladder_pick(cands, avoid=(), avoid_games=()):
-    """Safest bet with a real payout: price -200 to +120, positive expected value. Highest win chance wins.
+    """Safest bet with a real payout: price -200 to +120, at a fair-enough price. Highest learned win chance wins.
     Never the same play as today's Pick of the Day (avoid), and from a different game than the Pick of the Day
     whenever one qualifies (avoid_games), so one bad game can't sink both. Same game only as a fallback."""
-    pool = [c for c in cands if -200 <= c["price"] <= 120 and c.get("ev", -1) > 0 and bet_key(c) not in avoid]
+    pool = [c for c in cands if -200 <= c["price"] <= 120 and c.get("ev", -100) >= PICK_EV_FLOOR and bet_key(c) not in avoid]
     pool.sort(key=lambda c: (-c["p_win"], -c["ev"]))
     other = [c for c in pool if c.get("eid") not in avoid_games]
     return (other or pool or [None])[0]
@@ -1783,7 +1952,7 @@ def run_ladder(lad, plog, cands, slate, t_iso, now, avoid=(), avoid_games=(), ch
     # Keep today's earlier step unless one of its bets is gone or the new step is clearly better.
     if prev_step and (not pick or {same_bet_key(l, bool(choose)) for l in pick.get("legs") or [pick]}
                       != {same_bet_key(l, bool(choose)) for l in prev_step.get("legs") or [prev_step]}):
-        cur = current_legs(prev_step, [c for c in cands if bet_key(c) not in avoid], with_line=bool(choose))
+        cur = current_legs(prev_step, [c for c in cands if bet_key(c) not in avoid], with_line=bool(choose), strict=bool(choose))
         kept = keep_step(prev_step, cur, bool(choose)) if cur else None
         if kept and not (pick and clearly_better(pick, cur, bool(choose))):
             log(f"{tag}: keeping {prev_step['label']}" + (f" (the new best, {pick['label']}, isn't clearly better)" if pick else ""))
@@ -1825,6 +1994,7 @@ def run_ladder(lad, plog, cands, slate, t_iso, now, avoid=(), avoid_games=(), ch
 # parlayed together, picked with the ladder's rule (highest chance to hit at -200 to +120 with positive value). Nothing is guaranteed: our
 # alt-line chances are estimates, so when choosing we only trust half of our edge over the book.
 ALT_LAD_LEG_MIN = 70       # each rung's own chance (%) to be considered
+POTD_ALT_MIN = 60          # alt rungs offered to Pick of the Day: learned chance (%) at least this
 ALT_LAD_MIN_WIN = 0.55     # chance the whole step hits (after the half-edge shrink)
 ALT_LAD_KEEP = 0.5         # share of our edge over the book we trust when choosing
 
@@ -1849,6 +2019,44 @@ def alt_ladder_cands(alt_ladders, slate):
                         "reasons": [f"Alt line {need}+ {a['stat']} at {fmt_px(r['price'])}: our chance {r['p']:g}% vs the book's {r['implied']:g}% ({r['ev']:+g}% expected value)",
                                     f"Cleared {need}+ in {r['hit'][0]} of his last {r['hit'][1]} games",
                                     f"We project {a.get('model')} {a['stat']}" + (f" (DraftKings main line {a['main_line']:g})" if a.get("main_line") is not None else "")]})
+    return out
+
+
+def alt_potd_cands(alt_ladders, slate):
+    """Every alt rung with a high chance at a playable price, as a pickable bet (Over N.5 = N+). Chances come from
+    the pick brain (learned from every graded alt rung and lean) once it is active."""
+    gm = {g["event_id"]: g for g in slate}
+    out = []
+    for a in alt_ladders or []:
+        g = gm.get(a.get("eid")) or next((x for x in slate if x["id"] == a.get("game")), None)
+        if not g or g["status"] != "Upcoming":
+            continue
+        for r in a.get("rungs", []):
+            if not (-600 <= r["price"] <= 150):
+                continue
+            need = math.ceil(r["line"])
+            c = {"type": "Prop", "kind": "alt", "player": a["player"], "team": a.get("team"), "stat": a["stat"], "side": "Over",
+                 "line": r["line"], "price": r["price"], "p_model": r["p"], "alt_hit": r.get("hit"),
+                 "eid": g["event_id"], "game": g["id"], "time": g["time"], "home": g["home"], "away": g["away"],
+                 "model": a.get("model"), "edge": rnd((a.get("model") or 0) - r["line"]), "label": f"{a['player']} {need}+ {a['stat']}",
+                 "hits": {"l15": r.get("hit")} if r.get("hit") else {},
+                 "chart": {"vals": a.get("last10", []), "line": r["line"], "side": "Over", "label": a["stat"], "opps": a.get("last10_opps")}}
+            b = brain_for(c)
+            if b is None:                               # brain not active yet: the old rule
+                if r["ev"] <= 0 or r["p"] < ALT_LAD_LEG_MIN:
+                    continue
+                p, c["learned"] = r["p"], False
+            else:
+                p, c["learned"] = rnd(b * 100, 1), True
+                if p < POTD_ALT_MIN:
+                    continue
+            ev = rnd((p / 100 * decimal(r["price"]) - 1) * 100, 1)
+            c.update(p_win=p, ev=ev, score=p,
+                     reasons=[f"Alt line {need}+ {a['stat']} at {fmt_px(r['price'])}: {p:g}% to hit by what bets like this have really done "
+                              f"(the book's price implies {r['implied']:g}%; our projection alone said {r['p']:g}%)",
+                              f"Cleared {need}+ in {r['hit'][0]} of his last {r['hit'][1]} games",
+                              f"We project {a.get('model')} {a['stat']}" + (f" (DraftKings main line {a['main_line']:g})" if a.get("main_line") is not None else "")])
+            out.append(c)
     return out
 
 
@@ -2837,70 +3045,23 @@ def main():
     pick_paused = {k: v for k, v in paused.items() if isinstance(v, str)}
     lad_state = load(LADDER_PATH, {})
     learn_pick_trust([h for h in potd_hist if h["date"] < t_iso], [x for x in lad_state.get("steps", []) if x["date"] < t_iso])
-    pick, new_alts, all_cands = pick_of_the_day(props, games, slate, idx, plog, injuries, t_iso, pick_paused)
+    try:
+        brain_info = learn_brain(idx, plog, today)
+    except Exception as e:                                   # never let learning break picking
+        log(f"brain: learning failed ({e}); using the old win chances this run")
+        BRAIN.update(w=None)
+        brain_info = {"n": 0, "active": False, "error": str(e)}
+    _, _, all_cands = pick_of_the_day(props, games, slate, idx, plog, injuries, t_iso, pick_paused)
     add_win_probs(all_cands)
-    # Pick of the Day and the ladder are always two different plays. The Pick of the Day gets first choice,
-    # unless today's ladder step already locked (its game tipped first): then the Pick of the Day steps around it.
-    lad_today = next((x for x in lad_state.get("steps", []) if x["date"] == t_iso), None)
-    st_now = {g["event_id"]: g["status"] for g in slate}
-    lad_locked = bool(lad_today) and bool(lad_today.get("result") or any(st_now.get(e, "Final") != "Upcoming" for e in step_eids(lad_today)))
-    lad_keys = step_keys(lad_today) if lad_locked else set()
-    # The Pick of the Day must be a winning bet on average at honest (calibrated) win chances: the highest-scoring
-    # bet with positive expected value. If nothing on the board has value, there is no pick today, on purpose.
-    ev_ok = lambda c: c.get("ev", -1) > 0
-    if pick and (not ev_ok(pick) or bet_key(pick) in lad_keys):
-        why = "locked ladder bet" if bet_key(pick) in lad_keys else f"{pick['ev']:+g}% expected value at honest odds"
-        log(f"potd: passed on {pick['label']} ({why})")
-        pick = next((c for c in all_cands if ev_ok(c) and bet_key(c) not in lad_keys), None)
-    # Keep today's earlier Pick of the Day until tip-off unless its player is ruled out, the bet is gone or lost its
-    # value, or a new pick beats it by POTD_SWAP_MARGIN points of pick score.
-    potd_swap_note = ""
-    prev_potd = None if locked else next((h for h in potd_hist if h["date"] == t_iso), None)
-    if prev_potd and (not pick or same_bet_key(pick) != same_bet_key(prev_potd)):
-        cur = current_legs(prev_potd, [c for c in all_cands if bet_key(c) not in lad_keys])
-        if cur and not (pick and pick["score"] >= cur[0]["score"] + POTD_SWAP_MARGIN):
-            log(f"potd: keeping {cur[0]['label']}" + (f" (the new best, {pick['label']}, isn't clearly better)" if pick else ""))
-            pick = cur[0]
-        elif cur:
-            log(f"potd: swapping {prev_potd['label']} for {pick['label']} (score {pick['score']:g} vs {cur[0]['score']:g})")
-            potd_swap_note = f"Replaced the earlier pick ({prev_potd['label']}) because this one scores clearly higher"
-        else:
-            log(f"potd: re-picking: {prev_potd['label']} is no longer playable (player out, line flipped or no value left)")
-            if pick:
-                potd_swap_note = f"Replaced the earlier pick ({prev_potd['label']}), which is no longer playable"
-    if pick:
-        new_alts = [c for c in new_alts if bet_key(c) != bet_key(pick)]
-        imp = implied(pick["price"]) * 100
-        T = PICK_TRUST
-        rec = f"past picks went {T['w']}-{T['n'] - T['w']}, so it trusts {T['s'] * 100:.0f}% of the model's edge" if T["n"] else f"trusting {T['s'] * 100:.0f}% of the model's edge until picks are graded"
-        pick["reasons"] = pick["reasons"][:1] + [f"Win chance {pick['p_win']:g}% vs {imp:.0f}% implied by {fmt_px(pick['price'])}: "
-                                                 f"{pick['ev']:+g}% expected value (raw model said {pick.get('p_win_raw', pick['p_win']):g}%; {rec})"] + pick["reasons"][1:]
-        if potd_swap_note:
-            pick["reasons"] = pick["reasons"] + [potd_swap_note]
-    top = max([c["p_win"] for c in all_cands], default=None)
-    board = {"date": t_iso, "qualified": len(all_cands), "positive": sum(1 for c in all_cands if ev_ok(c)),
-             "top_win": top, "trust": {k: PICK_TRUST[k] for k in ("s", "n", "w", "raw")},
-             "note": None}
-    log(f"board: {board['qualified']} qualifying bets, {board['positive']} with positive expected value")
-    if not locked:
-        potd_alts = new_alts
-        potd_hist = [h for h in potd_hist if h["date"] != t_iso]
-        if pick:
-            pick["picked_at"] = now.strftime("%Y-%m-%d %I:%M %p ET")
-            potd_hist.insert(0, carry_open(pick, todays))
-    # 3c. Ladder challenge (uses the same qualifying bets, but picks the safest one with a real payout)
-    potd_today = next((h for h in potd_hist if h["date"] == t_iso), None)
-    ladder = run_ladder(lad_state, plog, all_cands, slate, t_iso, now, avoid={bet_key(potd_today)} - {None},
-                        avoid_games={potd_today["eid"]} if potd_today and potd_today.get("eid") else set())
-    track_clv(potd_hist[:5] + [x for s in ladder["steps"][:5] for x in (s.get("legs") or [s])], games, props, slate, now)
-    streaks = streaks_and_badges(potd_hist, ladder, (prev.get("streaks") or {}).get("badges"))
+    all_cands.sort(key=lambda c: (-c["p_win"], -c["ev"]))
 
-    # 3d. Alt-line ladders: lowest spending priority, morning run only, for the games of the best props
+    # 3b-1. Alt-line ladders: lowest spending priority, morning run only, for the games of the best bets. Fetched
+    # before the picks so today's alt lines can compete for Pick of the Day in the same run.
     alt_ladders = prev.get("alt_ladders", []) if prev.get("alt_date") == t_iso else []
     alt_date = prev.get("alt_date") if alt_ladders else None
     if slot == "morning" and todays_up:
         ranked = []
-        for c in sorted(all_cands, key=lambda c: -c["score"]):
+        for c in all_cands:
             gg = next((g for g in todays_up if g["event_id"] == c["eid"]), None)
             if gg and gg not in ranked:
                 ranked.append(gg)
@@ -2911,12 +3072,91 @@ def main():
         built = build_alt_ladders(alt, slate, idx, props, injuries)
         if built:
             alt_ladders, alt_date = built, t_iso
+    alt_today = alt_ladders if alt_date == t_iso else []
+    # Pick of the Day, the Ladder and the Alt Parlay are always different plays. A step that already locked (its
+    # game tipped first) keeps its bets; the others step around it.
+    st_now = {g["event_id"]: g["status"] for g in slate}
+    def locked_keys(path):
+        x = next((s for s in load(path, {}).get("steps", []) if s["date"] == t_iso), None)
+        if x and (x.get("result") or any(st_now.get(e, "Final") != "Upcoming" for e in step_eids(x))):
+            return step_keys(x)
+        return set()
+    # Only a Pick of the Day or Ladder step that already LOCKED (its game tipped first) can block the Alt Parlay.
+    held = locked_keys(LADDER_PATH) | ({bet_key(todays)} - {None} if todays and locked else set())
+    # 3b-2. Alt Parlay ladder FIRST, exactly as it has always picked (its own self-correcting alt-line chances):
+    # it has the best record, so the Pick of the Day and the Ladder step around its play, never the other way.
+    alt_lad = run_ladder(load(ALT_LADDER_PATH, {}), plog, [c for c in alt_ladder_cands(alt_today, slate)
+                                                          if norm(c["player"]) not in out_set and bet_key(c) not in held],
+                         slate, t_iso, now, choose=choose_alt_step, tag="alt parlay")
+    alt_step = next((x for x in alt_lad.get("steps", []) if x["date"] == t_iso), None)
+    alt_keys = step_keys(alt_step) if alt_step else set()
+    alt_cands = [c for c in alt_potd_cands(alt_today, slate) if norm(c["player"]) not in out_set]
+
+    lad_keys = locked_keys(LADDER_PATH) | alt_keys
+    # The Pick of the Day: the bet with the highest LEARNED win chance on today's board (main lines, game lines and
+    # alt lines), priced -250 to +150 and not far below fair. Confidence = that learned chance.
+    pool = [c for c in all_cands + alt_cands if -250 <= c["price"] <= 150 and c["ev"] >= PICK_EV_FLOOR and bet_key(c) not in lad_keys]
+    pool.sort(key=lambda c: (-c["p_win"], -c["ev"]))
+    pick = pool[0] if pool else None
+    seen, new_alts = {bet_key(pick)} if pick else set(), []
+    for c in pool[1:]:
+        if bet_key(c) not in seen:
+            seen.add(bet_key(c)); new_alts.append(c)
+        if len(new_alts) == 6:
+            break
+    # Keep today's earlier Pick of the Day until tip-off unless its player is ruled out, the bet is gone or no longer
+    # playable, or a new pick beats it by POTD_SWAP_MARGIN points of learned win chance.
+    potd_swap_note = ""
+    prev_potd = None if locked else next((h for h in potd_hist if h["date"] == t_iso), None)
+    wl = bool(prev_potd) and prev_potd.get("kind") == "alt"     # alt rungs differ only by line
+    if prev_potd and (not pick or same_bet_key(pick, wl) != same_bet_key(prev_potd, wl)):
+        cur = current_legs(prev_potd, [c for c in all_cands + alt_cands if bet_key(c) not in lad_keys and (c.get("kind") == "alt") == wl], with_line=wl)
+        if cur and not (pick and pick["p_win"] >= cur[0]["p_win"] + POTD_SWAP_MARGIN):
+            log(f"potd: keeping {cur[0]['label']}" + (f" (the new best, {pick['label']}, isn't clearly better)" if pick else ""))
+            pick = cur[0]
+        elif cur:
+            log(f"potd: swapping {prev_potd['label']} for {pick['label']} ({pick['p_win']:g}% vs {cur[0]['p_win']:g}%)")
+            potd_swap_note = f"Replaced the earlier pick ({prev_potd['label']}) because this one has a clearly higher win chance"
+        else:
+            log(f"potd: re-picking: {prev_potd['label']} is no longer playable (player out, line moved or price gone bad)")
+            if pick:
+                potd_swap_note = f"Replaced the earlier pick ({prev_potd['label']}), which is no longer playable"
+    if pick:
+        pick = dict(pick)
+        new_alts = [c for c in new_alts if bet_key(c) != bet_key(pick)]
+        imp = implied(pick["price"]) * 100
+        if pick.get("learned"):
+            how = (f"Confidence {pick['p_win']:g}%: how often bets like this have really won, learned from {BRAIN['n']:,} graded bets "
+                   f"and re-learned after every game (the price {fmt_px(pick['price'])} implies {imp:.0f}%"
+                   + (f"; our projection alone said {pick['p_model']:g}%" if pick.get("p_model") is not None else "") + ")")
+        else:
+            T = PICK_TRUST
+            how = f"Win chance {pick['p_win']:g}% vs {imp:.0f}% implied by {fmt_px(pick['price'])} (past picks went {T['w']}-{T['n'] - T['w']})"
+        pick["reasons"] = pick["reasons"][:1] + [how, "Highest win chance on today's board at a price between -250 and +150"] + pick["reasons"][1:]
+        if potd_swap_note:
+            pick["reasons"] = pick["reasons"] + [potd_swap_note]
+    ev_ok = lambda c: c.get("ev", -1) > 0
+    top = max([c["p_win"] for c in all_cands + alt_cands], default=None)
+    board = {"date": t_iso, "qualified": len(pool), "positive": sum(1 for c in pool if ev_ok(c)),
+             "top_win": top, "trust": {k: PICK_TRUST[k] for k in ("s", "n", "w", "raw")}, "brain": brain_info,
+             "note": None if pool else "Nothing on today's board passed the filters, so no pick today."}
+    log(f"board: {len(all_cands)} main/game bets + {len(alt_cands)} alt lines; {len(pool)} pickable; "
+        f"potd {pick['label'] + ' ' + str(pick['p_win']) + '%' if pick else 'none'}")
+    if not locked:
+        potd_alts = new_alts
+        potd_hist = [h for h in potd_hist if h["date"] != t_iso]
+        if pick:
+            pick["picked_at"] = now.strftime("%Y-%m-%d %I:%M %p ET")
+            potd_hist.insert(0, carry_open(pick, todays))
+    # 3c. Ladder challenge (main board, never the Pick of the Day's play; picks the highest learned win chance at -200 to +120)
+    potd_today = next((h for h in potd_hist if h["date"] == t_iso), None)
+    potd_keys = {bet_key(potd_today)} - {None}
+    ladder = run_ladder(lad_state, plog, all_cands, slate, t_iso, now, avoid=potd_keys | alt_keys,
+                        avoid_games={potd_today["eid"]} if potd_today and potd_today.get("eid") else set())
+    track_clv(potd_hist[:5] + [x for s in ladder["steps"][:5] for x in (s.get("legs") or [s])], games, props, slate, now)
+    streaks = streaks_and_badges(potd_hist, ladder, (prev.get("streaks") or {}).get("badges"))
 
     alt_log = track_alt_ladders(alt_ladders, alt_date, slate, plog, now, cal)
-    # 3e. Alt Parlay ladder: separate challenge, picks only from today's alt lines (no extra Odds API calls)
-    alt_lad = run_ladder(load(ALT_LADDER_PATH, {}), plog, [c for c in alt_ladder_cands(alt_ladders if alt_date == t_iso else [], slate)
-                                                          if norm(c["player"]) not in out_set],
-                         slate, t_iso, now, choose=choose_alt_step, tag="alt parlay")
     opp_of = lambda x: (x.get("away") if x.get("team") == x.get("home") else x.get("home")) if x.get("team") else None
     h2h_for = []
     potd_t = next((h for h in potd_hist if h["date"] == t_iso), None)
