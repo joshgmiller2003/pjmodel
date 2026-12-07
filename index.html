@@ -1909,7 +1909,9 @@ const BRAIN_SAYS = {
   "under": ["Unders", "have done better than their price", "have done worse than their price"],
   "minutes trend": ["Players whose minutes just jumped", "have kept it up", "have hit less than their price (role bumps fade)"],
   "model edge (alt lines)": ["Our projection's edge on alt lines", "has held up, so it counts", "hasn't held up"],
-  "game line": ["Spreads and totals", "have done better than their price", "have done worse than their price"]};
+  "game line": ["Spreads and totals", "have done better than their price", "have done worse than their price"],
+  "usage trend": ["Players whose usage just went up", "have beaten their lines", "have NOT beaten their lines (books catch it)"],
+  "starter shift": ["Players who just moved into the starting lineup", "have beaten their lines", "have NOT beaten their lines"]};
 function renderBrainLearn() {
   const el = document.getElementById("potd-learn"); if (!el) return;
   const B = (DATA.board || {}).brain;
@@ -2624,14 +2626,23 @@ renderHotCold();
         td(avg ? (g("fgm") / n).toFixed(1) + "-" + (g("fga") / n).toFixed(1) : sl[0].fgm + "-" + sl[0].fga) + td(pct(g("fgm"), g("fga"))) +
         td(avg ? (g("tpm") / n).toFixed(1) + "-" + (g("tpa") / n).toFixed(1) : sl[0].tpm + "-" + sl[0].tpa) + td(pct(g("tpm"), g("tpa"))) +
         td(avg ? (g("ftm") / n).toFixed(1) + "-" + (g("fta") / n).toFixed(1) : sl[0].ftm + "-" + sl[0].fta) + td(pct(g("ftm"), g("fta"))) +
-        td(avg ? (sum(sl, poss) / n).toFixed(1) : poss(sl[0]).toFixed(1)) + td(avg ? (g("pm") / n).toFixed(1) : (sl[0].pm > 0 ? "+" : "") + sl[0].pm) + "</tr>";
+        td(avg ? (sum(sl, poss) / n).toFixed(1) : poss(sl[0]).toFixed(1)) + td(avg ? (g("pm") / n).toFixed(1) : (sl[0].pm > 0 ? "+" : "") + sl[0].pm) +
+        td(avg ? (sl.some(function (r) { return r.st != null; }) ? sl.filter(function (r) { return r.st; }).length + "/" + n + " GS" : "–") : (sl[0].st == null ? "–" : sl[0].st ? "Start" : "Bench")) +
+        td(avg ? (sl.some(function (r) { return r.usg; }) ? (g("usg") / n).toFixed(1) + "%" : "–") : (sl[0].usg != null ? sl[0].usg + "%" : "–")) + "</tr>";
     };
     var d = '<div class="section-title" style="font-size:15px;">Detailed box score <small>averages first, then each game</small></div>' +
-      '<table><thead><tr><th>Game</th><th>MIN</th><th>PTS</th><th>REB</th><th>AST</th><th>3PM</th><th>STL</th><th>BLK</th><th>TO</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>Poss used*</th><th>+/-</th></tr></thead><tbody>';
+      '<table><thead><tr><th>Game</th><th>MIN</th><th>PTS</th><th>REB</th><th>AST</th><th>3PM</th><th>STL</th><th>BLK</th><th>TO</th><th>FG</th><th>FG%</th><th>3PT</th><th>3P%</th><th>FT</th><th>FT%</th><th>Poss used*</th><th>+/-</th><th>Role</th><th>USG%</th></tr></thead><tbody>';
     var seen = {};
     [5, 10, 15].forEach(function (n) { var k = Math.min(n, rs.length); if (k >= 3 && !seen[k]) { seen[k] = 1; d += row("<td>Avg L" + k + "</td>", rs.slice(0, n), true); } });
     rs.forEach(function (r) { d += row("<td>" + esc(r.date.slice(5)) + " " + (r.home ? "vs " : "@ ") + esc(r.opp) + "</td>", [r], false); });
-    $("pl-detail").innerHTML = d + '</tbody></table><div style="color:var(--muted);font-size:12px;margin-top:8px;">*Possessions used is an estimate: FGA + 0.44 x FTA + turnovers. Touches and potential assists come from NBA tracking data, which ESPN box scores do not include.</div>';
+    var T = P.players[name].trk, tl = T && T.l10, tz = T && T.szn, f1 = function (v) { return v == null ? "–" : (+v).toFixed(1); };
+    var trk = tl ? '<div class="section-title" style="font-size:15px;margin-top:14px;">Tracking <small>NBA player-tracking data, per game</small></div>' +
+      '<table><thead><tr><th></th><th>Touches</th><th>Potential AST</th><th>AST</th><th>Passes</th><th>Reb chances</th><th>REB</th><th>Reb chance %</th></tr></thead><tbody>' +
+      [["Last 10", tl], ["Season", tz]].filter(function (x) { return x[1]; }).map(function (x) { var o = x[1];
+        return "<tr><td>" + x[0] + "</td>" + td(f1(o.TOUCHES)) + td(f1(o.POTENTIAL_AST)) + td(f1(o.AST)) + td(f1(o.PASSES_MADE)) + td(f1(o.REB_CHANCES)) + td(f1(o.REB)) +
+          td(o.REB_CHANCE_PCT == null ? "–" : (o.REB_CHANCE_PCT * (o.REB_CHANCE_PCT <= 1 ? 100 : 1)).toFixed(0) + "%") + "</tr>"; }).join("") +
+      '</tbody></table><div style="color:var(--muted);font-size:12px;margin-top:8px;">Potential assists are passes that would be assists if the shot went in; rebound chances are rebounds he was near enough to grab. Projections use these to tell a cold stretch from a real drop.</div>' : "";
+    $("pl-detail").innerHTML = d + '</tbody></table><div style="color:var(--muted);font-size:12px;margin-top:8px;">*Possessions used is an estimate: FGA + 0.44 x FTA + turnovers. USG% = share of his team\'s plays he used while on the floor. Role = started or came off the bench.</div>' + trk;
   }
   function pick(v) {
     var m = Object.keys(P.players).filter(function (n) { return (n + " (" + P.players[n].team + ")") === v || n.toLowerCase() === v.toLowerCase(); })[0];

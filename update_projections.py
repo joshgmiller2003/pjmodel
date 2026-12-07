@@ -334,7 +334,7 @@ def parse_box(summary):
                 mins = num(r.get("MIN"))
                 if mins <= 0:
                     continue
-                rows.append({"n": a["athlete"]["displayName"], "t": team, "min": mins,
+                rows.append({"n": a["athlete"]["displayName"], "t": team, "min": mins, "st": bool(a.get("starter")),
                              "pos": ((a["athlete"].get("position") or {}).get("abbreviation") or "")[:1],
                              "pts": num(r.get("PTS")), "reb": num(r.get("REB")), "ast": num(r.get("AST")),
                              "tpm": made(r.get("3PT")), "stl": num(r.get("STL")), "blk": num(r.get("BLK")),
@@ -371,6 +371,21 @@ def ingest(plog, today):
         plog["through"] = d.isoformat()
         d += timedelta(days=1)
     log(f"ingested {new} new finished games; log holds {len(plog['games'])}")
+    # Games logged before starters were saved: re-read their box scores (free ESPN calls), up to 120 per run,
+    # newest first, so starter / bench roles are known for every game within a few runs.
+    todo = sorted((e for e, g in plog["games"].items() if g["players"] and "st" not in g["players"][0]),
+                  key=lambda e: plog["games"][e]["date"], reverse=True)[:120]
+    fixed = 0
+    for eid in todo:
+        box = get(f"{ESPN}/summary", event=eid)
+        st = {(norm(r["n"]), r["t"]): r["st"] for r in (parse_box(box) if box else [])}
+        if not st:
+            continue
+        for r in plog["games"][eid]["players"]:
+            r["st"] = st.get((norm(r["n"]), r["t"]), False)
+        fixed += 1
+    if todo:
+        log(f"starter roles: backfilled {fixed} of {len(todo)} older games this run")
 
 
 # ------------------------------------------------------------------- model
@@ -402,14 +417,47 @@ def model_game(g, ratings, lg):
             "ml_home": rnd(p_home, 2), "ml_away": rnd(1 - p_home, 2)}
 
 
+def _plays(r):
+    """Plays a player used: shots, trips to the line and turnovers."""
+    return r.get("fga", 0) + 0.44 * r.get("fta", 0) + r.get("to", 0)
+
+
 def player_index(plog):
+    """Every player's games, oldest first. Each row also gets usg: usage rate, the share of his team's plays he
+    used while he was on the floor (FGA + 0.44 FTA + TO), the standard box-score usage formula."""
     idx = {}
     for g in sorted(plog["games"].values(), key=lambda x: x["date"]):
+        tot = {}
+        for p in g["players"]:
+            t = tot.setdefault(p["t"], [0.0, 0.0])
+            t[0] += p["min"]; t[1] += _plays(p)
         for p in g["players"]:
             home = p["t"] == g["home"]
-            idx.setdefault(norm(p["n"]), []).append({**p, "date": g["date"], "home": home,
+            tm, tp = tot[p["t"]]
+            usg = rnd(100 * _plays(p) * (tm / 5) / (p["min"] * tp), 1) if p["min"] > 0 and tp > 0 else 0.0
+            idx.setdefault(norm(p["n"]), []).append({**p, "date": g["date"], "home": home, "usg": usg,
                                                      "opp": g["away"] if home else g["home"]})
     return idx
+
+
+def role_shift(rs):
+    """+1 = moved into the starting lineup (started his last game, came off the bench in most before it),
+    -1 = moved to the bench, 0 = no change or unknown. rs is newest first."""
+    if not rs or "st" not in rs[0]:
+        return 0
+    prev = [r["st"] for r in rs[1:11] if "st" in r]
+    if len(prev) < 3:
+        return 0
+    share = sum(prev) / len(prev)
+    return 1 if rs[0]["st"] and share < 0.5 else -1 if not rs[0]["st"] and share >= 0.5 else 0
+
+
+def usage_trend(rs):
+    """Usage over his last 5 games minus his last 15, in tens of points (+0.3 = 3 points more usage lately)."""
+    u = [r.get("usg", 0) for r in rs if r.get("min", 0) >= 10]
+    if len(u) < 6:
+        return 0.0
+    return rnd((sum(u[:5]) / 5 - sum(u[:15]) / len(u[:15])) / 10, 3)
 
 
 def wmean(vals, decay):
@@ -718,6 +766,84 @@ def project_player(games, dfn=None, opp=None, boost=None, sched=None):
     if len(recent) < 3:
         return None
     mins = wmean([g["min"] for g in recent[:8]], 0.85)
+    # Starter shift: if he just moved into (or out of) the starting lineup, his minutes follow his new role. Use
+    # his minutes in games in that role (or his last game if it's his first), half and half with the usual average.
+    shift = role_shift(recent)
+    role_note = None
+    if shift:
+        same = [g["min"] for g in recent if g.get("st") == recent[0]["st"]]
+        role_min = wmean(same[:8], 0.85) if len(same) >= 2 else recent[0]["min"]
+        new = 0.5 * mins + 0.5 * role_min
+        role_note = (f"{'Moved into the starting lineup' if shift > 0 else 'Moved to the bench'} last game: "
+                     f"projected {new:.0f} minutes (was averaging {mins:.0f})")
+        mins = new
+    if mins < 12:
+        return None
+    tot_min = sum(g["min"] for g in recent)
+    rate = {k: sum(g[k] for g in recent) / tot_min for k in DEF_STATS}
+    # Usage: points per minute = plays used per minute (his usage, newest games weighted most) x points per play
+    # (his efficiency over the last 10, steadier). Catches a usage jump or drop before it fully shows in his scoring.
+    plays_pm = wmean([_plays(g) / g["min"] for g in recent[:8]], 0.85)
+    tot_plays = sum(_plays(g) for g in recent)
+    if tot_plays > 0 and plays_pm > 0:
+        usage_pts = plays_pm * sum(g["pts"] for g in recent) / tot_plays
+        rate["pts"] = min(rate["pts"] * 1.12, max(rate["pts"] * 0.88, 0.5 * rate["pts"] + 0.5 * usage_pts))
+    usg_note = None
+    u = [g.get("usg") for g in recent if g.get("usg")]
+    if len(u) >= 5:
+        usg_note = f"Usage {sum(u[:5]) / 5:.0f}% over the last 5 ({sum(u) / len(u):.0f}% over the last {len(u)})"
+    # Tracking: blend in the assists and rebounds his chances (potential assists, rebound chances) point to.
+    trk, trk_notes = tracking_rates(recent[0]["n"])
+    for k in ("ast", "reb"):
+        if k in trk and rate[k] > 0:
+            rate[k] = min(rate[k] * (1 + TRACK_CAP), max(rate[k] * (1 - TRACK_CAP), (1 - TRACK_BLEND) * rate[k] + TRACK_BLEND * trk[k]))
+    mx = {k: 1.0 for k in DEF_STATS}
+    name = recent[0]["n"]
+    if dfn and opp:
+        team = recent[0]["t"]
+        mx = matchup_factors(dfn, team, opp, name)
+        faced = {k: sum(g["min"] * matchup_factors(dfn, g["t"], g.get("opp"), name)[k] for g in recent) / tot_min
+                 for k in DEF_STATS}
+        # the whole matchup move (tonight vs the defenses already faced) stays within MATCHUP_CAP
+        net = {k: _clamp(mx[k] / (faced[k] or 1), MATCHUP_CAP) for k in DEF_STATS}
+        mx = {k: net[k] for k in DEF_STATS}
+    xm = min((boost or {}).get("min", 0.0), max(0.0, 38.0 - mins))
+    add = (boost or {}).get("add", {})
+    base = {k: rate[k] * mins for k in DEF_STATS}
+    inj = {k: min(xm * rate[k] + add.get(k, 0.0), base[k] * INJ_CAP) for k in DEF_STATS}
+    raw = {s: rate[k] * mins for s, k in STAT_KEY.items()}           # before matchup (so _matchup is matchup only)
+    mid = {s: base[k] * mx[k] for s, k in STAT_KEY.items()}           # matchup only
+    sf, snotes = schedule_factor(mins, sched.get("spread"), sched.get("rest"), sched.get("opp_rest")) if sched else (1.0, [])
+    p = {s: (base[k] + inj[k]) * mx[k] * sf for s, k in STAT_KEY.items()}  # matchup + injuries + schedule
+    for combo, parts in (("PRA", ("PTS", "REB", "AST")), ("PR", ("PTS", "REB")), ("PA", ("PTS", "AST")), ("RA", ("REB", "AST"))):
+        for d in (p, raw, mid):
+            d[combo] = sum(d[x] for x in parts)
+    out = {k: rnd(v) for k, v in p.items()}
+    out["_matchup"] = {k: rnd((mid[k] / raw[k] - 1) * 100, 1) if raw[k] else 0.0 for k in p}
+    out["_injury"] = {k: rnd(((p[k] / sf) / mid[k] - 1) * 100, 1) if mid[k] else 0.0 for k in p}
+    out["_sched"] = rnd((sf - 1) * 100, 1)
+    out["_sched_notes"] = snotes
+    out["_role"] = role_note
+    out["_usage"] = usg_note
+    out["_tracking"] = trk_notes
+    return out
+
+
+def project_player_classic(games, dfn=None, opp=None, boost=None, sched=None):
+    """The projection exactly as it was before usage, tracking and starter shifts were added. Used only to
+    build the alt-line chances the Alt Parlay picks from, so the Alt Parlay keeps picking exactly as before.
+
+    games: chronological list of box-score rows. Returns {stat: projection} or None.
+
+    Base = recent per-minute rate x projected minutes. With `dfn` (team_defense) and `opp`, the base rate is
+    first neutralised for the defenses the player already faced, then scaled to tonight's opponent (by his
+    position when known) and the expected pace of this game. `boost` (injury_boosts) adds minutes and usage
+    when teammates are out. `sched` = {"spread", "rest", "opp_rest"} applies schedule_factor (blowout risk, rest).
+    `_matchup` / `_injury` / `_sched` hold the % change from each."""
+    recent = [g for g in games if g["min"] >= 5][-10:][::-1]   # newest first
+    if len(recent) < 3:
+        return None
+    mins = wmean([g["min"] for g in recent[:8]], 0.85)
     if mins < 12:
         return None
     tot_min = sum(g["min"] for g in recent)
@@ -903,7 +1029,101 @@ def team_rest(plog, slate):
 
 
 GL_COLS = ["date", "opp", "home", "min", "pts", "reb", "ast", "tpm", "stl", "blk", "fgm", "fga",
-           "tpa", "ftm", "fta", "to", "oreb", "dreb", "pf", "pm"]
+           "tpa", "ftm", "fta", "to", "oreb", "dreb", "pf", "pm", "st", "usg"]
+
+
+# ------------------------------------------------------------------ player tracking (NBA stats site, free)
+# Touches, potential assists and rebound chances from the NBA's own tracking cameras. These show what a box score
+# can't: a player who made 9 passes that should have been assists but only got 4 is likely to get more, and one who
+# had 15 rebound chances but grabbed 6 is in the same spot. Pulled once a day (free, no Odds API credits) for the
+# last 10 games and the season. The NBA's site sometimes refuses requests from cloud servers; when it does, the run
+# keeps the last saved numbers (up to 3 days old) and otherwise just projects without them. Nothing breaks.
+TRACK_PATH = ROOT / "data" / "tracking.json"
+TRACK = {}                   # norm(name) -> {"l10": {...}, "szn": {...}}
+TRACK_LG = {}                # league rates: ast per potential assist, rebounds per rebound chance
+TRACK_BLEND = 0.5            # share of the assist / rebound rate that comes from tracking when it is available
+TRACK_CAP = 0.15             # tracking can move an assist or rebound projection by at most +/-15%
+NBA_STATS = "https://stats.nba.com/stats/leaguedashptstats"
+NBA_HDR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+           "Referer": "https://www.nba.com/", "Origin": "https://www.nba.com", "Accept": "application/json, text/plain, */*",
+           "x-nba-stats-origin": "stats", "x-nba-stats-token": "true"}
+TRACK_FIELDS = {"Passing": ["POTENTIAL_AST", "AST", "PASSES_MADE", "AST_POINTS_CREATED"],
+                "Rebounding": ["REB", "REB_CHANCES", "REB_CHANCE_PCT"],
+                "Possessions": ["TOUCHES", "TIME_OF_POSS"]}
+
+
+def _nba_tracking(measure, last_n):
+    params = {"College": "", "Conference": "", "Country": "", "DateFrom": "", "DateTo": "", "Division": "",
+              "DraftPick": "", "DraftYear": "", "GameScope": "", "Height": "", "LastNGames": last_n, "LeagueID": "00",
+              "Location": "", "Month": 0, "OpponentTeamID": 0, "Outcome": "", "PORound": 0, "PerMode": "PerGame",
+              "PlayerExperience": "", "PlayerOrTeam": "Player", "PlayerPosition": "", "PtMeasureType": measure,
+              "Season": SEASON, "SeasonSegment": "", "SeasonType": "Regular Season", "StarterBench": "", "TeamID": 0,
+              "VsConference": "", "VsDivision": "", "Weight": ""}
+    r = requests.get(NBA_STATS, params=params, headers=NBA_HDR, timeout=15)
+    r.raise_for_status()
+    rs = r.json()["resultSets"][0]
+    h = rs["headers"]
+    return [dict(zip(h, row)) for row in rs["rowSet"]]
+
+
+def load_tracking(today, refresh):
+    """Fill TRACK from data/tracking.json, re-pulling from the NBA stats site once a day when refresh is True."""
+    global TRACK, TRACK_LG
+    cache = load(TRACK_PATH, {})
+    if refresh and cache.get("date") != today.isoformat():
+        players = {}
+        try:
+            for measure, fields in TRACK_FIELDS.items():
+                for key, last_n in (("l10", 10), ("szn", 0)):
+                    for row in _nba_tracking(measure, last_n):
+                        d = players.setdefault(norm(row["PLAYER_NAME"]), {"name": row["PLAYER_NAME"], "l10": {}, "szn": {}})
+                        d[key].update({"gp": row.get("GP"), "min": row.get("MIN")})
+                        d[key].update({f: row.get(f) for f in fields})
+                    time.sleep(1)
+            cache = {"date": today.isoformat(), "pulled": datetime.now(ET).strftime("%Y-%m-%d %I:%M %p ET"), "players": players}
+            save(TRACK_PATH, cache)
+            log(f"tracking: pulled touches, potential assists and rebound chances for {len(players)} players")
+        except Exception as e:
+            log(f"tracking: NBA stats site unavailable this run ({type(e).__name__}); using saved numbers if recent")
+    fresh = cache.get("date") and (today - date.fromisoformat(cache["date"])).days <= 3
+    TRACK = cache.get("players", {}) if fresh else {}
+    if TRACK:
+        s = [d["szn"] for d in TRACK.values() if d.get("szn")]
+        pa = sum(x.get("POTENTIAL_AST") or 0 for x in s); a = sum(x.get("AST") or 0 for x in s)
+        rc = sum(x.get("REB_CHANCES") or 0 for x in s); rb = sum(x.get("REB") or 0 for x in s)
+        TRACK_LG = {"ast_per_pot": a / pa if pa else 0.55, "reb_per_ch": rb / rc if rc else 0.6}
+        log(f"tracking: {len(TRACK)} players from {cache.get('pulled')}; league converts {TRACK_LG['ast_per_pot'] * 100:.0f}% "
+            f"of potential assists and {TRACK_LG['reb_per_ch'] * 100:.0f}% of rebound chances")
+    else:
+        TRACK_LG = {}
+
+
+def tracking_rates(name):
+    """Per-minute assists and rebounds expected from tracking (chances x the player's own conversion, pulled toward
+    league average), from his last 10 games. Returns ({"ast": x, "reb": y}, notes) or ({}, [])."""
+    d = TRACK.get(norm(name))
+    if not d or not TRACK_LG:
+        return {}, []
+    l, z = d.get("l10") or {}, d.get("szn") or {}
+    if not l.get("min") or (l.get("gp") or 0) < 3:
+        return {}, []
+    out, notes = {}, []
+    gp_z = z.get("gp") or 0
+    if l.get("POTENTIAL_AST") is not None:
+        k = 40.0                                               # potential assists of evidence behind the league rate
+        n_pot = (z.get("POTENTIAL_AST") or 0) * gp_z
+        conv = ((z.get("AST") or 0) * gp_z + k * TRACK_LG["ast_per_pot"]) / (n_pot + k)
+        out["ast"] = l["POTENTIAL_AST"] * conv / l["min"]
+        notes.append(f"{l['POTENTIAL_AST']:.1f} potential assists a game over his last 10 ({l.get('AST', 0):.1f} actual assists)")
+    if l.get("REB_CHANCES") is not None:
+        k = 60.0
+        n_ch = (z.get("REB_CHANCES") or 0) * gp_z
+        conv = ((z.get("REB") or 0) * gp_z + k * TRACK_LG["reb_per_ch"]) / (n_ch + k)
+        out["reb"] = l["REB_CHANCES"] * conv / l["min"]
+        notes.append(f"{l['REB_CHANCES']:.1f} rebound chances a game over his last 10 ({l.get('REB', 0):.1f} actual rebounds)")
+    if l.get("TOUCHES") is not None and z.get("TOUCHES"):
+        notes.append(f"{l['TOUCHES']:.0f} touches a game over his last 10 (season {z['TOUCHES']:.0f})")
+    return out, notes
 
 
 def build_game_logs(idx, slate, stamp):
@@ -917,8 +1137,11 @@ def build_game_logs(idx, slate, stamp):
         last5 = played[-5:]
         if len(played) < 3 or sum(g["min"] for g in last5) / len(last5) < 12:
             continue
-        rows = [[(1 if g[c] is True else 0 if g[c] is False else g[c]) for c in GL_COLS] for g in played[-15:][::-1]]
+        rows = [[(1 if g.get(c) is True else 0 if g.get(c) is False else g.get(c)) for c in GL_COLS] for g in played[-15:][::-1]]
         players[games[-1]["n"]] = {"team": games[-1]["t"], "rows": rows}
+        tk = TRACK.get(norm(games[-1]["n"]))
+        if tk:
+            players[games[-1]["n"]]["trk"] = tk
     return {"updated": stamp, "cols": GL_COLS, "players": players}
 
 
@@ -1266,6 +1489,8 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
         cands.append({**base(g, row), "type": "Prop", "player": p["player"], "team": p["team"], "stat": p["stat"],
                       "side": side, "line": p["dk"], "price": price, "model": p["model"], "edge": p["edge"],
                       "edge_pct": rnd(epct * 100, 1), "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}", "mt": rnd((m5 - m15) / 10, 3),
+                      "role": role_shift(rs), "usg_tr": usage_trend(rs),
+                      "old_ok": price >= -160 and a10 / n10 >= 0.6 and epct >= 0.06,
                       "best": p.get("best_over" if over else "best_under"),
                       "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                       "chart": {"vals": vals[:10][::-1], "line": p["dk"], "side": side, "label": p["stat"],
@@ -1275,6 +1500,10 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
                                   f"Went {side.lower()} the line in {a10} of his last {n10} games ({a5}/{n5} in the last 5)",
                                   f"Averaging {sum(vals[:n5]) / n5:.1f} over the last 5 and {sum(vals[:n15]) / n15:.1f} over the last {n15}",
                                   f"Minutes steady: {m5:.0f} per game over the last 5 ({m15:.0f} over the last {n15})",
+                                  *([p["role_note"]] if p.get("role_note") else []),
+                                  *([p["usage_note"]] if p.get("usage_note") and p["stat"] in ("PTS", "PR", "PA", "PRA") else []),
+                                  *[t for t in (p.get("trk_notes") or []) if ("assist" in t and "A" in p["stat"].replace("PTS", ""))
+                                    or ("rebound" in t and "R" in p["stat"]) or ("touches" in t and p["stat"] in ("PTS", "PA", "PRA"))],
                                   matchup_note(p),
                                   *([tier_note(p)] if p.get("tiers") else []),
                                   *([injury_note(p)] if p.get("injury") else []),
@@ -1315,7 +1544,7 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             (a5, n5), (a10, n10), (a15, n15) = _rate(margins, ok, 5), _rate(margins, ok, 10), _rate(margins, ok, 15)
             if a10 / n10 >= 0.4 and price >= -250:
                 mm = model_margin if home_pick else -model_margin
-                cands.append({**base(g, row), "type": "Spread", "team": team, "side": "Cover", "line": line, "price": price,
+                cands.append({**base(g, row), "type": "Spread", "old_ok": a10 / n10 >= 0.6 and price >= -160, "team": team, "side": "Cover", "line": line, "price": price,
                               "model": rnd(mm), "edge": rnd(abs(se)), "edge_pct": None, "label": f"{team} {sgn(line)}",
                               "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                               "chart": {"vals": margins[:10][::-1], "line": -line, "side": "Over", "label": f"{team} margin"},
@@ -1340,7 +1569,7 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             if a10 / n10 >= 0.4 and price >= -250:
                 side = "Over" if over else "Under"
                 mixed = [round((x + y) / 2, 1) for x, y in zip(tot[:10], tot2[:10])][::-1]
-                cands.append({**base(g, row), "type": "Total", "team": H, "side": side, "line": line, "price": price,
+                cands.append({**base(g, row), "type": "Total", "old_ok": a10 / n10 >= 0.6 and price >= -160, "team": H, "side": side, "line": line, "price": price,
                               "model": row["model"]["total"], "edge": rnd(abs(te)), "edge_pct": None, "label": f"{A} @ {H} {side} {line:g}",
                               "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                               "chart": {"vals": mixed, "line": line, "side": side, "label": "avg game total, both teams"},
@@ -1365,7 +1594,7 @@ def pick_of_the_day(props, games, slate, idx, plog, injuries, today_iso, paused=
             if a10 / n10 < 0.5:
                 continue
             evu = p_win * (px / 100 if px > 0 else 100 / -px) - (1 - p_win)
-            cands.append({**base(g, row), "type": "Moneyline", "team": team, "side": "Win", "line": 0, "price": px,
+            cands.append({**base(g, row), "type": "Moneyline", "old_ok": True, "team": team, "side": "Win", "line": 0, "price": px,
                           "model": rnd(p_win * 100, 1), "edge": rnd(edge * 100, 1), "edge_pct": None, "label": f"{team} ML",
                           "hits": {"l5": [a5, n5], "l10": [a10, n10], "l15": [a15, n15]},
                           "chart": {"vals": wins[:10][::-1], "line": 0, "side": "Over", "label": f"{team} margin"},
@@ -1545,6 +1774,7 @@ def add_win_probs(cands):
         c["learned"] = b is not None
         dec = 1 + (c["price"] / 100 if c["price"] > 0 else 100 / -c["price"])
         c["ev"] = rnd((c["p_win"] / 100 * dec - 1) * 100, 1)
+        c.setdefault("rank_score", c.get("score", 0))   # the old pick score: only orders which games get alt lines
         c["score"] = c["p_win"]          # confidence = learned win chance (what bets like this have really hit)
 
 
@@ -1564,7 +1794,7 @@ def decimal(price):
 BRAIN_PATH = ROOT / "data" / "brain.json"
 BRAIN_FEATS = ["base", "price odds", "model edge (main lines)", "recent hit rate vs price (main lines)", "under",
                "alt line", "combo stat", "minutes trend", "model edge (alt lines)", "recent hit rate vs price (alt lines)",
-               "price odds (alt lines)", "game line"]
+               "price odds (alt lines)", "game line", "usage trend", "starter shift"]
 BRAIN_PRIOR = [0.0, 1.0] + [0.0] * (len(BRAIN_FEATS) - 2)   # before any results: trust the book's price exactly
 BRAIN_RIDGE = 20.0         # how many (recent-weighted) results the prior is worth, per feature
 BRAIN_HALF_LIFE = 30.0     # days: a result this old counts half as much as tonight's
@@ -1589,7 +1819,7 @@ def _sig(z):
     return 1 / (1 + math.exp(-max(-30, min(30, z))))
 
 
-def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0):
+def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0, usg_tr=0.0, role=0):
     """kind: 'main' (main-line prop), 'alt' (alt-line rung) or 'game' (spread/total/moneyline).
     imp = book's implied chance of the bet, pm = our model's chance, hr = recent hit rate of this exact bet."""
     li = _lg(imp)
@@ -1597,7 +1827,9 @@ def brain_x(kind, imp, pm, hr, under=0, combo=0, mt=0.0):
     h = (hr - imp) if hr is not None else 0.0
     a, g = int(kind == "alt"), int(kind == "game")
     m = 1 - a
-    return [1.0, li, e * m, h * m, float(under), float(a), float(combo), max(-1.0, min(1.0, mt)), e * a, h * a, li * a, float(g)]
+    sgn_side = -1.0 if under else 1.0                          # usage up / new starter help an over, hurt an under
+    return [1.0, li, e * m, h * m, float(under), float(a), float(combo), max(-1.0, min(1.0, mt)), e * a, h * a, li * a, float(g),
+            sgn_side * max(-1.0, min(1.0, usg_tr or 0.0)), sgn_side * float(role or 0)]
 
 
 def brain_prob(x):
@@ -1630,8 +1862,8 @@ def brain_rows(idx, plog):
                 v10 = vals[:10]
                 r10 = sum(1 for v in v10 if (v > b["line"] if over else v < b["line"])) / len(v10)
                 m5 = sum(r["min"] for r in hist[:5]) / len(hist[:5]); m15 = sum(r["min"] for r in hist[:15]) / len(hist[:15])
-                rows.append((b["date"], brain_x("main", imp, po if over else 1 - po, r10, not over, b["stat"] in COMBO, (m5 - m15) / 10),
-                             b["result"] == "W"))
+                rows.append((b["date"], brain_x("main", imp, po if over else 1 - po, r10, not over, b["stat"] in COMBO, (m5 - m15) / 10,
+                                                usage_trend(hist), role_shift(hist)), b["result"] == "W"))
             elif b.get("type") in ("Spread", "Total") and b.get("edge") is not None:
                 pm = phi(abs(b["edge"]) / (GAME_SD if b["type"] == "Spread" else 17.0))
                 rows.append((b["date"], brain_x("game", imp, pm, None), b["result"] == "W"))
@@ -1646,7 +1878,7 @@ def brain_rows(idx, plog):
             if not (0.30 <= imp <= 0.93) or not vals:
                 continue
             hr = sum(1 for v in vals if v > line) / len(vals)
-            rows.append((a["date"], brain_x("alt", imp, p / 100, hr, 0, a["stat"] in COMBO), a["value"] > line))
+            rows.append((a["date"], brain_x("alt", imp, p / 100, hr, 0, a["stat"] in COMBO, 0.0, usage_trend(hist), role_shift(hist)), a["value"] > line))
     return rows
 
 
@@ -1707,11 +1939,13 @@ def brain_for(c):
     if c.get("kind") == "alt":
         h = c.get("alt_hit") or [0, 0]
         hr = h[0] / h[1] if h[1] else None
-        return brain_prob(brain_x("alt", imp, (c.get("p_model") or 50) / 100, hr, 0, c.get("stat") in ("PR", "PA", "RA", "PRA")))
+        return brain_prob(brain_x("alt", imp, (c.get("p_model") or 50) / 100, hr, 0, c.get("stat") in ("PR", "PA", "RA", "PRA"),
+                                  0.0, c.get("usg_tr") or 0, c.get("role") or 0))
     h = (c.get("hits") or {}).get("l10") or [0, 0]
     hr = h[0] / h[1] if h[1] else None
     if c.get("type") == "Prop":
-        return brain_prob(brain_x("main", imp, c["p_model"] / 100, hr, c.get("side") == "Under", c.get("stat") in ("PR", "PA", "RA", "PRA"), c.get("mt") or 0))
+        return brain_prob(brain_x("main", imp, c["p_model"] / 100, hr, c.get("side") == "Under", c.get("stat") in ("PR", "PA", "RA", "PRA"),
+                                  c.get("mt") or 0, c.get("usg_tr") or 0, c.get("role") or 0))
     return brain_prob(brain_x("game", imp, c["p_model"] / 100, None))
 
 
@@ -2022,7 +2256,7 @@ def alt_ladder_cands(alt_ladders, slate):
     return out
 
 
-def alt_potd_cands(alt_ladders, slate):
+def alt_potd_cands(alt_ladders, slate, idx=None):
     """Every alt rung with a high chance at a playable price, as a pickable bet (Over N.5 = N+). Chances come from
     the pick brain (learned from every graded alt rung and lean) once it is active."""
     gm = {g["event_id"]: g for g in slate}
@@ -2037,6 +2271,7 @@ def alt_potd_cands(alt_ladders, slate):
             need = math.ceil(r["line"])
             c = {"type": "Prop", "kind": "alt", "player": a["player"], "team": a.get("team"), "stat": a["stat"], "side": "Over",
                  "line": r["line"], "price": r["price"], "p_model": r["p"], "alt_hit": r.get("hit"),
+                 **({"usg_tr": usage_trend(h), "role": role_shift(h)} if (h := [x for x in (idx or {}).get(norm(a["player"]), []) if x["min"] >= 5][::-1]) else {}),
                  "eid": g["event_id"], "game": g["id"], "time": g["time"], "home": g["home"], "away": g["away"],
                  "model": a.get("model"), "edge": rnd((a.get("model") or 0) - r["line"]), "label": f"{a['player']} {need}+ {a['stat']}",
                  "hits": {"l15": r.get("hit")} if r.get("hit") else {},
@@ -2356,7 +2591,7 @@ def build_alt_ladders(alt, slate, idx, props, injuries):
                 continue
             vals = [STAT_VAL[stat](r) for r in hist[::-1]][:15]
             pr = next((v for (pl, st), v in proj.items() if norm(pl) == norm(player) and st == stat), None)
-            raw_mean = pr["model"] if pr else sum(vals[:10]) / len(vals[:10])
+            raw_mean = pr.get("model_classic", pr["model"]) if pr else sum(vals[:10]) / len(vals[:10])
             main = pr["dk"] if pr else None
             if main and abs(raw_mean - main) / main > BET_EDGE_PCT_MAX:
                 continue
@@ -2873,6 +3108,7 @@ def main():
 
     # 1. results in
     ingest(plog, today)
+    load_tracking(today, refresh=not TIP_CHECK)
     # 2. score what we predicted
     cal = load(CALIB_PATH, {"note": "Every graded model lean (all posted props, spreads and totals), bucketed by the model's win chance.",
                             "buckets": {}, "markets": {}})
@@ -2998,10 +3234,13 @@ def main():
                 if not proj or stat not in proj:
                     continue
                 mdl = with_residual(state, hist[-1]["n"], stat, proj[stat])
+                cl = project_player_classic(hist, dfn, opp, bst, sched_ctx(row, team))
+                extra = {**extra, "model_classic": with_residual(state, hist[-1]["n"], stat, cl[stat]) if cl and stat in cl else mdl}
                 fresh.append({"player": hist[-1]["n"], "team": team, "opp": opp, "game": g["id"], "stat": stat,
                               "model": mdl, "base": proj[stat], "matchup": proj["_matchup"][stat],
                               "injury": proj["_injury"][stat], "inj_out": sorted(set(bst["out"])) if bst else [],
                               "sched": proj["_sched"], "sched_notes": proj["_sched_notes"],
+                              "role_note": proj["_role"], "usage_note": proj["_usage"], "trk_notes": proj["_tracking"],
                               "p_over": p_over_for(stat, mdl, line, hist),
                               "dk": line, "over": over_px, "under": under_px, **extra})
             if fresh:
@@ -3017,11 +3256,15 @@ def main():
                 opp = g["away"] if p["team"] == g["home"] else g["home"]
                 bst = boosts.get(norm(p["player"]))
                 proj = project_player(hist, dfn, opp, bst, sched_ctx(row, p["team"]))
+                cl = project_player_classic(hist, dfn, opp, bst, sched_ctx(row, p["team"]))
+                if cl and p["stat"] in cl:
+                    p["model_classic"] = with_residual(state, p["player"], p["stat"], cl[p["stat"]])
                 if proj and p["stat"] in proj:
                     p.update(opp=opp, model=with_residual(state, p["player"], p["stat"], proj[p["stat"]]), base=proj[p["stat"]],
                              matchup=proj["_matchup"][p["stat"]],
                              injury=proj["_injury"][p["stat"]], inj_out=sorted(set(bst["out"])) if bst else [],
                              sched=proj["_sched"], sched_notes=proj["_sched_notes"],
+                             role_note=proj["_role"], usage_note=proj["_usage"], trk_notes=proj["_tracking"],
                              p_over=p_over_for(p["stat"], p["model"], p["dk"], hist))
         for p in pending["props"].get(eid, []):
             prop_strength(p, idx.get(norm(p["player"])))
@@ -3061,7 +3304,8 @@ def main():
     alt_date = prev.get("alt_date") if alt_ladders else None
     if slot == "morning" and todays_up:
         ranked = []
-        for c in all_cands:
+        # same game order as before (old pick score, old filters), so the Alt Parlay sees the same alt lines
+        for c in sorted([c for c in all_cands if c.get("old_ok")], key=lambda c: -c["rank_score"]):
             gg = next((g for g in todays_up if g["event_id"] == c["eid"]), None)
             if gg and gg not in ranked:
                 ranked.append(gg)
@@ -3090,7 +3334,7 @@ def main():
                          slate, t_iso, now, choose=choose_alt_step, tag="alt parlay")
     alt_step = next((x for x in alt_lad.get("steps", []) if x["date"] == t_iso), None)
     alt_keys = step_keys(alt_step) if alt_step else set()
-    alt_cands = [c for c in alt_potd_cands(alt_today, slate) if norm(c["player"]) not in out_set]
+    alt_cands = [c for c in alt_potd_cands(alt_today, slate, idx) if norm(c["player"]) not in out_set]
 
     lad_keys = locked_keys(LADDER_PATH) | alt_keys
     # The Pick of the Day: the bet with the highest LEARNED win chance on today's board (main lines, game lines and
