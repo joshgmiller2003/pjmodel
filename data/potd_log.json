@@ -14,14 +14,14 @@
    "stat": "AST",
    "side": "Over",
    "line": 2.5,
-   "price": 127,
+   "price": 132,
    "model": 3.2,
    "edge": 0.7,
    "edge_pct": 28.0,
    "label": "Jalen Smith Over 2.5 AST",
    "best": [
     135,
-    "ballybet"
+    "betparx"
    ],
    "hits": {
     "l5": [
@@ -69,7 +69,7 @@
    "score": 87.2,
    "reasons": [
     "Model projects 3.2 AST vs a line of 2.5 (+0.7, 28% edge)",
-    "Win chance 50.4% vs 44% implied by +127: +14.4% expected value (raw model said 63.9%; past picks went 28-31, so it trusts 3% of the model's edge)",
+    "Win chance 50.7% vs 43% implied by +132: +17.6% expected value (raw model said 63.9%; past picks went 29-31, so it trusts 5% of the model's edge)",
     "Went over the line in 8 of his last 10 games (4/5 in the last 5)",
     "Averaging 3.2 over the last 5 and 2.7 over the last 15",
     "Minutes steady: 29 per game over the last 5 (27 over the last 15)",
@@ -77,24 +77,25 @@
     "BKN ranks among the middle-10 defenses for AST; he went over 2.5 in 6 of 11 games against that tier",
     "Teammate injury boost: Norman Powell out, +2.1% to his AST projection (extra minutes and usage)",
     "Game script / rest: 3 days rest +1% (net +1%)",
-    "Best price: +135 at Bally Bet (DraftKings +127; the record is graded at DraftKings)",
+    "Best price: +135 at betPARX (DraftKings +132; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 127,
+   "candidates_considered": 130,
    "p_model": 62.0,
    "p_win_raw": 63.9,
    "p_honest": 52.1,
-   "p_win": 50.4,
-   "ev": 14.4,
-   "picked_at": "2026-12-07 10:00 AM ET",
+   "p_win": 50.7,
+   "ev": 17.6,
+   "picked_at": "2026-12-07 02:00 PM ET",
    "open_line": 2.5,
    "open_price": 127,
+   "first_picked_at": "2026-12-07 10:00 AM ET",
    "close_line": 2.5,
-   "close_price": 127,
-   "close_at": "2026-12-07 10:00 AM ET",
+   "close_price": 132,
+   "close_at": "2026-12-07 02:00 PM ET",
    "clv": {
     "line": 0.0,
-    "price": 0.0,
+    "price": -0.9,
     "beat": false,
     "final": false
    }

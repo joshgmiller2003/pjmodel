@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "used_today": 48,
+ "used_today": 95,
  "calls": [
   {
    "time": "10:00 AM",
@@ -61,13 +61,68 @@
    "time": "10:00 AM",
    "call": "alt lines MIA@IND",
    "cost": 4
+  },
+  {
+   "time": "02:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "02:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "props MIA@IND",
+   "cost": 8
+  },
+  {
+   "time": "02:00 PM",
+   "call": "props CHA@TOR",
+   "cost": 8
+  },
+  {
+   "time": "02:00 PM",
+   "call": "props BKN@CHI",
+   "cost": 8
+  },
+  {
+   "time": "02:00 PM",
+   "call": "props GSW@NOP",
+   "cost": 8
+  },
+  {
+   "time": "02:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "alt lines CHA@TOR",
+   "cost": 4
+  },
+  {
+   "time": "02:00 PM",
+   "call": "alt lines GSW@NOP",
+   "cost": 4
+  },
+  {
+   "time": "02:00 PM",
+   "call": "alt lines MIA@IND",
+   "cost": 4
   }
  ],
- "remaining": 16731,
+ "remaining": 16656,
  "history": [
   {
    "date": "2026-12-07",
-   "used": 48,
+   "used": 95,
    "limit": 250
   },
   {
@@ -239,6 +294,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 28,
- "month_used": 374,
+ "month_used": 421,
  "month_limit": 5500
 }
