@@ -3184,8 +3184,8 @@ def alt_potd_cands(alt_ladders, slate, idx=None, props=None):
             if not (-600 <= r["price"] <= 150):
                 continue
             need = math.ceil(r["line"])
-            c = {"type": "Prop", "kind": "alt", "player": a["player"], "team": a.get("team"), "stat": a["stat"], "side": "Over",
-                 "line": r["line"], "price": r["price"], "p_model": r["p"], "alt_hit": r.get("hit"),
+            c = {"type": "Prop", "kind": "alt", "date": g["date"], "player": a["player"], "team": a.get("team"), "stat": a["stat"], "side": "Over",
+                 "line": r["line"], "price": r["price"], "p_model": r["p"], "alt_hit": r.get("hit"), "edge_pct": None,
                  **({"usg_tr": usage_trend(h), "role": role_shift(h)} if (h := [x for x in (idx or {}).get(norm(a["player"]), []) if x["min"] >= 5][::-1]) else {}),
                  "eid": g["event_id"], "game": g["id"], "time": g["time"], "home": g["home"], "away": g["away"],
                  "model": a.get("model"), "edge": rnd((a.get("model") or 0) - r["line"]), "label": f"{a['player']} {need}+ {a['stat']}",
@@ -4343,6 +4343,7 @@ def main():
         potd_alts = new_alts
         potd_hist = [h for h in potd_hist if h["date"] != t_iso]
         if pick:
+            pick.setdefault("date", t_iso)
             pick["picked_at"] = now.strftime("%Y-%m-%d %I:%M %p ET")
             potd_hist.insert(0, carry_open(pick, todays))
     # 3c. Ladder challenge (main board, never the Pick of the Day's play; picks the highest learned win chance at -200 to +120)
