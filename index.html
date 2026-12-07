@@ -471,16 +471,16 @@ nav button:first-child { margin-left: -13px; }
     <div class="game-grid" id="games-board"></div>
   </section>
   <section id="best" class="tab" style="display:none;">
-    <div class="section-title">Best Bets <small>Largest model edges vs DraftKings</small></div>
-    <div class="filters" id="best-filters">
-      <button data-best="all" class="active">All</button>
-      <button data-best="PRA">PRA</button>
-      <button data-best="PTS">Points</button>
-      <button data-best="REB">Rebounds</button>
-      <button data-best="AST">Assists</button>
-    </div>
-    <div class="game-grid" id="best-board"></div>
-    <p style="font-size:12px;color:var(--muted);margin-top:12px;">Edges of 0.8+ points highlighted. Model vs market only — not a guarantee.</p>
+    <div class="section-title">Best Bets <small id="best-meta">Where a sportsbook's price beats the market's fair price</small></div>
+    <div id="best-summary"></div>
+    <div class="filters" id="best-kinds"></div>
+    <div class="filters" id="best-stats" style="margin-top:-6px;"></div>
+    <div class="game-grid" id="best-board" style="grid-template-columns:repeat(auto-fill,minmax(360px,1fr));"></div>
+    <div class="section-title" style="font-size:16px;margin-top:26px;">Best Bets record <small>every bet as of tip-off, graded, and checked against the closing line</small></div>
+    <div id="best-record"></div>
+    <div class="section-title" style="font-size:16px;margin-top:26px;">Which books are sharpest <small>learned from every graded prop</small></div>
+    <div id="best-books"></div>
+    <p class="note" style="margin-top:12px;">How it works: every update already brings prices from about 10 sportsbooks (no extra cost). Each book's over and under prices are turned into a fair chance with its cut removed, then averaged into the market's fair price, with books that have predicted results better counting more. A bet shows up here when some book's price beats that fair price (plus up to 4 points from what the pick brain has learned on top of the market). <strong>Stale line</strong>: the market moved toward this side since the morning but this book hasn't caught up. <strong>News</strong>: a teammate was ruled out after the lines were posted (the free evening checks catch this; prices may have moved, so check first). <strong>Market value</strong>: the price simply beats the fair price. <strong>Alt value</strong>: a DraftKings alt line priced better than the market's main line implies. Top 10 by expected value, one bet per player. <strong>Stake</strong> is a quarter-Kelly suggestion as a % of your bankroll, never more than 2%. <strong>Closing line</strong>: if the fair price moved our way by tip-off, we beat the close, the quickest honest sign that a bet was good. Nothing is guaranteed.</p>
   </section>
   <section id="props" class="tab" style="display:none;">
     <div class="section-title">Player Props <small>Every posted DraftKings line vs the model</small></div>
@@ -791,65 +791,61 @@ function activeGames() {
   return DATA.games.filter(g => g.status !== "Final");
 }
 
-function renderBestBets(filter = "all") {
-  const bets = [];
-  // Game edges (only on "all")
-  if (filter === "all") {
-    activeGames().forEach(g => {
-      if (Math.abs(g.spread_edge) >= 0.8) {
-        bets.push({
-          type: "Game Spread",
-          title: `${g.away} @ ${g.home}`,
-          detail: `Model ${g.model.spread > 0 ? "+" : ""}${g.model.spread} vs DK ${g.dk.spread}`,
-          edge: g.spread_edge,
-          side: g.spread_edge > 0 ? `${g.home} ${g.dk.spread}` : `${g.away} ${(-parseFloat(g.dk.spread) > 0 ? "+" : "") + (-parseFloat(g.dk.spread))}`
-        });
-      }
-      if (Math.abs(g.total_edge) >= 0.8) {
-        bets.push({
-          type: "Game Total",
-          title: `${g.away} @ ${g.home}`,
-          detail: `Model ${g.model.total} vs DK ${g.dk.total}`,
-          edge: g.total_edge,
-          side: g.total_edge > 0 ? "Over" : "Under"
-        });
-      }
-    });
-  }
-  // Prop edges
-  DATA.props.forEach(p => {
-    if (Math.abs(p.edge) >= 0.8 && (filter === "all" || p.stat === filter)) {
-      bets.push({
-        type: `${p.stat} Prop`,
-        title: `${p.player} (${p.team})`,
-        detail: `${p.game} · Model ${p.model} vs DK ${p.dk}`,
-        edge: p.edge,
-        side: p.side,
-        pOver: ["REB", "AST", "3PM", "STL", "BLK"].includes(p.stat) ? pOver(p.model, p.dk) : null,
-        ev: ["REB", "AST", "3PM", "STL", "BLK"].includes(p.stat) ? calcEV(pOver(p.model, p.dk)) : null
-      });
-    }
-  });
-  bets.sort((a, b) => Math.abs(b.edge) - Math.abs(a.edge));
+var bbKind = "All", bbStat = "All";
+const BB_KINDS = ["News", "Stale line", "Market value", "Alt value"];
+const BB_CLS = {"News": "t-luck", "Stale line": "t-real", "Market value": "t-buy", "Alt value": ""};
+function bbPx(v) { return v == null ? "–" : (v > 0 ? "+" : "") + v; }
+function renderBestBets() {
+  const B = DATA.best_bets || {}, all = B.bets || [], esc = v => String(v == null ? "" : v).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+  const btns = (id, list, cur, lbl, set) => { const el = document.getElementById(id); if (!el) return;
+    el.innerHTML = list.map(x => `<button data-v="${x}" class="${x === cur ? "active" : ""}">${lbl(x)}</button>`).join("");
+    el.querySelectorAll("button").forEach(b => b.onclick = () => { set(b.dataset.v); renderBestBets(); }); };
+  btns("best-kinds", ["All"].concat(BB_KINDS), bbKind, x => x === "All" ? "All edges" : x + (B.kinds && B.kinds[x] ? ` (${B.kinds[x]})` : ""), v => bbKind = v);
+  const stats = ["All"].concat([...new Set(all.map(b => b.stat))]);
+  btns("best-stats", stats, bbStat, x => x === "All" ? "All stats" : (STAT_NAMES[x] || x), v => bbStat = v);
+  const R = ((B.tracked || {}).record || {}).All;
+  document.getElementById("best-summary").innerHTML = `<div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px;">
+    <div class="streak"><div class="l">Edges found today</div><div class="v">${B.found || 0}</div><div class="s">showing the top ${all.length}</div></div>
+    <div class="streak"><div class="l">Record</div><div class="v">${R ? R.w + "-" + R.l + (R.p ? "-" + R.p : "") : "0-0"}</div><div class="s">${R ? (R.units >= 0 ? "+" : "") + R.units + " units (1 per bet)" : "starts with today's bets"}</div></div>
+    <div class="streak"><div class="l">Beat the closing line</div><div class="v">${R && R.clv_n ? Math.round(100 * R.beat / R.clv_n) + "%" : "–"}</div><div class="s">${R && R.clv_n ? "avg " + (R.clv_sum / R.clv_n >= 0 ? "+" : "") + (R.clv_sum / R.clv_n).toFixed(1) + " pts of fair chance" : "the early sign of real edges"}</div></div></div>`;
+  const list = all.filter(b => (bbKind === "All" || b.kind === bbKind) && (bbStat === "All" || b.stat === bbStat));
   const board = document.getElementById("best-board");
-  if (!bets.length) {
-    board.innerHTML = '<div class="card"><p>No edges ≥ 0.8 right now.</p></div>';
-    return;
-  }
-  board.innerHTML = bets.map(b => `
-    <div class="card">
-      <div class="game-header">
-        <div>
-          <div class="matchup">${b.title}</div>
-          <div class="time">${b.type}</div>
-        </div>
-        <span class="edge ${edgeClass(b.edge)}" style="font-size:14px;">${b.edge > 0 ? "+" : ""}${b.edge}</span>
-      </div>
-      <div class="note">${b.detail}${b.pOver ? ` · P(Over): ${b.pOver}% · EV: ${b.ev > 0 ? "+" : ""}${b.ev}%` : ""}</div>
-      <div style="margin-top:8px;font-weight:600;color:var(--accent);">${b.side}</div>
-      <div style="font-size:11px;margin-top:4px;color:${confidence(b.edge).color};">Confidence: ${confidence(b.edge).label}</div>
-    </div>
-  `).join("");
+  board.innerHTML = list.length ? list.map(b => {
+    const mv = (b.move || []).filter(m => m[1] != null);
+    const moveTxt = mv.length > 1 ? `<div class="team" style="font-size:11.5px;margin-top:6px;">Market fair (over): ${mv.map(m => `${m[0]} ${Math.round(m[1] * 100)}%`).join(" → ")}</div>` : "";
+    return `<div class="card" style="padding:14px 16px;">
+      <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
+        <div><div class="player clickable" data-name="${esc(b.player)}" style="cursor:pointer;font-weight:700;">${esc(b.player)}</div><div class="team">${esc(b.team || "")} · ${esc((b.game || "").replace("@", " @ "))} · ${esc(b.time)}</div></div>
+        <span class="hc-tag ${BB_CLS[b.kind] || ""}">${b.kind}</span></div>
+      <div style="font-size:19px;font-weight:800;margin:8px 0 2px;">${esc(b.label.replace(b.player + " ", ""))} <span style="color:var(--accent);">${bbPx(b.price)}</span></div>
+      <div class="team" style="font-size:12px;">at ${esc(b.book_name)}${b.book !== "draftkings" && b.dk_price != null ? ` · DraftKings ${bbPx(b.dk_price)}` : ""}</div>
+      <div style="display:flex;gap:16px;margin-top:10px;flex-wrap:wrap;">
+        <div><div class="team" style="font-size:11px;">Fair chance</div><div style="font-weight:800;">${b.fair}%</div></div>
+        <div><div class="team" style="font-size:11px;">Our chance</div><div style="font-weight:800;">${b.p_est}%</div></div>
+        <div><div class="team" style="font-size:11px;">Expected value</div><div style="font-weight:800;color:var(--good);">+${b.ev}%</div></div>
+        <div><div class="team" style="font-size:11px;">Stake</div><div style="font-weight:800;">${b.stake}% <span class="team" style="font-weight:500;">of bankroll</span></div></div></div>
+      ${moveTxt}
+      <ul class="potd-why" style="margin:8px 0 0 16px;padding:0;font-size:12px;color:var(--muted);">${(b.reasons || []).map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>`; }).join("")
+    : `<div class="card" style="padding:18px;"><p class="note" style="margin:0;">${all.length ? "No bets match these filters." : "No book is beating the market's fair price right now. That's normal for stretches of the day; edges show up when lines move or news breaks. Next check at the next update."}</p></div>`;
+  board.querySelectorAll(".player.clickable").forEach(el => el.onclick = () => openGameLog(el.dataset.name));
+  const T = (B.tracked || {}).record || {};
+  const row = k => { const r = T[k]; if (!r) return `<tr><td><strong>${k === "All" ? "All Best Bets" : k}</strong></td><td colspan="4" class="team">no graded bets yet</td></tr>`;
+    const n = r.w + r.l; return `<tr><td><strong>${k === "All" ? "All Best Bets" : k}</strong></td><td class="stat"><strong>${r.w}-${r.l}${r.p ? "-" + r.p : ""}</strong> <span class="team">${n ? Math.round(100 * r.w / n) : 0}%</span></td>
+      <td class="stat ${r.units >= 0 ? "positive" : "negative"}">${r.units >= 0 ? "+" : ""}${r.units}</td>
+      <td class="stat">${r.clv_n ? Math.round(100 * r.beat / r.clv_n) + "%" : "–"}</td><td class="stat">${r.clv_n ? (r.clv_sum / r.clv_n >= 0 ? "+" : "") + (r.clv_sum / r.clv_n).toFixed(1) : "–"}</td></tr>`; };
+  const rec = (B.tracked || {}).recent || [];
+  document.getElementById("best-record").innerHTML = `<div class="card table-wrap"><table><thead><tr><th>Kind</th><th>Record</th><th>Units</th><th>Beat the close</th><th>Avg closing-line value</th></tr></thead><tbody>` +
+    ["All"].concat(BB_KINDS).map(row).join("") + `</tbody></table></div>` +
+    (rec.length ? `<div class="card table-wrap" style="margin-top:12px;"><table><thead><tr><th>Date</th><th>Bet</th><th>Book</th><th>Price</th><th>Kind</th><th>Result</th><th>Close</th></tr></thead><tbody>` +
+      rec.map(x => `<tr><td class="team">${x.date.slice(5)}</td><td>${esc(x.label)}</td><td class="team">${esc(x.book_name)}</td><td class="stat">${bbPx(x.price)}</td><td><span class="hc-tag ${BB_CLS[x.kind] || ""}">${x.kind}</span></td>
+        <td>${x.result ? `<span class="pill ${x.result === "W" ? "over" : x.result === "L" ? "under" : "pass"}">${{W: "Win", L: "Loss", P: "Push"}[x.result]}</span> <span class="team">${esc(x.actual || "")}</span>` : "Pending"}</td>
+        <td class="stat ${x.clv > 0 ? "positive" : x.clv < 0 ? "negative" : ""}">${x.clv == null ? "–" : (x.clv > 0 ? "+" : "") + x.clv}</td></tr>`).join("") + `</tbody></table></div>` : "");
+  const K = (B.books || {}).books || {}, W = (B.books || {}).weights || {};
+  const bk = Object.keys(K).filter(k => K[k].n).sort((a, b) => (K[a].ll || 9) - (K[b].ll || 9));
+  const NM = {draftkings: "DraftKings", fanduel: "FanDuel", betmgm: "BetMGM", williamhill_us: "Caesars", espnbet: "ESPN BET", fanatics: "Fanatics", betrivers: "BetRivers", hardrockbet: "Hard Rock", ballybet: "Bally Bet", betparx: "betPARX"};
+  document.getElementById("best-books").innerHTML = bk.length ? `<div class="card table-wrap"><table><thead><tr><th>Book</th><th>Props graded</th><th>Prediction error (lower is sharper)</th><th>Weight in the fair price</th></tr></thead><tbody>` +
+    bk.map(k => `<tr><td><strong>${NM[k] || k}</strong></td><td class="stat">${K[k].n.toLocaleString()}</td><td class="stat">${K[k].ll != null ? K[k].ll.toFixed(4) : "–"}</td><td class="stat">${W[k] != null ? W[k].toFixed(2) : "1.00 (learning)"}</td></tr>`).join("") + `</tbody></table></div>`
+    : `<div class="card" style="padding:16px;"><p class="note" style="margin:0;">Learning starts after tonight's games: every book's prices get graded, and the sharper ones start counting more (each needs 30+ graded props first).</p></div>`;
 }
 
 const NBA_IDS = {ATL:737,BOS:738,BKN:751,CHA:766,CHI:741,CLE:739,DAL:742,DEN:743,DET:765,GSW:744,HOU:745,IND:754,LAC:746,LAL:747,MEM:763,MIA:748,MIL:749,MIN:750,NOP:740,NYK:752,OKC:760,ORL:753,PHI:755,PHX:756,POR:757,SAC:758,SAS:759,TOR:761,UTA:762,WAS:764};
@@ -1340,13 +1336,7 @@ document.getElementById("injury-toggle").onclick = () => {
   document.getElementById("injury-details").classList.toggle("show");
 };
 
-document.querySelectorAll("#best-filters button").forEach(btn => {
-  btn.onclick = () => {
-    document.querySelectorAll("#best-filters button").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    renderBestBets(btn.dataset.best);
-  };
-});
+
 
 // ---------- Records (permanent ledger) ----------
 function tierHtml(p) {
@@ -2365,7 +2355,7 @@ applyResiduals();
 const rs = document.getElementById("residual-status");
 if (rs) rs.textContent = nextUpdateText();
 renderProps();
-renderBestBets("all");
+renderBestBets();
 renderParlayMainOnLoad();
 
 
