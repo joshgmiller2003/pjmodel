@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 6,
- "bankroll": 10.0,
+ "bankroll": 15.43,
  "steps": [
   {
    "type": "Parlay",
@@ -134,7 +134,11 @@
      "score": 83.6,
      "player": "Isaiah Hartenstein",
      "team": "OKC",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "W",
+     "actual": "14 REB",
+     "units": 0.24,
+     "graded_at": "2026-12-06 09:30 PM ET"
     }
    ],
    "date": "2026-12-06",
@@ -145,7 +149,12 @@
    "picked_at": "2026-12-06 05:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 68% to hit by our numbers (68% trusting only half our edge) at -184. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-06 02:00 PM ET",
-   "locked_at": "2026-12-06 07:00 PM ET"
+   "locked_at": "2026-12-06 07:00 PM ET",
+   "result": "W",
+   "actual": "Jalen Suggs 3+ REB: 5 REB \u2713 \u00b7 Isaiah Hartenstein 8+ REB: 14 REB \u2713",
+   "graded_at": "2026-12-06 09:30 PM ET",
+   "applied": true,
+   "bankroll_after": 15.43
   },
   {
    "type": "Parlay",
