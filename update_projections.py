@@ -1340,6 +1340,7 @@ def build_best_bets(props, alt_ladders, slate, idx, injuries, t_iso, hotcold=Non
             if r["line"] == p["dk"] or not (-400 <= r["price"] <= 300):
                 continue
             pf = poisson_over(mu, r["line"]) if a["stat"] in COUNT_STATS else 1 - phi((r["line"] - mu) / sd)
+            pf = implied(r["price"]) + 0.5 * (pf - implied(r["price"]))      # trust half: the shape of the distribution is an estimate
             ev = (pf * decimal(r["price"]) - 1) * 100
             if ev < BB_MIN_EV + 1:                              # a little stricter: one book, built from the main line
                 continue
@@ -1435,6 +1436,228 @@ def news_alerts(bb, t_iso):
     if discord_post({"username": "PJ MODEL", "content": "Lines may be stale after late injury news:", "embeds": embeds}):
         st["news_sent"] = (st.get("news_sent", []) + [f"{t_iso}|{b['label']}" for b in new])[-200:]
         save(ALERTS_PATH, st, indent=1)
+
+
+# ------------------------------------------------------------------ Parlays (built from real edges)
+# A parlay multiplies the books' cut, so it only makes sense when the legs themselves have an edge. Legs here come
+# from the market's fair prices (Best Bets) plus the pick brain's learned chances, priced at every book. A parlay
+# must be placed at ONE book, so combined prices are worked out book by book. Legs from the same game can move
+# together (a player's points and his teammate's points fight over the same shots); how much is measured from
+# our own box scores and used for the combined chance. Suggested parlays are saved and graded like everything else.
+PARLAY_LOG = ROOT / "data" / "parlay_log.json"
+PL_LEGS_MAX = 60
+PL_STAKE_CAP = 1.0           # % of bankroll, never more on one parlay
+
+
+def _corr(xs, ys):
+    n = len(xs)
+    if n < 8:
+        return None
+    mx, my = sum(xs) / n, sum(ys) / n
+    sx = math.sqrt(sum((x - mx) ** 2 for x in xs)); sy = math.sqrt(sum((y - my) ** 2 for y in ys))
+    if not sx or not sy:
+        return None
+    r = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / (sx * sy)
+    return max(-0.6, min(0.6, r * n / (n + 10)))                 # shrink small samples toward 0
+
+
+def leg_pool(props, alt_ladders, slate, idx, injuries, t_iso):
+    st = {g["id"]: g for g in slate}
+    out_now = {norm(i["player"]) for i in injuries if i.get("status", "").lower() == "out"}
+    legs = []
+    for p in props:
+        g = st.get(p["game"])
+        if not g or g["status"] != "Upcoming" or g["date"] != t_iso or norm(p["player"]) in out_now:
+            continue
+        fair_o, nb = market_fair(p.get("books"))
+        for side in ("Over", "Under"):
+            i = 0 if side == "Over" else 1
+            books = {bk: px[i] for bk, px in (p.get("books") or {"draftkings": [p.get("over"), p.get("under")]}).items() if px[i] is not None}
+            if not books:
+                continue
+            if fair_o is not None and nb >= BB_MIN_BOOKS:
+                pe, src = (fair_o if side == "Over" else 1 - fair_o), f"market fair from {nb} books"
+            elif p.get(side.lower()) is not None and p.get("over") is not None and p.get("under") is not None:
+                pe, src = novig(p[side.lower()], p["under" if side == "Over" else "over"]), "DraftKings price, cut removed"
+            else:
+                continue
+            bk = max(books, key=books.get)
+            ev = (pe * decimal(books[bk]) - 1) * 100
+            if not (-250 <= books[bk] <= 200):
+                continue
+            legs.append({"id": f"{norm(p['player'])}|{p['stat']}|{side}|{p['dk']}", "player": p["player"], "team": p["team"], "game": p["game"],
+                         "eid": g["event_id"], "time": g["time"], "stat": p["stat"], "side": side, "line": p["dk"], "alt": False,
+                         "label": f"{p['player']} {side} {p['dk']:g} {p['stat']}", "p": rnd(pe * 100, 1), "src": src,
+                         "books": books, "best": bk, "ev": rnd(ev, 1)})
+    main = {(norm(p["player"]), p["stat"]): p for p in props}
+    for a in alt_ladders or []:
+        g = st.get(a.get("game"))
+        if not g or g["status"] != "Upcoming" or norm(a["player"]) in out_now:
+            continue
+        p = main.get((norm(a["player"]), a["stat"]))
+        fair_o, nb = market_fair((p or {}).get("books"))
+        hist = [r for r in idx.get(norm(a["player"]), []) if r["min"] >= 5][::-1]
+        vals = [STAT_VAL[a["stat"]](r) for r in hist[:15]]
+        mu = sd = None
+        if p and fair_o is not None and nb >= BB_MIN_BOOKS and len(vals) >= 8:
+            m = sum(vals) / len(vals)
+            sd = max(math.sqrt(sum((v - m) ** 2 for v in vals) / (len(vals) - 1)), 0.25 * m, 2.0)
+            mu = _solve_mean(a["stat"], fair_o, p["dk"], sd)
+        for r in a.get("rungs", []):
+            if not (-400 <= r["price"] <= 250):
+                continue
+            if mu is not None:
+                pe = poisson_over(mu, r["line"]) if a["stat"] in COUNT_STATS else 1 - phi((r["line"] - mu) / sd)
+                pe = implied(r["price"]) + 0.5 * (pe - implied(r["price"]))  # trust half, like the Alt Parlay
+                src = f"market fair from the main line ({nb} books), half trusted"
+            else:
+                pe = alt_calibrate(r["p"] / 100) or r["p"] / 100
+                pe, src = implied(r["price"]) + 0.5 * (pe - implied(r["price"])), "our alt-line chance, half trusted"
+            need = math.ceil(r["line"])
+            legs.append({"id": f"{norm(a['player'])}|{a['stat']}|Over|{r['line']}", "player": a["player"], "team": a.get("team"), "game": a["game"],
+                         "eid": g["event_id"], "time": g["time"], "stat": a["stat"], "side": "Over", "line": r["line"], "alt": True,
+                         "label": f"{a['player']} {need}+ {a['stat']}", "p": rnd(pe * 100, 1), "src": src,
+                         "books": {"draftkings": r["price"]}, "best": "draftkings", "ev": rnd((pe * decimal(r["price"]) - 1) * 100, 1)})
+    # keep the legs worth looking at: every edge leg, then the most likely to hit
+    seen = {}
+    for l in legs:
+        if l["id"] not in seen or l["ev"] > seen[l["id"]]["ev"]:
+            seen[l["id"]] = l
+    legs = list(seen.values())
+    edge = sorted([l for l in legs if l["ev"] > 0], key=lambda l: -l["ev"])
+    rest = sorted([l for l in legs if l["ev"] <= 0 and l["p"] >= 55], key=lambda l: (-l["p"], -l["ev"]))
+    pool = (edge + rest)[:PL_LEGS_MAX]
+    have = {l["id"] for l in pool}
+    pool += sorted([l for l in legs if l["alt"] and l["id"] not in have and l["p"] >= 60], key=lambda l: (-l["p"], -l["ev"]))[:20]
+    # how same-game legs move together, from our own box scores (games where both players played)
+    corr = {}
+    by_game = {}
+    for i, l in enumerate(pool):
+        by_game.setdefault(l["eid"], []).append(i)
+    for ids in by_game.values():
+        for x in range(len(ids)):
+            for y in range(x + 1, len(ids)):
+                a, b = pool[ids[x]], pool[ids[y]]
+                if norm(a["player"]) == norm(b["player"]):
+                    continue                                       # same player: blocked in the slip
+                ga = {r["date"]: STAT_VAL[a["stat"]](r) for r in idx.get(norm(a["player"]), []) if r["min"] >= 5}
+                gb = {r["date"]: STAT_VAL[b["stat"]](r) for r in idx.get(norm(b["player"]), []) if r["min"] >= 5}
+                common = sorted(set(ga) & set(gb))[-30:]
+                rho = _corr([ga[d] for d in common], [gb[d] for d in common])
+                if rho is not None and abs(rho) >= 0.05:
+                    sgn_ = (1 if a["side"] == "Over" else -1) * (1 if b["side"] == "Over" else -1)
+                    corr[f"{a['id']}~{b['id']}"] = rnd(rho * sgn_, 2)
+    return pool, corr
+
+
+def _joint(legs, corr):
+    """Chance all legs hit: product of chances, adjusted pair by pair for legs that move together."""
+    p = math.prod(l["p"] / 100 for l in legs)
+    for x in range(len(legs)):
+        for y in range(x + 1, len(legs)):
+            r = corr.get(f"{legs[x]['id']}~{legs[y]['id']}") or corr.get(f"{legs[y]['id']}~{legs[x]['id']}")
+            if r:
+                pa, pb = legs[x]["p"] / 100, legs[y]["p"] / 100
+                lift = 1 + r * math.sqrt((1 - pa) * (1 - pb) / (pa * pb))      # phi-coefficient approximation
+                p *= max(0.3, min(2.0, lift))
+    return min(0.99, p)
+
+
+def _book_price(legs):
+    """Best single book that offers every leg, and its combined decimal price."""
+    books = set.intersection(*[set(l["books"]) for l in legs])
+    best = None
+    for bk in books:
+        dec = math.prod(decimal(l["books"][bk]) for l in legs)
+        if best is None or dec > best[1]:
+            best = (bk, dec)
+    return best
+
+
+def suggest_parlays(pool, corr):
+    from itertools import combinations
+    edge = [l for l in pool if l["ev"] > 0]
+    def options(cands, sizes, lo, hi, cross_game=True):
+        for n in sizes:
+            for legs in combinations(cands, n):
+                if len({norm(l["player"]) for l in legs}) < n or (cross_game and len({l["eid"] for l in legs}) < n):
+                    continue
+                bp = _book_price(legs)
+                if not bp or not (lo <= bp[1] <= hi):
+                    continue
+                p = _joint(legs, corr)
+                yield legs, p, bp[0], bp[1], (p * bp[1] - 1) * 100
+    picks = []
+    def pick(name, why, gen, key, need_ev=True):
+        best = None
+        for o in gen:
+            if need_ev and o[4] <= 0:
+                continue
+            if best is None or key(o) > key(best):
+                best = o
+        if best:
+            legs, p, bk, dec, ev = best
+            f = (p * dec - 1) / (dec - 1) if dec > 1 else 0
+            picks.append({"type": name, "why": why, "legs": [{k: l[k] for k in ("id", "player", "team", "game", "eid", "time", "stat", "side", "line",
+                                                                                    "label", "p", "alt")} | {"price": l["books"][bk]} for l in legs],
+                          "book": bk, "book_name": BOOK_NAMES.get(bk, bk), "price": american(dec), "p": rnd(p * 100, 1), "ev": rnd(ev, 1),
+                          "fair_price": american(1 / p) if p > 0 else None, "stake": rnd(min(PL_STAKE_CAP, max(0, f * BB_KELLY * 100)), 2)})
+    top = sorted(edge, key=lambda l: -l["ev"])[:14]
+    pick("Safest", "Highest chance to hit at about even money, every leg with an edge, all from different games",
+         options(top, (2, 3), 1.8, 2.6), lambda o: (o[1], o[4]))
+    pick("Best value", "The highest expected value 2- or 3-leg combo of edge legs from different games",
+         options(top, (2, 3), 1.8, 7.0), lambda o: (o[4], o[1]))
+    pick("Long shot", "+400 to +800 built only from edge legs, from different games",
+         options(top[:12], (3, 4), 5.0, 9.0), lambda o: (o[4], o[1]))
+    alts = sorted([l for l in pool if l["alt"] and -300 <= l["books"]["draftkings"] <= 150], key=lambda l: (-l["p"], -l["ev"]))[:12]
+    pick("Alt-line parlay", "The Alt Parlay's approach: the alt lines most likely to hit, from different games, at about even money",
+         options(alts, (2, 3), 1.8, 3.0), lambda o: (o[1], o[4]), need_ev=False)
+    return picks
+
+
+def track_parlays(sugg, props, slate, plog, t_iso):
+    store = load(PARLAY_LOG, {"note": "Every suggested parlay as of tip-off, graded leg by leg.", "parlays": []})
+    L = store["parlays"]
+    status = {g["event_id"]: g["status"] for g in slate}
+    started = lambda x: any(status.get(l["eid"], "Final") != "Upcoming" for l in x["legs"])
+    keep = [x for x in L if not (x["date"] == t_iso and not started(x))]
+    have = {x["type"] for x in keep if x["date"] == t_iso}
+    for s in sugg or []:
+        if s["type"] not in have:
+            keep.append({**s, "date": t_iso, "id": f"{t_iso}|{s['type']}"})
+    L[:] = keep
+    for x in L:
+        if x.get("result"):
+            continue
+        res = []
+        for l in x["legs"]:
+            if l.get("result") is None and l["eid"] in plog["games"]:
+                r = next((r for r in plog["games"][l["eid"]]["players"] if norm(r["n"]) == norm(l["player"])), None)
+                if r is None:
+                    l["result"] = "P"
+                else:
+                    v = STAT_VAL[l["stat"]](r)
+                    l["actual"] = v
+                    l["result"] = "P" if v == l["line"] else ("W" if (v > l["line"]) == (l["side"] == "Over") else "L")
+            res.append(l.get("result"))
+        if "L" in res:
+            x["result"], x["units"] = "L", -1.0
+        elif all(res):
+            live = [l for l in x["legs"] if l["result"] == "W"]
+            if live:
+                x["result"] = "W"
+                x["units"] = rnd(math.prod(decimal(l["price"]) for l in live) - 1, 2)
+            else:
+                x["result"], x["units"] = "P", 0.0
+    save(PARLAY_LOG, store)
+    rec = {}
+    for x in L:
+        if x.get("result") in ("W", "L", "P"):
+            for k in (x["type"], "All"):
+                r = rec.setdefault(k, {"w": 0, "l": 0, "p": 0, "units": 0.0})
+                r[{"W": "w", "L": "l", "P": "p"}[x["result"]]] += 1
+                r["units"] = rnd(r["units"] + x.get("units", 0), 2)
+    return {"record": rec, "recent": sorted([x for x in L if x.get("result")], key=lambda x: x["date"], reverse=True)[:30]}
 
 
 def build_game_logs(idx, slate, stamp):
@@ -3957,6 +4180,14 @@ def main():
     except Exception as e:
         log(f"best bets failed: {e}")
         best_bets = prev.get("best_bets") or {}
+    try:                                                     # Parlays: legs from real edges, free, never allowed to break the run
+        pool, pcorr = leg_pool(props, alt_ladders if alt_date == t_iso else [], slate, idx, injuries, t_iso)
+        sugg = suggest_parlays(pool, pcorr)
+        parlays = {"date": t_iso, "legs": pool, "corr": pcorr, "suggested": sugg, "tracked": track_parlays(sugg, props, slate, plog, t_iso)}
+        log(f"parlays: {len(pool)} legs ({sum(1 for l in pool if l['ev'] > 0)} with an edge); suggested: " + ", ".join(f"{x['type']} {fmt_px(x['price'])}" for x in sugg))
+    except Exception as e:
+        log(f"parlays failed: {e}")
+        parlays = prev.get("parlays") or {}
     opp_of = lambda x: (x.get("away") if x.get("team") == x.get("home") else x.get("home")) if x.get("team") else None
     h2h_for = []
     potd_t = next((h for h in potd_hist if h["date"] == t_iso), None)
@@ -4011,7 +4242,7 @@ def main():
             "prediction_history": state["prediction_history"], "notes": note,
             "settled_bets": state["settled_bets"], "record": state["record"],
             "accuracy": state["accuracy"], "standings": standings,
-            "potd_history": potd_hist[:400], "potd_alts": potd_alts, "board": board, "h2h": h2h, "hotcold": hotcold, "best_bets": best_bets,
+            "potd_history": potd_hist[:400], "potd_alts": potd_alts, "board": board, "h2h": h2h, "hotcold": hotcold, "best_bets": best_bets, "parlays": parlays,
             "ladder": {**{k: v for k, v in ladder.items() if k != "steps"}, "steps": ladder["steps"][:120]},
             "alt_ladder": {**{k: v for k, v in alt_lad.items() if k != "steps"}, "steps": alt_lad["steps"][:120]},
             "alt_ladders": alt_ladders, "alt_date": alt_date,

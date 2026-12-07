@@ -522,14 +522,13 @@ nav button:first-child { margin-left: -13px; }
     </div>
   </section>
   <section id="parlays" class="tab" style="display:none;">
-    <div class="section-title" style="margin-bottom:8px;">Parlay Builder</div>
+    <div class="section-title" style="margin-bottom:8px;">Parlays <small>built from real edges, priced at one book, with honest chances</small></div>
     <div class="filters" id="parlay-inner-tabs" style="margin-bottom:10px;">
-      <button data-pleg="2" class="active">2-Leg</button>
-      <button data-pleg="3">3-Leg</button>
-      <button data-pleg="4">4-Leg</button>
-      <button data-pleg="suggested">Suggested</button>
+      <button data-pleg="suggested" class="active">Suggested</button>
+      <button data-pleg="build">Build your own</button>
     </div>
     <div id="parlay-main" style="margin-top:4px;"></div>
+    <p class="note" style="margin-top:14px;">Why legs need an edge: a parlay multiplies the books' cut (two -110 legs pay about 9% less than fair, three about 13% less), so it only makes sense when every leg is a good bet by itself; then the edges multiply too. Each leg's chance comes from the market's fair price across ~10 books (or, for alt lines, what the market's main line implies). Legs from the same game can move together: we measure it from past box scores where both players played, and the combined chance accounts for it. A parlay has to be placed at one book, so prices are worked out book by book. Stake is a cautious suggestion, never more than 1% of your bankroll. Nothing is guaranteed.</p>
   </section>
   <section id="playerlog" class="tab" style="display:none;">
     <div class="section-title">Game Log <small>Hit rates for the last 5 / 10 / 15 games</small></div>
@@ -2346,7 +2345,7 @@ function renderAltLadders() {
   }).join("");
 }
 
-var parlayMode = 2;
+var parlayMode = "suggested";
 var selectedParlay = [];
 renderGames();
 populateGameFilter();
@@ -2359,103 +2358,107 @@ renderBestBets();
 renderParlayMainOnLoad();
 
 
+var plFilter = "edge", plStat = "All";
+function plBook(k) { return ({draftkings: "DraftKings", fanduel: "FanDuel", betmgm: "BetMGM", williamhill_us: "Caesars", espnbet: "ESPN BET", fanatics: "Fanatics", betrivers: "BetRivers", hardrockbet: "Hard Rock", ballybet: "Bally Bet", betparx: "betPARX"})[k] || k; }
+var PL_BN = {draftkings: "DraftKings", fanduel: "FanDuel", betmgm: "BetMGM", williamhill_us: "Caesars", espnbet: "ESPN BET", fanatics: "Fanatics", betrivers: "BetRivers", hardrockbet: "Hard Rock", ballybet: "Bally Bet", betparx: "betPARX"};
+function plEsc(v) { return String(v == null ? "" : v).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c])); }
+function plPx(v) { return v == null ? "–" : (v > 0 ? "+" : "") + v; }
+function plAmerican(dec) { return dec >= 2 ? Math.round((dec - 1) * 100) : Math.round(-100 / (dec - 1)); }
 function setParlayTab(mode) {
   parlayMode = mode;
-  selectedParlay = [];
-  document.querySelectorAll("#parlay-inner-tabs button").forEach(b => b.classList.remove("active"));
-  const btn = document.querySelector(`#parlay-inner-tabs button[data-pleg="${mode}"]`);
-  if (btn) btn.classList.add("active");
+  document.querySelectorAll("#parlay-inner-tabs button").forEach(b => b.classList.toggle("active", b.dataset.pleg === mode));
   renderParlayMain();
 }
-
 function renderParlayMain() {
   const main = document.getElementById("parlay-main");
   if (!main) return;
-  if (parlayMode === "suggested") {
-    renderSuggestedParlays(main);
-  } else {
-    renderCustomBuilder(main);
+  if (!DATA.parlays || !DATA.parlays.legs) { main.innerHTML = '<div class="card" style="padding:16px;"><p class="note" style="margin:0;">Parlays fill in on the next update.</p></div>'; return; }
+  if (parlayMode === "build") renderCustomBuilder(main); else renderSuggestedParlays(main);
+}
+function plCorr(a, b) { const C = DATA.parlays.corr || {}; return C[a.id + "~" + b.id] ?? C[b.id + "~" + a.id] ?? 0; }
+function plJoint(legs) {
+  let p = legs.reduce((t, l) => t * l.p / 100, 1);
+  for (let x = 0; x < legs.length; x++) for (let y = x + 1; y < legs.length; y++) {
+    const r = plCorr(legs[x], legs[y]); if (!r) continue;
+    const pa = legs[x].p / 100, pb = legs[y].p / 100;
+    p *= Math.max(0.3, Math.min(2, 1 + r * Math.sqrt((1 - pa) * (1 - pb) / (pa * pb))));
   }
+  return Math.min(0.99, p);
 }
-
-function parlayPool() {
-  const px = p => (p.edge > 0 ? p.over : p.under);
-  const sc = p => Math.abs(p.edge) / Math.sqrt(Math.max(p.dk, 1));
-  return DATA.props.filter(p => Math.abs(p.edge) >= 0.5 && px(p) != null && px(p) >= -180 && p.dk >= 1.5)
-    .slice().sort((a, b) => sc(b) - sc(a)).slice(0, 36);
-}
+function plLegs() { return (DATA.parlays.legs || []).filter(l => (plFilter === "all" || (plFilter === "edge" ? l.ev > 0 : plFilter === "alt" ? l.alt : true)) && (plStat === "All" || l.stat === plStat)); }
 function renderCustomBuilder(container) {
-  const pool = parlayPool();
-  container.innerHTML = `<div class="pb">
-    <div><div class="note" style="margin-bottom:10px;">Tap up to ${parlayMode} legs. Best edges first, priced -180 or better.</div><div class="pb-legs">
-      ${pool.map((p, i) => { const px = p.edge > 0 ? p.over : p.under; const side = p.edge > 0 ? "Over" : "Under"; return `<div class="pleg ${selectedParlay.includes(i) ? "on" : ""}" data-idx="${i}">
-        <div class="pn">${p.player}</div><div class="pg">${p.team} · ${p.game.replace("@", " @ ")}</div>
-        <div class="pl">${side} ${p.dk} ${p.stat} <span class="price">${fmtPrice(px)}</span></div>
-        <div class="note" style="margin-top:3px;">Model ${p.model} · <span class="${p.edge > 0 ? "positive" : "negative"}">${p.edge > 0 ? "+" : ""}${p.edge}</span></div></div>`; }).join("") || '<div class="note">No legs with a posted price yet.</div>'}
-    </div></div>
-    <div class="pb-slip" id="parlay-results-panel"></div></div>`;
-  container.querySelectorAll(".pleg").forEach(el => el.onclick = () => toggleParlayLeg(parseInt(el.dataset.idx)));
+  const all = DATA.parlays.legs || [], pool = plLegs();
+  const stats = ["All"].concat([...new Set(all.map(l => l.stat))]);
+  container.innerHTML = `<div class="filters" id="pl-f1"></div><div class="filters" id="pl-f2" style="margin-top:-6px;"></div>
+    <div class="pb"><div><div class="note" style="margin-bottom:10px;">Tap legs to add them (up to 6). Green = the leg has an edge by itself at its best price.</div><div class="pb-legs">
+      ${pool.map(l => { const on = selectedParlay.includes(l.id);
+        return `<div class="pleg ${on ? "on" : ""}" data-id="${plEsc(l.id)}">
+        <div class="pn">${plEsc(l.player)}</div><div class="pg">${plEsc(l.team || "")} · ${plEsc((l.game || "").replace("@", " @ "))} · ${plEsc(l.time)}</div>
+        <div class="pl">${plEsc(l.label.replace(l.player + " ", ""))} <span class="price">${plPx(l.books[l.best])}</span></div>
+        <div class="note" style="margin-top:3px;">${l.p}% to hit · <span class="${l.ev > 0 ? "positive" : "negative"}">${l.ev > 0 ? "+" : ""}${l.ev}% EV</span> at ${plBook(l.best)}${l.alt ? " · alt line" : ""}</div></div>`; }).join("") || '<div class="note">No legs match these filters.</div>'}
+    </div></div><div class="pb-slip" id="parlay-results-panel"></div></div>`;
+  const b = (id, list, cur, lbl, set) => { const el = document.getElementById(id); el.innerHTML = list.map(x => `<button data-v="${x}" class="${x === cur ? "active" : ""}">${lbl(x)}</button>`).join("");
+    el.querySelectorAll("button").forEach(bt => bt.onclick = () => { set(bt.dataset.v); renderCustomBuilder(container); }); };
+  b("pl-f1", ["edge", "alt", "all"], plFilter, x => ({edge: "Edge legs", alt: "Alt lines", all: "All legs"}[x]), v => plFilter = v);
+  b("pl-f2", stats, plStat, x => x === "All" ? "All stats" : (STAT_NAMES[x] || x), v => plStat = v);
+  container.querySelectorAll(".pleg").forEach(el => el.onclick = () => toggleParlayLeg(el.dataset.id));
   updateParlayResults();
 }
 function updateParlayResults() {
   const panel = document.getElementById("parlay-results-panel");
   if (!panel) return;
-  const pool = parlayPool();
-  const legs = selectedParlay.map(i => pool[i]).filter(Boolean);
-  if (!legs.length) { panel.innerHTML = `<div style="font-weight:700;margin-bottom:6px;">Your slip</div><div class="note">Pick ${parlayMode} legs to see the combined price and payout.</div>`; return; }
-  let dec = 1; legs.forEach(p => dec *= americanToDecimal((p.edge > 0 ? p.over : p.under) || -110));
-  const odds = dec >= 2 ? Math.round((dec - 1) * 100) : Math.round(-100 / (dec - 1));
-  const sameGame = new Set(legs.map(p => p.game)).size < legs.length;
-  panel.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;"><div style="font-weight:700;">Your slip</div><span class="team">${legs.length}/${parlayMode} legs</span></div>
-    ${legs.map(p => `<div class="slip-leg"><div><strong>${p.player}</strong><div class="team">${p.edge > 0 ? "Over" : "Under"} ${p.dk} ${p.stat}</div></div><span class="stat">${fmtPrice(p.edge > 0 ? p.over : p.under)}</span></div>`).join("")}
-    <div style="margin-top:14px;" class="team">Combined price (at posted DraftKings odds)</div>
-    <div class="big">${odds > 0 ? "+" : ""}${odds}</div>
-    <div class="team" style="margin-top:2px;">$10 pays <strong style="color:var(--ink);">$${(10 * dec).toFixed(2)}</strong></div>
-    ${sameGame ? '<div class="note" style="margin-top:10px;color:var(--gold);">Same-game legs: books price these as a same-game parlay, so the real price will be lower.</div>' : ""}
-    ${legs.length < parlayMode ? `<div class="note" style="margin-top:10px;">Add ${parlayMode - legs.length} more leg${parlayMode - legs.length === 1 ? "" : "s"}.</div>` : ""}`;
+  const byId = {}; (DATA.parlays.legs || []).forEach(l => byId[l.id] = l);
+  const legs = selectedParlay.map(id => byId[id]).filter(Boolean);
+  if (!legs.length) { panel.innerHTML = `<div style="font-weight:700;margin-bottom:6px;">Your slip</div><div class="note">Add legs to see the chance of hitting, the best book and the payout.</div>`; return; }
+  const books = legs.map(l => Object.keys(l.books)).reduce((a, b) => a.filter(x => b.includes(x)));
+  const prices = books.map(bk => [bk, legs.reduce((t, l) => t * americanToDecimal(l.books[bk]), 1)]).sort((a, b) => b[1] - a[1]);
+  const p = plJoint(legs), best = prices[0];
+  const warns = [];
+  const players = {}; legs.forEach(l => { const k = l.player.toLowerCase(); players[k] = (players[k] || 0) + 1; });
+  if (Object.values(players).some(n => n > 1)) warns.push(`<div class="note" style="color:var(--bad);">Same player twice: these legs almost always win or lose together, and books won't take them as a regular parlay.</div>`);
+  for (let x = 0; x < legs.length; x++) for (let y = x + 1; y < legs.length; y++) { const r = plCorr(legs[x], legs[y]);
+    if (r <= -0.15) warns.push(`<div class="note" style="color:var(--gold);">${plEsc(legs[x].player)} and ${plEsc(legs[y].player)} fight each other (they've moved in opposite directions: ${r}). That lowers the real chance.</div>`);
+    else if (r >= 0.15) warns.push(`<div class="note" style="color:var(--good);">${plEsc(legs[x].player)} and ${plEsc(legs[y].player)} tend to hit together (+${r}). Books price same-game parlays for this, so the real price there will be lower.</div>`); }
+  if (new Set(legs.map(l => l.eid)).size < legs.length) warns.push(`<div class="note">Same-game legs: most books treat these as a same-game parlay with their own (lower) price.</div>`);
+  let money = "";
+  if (best) { const dec = best[1], ev = (p * dec - 1) * 100, f = (p * dec - 1) / (dec - 1);
+    money = `<div style="margin-top:14px;" class="team">Best price: ${PL_BN[best[0]] || best[0]}</div>
+      <div class="big">${plPx(plAmerican(dec))}</div>
+      <div class="team" style="margin-top:2px;">$10 pays <strong style="color:var(--ink);">$${(10 * dec).toFixed(2)}</strong></div>
+      <div style="display:flex;gap:16px;margin-top:10px;flex-wrap:wrap;">
+        <div><div class="team" style="font-size:11px;">Chance to hit</div><div style="font-weight:800;">${(p * 100).toFixed(1)}%</div></div>
+        <div><div class="team" style="font-size:11px;">Fair price</div><div style="font-weight:800;">${plPx(plAmerican(1 / p))}</div></div>
+        <div><div class="team" style="font-size:11px;">Expected value</div><div style="font-weight:800;color:${ev > 0 ? "var(--good)" : "var(--bad)"};">${ev > 0 ? "+" : ""}${ev.toFixed(1)}%</div></div>
+        <div><div class="team" style="font-size:11px;">Stake</div><div style="font-weight:800;">${ev > 0 ? Math.min(1, Math.max(0, f * 25)).toFixed(2) + "%" : "skip"}</div></div></div>
+      ${prices.length > 1 ? `<div class="team" style="font-size:11.5px;margin-top:8px;">Other books: ${prices.slice(1, 5).map(x => `${PL_BN[x[0]] || x[0]} ${plPx(plAmerican(x[1]))}`).join(" · ")}</div>` : ""}`;
+  } else money = `<div class="note" style="margin-top:12px;color:var(--gold);">No single book offers all of these legs at these lines (alt lines are DraftKings only).</div>`;
+  panel.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;"><div style="font-weight:700;">Your slip</div><button class="btn" onclick="selectedParlay=[];renderParlayMain();">Clear</button></div>
+    ${legs.map(l => `<div class="slip-leg"><div><strong>${plEsc(l.player)}</strong><div class="team">${plEsc(l.label.replace(l.player + " ", ""))} · ${l.p}%</div></div><span class="stat">${plPx(best ? l.books[best[0]] : l.books[l.best])}</span></div>`).join("")}
+    ${money}<div style="margin-top:8px;">${warns.join("")}</div>`;
 }
 function renderSuggestedParlays(container) {
-  const strong = DATA.props.filter(p => Math.abs(p.edge) >= 0.8).slice(0, 12);
-  const suggestions = [];
-  for (let i = 0; i < Math.min(4, strong.length - 1); i++) {
-    suggestions.push([strong[i], strong[i+1]]);
-    if (i + 2 < strong.length) suggestions.push([strong[i], strong[i+1], strong[i+2]]);
-  }
-  container.innerHTML = `
-    <div class="card">
-      <div style="font-weight:700;margin-bottom:12px;">Suggested Parlays</div>
-      ${suggestions.slice(0, 6).map((combo, idx) => {
-        let dec = 1;
-        combo.forEach(() => dec *= americanToDecimal(-110));
-        const odds = dec >= 2 ? Math.round((dec-1)*100) : Math.round(-100/(dec-1));
-        const avg = Math.round(combo.reduce((s,p)=>s+p.edge,0)/combo.length*10)/10;
-        return `
-          <div style="margin-bottom:14px;padding:12px;background:var(--bg);border:1px solid var(--border-soft);border-radius:8px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-              <span style="font-weight:600;">${combo.length}-Leg Suggestion ${idx+1}</span>
-              <span style="color:var(--accent2);font-weight:700;">${odds>0?'+':''}${odds}</span>
-            </div>
-            ${combo.map(p => `
-              <div style="font-size:13px;margin:4px 0;padding:4px 0;border-bottom:1px solid var(--border);">
-                ${p.player} ${p.stat} ${p.side} ${p.dk}<br>
-                <span style="font-size:11px;color:var(--accent);">Model ${p.model}</span> · 
-                <span class="${p.edge>0?'positive':'negative'}">${p.edge>0?'+':''}${p.edge}</span> · 
-                <span style="color:var(--muted);">DK ${p.side} ${p.dk}</span>
-              </div>
-            `).join("")}
-            <div style="font-size:12px;margin-top:6px;color:var(--muted);">Avg edge: <strong class="${avg>0?'positive':'negative'}">${avg>0?'+':''}${avg}</strong></div>
-          </div>`;
-      }).join("") || "<div class='note'>No strong edges for suggestions yet.</div>"}
-    </div>`;
+  const P = DATA.parlays, S = P.suggested || [], T = (P.tracked || {}).record || {};
+  const card = s => `<div class="card" style="padding:14px 16px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;"><div style="font-weight:800;font-size:16px;">${plEsc(s.type)}</div><div style="font-size:22px;font-weight:800;color:var(--accent);">${plPx(s.price)}</div></div>
+      <div class="team" style="font-size:12px;margin:2px 0 10px;">${plEsc(s.why)} · at ${plEsc(s.book_name)}</div>
+      ${s.legs.map(l => `<div class="slip-leg"><div><strong>${plEsc(l.player)}</strong><div class="team">${plEsc(l.label.replace(l.player + " ", ""))} · ${plEsc((l.game || "").replace("@", " @ "))} · ${l.p}%</div></div><span class="stat">${plPx(l.price)}</span></div>`).join("")}
+      <div style="display:flex;gap:16px;margin-top:10px;flex-wrap:wrap;">
+        <div><div class="team" style="font-size:11px;">Chance to hit</div><div style="font-weight:800;">${s.p}%</div></div>
+        <div><div class="team" style="font-size:11px;">Fair price</div><div style="font-weight:800;">${plPx(s.fair_price)}</div></div>
+        <div><div class="team" style="font-size:11px;">Expected value</div><div style="font-weight:800;color:${s.ev > 0 ? "var(--good)" : "var(--bad)"};">${s.ev > 0 ? "+" : ""}${s.ev}%</div></div>
+        <div><div class="team" style="font-size:11px;">Stake</div><div style="font-weight:800;">${s.stake}%</div></div></div>
+      ${T[s.type] ? `<div class="team" style="font-size:11.5px;margin-top:8px;">${plEsc(s.type)} record: ${T[s.type].w}-${T[s.type].l} (${T[s.type].units >= 0 ? "+" : ""}${T[s.type].units} units)</div>` : ""}
+      <button class="btn" style="margin-top:10px;" data-load="${plEsc(s.legs.map(l => l.id).join(","))}">Open in builder</button></div>`;
+  const recRow = k => { const r = T[k]; return r ? `<tr><td><strong>${k === "All" ? "All suggested" : k}</strong></td><td class="stat"><strong>${r.w}-${r.l}${r.p ? "-" + r.p : ""}</strong></td><td class="stat ${r.units >= 0 ? "positive" : "negative"}">${r.units >= 0 ? "+" : ""}${r.units}</td></tr>` : `<tr><td><strong>${k === "All" ? "All suggested" : k}</strong></td><td colspan="2" class="team">no graded parlays yet</td></tr>`; };
+  container.innerHTML = `<div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(340px,1fr));">${S.length ? S.map(card).join("") :
+      '<div class="card" style="padding:16px;"><p class="note" style="margin:0;">Not enough legs with an edge from different games right now, so no suggestions. That\'s on purpose: a parlay of bad legs is a worse bet than any of them alone.</p></div>'}</div>
+    <div class="section-title" style="font-size:16px;margin-top:22px;">Suggested parlay record <small>saved at tip-off, graded leg by leg, 1 unit each</small></div>
+    <div class="card table-wrap"><table><thead><tr><th>Type</th><th>Record</th><th>Units</th></tr></thead><tbody>${["All", "Safest", "Best value", "Long shot", "Alt-line parlay"].map(recRow).join("")}</tbody></table></div>`;
+  container.querySelectorAll("[data-load]").forEach(bt => bt.onclick = () => { selectedParlay = bt.dataset.load.split(","); plFilter = "all"; plStat = "All"; setParlayTab("build"); });
 }
-
-function toggleParlayLeg(idx) {
-  if (typeof parlayMode !== "number") return;
-  if (selectedParlay.includes(idx)) {
-    selectedParlay = selectedParlay.filter(x => x !== idx);
-  } else if (selectedParlay.length < parlayMode) {
-    selectedParlay.push(idx);
-  }
+function toggleParlayLeg(id) {
+  if (selectedParlay.includes(id)) selectedParlay = selectedParlay.filter(x => x !== id);
+  else if (selectedParlay.length < 6) selectedParlay.push(id);
   renderCustomBuilder(document.getElementById("parlay-main"));
 }
 
@@ -2464,13 +2467,8 @@ function americanToDecimal(odds) {
 }
 
 function renderParlayMainOnLoad() {
-  document.querySelectorAll("#parlay-inner-tabs button").forEach(btn => {
-    btn.onclick = () => {
-      const mode = btn.dataset.pleg === "suggested" ? "suggested" : parseInt(btn.dataset.pleg);
-      setParlayTab(mode);
-    };
-  });
-  setParlayTab(2);
+  document.querySelectorAll("#parlay-inner-tabs button").forEach(btn => btn.onclick = () => setParlayTab(btn.dataset.pleg));
+  setParlayTab("suggested");
 }
 
 startLivePolling();
