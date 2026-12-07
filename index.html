@@ -1941,7 +1941,7 @@ function potdTiles(p) {
   const sign = v => (v > 0 ? "+" : "") + v;
   const verb = POTD_VERB[p.type] || (p.side || "").toLowerCase();
   let a, b;
-  if (p.type === "Prop") { a = ["Model", p.model, "line " + p.line]; b = ["Edge", sign(p.edge), (p.edge_pct || "") + "% of line"]; }
+  if (p.type === "Prop") { a = ["Model", p.model, "line " + p.line]; b = ["Edge", sign(p.edge), p.edge_pct != null ? p.edge_pct + "% of line" : "vs the line"]; }
   else if (p.type === "Spread") { a = ["Model margin", sign(p.model), `line ${p.team} ${sign(p.line)}`]; b = ["Edge", p.edge + " pts", "vs the spread"]; }
   else if (p.type === "Total") { a = ["Model total", p.model, "line " + p.line]; b = ["Edge", p.edge + " pts", "vs the total"]; }
   else { a = ["Model win %", p.model + "%", "price " + fmtPrice(p.price)]; b = ["Edge", "+" + p.edge + " pts", "win prob over price"]; }
