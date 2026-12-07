@@ -2,8 +2,103 @@
  "start": 10,
  "goal": 1000,
  "attempt": 16,
- "bankroll": 10,
+ "bankroll": 20.2,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Jakob Poeltl Over 9.5 RA",
+   "game": "CHA@TOR",
+   "eid": "401937104",
+   "time": "7:30 PM ET",
+   "home": "TOR",
+   "away": "CHA",
+   "side": "Over",
+   "line": 9.5,
+   "price": 105,
+   "model": 11.1,
+   "edge": 1.6,
+   "edge_pct": 16.8,
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     11,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     8.0,
+     6.0,
+     7.0,
+     14.0,
+     12.0,
+     13.0,
+     11.0,
+     10.0,
+     10.0,
+     15.0
+    ],
+    "line": 9.5,
+    "side": "Over",
+    "label": "RA",
+    "opps": [
+     "PHI",
+     "NYK",
+     "NYK",
+     "WAS",
+     "DET",
+     "MIL",
+     "BKN",
+     "DEN",
+     "HOU",
+     "SAS"
+    ]
+   },
+   "reasons": [
+    "Model projects 11.1 RA vs a line of 9.5 (+1.6, 17% edge)",
+    "Went over the line in 7 of his last 10 games (5/5 in the last 5)",
+    "Averaging 11.8 over the last 5 and 10.5 over the last 15",
+    "Minutes steady: 30 per game over the last 5 (27 over the last 15)",
+    "Matchup vs CHA: -7.8% to his RA projection from their defense and pace (works against the over)",
+    "CHA ranks among the top-10 defenses for RA; he went over 9.5 in 4 of 7 games against that tier",
+    "Teammate injury boost: RJ Barrett out, +4% to his RA projection (extra minutes and usage)",
+    "Game script / rest: 4 days rest +1% (net +1%)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 50.6,
+   "p_model": 70.4,
+   "ev": 3.7,
+   "score": 73.4,
+   "best": null,
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "stat": "RA",
+   "date": "2026-12-07",
+   "attempt": 16,
+   "day": 2,
+   "stake": 20.2,
+   "to_win": 21.21,
+   "picked_at": "2026-12-07 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 50.6% to win, +3.7% expected value",
+   "open_line": 9.5,
+   "open_price": 105,
+   "close_line": 9.5,
+   "close_price": 105,
+   "close_at": "2026-12-07 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Kris Dunn Over 6.5 RA",
@@ -103,7 +198,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-06 08:30 PM ET"
+   "locked_at": "2026-12-06 08:30 PM ET",
+   "result": "W",
+   "actual": "8 RA",
+   "units": 1.02,
+   "graded_at": "2026-12-07 10:00 AM ET",
+   "applied": true,
+   "bankroll_after": 20.2
   },
   {
    "type": "Prop",

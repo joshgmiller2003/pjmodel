@@ -2,6 +2,104 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-12-07",
+   "eid": "401937105",
+   "game": "BKN@CHI",
+   "time": "8:00 PM ET",
+   "home": "CHI",
+   "away": "BKN",
+   "type": "Prop",
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "stat": "AST",
+   "side": "Over",
+   "line": 2.5,
+   "price": 127,
+   "model": 3.2,
+   "edge": 0.7,
+   "edge_pct": 28.0,
+   "label": "Jalen Smith Over 2.5 AST",
+   "best": [
+    135,
+    "ballybet"
+   ],
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     1.0,
+     4.0,
+     3.0,
+     4.0,
+     4.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "PHI",
+     "SAS",
+     "ATL",
+     "CLE",
+     "BKN",
+     "DEN",
+     "CLE",
+     "IND",
+     "NYK",
+     "CLE"
+    ]
+   },
+   "score": 87.2,
+   "reasons": [
+    "Model projects 3.2 AST vs a line of 2.5 (+0.7, 28% edge)",
+    "Win chance 50.4% vs 44% implied by +127: +14.4% expected value (raw model said 63.9%; past picks went 28-31, so it trusts 3% of the model's edge)",
+    "Went over the line in 8 of his last 10 games (4/5 in the last 5)",
+    "Averaging 3.2 over the last 5 and 2.7 over the last 15",
+    "Minutes steady: 29 per game over the last 5 (27 over the last 15)",
+    "Matchup vs BKN: +1% to his AST projection from their defense and pace (helps the over)",
+    "BKN ranks among the middle-10 defenses for AST; he went over 2.5 in 6 of 11 games against that tier",
+    "Teammate injury boost: Norman Powell out, +2.1% to his AST projection (extra minutes and usage)",
+    "Game script / rest: 3 days rest +1% (net +1%)",
+    "Best price: +135 at Bally Bet (DraftKings +127; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 127,
+   "p_model": 62.0,
+   "p_win_raw": 63.9,
+   "p_honest": 52.1,
+   "p_win": 50.4,
+   "ev": 14.4,
+   "picked_at": "2026-12-07 10:00 AM ET",
+   "open_line": 2.5,
+   "open_price": 127,
+   "close_line": 2.5,
+   "close_price": 127,
+   "close_at": "2026-12-07 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "date": "2026-12-06",
    "eid": "401937102",
    "game": "SAC@DEN",
@@ -99,7 +197,11 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-06 09:30 PM ET"
+   "locked_at": "2026-12-06 09:30 PM ET",
+   "result": "L",
+   "actual": "2 AST",
+   "units": -1.0,
+   "graded_at": "2026-12-07 10:00 AM ET"
   },
   {
    "date": "2026-12-05",

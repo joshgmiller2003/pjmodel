@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "used_today": 178,
+ "date": "2026-12-07",
+ "used_today": 48,
  "calls": [
   {
    "time": "10:00 AM",
@@ -19,37 +19,22 @@
   },
   {
    "time": "10:00 AM",
-   "call": "props PHX@HOU",
+   "call": "props MIA@IND",
    "cost": 8
   },
   {
    "time": "10:00 AM",
-   "call": "props MIL@UTA",
+   "call": "props CHA@TOR",
    "cost": 8
   },
   {
    "time": "10:00 AM",
-   "call": "props ORL@CLE",
+   "call": "props BKN@CHI",
    "cost": 8
   },
   {
    "time": "10:00 AM",
-   "call": "props WAS@NYK",
-   "cost": 8
-  },
-  {
-   "time": "10:00 AM",
-   "call": "props LAC@MIN",
-   "cost": 8
-  },
-  {
-   "time": "10:00 AM",
-   "call": "props LAL@OKC",
-   "cost": 8
-  },
-  {
-   "time": "10:00 AM",
-   "call": "props SAC@DEN",
+   "call": "props GSW@NOP",
    "cost": 8
   },
   {
@@ -64,127 +49,27 @@
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines ORL@CLE",
+   "call": "alt lines CHA@TOR",
    "cost": 4
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines LAL@OKC",
+   "call": "alt lines GSW@NOP",
    "cost": 4
   },
   {
    "time": "10:00 AM",
-   "call": "alt lines LAC@MIN",
+   "call": "alt lines MIA@IND",
    "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props PHX@HOU",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props MIL@UTA",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props ORL@CLE",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props WAS@NYK",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props LAC@MIN",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props LAL@OKC",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props SAC@DEN",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines ORL@CLE",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines LAL@OKC",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines SAC@DEN",
-   "cost": 4
-  },
-  {
-   "time": "05:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "05:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props MIL@UTA",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props ORL@CLE",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props WAS@NYK",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props LAC@MIN",
-   "cost": 8
   }
  ],
- "remaining": 16874,
+ "remaining": 16731,
  "history": [
+  {
+   "date": "2026-12-07",
+   "used": 48,
+   "limit": 250
+  },
   {
    "date": "2026-12-06",
    "used": 178,
@@ -353,7 +238,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 29,
- "month_used": 326,
+ "days_to_reset": 28,
+ "month_used": 374,
  "month_limit": 5500
 }
