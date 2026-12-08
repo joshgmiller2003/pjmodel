@@ -680,7 +680,7 @@ th.fb-sort:hover, th.fb-sort.on { color: var(--ink); }
     <div id="fb-players" style="display:none;"></div>
     <div id="fb-tips" style="display:none;"></div>
     <div id="fb-games" style="display:none;"></div>
-    <p class="note" style="margin-top:12px;">First basket = the game's first points (a free throw counts, the way most books settle it). <strong>On court at tip-off</strong> = the 5 starters. <strong>Won tip</strong> / <strong>Lost tip</strong> split a player's starts by whether his team won the opening jump. Predictions: chance each team wins the tip (each jumper's tip record), how often the tip winner scores first (learned from every game this season), then each projected starter's share of his team's first baskets (his own record, blended with how many shots he takes). Fair odds are the price that chance is worth, so compare with the book. Every prediction is graded after the game. Data from ESPN play-by-play; costs no Odds API credits.</p>
+    <p class="note" style="margin-top:12px;">First basket = the game's first points (a free throw counts, the way most books settle it). <strong>On court at tip-off</strong> = the 5 starters. <strong>Won tip</strong> / <strong>Lost tip</strong> split a player's starts by whether his team won the opening jump. Predictions: chance each team wins the tip (each jumper's tip record), how often the tip winner scores first, plus home court (home teams score first more often), then each projected starter's share of his team's first baskets, set by how much he scores. How much scoring and home court count is re-fit to every game this season after each update. A player's own first-basket count is shown but not used: on this season's games it predicted no better than chance, so it's mostly luck. Fair odds are the price that chance is worth, so compare with the book. Every prediction is graded after the game. Data from ESPN play-by-play; costs no Odds API credits.</p>
   </section>
   <div id="streak-overlay" class="st-ov" style="display:none;" role="dialog" aria-modal="true" aria-label="Streaks">
     <div class="st-wrap">
@@ -2651,8 +2651,19 @@ function fbPred(F, box) {
     ${k("Top pick scored first", R.top, "games")}
     ${k("Scorer in our top 3", R.top3, "games")}
     ${k("Team to score first", R.first, "games")}
-    ${k("Tip-off winner", R.tip, "games")}
-    <div class="kpi"><div class="l">Tip winner scores first</div><div class="v">${L.tip_known ? fbPct(L.tip_first_raw, L.tip_known) : "–"}</div><div class="s">${L.tip_first_raw || 0} of ${L.tip_known || 0} games this season</div></div></div>`;
+    ${k("Tip-off winner", R.tip, "games")}</div>`;
+  const B = L.backtest;
+  if (B && B.n) {
+    const t = (l, w, base, s) => `<div class="kpi"><div class="l">${l}</div><div class="v">${fbPct(w, B.n)}</div><div class="s">${w} of ${B.n} · ${s} ${base}</div></div>`;
+    h += `<div class="section-title" style="font-size:16px;margin-top:4px;">Tested on this season <small>every game predicted only from the games before it, so it's an honest test</small></div>
+      <div class="kpis">
+      ${t("Top pick scored first", B.top, "10%", "a random starter hits")}
+      ${t("Scorer in our top 3", B.top3, "30%", "3 random starters hit")}
+      ${t("Team to score first", B.team, "50%", "a coin flip hits")}
+      <div class="kpi"><div class="l">Tip winner scores first</div><div class="v">${L.tip_known ? fbPct(L.tip_first_raw, L.tip_known) : "–"}</div><div class="s">${L.tip_first_raw || 0} of ${L.tip_known || 0} games this season</div></div>
+      <div class="kpi"><div class="l">Home team scores first</div><div class="v">${L.n_hist ? fbPct(L.home_first, L.n_hist) : "–"}</div><div class="s">${L.home_first || 0} of ${L.n_hist || 0} games · built into the model</div></div></div>`;
+  }
+  h = h.replace('<div class="kpis">', '<div class="section-title" style="font-size:16px;margin-top:4px;">Live record <small>predictions posted before tip-off, graded after</small></div><div class="kpis">');
   if (!preds.length) { box.innerHTML = h + '<div class="card note" style="padding:18px;">No games left to predict today. Tomorrow\'s games show up after the next update.</div>' + fbGradedTable(F); return; }
   const all = preds.flatMap(g => g.players.map(p => Object.assign({g}, p))).sort((a, b) => b.p - a.p).slice(0, 5);
   h += `<div class="section-title" style="font-size:16px;margin-top:4px;">Best first-basket picks tonight</div>
@@ -2671,9 +2682,9 @@ function fbPred(F, box) {
       <div class="fb-tip">${jside(A)}<div class="vs">TIP</div>${jside(H, 1)}</div>
       <div class="fb-bars">${bar("Wins the tip", g.tip)}${bar("Scores first", g.first)}</div>
       ${miss ? `<div class="fb-out">Projected starters ${miss} (injury report)</div>` : ""}
-      <div class="table-wrap"><table><thead><tr><th>Projected starter</th><th>Chance</th><th>Fair</th><th>FB / starts</th><th>Won tip</th><th>Lost tip</th></tr></thead><tbody>` +
+      <div class="table-wrap"><table><thead><tr><th>Projected starter</th><th>Chance</th><th>Fair</th><th>PPG</th><th>FB / starts</th><th>Won tip</th><th>Lost tip</th></tr></thead><tbody>` +
       g.players.map((p, i) => `<tr class="${i === 0 ? "fb-top" : ""}"><td>${fbPlayerCell(p.player, `<span class="fb-dot ${p.team === A ? "a" : "h"}"></span>${p.team}`, (p.jumper ? '<span class="fb-badge j">JUMPER</span>' : "") + (i === 0 ? '<span class="fb-badge pick">PICK</span>' : ""))}</td>
-        <td class="stat"><strong>${p.p.toFixed(1)}%</strong></td><td class="stat">${fbOdds(p.fair)}</td>
+        <td class="stat"><strong>${p.p.toFixed(1)}%</strong></td><td class="stat">${fbOdds(p.fair)}</td><td class="stat team">${p.ppg != null ? p.ppg.toFixed(1) : "–"}</td>
         <td class="stat">${fbRec(p.fb, p.starts)}</td><td class="stat">${fbRec(p.fb_won, p.start_won)}</td><td class="stat">${fbRec(p.fb_lost, p.start_lost)}</td></tr>`).join("") +
       `</tbody></table></div></div>`;
   }).join("") + `</div>` + fbGradedTable(F);

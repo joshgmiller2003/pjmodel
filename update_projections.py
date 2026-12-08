@@ -4017,7 +4017,6 @@ def settle(pending, plog, state, cal=None):
 # jumper's win rate, each player's share of his team's first baskets). Costs 0 Odds API credits.
 FB_PATH = ROOT / "data" / "first_basket.json"
 FB_BACKFILL = 400          # older games read per run until the whole season is in (one run catches up)
-FB_SHARE_K = 6.0           # pseudo-games pulling a player's first-basket share toward his shot-share prior
 FB_TIP_K = 8.0             # pseudo-jumps pulling a jumper's win rate toward 50%
 FB_BENCH = 0.03            # rough chance a bench player scores first (subs before the first basket are rare)
 
@@ -4082,6 +4081,91 @@ def fb_ingest(plog, fb):
 
 def _log5(a, b):
     return a * (1 - b) / max(1e-9, a * (1 - b) + b * (1 - a))
+
+
+def _sig(z):
+    return 1 / (1 + math.exp(-z))
+
+
+def _logit(p):
+    p = min(0.999, max(0.001, p))
+    return math.log(p / (1 - p))
+
+
+def _ppg(idx, n, before=None):
+    """Points a game in his last 15 starts (all games if he hasn't started), before a date if given."""
+    rs = [r for r in (idx.get(norm(n)) or []) if before is None or r["date"] < before][-25:]
+    st = [r for r in rs if r.get("st")][-15:] or rs[-15:]
+    return sum(r["pts"] for r in st) / len(st) if st else 0.0
+
+
+def fb_history(fb, idx):
+    """Every finished game as the model saw it that morning: tip chances from the jumpers' records up to then, how
+    often the tip winner had scored first up to then, and each starter's scoring up to then."""
+    out, J, tk, tf = [], {}, 0, 0
+    for eid, g in sorted(fb.get("games", {}).items(), key=lambda kv: kv[1]["date"]):
+        f, A, H, st, tip = g.get("first") or {}, g["away"], g["home"], g.get("starters") or {}, g.get("tip")
+        if f.get("n") and f.get("t") in (A, H) and len(st.get(A, [])) == 5 and len(st.get(H, [])) == 5:
+            a = (tf + 0.57 * 40) / (tk + 40)
+            r = {}
+            for t in (A, H):
+                js = [x for x in g.get("jumpers") or [] if x["t"] == t]
+                j = J.get(js[0]["n"]) if js else None
+                r[t] = (j["w"] + FB_TIP_K * 0.5) / (j["n"] + FB_TIP_K) if j else 0.5
+            pt = _log5(r[A], r[H])
+            out.append({"eid": eid, "date": g["date"], "A": A, "H": H, "ptA": pt * a + (1 - pt) * (1 - a),
+                        "five": {t: [(n, math.log(_ppg(idx, n, g["date"]) + 1)) for n in st[t]] for t in (A, H)},
+                        "sc": f["n"], "st": f["t"]})
+        if tip and f.get("t"):
+            tk += 1
+            tf += tip == f["t"]
+        for j in g.get("jumpers") or []:
+            x = J.setdefault(j["n"], {"w": 0, "n": 0})
+            x["n"] += 1
+            x["w"] += tip == j["t"]
+    return out
+
+
+def _fb_within(w, five):
+    m = max(w * v for _, v in five)
+    e = [(n, math.exp(w * v - m)) for n, v in five]
+    z = sum(x for _, x in e)
+    return {n: x / z for n, x in e}
+
+
+def fb_fit(H):
+    """Two numbers re-learned from every game: how much scoring decides which starter scores first (w), and how much
+    being at home adds to scoring first (hb). Picked to fit the season's games best (lowest log loss)."""
+    if len(H) < 40:
+        return 0.6, 0.16
+    best_w = min((x / 10 for x in range(0, 16)),
+                 key=lambda w: sum(-math.log(_fb_within(w, r["five"][r["st"]])[r["sc"]]) for r in H))
+    best_h = min((x / 100 for x in range(-20, 41, 2)),
+                 key=lambda h: sum(-math.log(_sig(_logit(r["ptA"]) - h) if r["st"] == r["A"] else 1 - _sig(_logit(r["ptA"]) - h)) for r in H))
+    return best_w, best_h
+
+
+def fb_backtest(H, start=100, every=20):
+    """Walk-forward test over the season: each game predicted only from the games before it (starters as announced)."""
+    res, w, hb = [], None, None
+    for i in range(start, len(H)):
+        if w is None or (i - start) % every == 0:
+            w, hb = fb_fit(H[:i])
+        r = H[i]
+        pA = _sig(_logit(r["ptA"]) - hb)
+        probs = {}
+        for t, pt in ((r["A"], pA), (r["H"], 1 - pA)):
+            for n, p in _fb_within(w, r["five"][t]).items():
+                probs[n] = pt * p
+        rank = sorted(probs, key=lambda n: -probs[n])
+        res.append({"top": rank[0] == r["sc"], "top3": r["sc"] in rank[:3], "team": (pA >= 0.5) == (r["st"] == r["A"]),
+                    "p_sc": probs.get(r["sc"], 0.0), "p_top": probs[rank[0]]})
+    n = len(res)
+    if not n:
+        return None
+    return {"n": n, "top": sum(x["top"] for x in res), "top3": sum(x["top3"] for x in res), "team": sum(x["team"] for x in res),
+            "exp_top": rnd(sum(x["p_top"] for x in res), 1), "ll": rnd(-sum(math.log(max(x["p_sc"], 1e-4)) for x in res) / n, 3),
+            "ll_random": rnd(math.log(10), 3)}
 
 
 def fb_learn(fb, idx):
@@ -4185,30 +4269,21 @@ def fb_predict(slate, fb, P, T, J, L, injuries, idx=None):
         rh = side[H]["jumper"]["rate"] if side[H]["jumper"] else 0.5
         p_tip = {A: _log5(ra, rh)}
         p_tip[H] = 1 - p_tip[A]
-        p_first = {t: p_tip[t] * a + (1 - p_tip[t]) * (1 - a) for t in (A, H)}
+        pa_raw = p_tip[A] * a + (1 - p_tip[A]) * (1 - a)
+        pa = _sig(_logit(pa_raw) - L.get("home_edge", 0.16))
+        p_first = {A: pa, H: 1 - pa}
         players = []
         for t in (A, H):
             five = side[t]["five"]
             if not five:
                 continue
-            def shot_rate(n):
-                if (P.get(n) or {}).get("shots"):
-                    return P[n]["shots"]
-                rs = (idx or {}).get(norm(n), [])[-15:]
-                return sum(r["fga"] + 0.44 * r["fta"] for r in rs) / len(rs) if rs else 0.0
-            shots = {n: shot_rate(n) for n in five}
-            tot = sum(shots.values()) or 1.0
-            raw = {}
+            ppg = {n: _ppg(idx or {}, n) for n in five}
+            within = _fb_within(L.get("w_pts", 0.6), [(n, math.log(ppg[n] + 1)) for n in five])
             for n in five:
                 p = P.get(n) or {}
-                prior = shots[n] / tot if sum(shots.values()) else 0.2
-                raw[n] = (p.get("fb_start", 0) + FB_SHARE_K * prior) / (p.get("team_first", 0) + FB_SHARE_K)
-            s = sum(raw.values()) or 1.0
-            for n in five:
-                p = P.get(n) or {}
-                share = (1 - FB_BENCH) * raw[n] / s
+                share = (1 - FB_BENCH) * within[n]
                 prob = p_first[t] * share
-                players.append({"player": n, "team": t, "p": rnd(prob * 100, 1), "share": rnd(share * 100, 1),
+                players.append({"player": n, "team": t, "p": rnd(prob * 100, 1), "share": rnd(share * 100, 1), "ppg": rnd(ppg[n], 1),
                                 "fair": american(1 / max(prob, 1e-6)), "fb": p.get("fb", 0), "starts": p.get("starts", 0),
                                 "fb_won": p.get("fb_won", 0), "start_won": p.get("start_won", 0),
                                 "fb_lost": p.get("fb_lost", 0), "start_lost": p.get("start_lost", 0),
@@ -4258,6 +4333,15 @@ def build_first_basket(plog, idx, slate, injuries, now):
                         "games": {}, "missing": {}, "preds": {}})
     fb_ingest(plog, fb)
     P, T, J, L = fb_learn(fb, idx)
+    hist = fb_history(fb, idx)
+    L["w_pts"], L["home_edge"] = fb_fit(hist)
+    try:
+        L["backtest"] = fb_backtest(hist)
+    except Exception as e:
+        log(f"first basket: backtest failed ({e})")
+        L["backtest"] = None
+    L["home_first"] = sum(r["st"] == r["H"] for r in hist)
+    L["n_hist"] = len(hist)
     preds = fb_predict(slate, fb, P, T, J, L, injuries, idx)
     rec, graded = fb_grade(fb, preds, now)
     save(FB_PATH, fb, indent=None)
@@ -4272,6 +4356,9 @@ def build_first_basket(plog, idx, slate, injuries, now):
     for j in jumpers:
         j.pop("dates", None)
         j["rate"] = rnd(j["won"] / j["jumps"] * 100, 1) if j["jumps"] else None
+    bt = L.get("backtest") or {}
+    log(f"first basket: learned scoring weight {L['w_pts']}, home edge {L['home_edge']}; season test "
+        f"top pick {bt.get('top')}/{bt.get('n')}, top 3 {bt.get('top3')}/{bt.get('n')}, team {bt.get('team')}/{bt.get('n')}")
     log(f"first basket: {len(preds)} games predicted; tip winner scores first {L['tip_first_raw']}/{L['tip_known']}; "
         f"record top pick {rec['top']['w']}/{rec['top']['n']}, team {rec['first']['w']}/{rec['first']['n']}")
     return {"updated": now.strftime("%m/%d %I:%M %p ET"), "games": len(fb["games"]), "learn": L, "players": players,
