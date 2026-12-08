@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-08",
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 11.5,
+   "price": -222,
+   "p_model": 65.4,
+   "alt_hit": [
+    9,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.117,
+   "role": 0,
+   "eid": "401937079",
+   "game": "BOS@ATL",
+   "time": "7:00 PM ET",
+   "home": "ATL",
+   "away": "BOS",
+   "model": 14.7,
+   "edge": 3.2,
+   "label": "Aaron Wiggins 12+ PTS",
+   "hits": {
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     9.0,
+     7.0,
+     14.0,
+     19.0,
+     9.0,
+     11.0,
+     15.0,
+     11.0,
+     16.0,
+     18.0
+    ],
+    "line": 11.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "CHI",
+     "MIL",
+     "OKC",
+     "CHA",
+     "DET",
+     "BOS",
+     "NYK",
+     "MIA",
+     "IND",
+     "PHI"
+    ]
+   },
+   "p_fair": 71.5,
+   "p_adj": -0.7,
+   "learned": true,
+   "p_win": 70.7,
+   "ev": 2.5,
+   "score": 70.7,
+   "reasons": [
+    "Alt line 12+ PTS at -222: 70.7% to hit (the market's main line across 6 books implies 71.5%, half trusted)",
+    "Confidence 70.7%: the market's fair chance is 71.5% (every book's price, cut removed, sharper books counted more), -0.7 points from what 8,469 graded bets have taught it. At -222 that's +2.5% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 12+ in 9 of his last 15 games",
+    "We project 14.7 PTS (DraftKings main line 14.5)"
+   ],
+   "picked_at": "2026-12-08 10:00 AM ET",
+   "open_line": 11.5,
+   "open_price": -222,
+   "close_line": 14.5,
+   "close_price": -106,
+   "close_at": "2026-12-08 10:00 AM ET",
+   "clv": {
+    "line": 3.0,
+    "price": -17.5,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-07",
    "player": "Immanuel Quickley",
    "team": "TOR",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-07 08:30 PM ET"
+   "locked_at": "2026-12-07 08:30 PM ET",
+   "result": "L",
+   "actual": "8 PTS",
+   "units": -1.0,
+   "graded_at": "2026-12-08 10:01 AM ET"
   },
   {
    "date": "2026-12-06",

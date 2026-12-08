@@ -1,8 +1,8 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 6,
- "bankroll": 15.43,
+ "attempt": 7,
+ "bankroll": 10.0,
  "steps": [
   {
    "type": "Parlay",
@@ -76,7 +76,11 @@
      "score": 94.5,
      "player": "Davion Mitchell",
      "team": "MIA",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "11 PTS",
+     "units": 0.24,
+     "graded_at": "2026-12-08 10:01 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +134,11 @@
      "score": 85.9,
      "player": "Ryan Kalkbrenner",
      "team": "CHA",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "L",
+     "actual": "2 REB",
+     "units": -1.0,
+     "graded_at": "2026-12-08 10:01 AM ET"
     }
    ],
    "date": "2026-12-07",
@@ -141,7 +149,12 @@
    "picked_at": "2026-12-07 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 81% to hit by our numbers (81% trusting only half our edge) at -144. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-07 10:00 AM ET",
-   "locked_at": "2026-12-07 08:30 PM ET"
+   "locked_at": "2026-12-07 08:30 PM ET",
+   "result": "L",
+   "actual": "Davion Mitchell 10+ PTS: 11 PTS \u2713 \u00b7 Ryan Kalkbrenner 3+ REB: 2 REB \u2717",
+   "graded_at": "2026-12-08 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Parlay",
@@ -3194,6 +3207,14 @@
  ],
  "attempts": [
   {
+   "attempt": 6,
+   "start": "2026-12-06",
+   "end": "2026-12-07",
+   "days": 2,
+   "peak": 15.43,
+   "result": "Busted"
+  },
+  {
    "attempt": 5,
    "start": "2026-11-27",
    "end": "2026-12-05",
@@ -3234,5 +3255,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-06"
+ "attempt_started": null
 }

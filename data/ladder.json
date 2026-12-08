@@ -2,8 +2,105 @@
  "start": 10,
  "goal": 1000,
  "attempt": 16,
- "bankroll": 20.2,
+ "bankroll": 32.44,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Dylan Harper Under 1.5 3PM",
+   "game": "SAS@MEM",
+   "eid": "401937080",
+   "time": "9:30 PM ET",
+   "home": "MEM",
+   "away": "SAS",
+   "side": "Under",
+   "line": 1.5,
+   "price": -190,
+   "model": 1.1,
+   "edge": -0.4,
+   "edge_pct": 26.7,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     1.0,
+     0.0,
+     2.0,
+     1.0,
+     2.0,
+     0.0,
+     0.0,
+     3.0,
+     0.0,
+     2.0
+    ],
+    "line": 1.5,
+    "side": "Under",
+    "label": "3PM",
+    "opps": [
+     "POR",
+     "PHX",
+     "CHI",
+     "GSW",
+     "UTA",
+     "DET",
+     "LAL",
+     "BOS",
+     "TOR",
+     "DAL"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.1 3PM vs a line of 1.5 (-0.4, 27% edge)",
+    "Went under the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 1.0 over the last 5 and 1.2 over the last 15",
+    "Minutes steady: 30 per game over the last 5 (31 over the last 15)",
+    "Matchup vs MEM: -3.5% to his 3PM projection from their defense and pace (helps the under)",
+    "MEM ranks among the top-10 defenses for 3PM; he went under 1.5 in 4 of 8 games against that tier",
+    "Best price: -190 at BetMGM (DraftKings -218; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 63.0,
+   "p_model": 69.9,
+   "ev": -3.8,
+   "score": 63.0,
+   "best": null,
+   "book": "betmgm",
+   "dk_price": -218,
+   "p_fair": 62.2,
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "stat": "3PM",
+   "date": "2026-12-08",
+   "attempt": 16,
+   "day": 3,
+   "stake": 32.44,
+   "to_win": 17.07,
+   "picked_at": "2026-12-08 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 63% to win, -3.8% expected value (best price: BetMGM -190, DraftKings -218)",
+   "open_line": 1.5,
+   "open_price": -190,
+   "close_line": 1.5,
+   "close_price": -218,
+   "close_at": "2026-12-08 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 3.0,
+    "beat": true,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Isaac Okoro Under 1.5 3PM",
@@ -103,7 +200,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-07 08:30 PM ET"
+   "locked_at": "2026-12-07 08:30 PM ET",
+   "result": "W",
+   "actual": "0 3PM",
+   "units": 0.61,
+   "graded_at": "2026-12-08 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 32.44
   },
   {
    "type": "Prop",
