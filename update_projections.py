@@ -4008,6 +4008,277 @@ def settle(pending, plog, state, cal=None):
 
 
 # -------------------------------------------------------------------- main
+# ------------------------------------------------------------------ First Basket (free: ESPN play-by-play only)
+# For every finished game: who jumped the opening tip, which team won it, the 5 starters on each side (on the court
+# at tip-off) and who scored the game's first points. Saved to data/first_basket.json. From that: each player's
+# first-basket record (overall, as a starter, when his team won the tip and when it lost it), each jumper's tip
+# record, each team's tip / scored-first record, and a prediction for every game tonight. Every prediction is graded
+# after the game, and the model re-learns from every graded game (how often the tip winner scores first, each
+# jumper's win rate, each player's share of his team's first baskets). Costs 0 Odds API credits.
+FB_PATH = ROOT / "data" / "first_basket.json"
+FB_BACKFILL = 400          # older games read per run until the whole season is in (one run catches up)
+FB_SHARE_K = 6.0           # pseudo-games pulling a player's first-basket share toward his shot-share prior
+FB_TIP_K = 8.0             # pseudo-jumps pulling a jumper's win rate toward 50%
+FB_BENCH = 0.03            # rough chance a bench player scores first (subs before the first basket are rare)
+
+
+def fb_parse(summary, eid, meta):
+    """One finished game's tip-off and first basket, or None if ESPN has no play-by-play for it."""
+    plays = summary.get("plays") or []
+    teams, who = {}, {}
+    for tm in (summary.get("boxscore") or {}).get("players", []):
+        tid, ab = str(tm["team"].get("id")), abbr(tm["team"].get("abbreviation"))
+        teams[tid] = ab
+        for blk in tm.get("statistics", [])[:1]:
+            for a in blk.get("athletes", []):
+                ath = a.get("athlete") or {}
+                who[str(ath.get("id"))] = {"n": ath.get("displayName", ""), "t": ab, "st": bool(a.get("starter"))}
+    if not plays or not who:
+        return None
+    starters = {}
+    for v in who.values():
+        if v["st"]:
+            starters.setdefault(v["t"], []).append(v["n"])
+    first = next((p for p in plays if p.get("scoringPlay")), None)
+    if not first:
+        return None
+    fi = plays.index(first)
+    jb = next((p for p in plays[:fi + 1] if str((p.get("type") or {}).get("id")) == "615"
+               and (p.get("period") or {}).get("number", 1) == 1), None)
+    rec = {"date": meta["date"], "away": meta["away"], "home": meta["home"], "starters": starters,
+           "jumpers": [], "tip": None}
+    if jb:
+        parts = [who.get(str((x.get("athlete") or {}).get("id"))) for x in jb.get("participants") or []]
+        rec["jumpers"] = [{"n": p["n"], "t": p["t"]} for p in parts[:2] if p]
+        tip = teams.get(str((jb.get("team") or {}).get("id")))
+        if not tip and len(parts) > 2 and parts[2]:
+            tip = parts[2]["t"]                         # the player who gained possession
+        rec["tip"] = tip
+    sc = who.get(str(((first.get("participants") or [{}])[0].get("athlete") or {}).get("id")))
+    team = teams.get(str((first.get("team") or {}).get("id"))) or (sc or {}).get("t")
+    rec["first"] = {"n": sc["n"] if sc else "", "t": team, "pts": first.get("scoreValue"),
+                    "how": (first.get("text") or "").strip()[:90], "clock": (first.get("clock") or {}).get("displayValue", ""),
+                    "ft": "free throw" in (first.get("text") or "").lower(), "starter": bool(sc and sc["st"])}
+    return rec
+
+
+def fb_ingest(plog, fb):
+    games = fb.setdefault("games", {})
+    miss = fb.setdefault("missing", {})
+    todo = sorted((e for e in plog["games"] if e not in games and miss.get(e, 0) < 3),
+                  key=lambda e: plog["games"][e]["date"], reverse=True)[:FB_BACKFILL]
+    added = 0
+    for eid in todo:
+        s = get(f"{ESPN}/summary", event=eid)
+        rec = fb_parse(s, eid, plog["games"][eid]) if s else None
+        if rec:
+            games[eid] = rec
+            miss.pop(eid, None)
+            added += 1
+        else:
+            miss[eid] = miss.get(eid, 0) + 1
+    log(f"first basket: read {added} of {len(todo)} games this run; {len(games)} games on record")
+
+
+def _log5(a, b):
+    return a * (1 - b) / max(1e-9, a * (1 - b) + b * (1 - a))
+
+
+def fb_learn(fb, idx):
+    """Records for every player, jumper and team, plus what the predictions learn from."""
+    G = sorted(fb.get("games", {}).items(), key=lambda kv: kv[1]["date"])
+    P, T, J = {}, {}, {}
+    tip_known = tip_first = 0
+    for eid, g in G:
+        f, tip = g.get("first") or {}, g.get("tip")
+        for t in (g["away"], g["home"]):
+            tr = T.setdefault(t, {"team": t, "g": 0, "tips": 0, "tip_known": 0, "first": 0, "first_won_tip": 0, "first_lost_tip": 0})
+            tr["g"] += 1
+            tr["first"] += f.get("t") == t
+            if tip:
+                tr["tip_known"] += 1
+                tr["tips"] += tip == t
+                if f.get("t") == t:
+                    tr["first_won_tip" if tip == t else "first_lost_tip"] += 1
+            for n in (g.get("starters") or {}).get(t, []):
+                p = P.setdefault(n, {"player": n, "team": t, "starts": 0, "fb": 0, "fb_start": 0, "start_won": 0, "fb_won": 0,
+                                     "start_lost": 0, "fb_lost": 0, "team_first": 0, "last": None, "ft": 0})
+                p["team"] = t
+                p["starts"] += 1
+                p["team_first"] += f.get("t") == t
+                if tip:
+                    won = tip == t
+                    p["start_won" if won else "start_lost"] += 1
+                    if f.get("n") == n:
+                        p["fb_won" if won else "fb_lost"] += 1
+        if f.get("n"):
+            p = P.setdefault(f["n"], {"player": f["n"], "team": f["t"], "starts": 0, "fb": 0, "fb_start": 0, "start_won": 0,
+                                      "fb_won": 0, "start_lost": 0, "fb_lost": 0, "team_first": 0, "last": None, "ft": 0})
+            p["fb"] += 1
+            p["fb_start"] += bool(f.get("starter"))
+            p["ft"] += bool(f.get("ft"))
+            p["last"] = g["date"]
+        for j in g.get("jumpers") or []:
+            r = J.setdefault(j["n"], {"player": j["n"], "team": j["t"], "jumps": 0, "won": 0, "dates": []})
+            r["team"] = j["t"]
+            r["jumps"] += 1
+            r["won"] += tip == j["t"]
+            r["dates"].append(g["date"])
+        if tip and f.get("t"):
+            tip_known += 1
+            tip_first += tip == f["t"]
+    # how often the team that wins the tip scores first, shrunk toward the long-run NBA rate (~57%)
+    a = (tip_first + 0.57 * 40) / (tip_known + 40)
+    # shot-share prior: each player's share of his team's shots (FGA + 0.44 FTA) in his last 15 games
+    for n, p in P.items():
+        rs = (idx.get(norm(n)) or [])[-15:]
+        tm = [r for r in rs if r.get("st")] or rs
+        p["shots"] = rnd(sum(r["fga"] + 0.44 * r["fta"] for r in tm) / len(tm), 2) if tm else 0.0
+    for j in J.values():
+        j["rate"] = rnd((j["won"] + FB_TIP_K * 0.5) / (j["jumps"] + FB_TIP_K), 3)
+        j["dates"] = j["dates"][-20:]
+    return P, T, J, {"tip_first": rnd(a, 3), "tip_known": tip_known, "tip_first_raw": tip_first}
+
+
+def fb_lineup(team, fb, injuries, idx=None):
+    """Projected starters: the team's most frequent starters over its last 5 games, minus anyone ruled out."""
+    out = {norm(i["player"]) for i in injuries if i.get("team") == team and i["status"].lower() == "out"}
+    doubt = {norm(i["player"]) for i in injuries if i.get("team") == team and i["status"].lower() in ("doubtful",)}
+    recent = [g for g in sorted(fb.get("games", {}).values(), key=lambda g: g["date"], reverse=True)
+              if team in (g["away"], g["home"])][:5]
+    cnt, last = {}, {}
+    for k, g in enumerate(recent):
+        for n in (g.get("starters") or {}).get(team, []):
+            cnt[n] = cnt.get(n, 0) + 1
+            last.setdefault(n, k)
+    pool = sorted((n for n in cnt if norm(n) not in out and norm(n) not in doubt), key=lambda n: (-cnt[n], last[n]))[:5]
+    if len(pool) < 5 and idx:
+        # a starter is out: his spot goes to the healthy teammate playing the most minutes lately
+        since = (date.today() - timedelta(days=21)).isoformat()
+        bench = []
+        for rs in idx.values():
+            r = rs[-1]
+            if r["t"] != team or r["date"] < since or r["n"] in pool or norm(r["n"]) in out or norm(r["n"]) in doubt:
+                continue
+            bench.append((-sum(x["min"] for x in rs[-5:]) / len(rs[-5:]), r["n"]))
+        pool += [n for _, n in sorted(bench)[:5 - len(pool)]]
+    return pool, [n for n in cnt if norm(n) in out or norm(n) in doubt]
+
+
+def fb_predict(slate, fb, P, T, J, L, injuries, idx=None):
+    """Tonight: chance each team wins the tip, scores first, and each starter scores the first basket."""
+    a = L["tip_first"]
+    preds = []
+    for g in slate:
+        if g["status"] != "Upcoming":
+            continue
+        side = {}
+        for t in (g["away"], g["home"]):
+            five, missing = fb_lineup(t, fb, injuries, idx)
+            # likely jumper: whoever jumped most for this team lately, if he's in tonight's projected five
+            js = sorted((j for j in J.values() if j["team"] == t and j["player"] in five),
+                        key=lambda j: (-sum(d >= (date.today() - timedelta(days=30)).isoformat() for d in j["dates"]), -j["jumps"]))
+            jumper = js[0] if js else None
+            side[t] = {"five": five, "missing": missing, "jumper": jumper}
+        A, H = g["away"], g["home"]
+        ra = side[A]["jumper"]["rate"] if side[A]["jumper"] else 0.5
+        rh = side[H]["jumper"]["rate"] if side[H]["jumper"] else 0.5
+        p_tip = {A: _log5(ra, rh)}
+        p_tip[H] = 1 - p_tip[A]
+        p_first = {t: p_tip[t] * a + (1 - p_tip[t]) * (1 - a) for t in (A, H)}
+        players = []
+        for t in (A, H):
+            five = side[t]["five"]
+            if not five:
+                continue
+            def shot_rate(n):
+                if (P.get(n) or {}).get("shots"):
+                    return P[n]["shots"]
+                rs = (idx or {}).get(norm(n), [])[-15:]
+                return sum(r["fga"] + 0.44 * r["fta"] for r in rs) / len(rs) if rs else 0.0
+            shots = {n: shot_rate(n) for n in five}
+            tot = sum(shots.values()) or 1.0
+            raw = {}
+            for n in five:
+                p = P.get(n) or {}
+                prior = shots[n] / tot if sum(shots.values()) else 0.2
+                raw[n] = (p.get("fb_start", 0) + FB_SHARE_K * prior) / (p.get("team_first", 0) + FB_SHARE_K)
+            s = sum(raw.values()) or 1.0
+            for n in five:
+                p = P.get(n) or {}
+                share = (1 - FB_BENCH) * raw[n] / s
+                prob = p_first[t] * share
+                players.append({"player": n, "team": t, "p": rnd(prob * 100, 1), "share": rnd(share * 100, 1),
+                                "fair": american(1 / max(prob, 1e-6)), "fb": p.get("fb", 0), "starts": p.get("starts", 0),
+                                "fb_won": p.get("fb_won", 0), "start_won": p.get("start_won", 0),
+                                "fb_lost": p.get("fb_lost", 0), "start_lost": p.get("start_lost", 0),
+                                "jumper": bool(side[t]["jumper"] and side[t]["jumper"]["player"] == n)})
+        players.sort(key=lambda x: -x["p"])
+        jinfo = {t: ({"player": side[t]["jumper"]["player"], "won": side[t]["jumper"]["won"], "jumps": side[t]["jumper"]["jumps"],
+                      "rate": rnd(side[t]["jumper"]["rate"] * 100, 1)} if side[t]["jumper"] else None) for t in (A, H)}
+        preds.append({"eid": g["event_id"], "game": g["id"], "date": g["date"], "time": g["time"], "away": A, "home": H,
+                      "tip": {t: rnd(p_tip[t] * 100, 1) for t in (A, H)}, "first": {t: rnd(p_first[t] * 100, 1) for t in (A, H)},
+                      "jumpers": jinfo, "missing": {t: side[t]["missing"] for t in (A, H)}, "players": players})
+    return preds
+
+
+def fb_grade(fb, preds, now):
+    """Save each game's prediction until tip-off (then it's locked), and grade it once the game is on record."""
+    book = fb.setdefault("preds", {})
+    for x in preds:
+        if x["eid"] in book and book[x["eid"]].get("result"):
+            continue
+        top = x["players"][0] if x["players"] else None
+        tteam = max(x["tip"], key=x["tip"].get)
+        fteam = max(x["first"], key=x["first"].get)
+        book[x["eid"]] = {"date": x["date"], "game": x["game"], "tip": tteam, "tip_p": x["tip"][tteam],
+                          "first": fteam, "first_p": x["first"][fteam],
+                          "top": top["player"] if top else None, "top_p": top["p"] if top else None,
+                          "top3": [p["player"] for p in x["players"][:3]], "at": now.strftime("%Y-%m-%d %I:%M %p ET")}
+    for eid, b in book.items():
+        g = fb.get("games", {}).get(eid)
+        if b.get("result") or not g:
+            continue
+        f = g.get("first") or {}
+        b["result"] = {"tip": g.get("tip"), "first_team": f.get("t"), "scorer": f.get("n"),
+                       "tip_hit": (b["tip"] == g.get("tip")) if g.get("tip") else None,
+                       "first_hit": b["first"] == f.get("t"), "top_hit": b.get("top") == f.get("n"),
+                       "top3_hit": f.get("n") in (b.get("top3") or [])}
+    graded = [b for b in book.values() if b.get("result")]
+    def rate(k):
+        xs = [b["result"][k] for b in graded if b["result"][k] is not None]
+        return {"w": sum(xs), "n": len(xs)}
+    rec = {"tip": rate("tip_hit"), "first": rate("first_hit"), "top": rate("top_hit"), "top3": rate("top3_hit")}
+    hist = sorted(graded, key=lambda b: b["date"], reverse=True)[:40]
+    return rec, hist
+
+
+def build_first_basket(plog, idx, slate, injuries, now):
+    fb = load(FB_PATH, {"note": "Every game's opening tip and first basket (ESPN play-by-play), plus the model's predictions.",
+                        "games": {}, "missing": {}, "preds": {}})
+    fb_ingest(plog, fb)
+    P, T, J, L = fb_learn(fb, idx)
+    preds = fb_predict(slate, fb, P, T, J, L, injuries, idx)
+    rec, graded = fb_grade(fb, preds, now)
+    save(FB_PATH, fb, indent=None)
+    G = sorted(fb["games"].items(), key=lambda kv: kv[1]["date"], reverse=True)
+    recent = [{"date": g["date"], "away": g["away"], "home": g["home"], "tip": g.get("tip"),
+               "jumpers": g.get("jumpers"), **{k: (g.get("first") or {}).get(k) for k in ("n", "t", "how", "clock", "ft", "starter")}}
+              for _, g in G[:80]]
+    players = sorted((p for p in P.values() if p["fb"] or p["starts"] >= 3), key=lambda p: (-p["fb"], -p["starts"]))
+    for p in players:
+        p.pop("shots", None)
+    jumpers = sorted((j for j in J.values()), key=lambda j: -j["jumps"])
+    for j in jumpers:
+        j.pop("dates", None)
+        j["rate"] = rnd(j["won"] / j["jumps"] * 100, 1) if j["jumps"] else None
+    log(f"first basket: {len(preds)} games predicted; tip winner scores first {L['tip_first_raw']}/{L['tip_known']}; "
+        f"record top pick {rec['top']['w']}/{rec['top']['n']}, team {rec['first']['w']}/{rec['first']['n']}")
+    return {"updated": now.strftime("%m/%d %I:%M %p ET"), "games": len(fb["games"]), "learn": L, "players": players,
+            "teams": sorted(T.values(), key=lambda t: t["team"]), "jumpers": jumpers, "recent": recent,
+            "preds": preds, "record": rec, "graded": graded}
+
+
 def main():
     now = datetime.now(ET)
     global CREDITS
@@ -4385,6 +4656,11 @@ def main():
     except Exception as e:
         log(f"parlays failed: {e}")
         parlays = prev.get("parlays") or {}
+    try:                                                     # First Basket: free (ESPN play-by-play), never allowed to break the run
+        first_basket = build_first_basket(plog, idx, slate, injuries, now)
+    except Exception as e:
+        log(f"first basket failed: {e}")
+        first_basket = prev.get("first_basket") or {}
     opp_of = lambda x: (x.get("away") if x.get("team") == x.get("home") else x.get("home")) if x.get("team") else None
     h2h_for = []
     potd_t = next((h for h in potd_hist if h["date"] == t_iso), None)
@@ -4439,7 +4715,7 @@ def main():
             "prediction_history": state["prediction_history"], "notes": note,
             "settled_bets": state["settled_bets"], "record": state["record"],
             "accuracy": state["accuracy"], "standings": standings,
-            "potd_history": potd_hist[:400], "potd_alts": potd_alts, "board": board, "h2h": h2h, "hotcold": hotcold, "best_bets": best_bets, "parlays": parlays,
+            "potd_history": potd_hist[:400], "potd_alts": potd_alts, "board": board, "h2h": h2h, "hotcold": hotcold, "first_basket": first_basket, "best_bets": best_bets, "parlays": parlays,
             "ladder": {**{k: v for k, v in ladder.items() if k != "steps"}, "steps": ladder["steps"][:120]},
             "alt_ladder": {**{k: v for k, v in alt_lad.items() if k != "steps"}, "steps": alt_lad["steps"][:120]},
             "alt_ladders": alt_ladders, "alt_date": alt_date,

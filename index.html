@@ -423,6 +423,35 @@ tbody tr:hover td { background: rgba(255,255,255,0.025); }
 }
 nav button:first-child { margin-left: -13px; }
 
+/* ---------- First Basket ---------- */
+.fb-game { padding: 0 !important; overflow: hidden; }
+.fb-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 18px 10px; }
+.fb-head .m { font-size: 17px; font-weight: 800; letter-spacing: -.2px; }
+.fb-tip { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; padding: 4px 18px 12px; }
+.fb-tip .side { font-size: 12px; }
+.fb-tip .side.r { text-align: right; }
+.fb-tip .side b { display: block; font-size: 13px; color: var(--ink); }
+.fb-tip .vs { font-size: 10.5px; color: var(--faint); font-weight: 800; letter-spacing: .8px; }
+.fb-bars { padding: 0 18px 12px; display: grid; gap: 7px; }
+.fb-bar { display: grid; grid-template-columns: 88px 1fr; gap: 10px; align-items: center; font-size: 11px; color: var(--muted); font-weight: 600; }
+.fb-track { display: flex; height: 20px; border-radius: 6px; overflow: hidden; background: var(--surface-2); font-size: 11px; font-weight: 800; }
+.fb-track span { display: flex; align-items: center; padding: 0 8px; white-space: nowrap; }
+.fb-track .a { background: rgba(92,200,255,.18); color: var(--accent2); }
+.fb-track .h { background: rgba(255,122,26,.18); color: var(--accent); justify-content: flex-end; }
+.fb-top { background: rgba(245,196,81,.07); }
+.fb-badge { display: inline-block; font-size: 10px; font-weight: 800; padding: 1px 6px; border-radius: 5px; margin-left: 6px; vertical-align: 1px; }
+.fb-badge.j { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+.fb-badge.pick { background: rgba(245,196,81,.16); color: var(--gold); }
+.fb-pbar { height: 5px; border-radius: 3px; background: var(--surface-2); margin-top: 5px; width: 90px; overflow: hidden; }
+.fb-pbar i { display: block; height: 100%; background: var(--gold); border-radius: 3px; }
+.fb-out { padding: 0 18px 12px; font-size: 11.5px; color: var(--muted); }
+.fb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+.fb-dot.a { background: var(--accent2); } .fb-dot.h { background: var(--accent); }
+.fb-tools { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.fb-tools input, .fb-tools select { background: var(--surface); color: var(--ink); border: 1px solid var(--border); border-radius: 8px; padding: 8px 11px; font: inherit; font-size: 13px; }
+.fb-tools input { min-width: 220px; }
+th.fb-sort { cursor: pointer; user-select: none; }
+th.fb-sort:hover, th.fb-sort.on { color: var(--ink); }
 </style>
 </head>
 <body>
@@ -459,6 +488,7 @@ nav button:first-child { margin-left: -13px; }
   <button data-tab="parlays">Parlays</button>
   <button data-tab="playerlog">Game Log</button>
   <button data-tab="hotcold">Hot &amp; Cold</button>
+  <button data-tab="firstbasket">First Basket</button>
   <button data-tab="standings">Standings &amp; Futures</button>
   <button data-tab="picklog">Pick Log</button>
   <button data-tab="bankroll">Records</button>
@@ -637,6 +667,20 @@ nav button:first-child { margin-left: -13px; }
       <div class="card table-wrap"><div style="padding:16px 18px 4px;font-weight:700;color:var(--bad);">Cooling off</div><table id="hc-cold"></table></div>
     </div>
     <p class="note" style="margin-top:12px;">Change = last 5 vs last 15. <strong>Why</strong> reads what's behind the numbers: <span class="hc-tag t-real">Real role change</span> (minutes, usage, starting role or tracking chances up), <span class="hc-tag t-luck">Shooting luck</span> (shooting well above his season with the same role, likely to cool), <span class="hc-tag t-buy">Buy low</span> (cold, but his role and chances held steady), <span class="hc-tag t-drop">Real drop</span> (minutes, usage or chances down). Hover a tag for the details. <strong>Tonight</strong> shows DraftKings' line and the learned win chance for each side. Click a player for his full game log.</p>
+  </section>
+  <section id="firstbasket" class="tab" style="display:none;">
+    <div class="section-title">First Basket <small id="fb-sub">Who scores first, every game · tip-offs and starters</small></div>
+    <div class="filters" id="fb-mode">
+      <button data-m="pred" class="active">Prediction</button>
+      <button data-m="players">Players</button>
+      <button data-m="tips">Teams &amp; Tip-offs</button>
+      <button data-m="games">Every Game</button>
+    </div>
+    <div id="fb-pred"></div>
+    <div id="fb-players" style="display:none;"></div>
+    <div id="fb-tips" style="display:none;"></div>
+    <div id="fb-games" style="display:none;"></div>
+    <p class="note" style="margin-top:12px;">First basket = the game's first points (a free throw counts, the way most books settle it). <strong>On court at tip-off</strong> = the 5 starters. <strong>Won tip</strong> / <strong>Lost tip</strong> split a player's starts by whether his team won the opening jump. Predictions: chance each team wins the tip (each jumper's tip record), how often the tip winner scores first (learned from every game this season), then each projected starter's share of his team's first baskets (his own record, blended with how many shots he takes). Fair odds are the price that chance is worth, so compare with the book. Every prediction is graded after the game. Data from ESPN play-by-play; costs no Odds API credits.</p>
   </section>
   <div id="streak-overlay" class="st-ov" style="display:none;" role="dialog" aria-modal="true" aria-label="Streaks">
     <div class="st-wrap">
@@ -2570,6 +2614,126 @@ document.querySelector('nav button[data-tab="monthly"]').addEventListener("click
 document.querySelector('nav button[data-tab="picklog"]').addEventListener("click", () => { renderPickLog().catch(e => console.error(e)); });
 renderCredits();
 renderStandings();
+// ---------- First Basket ----------
+let fbMode = "pred", fbSort = "fb", fbTeam = "All", fbQ = "";
+const fbEsc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const fbPct = (w, n) => n ? Math.round(100 * w / n) + "%" : "–";
+const fbRec = (w, n) => n ? `<strong>${w}</strong><span class="team">/${n}</span> <span class="team">${fbPct(w, n)}</span>` : '<span class="team">–</span>';
+const fbOdds = v => v == null ? "–" : (v > 0 ? "+" : "") + v;
+const fbDay = d => { const x = new Date(d + "T12:00:00"); return x.toLocaleDateString("en-US", {month: "short", day: "numeric"}); };
+function fbPlayerCell(n, t, extra) {
+  return `<div class="player clickable" data-name="${fbEsc(n)}" style="cursor:pointer;">${fbEsc(n)}${extra || ""}</div><div class="team">${t || ""}</div>`;
+}
+function fbWire(root) {
+  root.querySelectorAll(".player.clickable").forEach(el => el.onclick = () => { if (typeof openGameLog === "function") openGameLog(el.dataset.name); });
+}
+function renderFirstBasket() {
+  const F = DATA.first_basket || {};
+  document.querySelectorAll("#fb-mode button").forEach(b => {
+    b.classList.toggle("active", b.dataset.m === fbMode);
+    b.onclick = () => { fbMode = b.dataset.m; renderFirstBasket(); };
+  });
+  ["pred", "players", "tips", "games"].forEach(m => { const el = document.getElementById("fb-" + m); if (el) el.style.display = m === fbMode ? "" : "none"; });
+  const sub = document.getElementById("fb-sub");
+  if (sub) sub.textContent = F.games ? `${F.games} games on record · updated ${F.updated}` : "Who scores first, every game · tip-offs and starters";
+  const box = document.getElementById("fb-" + fbMode);
+  if (!F.games) { box.innerHTML = '<div class="card note" style="padding:18px;">First Basket fills in on the next update (it reads every game this season from ESPN once, then keeps up).</div>'; return; }
+  if (fbMode === "pred") fbPred(F, box);
+  else if (fbMode === "players") fbPlayers(F, box);
+  else if (fbMode === "tips") fbTips(F, box);
+  else fbGames(F, box);
+  fbWire(box);
+}
+function fbPred(F, box) {
+  const R = F.record || {}, L = F.learn || {}, preds = F.preds || [];
+  const k = (l, r, s) => `<div class="kpi"><div class="l">${l}</div><div class="v">${r && r.n ? fbPct(r.w, r.n) : "–"}</div><div class="s">${r && r.n ? r.w + " of " + r.n + " " + s : "graded after tonight's games"}</div></div>`;
+  let h = `<div class="kpis">
+    ${k("Top pick scored first", R.top, "games")}
+    ${k("Scorer in our top 3", R.top3, "games")}
+    ${k("Team to score first", R.first, "games")}
+    ${k("Tip-off winner", R.tip, "games")}
+    <div class="kpi"><div class="l">Tip winner scores first</div><div class="v">${L.tip_known ? fbPct(L.tip_first_raw, L.tip_known) : "–"}</div><div class="s">${L.tip_first_raw || 0} of ${L.tip_known || 0} games this season</div></div></div>`;
+  if (!preds.length) { box.innerHTML = h + '<div class="card note" style="padding:18px;">No games left to predict today. Tomorrow\'s games show up after the next update.</div>' + fbGradedTable(F); return; }
+  const all = preds.flatMap(g => g.players.map(p => Object.assign({g}, p))).sort((a, b) => b.p - a.p).slice(0, 5);
+  h += `<div class="section-title" style="font-size:16px;margin-top:4px;">Best first-basket picks tonight</div>
+    <div class="card table-wrap" style="margin-bottom:18px;"><table><thead><tr><th>Player</th><th>Game</th><th>Chance</th><th>Fair odds</th><th>First baskets</th><th>When his team won the tip</th></tr></thead><tbody>` +
+    all.map((p, i) => `<tr class="${i === 0 ? "fb-top" : ""}"><td>${fbPlayerCell(p.player, p.team, i === 0 ? '<span class="fb-badge pick">TOP PICK</span>' : "")}</td>
+      <td class="team" style="font-size:12px;white-space:nowrap;">${p.g.away} @ ${p.g.home}<br>${p.g.time}</td>
+      <td class="stat"><strong>${p.p.toFixed(1)}%</strong><div class="fb-pbar"><i style="width:${Math.min(100, p.p * 4)}%"></i></div></td>
+      <td class="stat">${fbOdds(p.fair)}</td><td class="stat">${fbRec(p.fb, p.starts)}</td><td class="stat">${fbRec(p.fb_won, p.start_won)}</td></tr>`).join("") + `</tbody></table></div>`;
+  h += `<div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,560px),1fr));">` + preds.map(g => {
+    const A = g.away, H = g.home, J = g.jumpers || {};
+    const jside = (t, r) => { const j = J[t]; return `<div class="side ${r ? "r" : ""}"><span class="team">${t} jumper</span><b>${j ? fbEsc(j.player) : "Unknown"}</b><span class="team">${j ? j.won + "-" + (j.jumps - j.won) + " on tips" : "no tip record yet"}</span></div>`; };
+    const bar = (l, o) => `<div class="fb-bar"><span>${l}</span><div class="fb-track"><span class="a" style="width:${o[A]}%">${A} ${Math.round(o[A])}%</span><span class="h" style="width:${o[H]}%">${Math.round(o[H])}% ${H}</span></div></div>`;
+    const miss = [A, H].map(t => (g.missing[t] || []).length ? `${t} without ${g.missing[t].map(fbEsc).join(", ")}` : "").filter(Boolean).join(" · ");
+    return `<div class="card fb-game">
+      <div class="fb-head"><div class="m"><span class="fb-dot a"></span>${A} @ <span class="fb-dot h"></span>${H}</div><div class="team" style="font-size:12px;">${g.time}</div></div>
+      <div class="fb-tip">${jside(A)}<div class="vs">TIP</div>${jside(H, 1)}</div>
+      <div class="fb-bars">${bar("Wins the tip", g.tip)}${bar("Scores first", g.first)}</div>
+      ${miss ? `<div class="fb-out">Projected starters ${miss} (injury report)</div>` : ""}
+      <div class="table-wrap"><table><thead><tr><th>Projected starter</th><th>Chance</th><th>Fair</th><th>FB / starts</th><th>Won tip</th><th>Lost tip</th></tr></thead><tbody>` +
+      g.players.map((p, i) => `<tr class="${i === 0 ? "fb-top" : ""}"><td>${fbPlayerCell(p.player, `<span class="fb-dot ${p.team === A ? "a" : "h"}"></span>${p.team}`, (p.jumper ? '<span class="fb-badge j">JUMPER</span>' : "") + (i === 0 ? '<span class="fb-badge pick">PICK</span>' : ""))}</td>
+        <td class="stat"><strong>${p.p.toFixed(1)}%</strong></td><td class="stat">${fbOdds(p.fair)}</td>
+        <td class="stat">${fbRec(p.fb, p.starts)}</td><td class="stat">${fbRec(p.fb_won, p.start_won)}</td><td class="stat">${fbRec(p.fb_lost, p.start_lost)}</td></tr>`).join("") +
+      `</tbody></table></div></div>`;
+  }).join("") + `</div>` + fbGradedTable(F);
+  box.innerHTML = h;
+}
+function fbGradedTable(F) {
+  const G = F.graded || [];
+  if (!G.length) return "";
+  const ok = v => v == null ? '<span class="team">–</span>' : v ? '<span class="positive">✓</span>' : '<span class="negative">✗</span>';
+  return `<div class="section-title" style="font-size:16px;margin-top:22px;">How the predictions did</div>
+    <div class="card table-wrap"><table><thead><tr><th>Date</th><th>Game</th><th>Our pick</th><th>Scored first</th><th>Pick</th><th>Top 3</th><th>Team</th><th>Tip</th></tr></thead><tbody>` +
+    G.map(b => `<tr><td class="team">${fbDay(b.date)}</td><td>${b.game.replace("@", " @ ")}</td>
+      <td><div class="player">${fbEsc(b.top || "–")}</div><div class="team">${b.top_p != null ? b.top_p + "%" : ""}</div></td>
+      <td><div class="player">${fbEsc(b.result.scorer || "–")}</div><div class="team">${b.result.first_team || ""}</div></td>
+      <td>${ok(b.result.top_hit)}</td><td>${ok(b.result.top3_hit)}</td><td>${ok(b.result.first_hit)}</td><td>${ok(b.result.tip_hit)}</td></tr>`).join("") + `</tbody></table></div>`;
+}
+function fbPlayers(F, box) {
+  const teams = ["All"].concat([...new Set((F.players || []).map(p => p.team))].sort());
+  const cols = [["player", "Player"], ["fb", "First baskets"], ["starts", "On court at tip"], ["rate", "FB per start"], ["won", "Team won tip"], ["lost", "Team lost tip"], ["last", "Last one"]];
+  const val = (p, k) => k === "rate" ? (p.starts ? p.fb_start / p.starts : 0) : k === "won" ? p.fb_won * 1000 + p.start_won : k === "lost" ? p.fb_lost * 1000 + p.start_lost : k === "last" ? (p.last || "") : p[k];
+  const q = fbQ.toLowerCase();
+  const rows = (F.players || []).filter(p => (fbTeam === "All" || p.team === fbTeam) && (!q || p.player.toLowerCase().includes(q)))
+    .sort((a, b) => fbSort === "player" ? a.player.localeCompare(b.player) : (val(b, fbSort) > val(a, fbSort) ? 1 : val(b, fbSort) < val(a, fbSort) ? -1 : b.fb - a.fb));
+  box.innerHTML = `<div class="fb-tools"><input id="fb-q" type="search" placeholder="Search a player" value="${fbEsc(fbQ)}"><select id="fb-team">${teams.map(t => `<option ${t === fbTeam ? "selected" : ""}>${t}</option>`).join("")}</select></div>
+    <div class="card table-wrap"><table><thead><tr>${cols.map(([k, l]) => `<th class="fb-sort ${fbSort === k ? "on" : ""}" data-k="${k}">${l}${fbSort === k ? " ↓" : ""}</th>`).join("")}</tr></thead><tbody>` +
+    (rows.length ? rows.slice(0, 200).map(p => `<tr><td>${fbPlayerCell(p.player, p.team)}</td>
+      <td class="stat"><strong style="font-size:15px;">${p.fb}</strong>${p.fb && p.fb - p.fb_start ? `<span class="team"> (${p.fb - p.fb_start} off bench)</span>` : ""}${p.ft ? `<div class="team">${p.ft} on free throws</div>` : ""}</td>
+      <td class="stat">${p.starts}</td>
+      <td class="stat">${fbRec(p.fb_start, p.starts)}</td>
+      <td class="stat">${fbRec(p.fb_won, p.start_won)}</td>
+      <td class="stat">${fbRec(p.fb_lost, p.start_lost)}</td>
+      <td class="team">${p.last ? fbDay(p.last) : "–"}</td></tr>`).join("") : '<tr><td colspan="7" class="note" style="padding:18px;">No players match.</td></tr>') + `</tbody></table></div>`;
+  const qi = document.getElementById("fb-q");
+  qi.oninput = () => { fbQ = qi.value; const pos = qi.selectionStart; renderFirstBasket(); const n = document.getElementById("fb-q"); n.focus(); n.setSelectionRange(pos, pos); };
+  document.getElementById("fb-team").onchange = e => { fbTeam = e.target.value; renderFirstBasket(); };
+  box.querySelectorAll("th.fb-sort").forEach(th => th.onclick = () => { fbSort = th.dataset.k; renderFirstBasket(); });
+}
+function fbTips(F, box) {
+  const T = (F.teams || []).slice().sort((a, b) => b.first / (b.g || 1) - a.first / (a.g || 1));
+  const J = (F.jumpers || []).filter(j => j.jumps >= 2);
+  box.innerHTML = `<div class="game-grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));">
+    <div class="card table-wrap"><div class="conf-head" style="padding:14px 18px 4px;font-weight:700;">Teams</div><table><thead><tr><th>Team</th><th>Won the tip</th><th>Scored first</th><th>Scored first after winning tip</th><th>After losing tip</th></tr></thead><tbody>` +
+    T.map(t => `<tr><td><div class="player">${t.team}</div><div class="team">${(DATA.teams || {})[t.team] || ""}</div></td><td class="stat">${fbRec(t.tips, t.tip_known)}</td><td class="stat">${fbRec(t.first, t.g)}</td>
+      <td class="stat">${fbRec(t.first_won_tip, t.tips)}</td><td class="stat">${fbRec(t.first_lost_tip, t.tip_known - t.tips)}</td></tr>`).join("") + `</tbody></table></div>
+    <div class="card table-wrap"><div class="conf-head" style="padding:14px 18px 4px;font-weight:700;">Jumpers</div><table><thead><tr><th>Player</th><th>Tips jumped</th><th>Won</th><th>Win rate</th></tr></thead><tbody>` +
+    J.map(j => `<tr><td>${fbPlayerCell(j.player, j.team)}</td><td class="stat">${j.jumps}</td><td class="stat">${j.won}-${j.jumps - j.won}</td>
+      <td class="stat ${j.rate >= 60 ? "positive" : j.rate <= 40 ? "negative" : ""}"><strong>${j.rate}%</strong></td></tr>`).join("") + `</tbody></table></div></div>`;
+}
+function fbGames(F, box) {
+  const G = F.recent || [];
+  box.innerHTML = `<div class="card table-wrap"><table><thead><tr><th>Date</th><th>Game</th><th>Tip-off</th><th>First basket</th><th>How</th></tr></thead><tbody>` +
+    G.map(g => { const j = g.jumpers || [];
+      return `<tr><td class="team">${fbDay(g.date)}</td><td>${g.away} @ ${g.home}</td>
+      <td>${g.tip ? `<strong>${g.tip}</strong> won` : '<span class="team">unknown</span>'}${j.length === 2 ? `<div class="team">${fbEsc(j[0].n)} vs ${fbEsc(j[1].n)}</div>` : ""}</td>
+      <td>${g.n ? fbPlayerCell(g.n, g.t + (g.starter ? "" : " · off the bench") + (g.tip ? (g.t === g.tip ? " · won the tip" : " · lost the tip") : "")) : "–"}</td>
+      <td class="team" style="font-size:12px;">${fbEsc(g.how || "")}${g.clock ? " · " + g.clock : ""}</td></tr>`; }).join("") +
+    `</tbody></table></div><p class="note" style="margin-top:8px;">Latest ${G.length} games. Each player's full count is on the Players view.</p>`;
+}
+document.querySelector('nav button[data-tab="firstbasket"]').addEventListener("click", () => { try { renderFirstBasket(); } catch (e) { console.error(e); } });
+try { renderFirstBasket(); } catch (e) { console.error(e); }
 renderHotCold();
 
 
