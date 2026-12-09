@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T15:01:08Z",
+ "generated_at": "2026-12-09T19:00:54Z",
  "season": "2026-27",
  "games": [
   {
@@ -15,14 +15,14 @@
     "ml_away": 0.56
    },
    "dk": {
-    "ml_home": "+174",
-    "ml_away": "-209",
+    "ml_home": "+180",
+    "ml_away": "-217",
     "spread": "+5.5",
-    "spread_px_home": -105,
-    "spread_px_away": -115,
-    "total": 206.5,
-    "over_px": -110,
-    "under_px": -110
+    "spread_px_home": -115,
+    "spread_px_away": -105,
+    "total": 207.5,
+    "over_px": -109,
+    "under_px": -111
    },
    "status": "Upcoming",
    "rest": {
@@ -30,7 +30,7 @@
     "home": 2
    },
    "spread_edge": 3.8,
-   "total_edge": 11.0,
+   "total_edge": 10.0,
    "note": "Model CHA +1.7, total 217.5; leans CHA vs the market spread."
   },
   {
@@ -46,19 +46,23 @@
     "ml_away": 0.36
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "ml_home": "-351",
+    "ml_away": "+281",
+    "spread": "-8.5",
+    "spread_px_home": -114,
+    "spread_px_away": -106,
+    "total": 221.5,
+    "over_px": -110,
+    "under_px": -110
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 3
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -4.4,
+   "total_edge": 4.9,
+   "note": "Model ORL -4.1, total 226.4; leans CHI vs the market spread."
   },
   {
    "id": "IND@WAS",
@@ -73,12 +77,12 @@
     "ml_away": 0.48
    },
    "dk": {
-    "ml_home": "+151",
-    "ml_away": "-180",
+    "ml_home": "+156",
+    "ml_away": "-187",
     "spread": "+4.5",
-    "spread_px_home": -110,
-    "spread_px_away": -110,
-    "total": 231.5,
+    "spread_px_home": -103,
+    "spread_px_away": -117,
+    "total": 232.5,
     "over_px": -110,
     "under_px": -110
    },
@@ -88,7 +92,7 @@
     "home": 3
    },
    "spread_edge": 5.0,
-   "total_edge": -4.8,
+   "total_edge": -5.8,
    "note": "Model WAS -0.5, total 226.7; leans WAS vs the market spread."
   },
   {
@@ -131,14 +135,14 @@
     "ml_away": 0.42
    },
    "dk": {
-    "ml_home": "-114",
-    "ml_away": "-104",
+    "ml_home": "-116",
+    "ml_away": "-102",
     "spread": "-1.5",
     "spread_px_home": -105,
     "spread_px_away": -115,
-    "total": 230.5,
-    "over_px": -115,
-    "under_px": -105
+    "total": 231.5,
+    "over_px": -106,
+    "under_px": -114
    },
    "status": "Upcoming",
    "rest": {
@@ -146,7 +150,7 @@
     "home": 2
    },
    "spread_edge": 1.0,
-   "total_edge": -0.6,
+   "total_edge": -1.6,
    "note": "Model BKN -2.5, total 229.9; leans BKN vs the market spread."
   },
   {
@@ -189,19 +193,23 @@
     "ml_away": 0.56
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "ml_home": "+217",
+    "ml_away": "-264",
+    "spread": "+6.5",
+    "spread_px_home": -105,
+    "spread_px_away": -115,
+    "total": 224.5,
+    "over_px": -110,
+    "under_px": -110
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 3
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 4.8,
+   "total_edge": 2.1,
+   "note": "Model MIL +1.7, total 226.6; leans MIL vs the market spread."
   },
   {
    "id": "POR@DAL",
@@ -243,14 +251,14 @@
     "ml_away": 0.47
    },
    "dk": {
-    "ml_home": "+118",
-    "ml_away": "-140",
+    "ml_home": "+122",
+    "ml_away": "-145",
     "spread": "+2.5",
     "spread_px_home": -105,
     "spread_px_away": -115,
     "total": 221.5,
-    "over_px": -110,
-    "under_px": -110
+    "over_px": -114,
+    "under_px": -106
    },
    "status": "Upcoming",
    "rest": {
@@ -355,14 +363,14 @@
     "ml_away": 0.6
    },
    "dk": {
-    "ml_home": "+290",
-    "ml_away": "-364",
+    "ml_home": "+300",
+    "ml_away": "-378",
     "spread": "+9.5",
     "spread_px_home": -110,
     "spread_px_away": -110,
-    "total": 220.5,
-    "over_px": -110,
-    "under_px": -110
+    "total": 221.5,
+    "over_px": -113,
+    "under_px": -107
    },
    "status": "Upcoming",
    "rest": {
@@ -370,7 +378,7 @@
     "home": 3
    },
    "spread_edge": 6.3,
-   "total_edge": 5.2,
+   "total_edge": 4.2,
    "note": "Model LAC +3.2, total 225.7; leans LAC vs the market spread."
   }
  ],
@@ -430,17 +438,17 @@
    "game": "NYK@CHA"
   },
   {
-   "player": "Josh Giddey",
-   "team": "CHI",
-   "status": "Day-To-Day",
-   "reason": "Hamstring",
-   "game": "CHI@ORL"
-  },
-  {
    "player": "Norman Powell",
    "team": "CHI",
    "status": "Out",
    "reason": "Right Hamstring",
+   "game": "CHI@ORL"
+  },
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Day-To-Day",
+   "reason": "Hamstring",
    "game": "CHI@ORL"
   },
   {
@@ -647,17 +655,17 @@
    "game": "UTA@LAL"
   },
   {
-   "player": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "status": "Day-To-Day",
-   "reason": "Left Toe",
-   "game": "CLE@MIA"
-  },
-  {
    "player": "Klay Thompson",
    "team": "MIA",
    "status": "Day-To-Day",
    "reason": "Left Ankle",
+   "game": "CLE@MIA"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "status": "Day-To-Day",
+   "reason": "Left Toe",
    "game": "CLE@MIA"
   },
   {
@@ -724,6 +732,13 @@
    "game": "NOP@BKN"
   },
   {
+   "player": "Jordan Clarkson",
+   "team": "NYK",
+   "status": "Out",
+   "reason": "Right Foot",
+   "game": "NYK@CHA"
+  },
+  {
    "player": "OG Anunoby",
    "team": "NYK",
    "status": "Day-To-Day",
@@ -735,13 +750,6 @@
    "team": "NYK",
    "status": "Day-To-Day",
    "reason": "Left Knee",
-   "game": "NYK@CHA"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "NYK",
-   "status": "Out",
-   "reason": "Right Foot",
    "game": "NYK@CHA"
   },
   {
@@ -808,17 +816,17 @@
    "game": "CHI@ORL"
   },
   {
-   "player": "Dean Wade",
-   "team": "PHI",
-   "status": "Out",
-   "reason": "Not Specified Hamstring",
-   "game": "DET@PHI"
-  },
-  {
    "player": "Jaylen Brown",
    "team": "PHI",
    "status": "Out",
    "reason": "Left Hamstring",
+   "game": "DET@PHI"
+  },
+  {
+   "player": "Dean Wade",
+   "team": "PHI",
+   "status": "Out",
+   "reason": "Not Specified Hamstring",
    "game": "DET@PHI"
   },
   {
@@ -895,7 +903,7 @@
    "player": "RJ Barrett",
    "team": "TOR",
    "status": "Out",
-   "reason": "Not Specified Hamstring",
+   "reason": "Right Hamstring",
    "game": "TOR@MIL"
   },
   {
@@ -976,7 +984,7 @@
    "game": "IND@WAS"
   }
  ],
- "injuries_updated": "12/09 10:00 AM ET",
+ "injuries_updated": "12/09 02:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -3222,343 +3230,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-11-30T10:00",
-   "games": [
-    {
-     "id": "WAS@CHA",
-     "matchup": "WAS @ CHA",
-     "model_spread": -1.4,
-     "model_total": 221.3,
-     "dk_spread": "-3.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "DEN@DET",
-     "matchup": "DEN @ DET",
-     "model_spread": -4.1,
-     "model_total": 225.1,
-     "dk_spread": "-2.5",
-     "dk_total": 218.5
-    },
-    {
-     "id": "OKC@BKN",
-     "matchup": "OKC @ BKN",
-     "model_spread": 1.4,
-     "model_total": 226.3,
-     "dk_spread": "+8.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "LAL@HOU",
-     "matchup": "LAL @ HOU",
-     "model_spread": -3.5,
-     "model_total": 227.4,
-     "dk_spread": "-7.5",
-     "dk_total": 221.5
-    },
-    {
-     "id": "BOS@DAL",
-     "matchup": "BOS @ DAL",
-     "model_spread": -0.1,
-     "model_total": 221.1,
-     "dk_spread": "+2.5",
-     "dk_total": 217.5
-    },
-    {
-     "id": "SAS@MIL",
-     "matchup": "SAS @ MIL",
-     "model_spread": 5.6,
-     "model_total": 225.4,
-     "dk_spread": "+13.5",
-     "dk_total": 226.5
-    },
-    {
-     "id": "NOP@SAC",
-     "matchup": "NOP @ SAC",
-     "model_spread": -0.3,
-     "model_total": 229.2,
-     "dk_spread": "+2.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "IND@CLE",
-     "matchup": "IND @ CLE",
-     "model_spread": -3.9,
-     "model_total": 229.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "MEM@PHI",
-     "matchup": "MEM @ PHI",
-     "model_spread": 0.3,
-     "model_total": 227.1,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "ATL@MIA",
-     "matchup": "ATL @ MIA",
-     "model_spread": -1.2,
-     "model_total": 230.6,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "NYK@CHI",
-     "matchup": "NYK @ CHI",
-     "model_spread": 1.3,
-     "model_total": 225.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "TOR@HOU",
-     "matchup": "TOR @ HOU",
-     "model_spread": -5.1,
-     "model_total": 225.5,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "LAC@PHX",
-     "matchup": "LAC @ PHX",
-     "model_spread": -4.1,
-     "model_total": 226.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "UTA@GSW",
-     "matchup": "UTA @ GSW",
-     "model_spread": -4.6,
-     "model_total": 223.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "MIN@POR",
-     "matchup": "MIN @ POR",
-     "model_spread": -1.2,
-     "model_total": 224.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Brayden Burries",
-     "stat": "PRA",
-     "model": 27.1,
-     "dk": 20.5,
-     "edge": 6.6
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "stat": "PRA",
-     "model": 28.0,
-     "dk": 21.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PR",
-     "model": 24.0,
-     "dk": 17.5,
-     "edge": 6.5
-    },
-    {
-     "player": "De'Aaron Fox",
-     "stat": "PRA",
-     "model": 16.2,
-     "dk": 22.5,
-     "edge": -6.3
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PA",
-     "model": 33.5,
-     "dk": 27.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PR",
-     "model": 32.3,
-     "dk": 26.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PR",
-     "model": 38.2,
-     "dk": 32.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PTS",
-     "model": 26.2,
-     "dk": 20.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PTS",
-     "model": 28.0,
-     "dk": 22.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PRA",
-     "model": 40.0,
-     "dk": 34.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PRA",
-     "model": 40.0,
-     "dk": 34.5,
-     "edge": 5.5
-    },
-    {
-     "player": "De'Aaron Fox",
-     "stat": "PA",
-     "model": 13.0,
-     "dk": 18.5,
-     "edge": -5.5
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PTS",
-     "model": 36.9,
-     "dk": 31.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PRA",
-     "model": 36.9,
-     "dk": 31.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PA",
-     "model": 29.8,
-     "dk": 24.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PA",
-     "model": 30.8,
-     "dk": 25.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PA",
-     "model": 19.7,
-     "dk": 14.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "stat": "PA",
-     "model": 18.6,
-     "dk": 13.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PTS",
-     "model": 16.5,
-     "dk": 11.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "stat": "PR",
-     "model": 23.4,
-     "dk": 18.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PTS",
-     "model": 26.3,
-     "dk": 21.5,
-     "edge": 4.8
-    },
-    {
-     "player": "De'Aaron Fox",
-     "stat": "PR",
-     "model": 11.8,
-     "dk": 16.5,
-     "edge": -4.7
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PA",
-     "model": 43.1,
-     "dk": 38.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "stat": "PTS",
-     "model": 14.0,
-     "dk": 9.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PRA",
-     "model": 47.0,
-     "dk": 42.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Brandon Miller",
-     "stat": "PRA",
-     "model": 24.1,
-     "dk": 28.5,
-     "edge": -4.4
-    },
-    {
-     "player": "Shai Gilgeous-Alexander",
-     "stat": "PR",
-     "model": 40.9,
-     "dk": 36.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PR",
-     "model": 32.9,
-     "dk": 28.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PR",
-     "model": 27.9,
-     "dk": 23.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Zaccharie Risacher",
-     "stat": "PR",
-     "model": 18.7,
-     "dk": 14.5,
-     "edge": 4.2
-    }
-   ]
-  },
   {
    "timestamp": "2026-11-30T14:00",
    "games": [
@@ -20259,6 +19930,116 @@
      "model_total": 225.7,
      "dk_spread": "+9.5",
      "dk_total": 220.5
+    }
+   ],
+   "props": []
+  },
+  {
+   "timestamp": "2026-12-09T14:00",
+   "games": [
+    {
+     "id": "NYK@CHA",
+     "matchup": "NYK @ CHA",
+     "model_spread": 1.7,
+     "model_total": 217.5,
+     "dk_spread": "+5.5",
+     "dk_total": 207.5
+    },
+    {
+     "id": "CHI@ORL",
+     "matchup": "CHI @ ORL",
+     "model_spread": -4.1,
+     "model_total": 226.4,
+     "dk_spread": "-8.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "IND@WAS",
+     "matchup": "IND @ WAS",
+     "model_spread": -0.5,
+     "model_total": 226.7,
+     "dk_spread": "+4.5",
+     "dk_total": 232.5
+    },
+    {
+     "id": "DET@PHI",
+     "matchup": "DET @ PHI",
+     "model_spread": -1.1,
+     "model_total": 221.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "NOP@BKN",
+     "matchup": "NOP @ BKN",
+     "model_spread": -2.5,
+     "model_total": 229.9,
+     "dk_spread": "-1.5",
+     "dk_total": 231.5
+    },
+    {
+     "id": "CLE@MIA",
+     "matchup": "CLE @ MIA",
+     "model_spread": -2.6,
+     "model_total": 232.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "TOR@MIL",
+     "matchup": "TOR @ MIL",
+     "model_spread": 1.7,
+     "model_total": 226.6,
+     "dk_spread": "+6.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "POR@DAL",
+     "matchup": "POR @ DAL",
+     "model_spread": 0.0,
+     "model_total": 224.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "OKC@PHX",
+     "matchup": "OKC @ PHX",
+     "model_spread": -1.1,
+     "model_total": 225.0,
+     "dk_spread": "+2.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "DEN@GSW",
+     "matchup": "DEN @ GSW",
+     "model_spread": -2.1,
+     "model_total": 225.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "UTA@LAL",
+     "matchup": "UTA @ LAL",
+     "model_spread": -6.4,
+     "model_total": 226.3,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIN@SAC",
+     "matchup": "MIN @ SAC",
+     "model_spread": 6.0,
+     "model_total": 223.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "HOU@LAC",
+     "matchup": "HOU @ LAC",
+     "model_spread": 3.2,
+     "model_total": 225.7,
+     "dk_spread": "+9.5",
+     "dk_total": 221.5
     }
    ],
    "props": []
@@ -45190,42 +44971,42 @@
   "positive": 0,
   "top_win": null,
   "trust": {
-   "s": 0.06842565844959088,
-   "n": 63,
-   "w": 31,
-   "raw": 77.6
+   "s": 0.0892825205511006,
+   "n": 64,
+   "w": 32,
+   "raw": 77.4
   },
   "brain": {
-   "n": 8764,
-   "updated": "2026-12-09 10:01 AM ET",
+   "n": 8855,
+   "updated": "2026-12-09 02:00 PM ET",
    "active": true,
    "recent": {
-    "n": 3309,
+    "n": 3400,
     "said": 50.7,
-    "hit": 51.8
+    "hit": 51.7
    },
    "weights": {
-    "base": -0.184,
-    "price odds": 1.041,
-    "model edge (main lines)": 0.028,
-    "recent hit rate vs price (main lines)": -0.253,
-    "under": 0.129,
+    "base": -0.179,
+    "price odds": 1.033,
+    "model edge (main lines)": 0.021,
+    "recent hit rate vs price (main lines)": -0.229,
+    "under": 0.123,
     "alt line": -0.062,
-    "combo stat": 0.002,
-    "minutes trend": -0.133,
-    "model edge (alt lines)": 0.131,
-    "recent hit rate vs price (alt lines)": 0.017,
-    "price odds (alt lines)": 0.026,
-    "game line": 0.069,
-    "usage trend": -0.009,
-    "starter shift": 0.028,
-    "market fair vs price": 1.032,
-    "chance trend": -0.025
+    "combo stat": 0.001,
+    "minutes trend": -0.108,
+    "model edge (alt lines)": 0.142,
+    "recent hit rate vs price (alt lines)": 0.02,
+    "price odds (alt lines)": 0.023,
+    "game line": 0.056,
+    "usage trend": -0.055,
+    "starter shift": 0.021,
+    "market fair vs price": 1.044,
+    "chance trend": -0.008
    },
    "by_kind": {
-    "main": 6712,
-    "alt": 1697,
-    "game": 355
+    "main": 6765,
+    "alt": 1733,
+    "game": 357
    }
   },
   "note": "Nothing on today's board passed the filters, so no pick today."
@@ -46380,7 +46161,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/09 10:00 AM ET",
+  "updated": "12/09 02:00 PM ET",
   "games": 342,
   "learn": {
    "tip_first": 0.613,
@@ -63293,78 +63074,78 @@
    ],
    [
     7.4,
-    4.8
+    4.7
    ],
    [
     12.3,
-    8.8
+    8.6
    ],
    [
     19.9,
-    13.8
+    13.6
    ],
    [
     27.4,
-    22.1
+    21.9
    ],
    [
     32.6,
-    27.2
+    26.4
    ],
    [
     37.3,
-    27.3
+    27.1
    ],
    [
     42.3,
-    31.0
+    31.3
    ],
    [
     47.5,
-    39.4
+    39.3
    ],
    [
     52.5,
-    44.8
+    44.6
    ],
    [
-    57.2,
-    47.5
+    57.3,
+    47.8
    ],
    [
-    62.3,
-    49.2
+    62.4,
+    48.9
    ],
    [
     67.8,
-    63.6
+    63.4
    ],
    [
     72.5,
-    65.1
+    65.6
    ],
    [
-    77.4,
-    69.6
+    77.3,
+    69.5
    ],
    [
     82.4,
-    75.3
+    75.2
    ],
    [
-    87.5,
-    78.7
+    87.4,
+    78.5
    ],
    [
     92.3,
-    87.9
+    87.6
    ],
    [
     96.5,
     95.2
    ]
   ],
-  "alt_n": 3569
+  "alt_n": 3641
  },
  "clv": {
   "potd": {
@@ -63388,9 +63169,9 @@
  },
  "credits": {
   "limit": 250,
-  "used_today": 4,
-  "remaining": 16392,
-  "allowed_now": 186,
+  "used_today": 7,
+  "remaining": 16361,
+  "allowed_now": 183,
   "skipped": [],
   "slot": "morning",
   "calls": [
@@ -63408,9 +63189,24 @@
     "time": "10:01 AM",
     "call": "championship odds",
     "cost": 1
+   },
+   {
+    "time": "02:00 PM",
+    "call": "balance check",
+    "cost": 0
+   },
+   {
+    "time": "02:00 PM",
+    "call": "game lines",
+    "cost": 3
    }
   ],
   "history": [
+   {
+    "date": "2026-12-09",
+    "used": 4,
+    "limit": 250
+   },
    {
     "date": "2026-12-08",
     "used": 101,
@@ -63475,15 +63271,10 @@
     "date": "2026-11-26",
     "used": 10,
     "limit": 250
-   },
-   {
-    "date": "2026-11-25",
-    "used": 269,
-    "limit": 250
    }
   ],
   "days_to_reset": 26,
-  "month_used": 561,
+  "month_used": 564,
   "month_limit": 5500
  },
  "futures": {
@@ -63677,11 +63468,11 @@
   "summary": {
    "All": {
     "Model bet": {
-     "bets": 7336,
+     "bets": 7341,
      "won": 3560,
      "lost": 3677,
      "push": 90,
-     "pending": 9,
+     "pending": 14,
      "units": -616.38
     },
     "Pick of the Day": {
@@ -63719,11 +63510,11 @@
    },
    "2026-12": {
     "Model bet": {
-     "bets": 1311,
+     "bets": 1316,
      "won": 661,
      "lost": 633,
      "push": 8,
-     "pending": 9,
+     "pending": 14,
      "units": -57.4
     },
     "Pick of the Day": {
@@ -63817,7 +63608,7 @@
     "stat": "Spread",
     "dir": "Cover",
     "line": 5.5,
-    "price": -105,
+    "price": -115,
     "model": -1.7,
     "edge": 3.8,
     "confidence": null,
@@ -63838,16 +63629,16 @@
     "game": "NYK @ CHA",
     "market": "Total",
     "type": "Total",
-    "pick": "Over 206.5",
+    "pick": "Over 207.5",
     "player": null,
     "team": null,
     "opp": null,
     "stat": "Total",
     "dir": "Over",
-    "line": 206.5,
-    "price": -110,
+    "line": 207.5,
+    "price": -109,
     "model": 217.5,
-    "edge": 11.0,
+    "edge": 10.0,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -63857,7 +63648,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 217.5 vs DraftKings 206.5 (edge 11.0)"
+    "why": "Model 217.5 vs DraftKings 207.5 (edge 10.0)"
    },
    {
     "id": "model|2026-12-10|IND @ WAS|Spread",
@@ -63873,7 +63664,7 @@
     "stat": "Spread",
     "dir": "Cover",
     "line": 4.5,
-    "price": -110,
+    "price": -103,
     "model": 0.5,
     "edge": 5.0,
     "confidence": null,
@@ -63894,16 +63685,16 @@
     "game": "IND @ WAS",
     "market": "Total",
     "type": "Total",
-    "pick": "Under 231.5",
+    "pick": "Under 232.5",
     "player": null,
     "team": null,
     "opp": null,
     "stat": "Total",
     "dir": "Under",
-    "line": 231.5,
+    "line": 232.5,
     "price": -110,
     "model": 226.7,
-    "edge": -4.8,
+    "edge": -5.8,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -63913,7 +63704,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 226.7 vs DraftKings 231.5 (edge -4.8)"
+    "why": "Model 226.7 vs DraftKings 232.5 (edge -5.8)"
    },
    {
     "id": "model|2026-12-10|NOP @ BKN|Spread",
@@ -63985,7 +63776,7 @@
     "stat": "Total",
     "dir": "Over",
     "line": 221.5,
-    "price": -110,
+    "price": -114,
     "model": 225.0,
     "edge": 3.5,
     "confidence": null,
@@ -64034,16 +63825,16 @@
     "game": "HOU @ LAC",
     "market": "Total",
     "type": "Total",
-    "pick": "Over 220.5",
+    "pick": "Over 221.5",
     "player": null,
     "team": null,
     "opp": null,
     "stat": "Total",
     "dir": "Over",
-    "line": 220.5,
-    "price": -110,
+    "line": 221.5,
+    "price": -113,
     "model": 225.7,
-    "edge": 5.2,
+    "edge": 4.2,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -64053,7 +63844,147 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 225.7 vs DraftKings 220.5 (edge 5.2)"
+    "why": "Model 225.7 vs DraftKings 221.5 (edge 4.2)"
+   },
+   {
+    "id": "model|2026-12-10|CHI @ ORL|Spread",
+    "source": "Model bet",
+    "date": "2026-12-10",
+    "game": "CHI @ ORL",
+    "market": "Spread",
+    "type": "Spread",
+    "pick": "CHI +8.5",
+    "player": null,
+    "team": "CHI",
+    "opp": "ORL",
+    "stat": "Spread",
+    "dir": "Cover",
+    "line": 8.5,
+    "price": -106,
+    "model": -4.1,
+    "edge": -4.4,
+    "confidence": null,
+    "win_chance": null,
+    "price_book": null,
+    "fair": null,
+    "sig": null,
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model -4.1 vs DraftKings 8.5 (edge -4.4)"
+   },
+   {
+    "id": "model|2026-12-10|CHI @ ORL|Total",
+    "source": "Model bet",
+    "date": "2026-12-10",
+    "game": "CHI @ ORL",
+    "market": "Total",
+    "type": "Total",
+    "pick": "Over 221.5",
+    "player": null,
+    "team": null,
+    "opp": null,
+    "stat": "Total",
+    "dir": "Over",
+    "line": 221.5,
+    "price": -110,
+    "model": 226.4,
+    "edge": 4.9,
+    "confidence": null,
+    "win_chance": null,
+    "price_book": null,
+    "fair": null,
+    "sig": null,
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 226.4 vs DraftKings 221.5 (edge 4.9)"
+   },
+   {
+    "id": "model|2026-12-10|NOP @ BKN|Total",
+    "source": "Model bet",
+    "date": "2026-12-10",
+    "game": "NOP @ BKN",
+    "market": "Total",
+    "type": "Total",
+    "pick": "Under 231.5",
+    "player": null,
+    "team": null,
+    "opp": null,
+    "stat": "Total",
+    "dir": "Under",
+    "line": 231.5,
+    "price": -114,
+    "model": 229.9,
+    "edge": -1.6,
+    "confidence": null,
+    "win_chance": null,
+    "price_book": null,
+    "fair": null,
+    "sig": null,
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 229.9 vs DraftKings 231.5 (edge -1.6)"
+   },
+   {
+    "id": "model|2026-12-10|TOR @ MIL|Spread",
+    "source": "Model bet",
+    "date": "2026-12-10",
+    "game": "TOR @ MIL",
+    "market": "Spread",
+    "type": "Spread",
+    "pick": "MIL +6.5",
+    "player": null,
+    "team": "MIL",
+    "opp": "TOR",
+    "stat": "Spread",
+    "dir": "Cover",
+    "line": 6.5,
+    "price": -105,
+    "model": -1.7,
+    "edge": 4.8,
+    "confidence": null,
+    "win_chance": null,
+    "price_book": null,
+    "fair": null,
+    "sig": null,
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model -1.7 vs DraftKings 6.5 (edge 4.8)"
+   },
+   {
+    "id": "model|2026-12-10|TOR @ MIL|Total",
+    "source": "Model bet",
+    "date": "2026-12-10",
+    "game": "TOR @ MIL",
+    "market": "Total",
+    "type": "Total",
+    "pick": "Over 224.5",
+    "player": null,
+    "team": null,
+    "opp": null,
+    "stat": "Total",
+    "dir": "Over",
+    "line": 224.5,
+    "price": -110,
+    "model": 226.6,
+    "edge": 2.1,
+    "confidence": null,
+    "win_chance": null,
+    "price_book": null,
+    "fair": null,
+    "sig": null,
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 226.6 vs DraftKings 224.5 (edge 2.1)"
    },
    {
     "id": "potd|2026-12-08",
@@ -75208,146 +75139,6 @@
     "actual": "4 PR",
     "units": -1.0,
     "why": "Model 22.8 vs DraftKings 18.5 (edge 4.3)",
-    "fair": null,
-    "sig": null
-   },
-   {
-    "id": "model|2026-12-06|MIL @ UTA|Jaxson Hayes|PR",
-    "source": "Model bet",
-    "date": "2026-12-06",
-    "game": "MIL @ UTA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Jaxson Hayes Over 15.5 PR",
-    "player": "Jaxson Hayes",
-    "team": "UTA",
-    "opp": "MIL",
-    "stat": "PR",
-    "dir": "Over",
-    "line": 15.5,
-    "price": -106,
-    "model": 19.8,
-    "edge": 4.3,
-    "confidence": 76.2,
-    "win_chance": 51.9,
-    "price_book": "draftkings",
-    "result": "W",
-    "status": "Won",
-    "actual": "27 PR",
-    "units": 0.94,
-    "why": "Model 19.8 vs DraftKings 15.5 (edge 4.3)",
-    "fair": null,
-    "sig": null
-   },
-   {
-    "id": "model|2026-12-06|MIL @ UTA|Ousmane Dieng|PR",
-    "source": "Model bet",
-    "date": "2026-12-06",
-    "game": "MIL @ UTA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Ousmane Dieng Over 10.5 PR",
-    "player": "Ousmane Dieng",
-    "team": "MIL",
-    "opp": "UTA",
-    "stat": "PR",
-    "dir": "Over",
-    "line": 10.5,
-    "price": -116,
-    "model": 11.8,
-    "edge": 1.3,
-    "confidence": 50.5,
-    "win_chance": 48.9,
-    "price_book": "draftkings",
-    "result": "W",
-    "status": "Won",
-    "actual": "15 PR",
-    "units": 0.86,
-    "why": "Model 11.8 vs DraftKings 10.5 (edge 1.3)",
-    "fair": null,
-    "sig": null
-   },
-   {
-    "id": "model|2026-12-06|MIL @ UTA|Josh Okogie|PR",
-    "source": "Model bet",
-    "date": "2026-12-06",
-    "game": "MIL @ UTA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Josh Okogie Under 7.5 PR",
-    "player": "Josh Okogie",
-    "team": "UTA",
-    "opp": "MIL",
-    "stat": "PR",
-    "dir": "Under",
-    "line": 7.5,
-    "price": -110,
-    "model": 6.5,
-    "edge": -1.0,
-    "confidence": 55.2,
-    "win_chance": 49.8,
-    "price_book": "draftkings",
-    "result": "W",
-    "status": "Won",
-    "actual": "2 PR",
-    "units": 0.91,
-    "why": "Model 6.5 vs DraftKings 7.5 (edge -1.0)",
-    "fair": null,
-    "sig": null
-   },
-   {
-    "id": "model|2026-12-06|MIL @ UTA|Tyler Herro|PRA",
-    "source": "Model bet",
-    "date": "2026-12-06",
-    "game": "MIL @ UTA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Tyler Herro Over 32.5 PRA",
-    "player": "Tyler Herro",
-    "team": "MIL",
-    "opp": "UTA",
-    "stat": "PRA",
-    "dir": "Over",
-    "line": 32.5,
-    "price": -112,
-    "model": 35.2,
-    "edge": 2.7,
-    "confidence": 34.2,
-    "win_chance": 49.4,
-    "price_book": "draftkings",
-    "result": "L",
-    "status": "Lost",
-    "actual": "27 PRA",
-    "units": -1.0,
-    "why": "Model 35.2 vs DraftKings 32.5 (edge 2.7)",
-    "fair": null,
-    "sig": null
-   },
-   {
-    "id": "model|2026-12-06|MIL @ UTA|Ace Bailey|PRA",
-    "source": "Model bet",
-    "date": "2026-12-06",
-    "game": "MIL @ UTA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Ace Bailey Over 22.5 PRA",
-    "player": "Ace Bailey",
-    "team": "UTA",
-    "opp": "MIL",
-    "stat": "PRA",
-    "dir": "Over",
-    "line": 22.5,
-    "price": -126,
-    "model": 27.7,
-    "edge": 5.2,
-    "confidence": 77.3,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "result": "W",
-    "status": "Won",
-    "actual": "30 PRA",
-    "units": 0.79,
-    "why": "Model 27.7 vs DraftKings 22.5 (edge 5.2)",
     "fair": null,
     "sig": null
    },

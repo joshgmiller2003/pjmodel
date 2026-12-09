@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "used_today": 4,
+ "used_today": 7,
  "calls": [
   {
    "time": "10:01 AM",
@@ -16,13 +16,23 @@
    "time": "10:01 AM",
    "call": "championship odds",
    "cost": 1
+  },
+  {
+   "time": "02:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "02:00 PM",
+   "call": "game lines",
+   "cost": 3
   }
  ],
- "remaining": 16392,
+ "remaining": 16361,
  "history": [
   {
    "date": "2026-12-09",
-   "used": 4,
+   "used": 7,
    "limit": 250
   },
   {
@@ -204,6 +214,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 26,
- "month_used": 561,
+ "month_used": 564,
  "month_limit": 5500
 }
