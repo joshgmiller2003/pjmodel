@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "used_today": 7,
+ "used_today": 10,
  "calls": [
   {
    "time": "10:01 AM",
@@ -26,13 +26,23 @@
    "time": "02:00 PM",
    "call": "game lines",
    "cost": 3
+  },
+  {
+   "time": "05:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "game lines",
+   "cost": 3
   }
  ],
- "remaining": 16361,
+ "remaining": 16358,
  "history": [
   {
    "date": "2026-12-09",
-   "used": 7,
+   "used": 10,
    "limit": 250
   },
   {
@@ -214,6 +224,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 26,
- "month_used": 564,
+ "month_used": 567,
  "month_limit": 5500
 }
