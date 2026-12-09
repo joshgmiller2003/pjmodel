@@ -2,7 +2,7 @@
  "start": 10,
  "goal": 1000,
  "attempt": 16,
- "bankroll": 32.44,
+ "bankroll": 48.66,
  "steps": [
   {
    "type": "Prop",
@@ -100,8 +100,14 @@
     "line": 0.0,
     "price": 2.2,
     "beat": true,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "W",
+   "actual": "0 3PM",
+   "units": 0.5,
+   "graded_at": "2026-12-09 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 48.66
   },
   {
    "type": "Prop",

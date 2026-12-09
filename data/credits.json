@@ -1,6 +1,6 @@
 {
- "date": "2026-12-08",
- "used_today": 101,
+ "date": "2026-12-09",
+ "used_today": 4,
  "calls": [
   {
    "time": "10:01 AM",
@@ -14,147 +14,17 @@
   },
   {
    "time": "10:01 AM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "10:01 AM",
-   "call": "props BOS@ATL",
-   "cost": 8
-  },
-  {
-   "time": "10:01 AM",
-   "call": "props SAS@MEM",
-   "cost": 8
-  },
-  {
-   "time": "10:01 AM",
    "call": "championship odds",
    "cost": 1
-  },
-  {
-   "time": "10:01 AM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "10:01 AM",
-   "call": "alt lines BOS@ATL",
-   "cost": 4
-  },
-  {
-   "time": "10:01 AM",
-   "call": "alt lines SAS@MEM",
-   "cost": 4
-  },
-  {
-   "time": "01:09 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "01:09 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "01:09 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "01:09 PM",
-   "call": "props BOS@ATL",
-   "cost": 8
-  },
-  {
-   "time": "01:09 PM",
-   "call": "props SAS@MEM",
-   "cost": 8
-  },
-  {
-   "time": "01:09 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "01:09 PM",
-   "call": "alt lines BOS@ATL",
-   "cost": 4
-  },
-  {
-   "time": "01:09 PM",
-   "call": "alt lines SAS@MEM",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props BOS@ATL",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props SAS@MEM",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines BOS@ATL",
-   "cost": 4
-  },
-  {
-   "time": "02:00 PM",
-   "call": "alt lines SAS@MEM",
-   "cost": 4
-  },
-  {
-   "time": "05:01 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "05:01 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "05:01 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "05:01 PM",
-   "call": "props BOS@ATL",
-   "cost": 8
-  },
-  {
-   "time": "05:01 PM",
-   "call": "props SAS@MEM",
-   "cost": 8
   }
  ],
- "remaining": 16420,
+ "remaining": 16392,
  "history": [
+  {
+   "date": "2026-12-09",
+   "used": 4,
+   "limit": 250
+  },
   {
    "date": "2026-12-08",
    "used": 101,
@@ -333,7 +203,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 27,
- "month_used": 557,
+ "days_to_reset": 26,
+ "month_used": 561,
  "month_limit": 5500
 }
