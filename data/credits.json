@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "used_today": 10,
+ "date": "2026-12-10",
+ "used_today": 120,
  "calls": [
   {
    "time": "10:01 AM",
@@ -14,32 +14,107 @@
   },
   {
    "time": "10:01 AM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props NYK@CHA",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props CHI@ORL",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props IND@WAS",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props DET@PHI",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props NOP@BKN",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props CLE@MIA",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props TOR@MIL",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props POR@DAL",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props OKC@PHX",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props DEN@GSW",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props UTA@LAL",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props MIN@SAC",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props HOU@LAC",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
    "call": "championship odds",
    "cost": 1
   },
   {
-   "time": "02:00 PM",
-   "call": "balance check",
+   "time": "10:01 AM",
+   "call": "event list",
    "cost": 0
   },
   {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
+   "time": "10:01 AM",
+   "call": "alt lines DET@PHI",
+   "cost": 4
   },
   {
-   "time": "05:00 PM",
-   "call": "balance check",
-   "cost": 0
+   "time": "10:01 AM",
+   "call": "alt lines UTA@LAL",
+   "cost": 4
   },
   {
-   "time": "05:00 PM",
-   "call": "game lines",
-   "cost": 3
+   "time": "10:01 AM",
+   "call": "alt lines POR@DAL",
+   "cost": 4
   }
  ],
- "remaining": 16358,
+ "remaining": 16110,
  "history": [
+  {
+   "date": "2026-12-10",
+   "used": 120,
+   "limit": 250
+  },
   {
    "date": "2026-12-09",
    "used": 10,
@@ -223,7 +298,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 26,
- "month_used": 567,
+ "days_to_reset": 25,
+ "month_used": 687,
  "month_limit": 5500
 }

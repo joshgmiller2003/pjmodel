@@ -6,6 +6,143 @@
  "steps": [
   {
    "type": "Parlay",
+   "label": "Ausar Thompson 8+ PTS + Deni Avdija 6+ REB",
+   "game": "DET@PHI / POR@DAL",
+   "eid": "401938680",
+   "time": "7:00 PM ET",
+   "home": "PHI",
+   "away": "DET",
+   "side": null,
+   "line": null,
+   "price": -189,
+   "reasons": [
+    "Leg 1: Ausar Thompson 8+ PTS (-584): 88.9% to win. Alt line 8+ PTS at -584: our chance 88.9% vs the book's 85.4% (+4.1% expected value)",
+    "Leg 2: Deni Avdija 6+ REB (-328): 77% to win. Alt line 6+ REB at -328: our chance 77% vs the book's 76.6% (+0.5% expected value)"
+   ],
+   "p_win": 68.5,
+   "p_model": 68.5,
+   "ev": 4.6,
+   "score": 77.0,
+   "legs": [
+    {
+     "type": "Prop",
+     "label": "Ausar Thompson 8+ PTS",
+     "game": "DET@PHI",
+     "eid": "401938680",
+     "time": "7:00 PM ET",
+     "home": "PHI",
+     "away": "DET",
+     "side": "Over",
+     "line": 7.5,
+     "price": -584,
+     "model": 13.6,
+     "chart": {
+      "vals": [
+       14.0,
+       10.0,
+       13.0,
+       18.0,
+       6.0,
+       12.0,
+       11.0,
+       10.0,
+       11.0,
+       18.0
+      ],
+      "line": 7.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "SAS",
+       "NOP",
+       "TOR",
+       "ATL",
+       "ORL",
+       "MIL",
+       "ORL",
+       "DEN",
+       "MEM",
+       "BOS"
+      ]
+     },
+     "reasons": [
+      "Alt line 8+ PTS at -584: our chance 88.9% vs the book's 85.4% (+4.1% expected value)",
+      "Cleared 8+ in 13 of his last 15 games",
+      "We project 13.6 PTS (DraftKings main line 12.5)"
+     ],
+     "p_win": 88.9,
+     "p_model": 88.9,
+     "ev": 4.1,
+     "score": 88.9,
+     "player": "Ausar Thompson",
+     "team": "DET",
+     "stat": "PTS"
+    },
+    {
+     "type": "Prop",
+     "label": "Deni Avdija 6+ REB",
+     "game": "POR@DAL",
+     "eid": "401938765",
+     "time": "8:00 PM ET",
+     "home": "DAL",
+     "away": "POR",
+     "side": "Over",
+     "line": 5.5,
+     "price": -328,
+     "model": 8.8,
+     "chart": {
+      "vals": [
+       6.0,
+       8.0,
+       9.0,
+       3.0,
+       12.0,
+       7.0,
+       7.0,
+       15.0,
+       8.0,
+       9.0
+      ],
+      "line": 5.5,
+      "side": "Over",
+      "label": "REB",
+      "opps": [
+       "SAC",
+       "MIN",
+       "NYK",
+       "PHI",
+       "SAS",
+       "GSW",
+       "NOP",
+       "MIN",
+       "UTA",
+       "MEM"
+      ]
+     },
+     "reasons": [
+      "Alt line 6+ REB at -328: our chance 77% vs the book's 76.6% (+0.5% expected value)",
+      "Cleared 6+ in 12 of his last 15 games",
+      "We project 8.8 REB (DraftKings main line 7.5)"
+     ],
+     "p_win": 77.0,
+     "p_model": 77.0,
+     "ev": 0.5,
+     "score": 77.0,
+     "player": "Deni Avdija",
+     "team": "POR",
+     "stat": "REB"
+    }
+   ],
+   "date": "2026-12-10",
+   "attempt": 7,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.29,
+   "picked_at": "2026-12-10 10:00 AM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 68% to hit by our numbers (68% trusting only half our edge) at -189. The most likely winner on today's alt lines at a ladder price"
+  },
+  {
+   "type": "Parlay",
    "label": "Davion Mitchell 10+ PTS + Ryan Kalkbrenner 3+ REB",
    "game": "MIA@IND / CHA@TOR",
    "eid": "401937103",
@@ -3255,5 +3392,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": null
+ "attempt_started": "2026-12-10"
 }

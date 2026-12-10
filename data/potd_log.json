@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-10",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "REB",
+   "side": "Over",
+   "line": 2.5,
+   "price": -227,
+   "p_model": 72.3,
+   "alt_hit": [
+    13,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.058,
+   "role": 0,
+   "eid": "401938765",
+   "game": "POR@DAL",
+   "time": "8:00 PM ET",
+   "home": "DAL",
+   "away": "POR",
+   "model": 4.1,
+   "edge": 1.6,
+   "label": "Sidy Cissoko 3+ REB",
+   "hits": {
+    "l15": [
+     13,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     5.0,
+     5.0,
+     2.0,
+     4.0,
+     4.0,
+     3.0,
+     6.0,
+     3.0,
+     4.0,
+     4.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "MIN",
+     "MIL",
+     "NYK",
+     "PHI",
+     "SAS",
+     "GSW",
+     "NOP",
+     "MIN",
+     "UTA",
+     "MEM"
+    ]
+   },
+   "p_fair": 69.5,
+   "p_adj": 0.6,
+   "learned": true,
+   "p_win": 70.1,
+   "ev": 1.0,
+   "score": 70.1,
+   "reasons": [
+    "Alt line 3+ REB at -227: 70.1% to hit (the market's main line across 8 books implies 69.5%, half trusted)",
+    "Confidence 70.1%: the market's fair chance is 69.5% (every book's price, cut removed, sharper books counted more), +0.6 points from what 8,855 graded bets have taught it. At -227 that's +1% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 3+ in 13 of his last 15 games",
+    "We project 4.1 REB (DraftKings main line 3.5)"
+   ],
+   "picked_at": "2026-12-10 10:00 AM ET",
+   "open_line": 2.5,
+   "open_price": -227,
+   "close_line": 3.5,
+   "close_price": -101,
+   "close_at": "2026-12-10 10:00 AM ET",
+   "clv": {
+    "line": 1.0,
+    "price": -19.2,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-08",
    "player": "Aaron Wiggins",
    "team": "ATL",
