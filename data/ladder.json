@@ -1,9 +1,107 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 16,
- "bankroll": 48.66,
+ "attempt": 17,
+ "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Payton Pritchard Over 2.5 REB",
+   "game": "SAS@BOS",
+   "eid": "401909456",
+   "time": "8:00 PM ET",
+   "home": "BOS",
+   "away": "SAS",
+   "side": "Over",
+   "line": 2.5,
+   "price": -160,
+   "model": 2.7,
+   "edge": 0.2,
+   "edge_pct": 8.0,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     1.0,
+     6.0,
+     1.0,
+     4.0,
+     3.0,
+     2.0,
+     1.0,
+     3.0,
+     1.0,
+     2.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "DEN",
+     "SAC",
+     "GSW",
+     "WAS",
+     "ATL",
+     "SAS",
+     "DAL",
+     "CHA",
+     "DET",
+     "ATL"
+    ]
+   },
+   "reasons": [
+    "Model projects 2.7 REB vs a line of 2.5 (+0.2, 8% edge)",
+    "Went over the line in 4 of his last 10 games (1/5 in the last 5)",
+    "Averaging 1.8 over the last 5 and 2.7 over the last 15",
+    "Minutes steady: 29 per game over the last 5 (29 over the last 15)",
+    "62.9 rebound chances a game over his last 10 (season 58.4); turns 5% into rebounds",
+    "Matchup vs SAS: +7.3% to his REB projection from their defense and pace (helps the over)",
+    "SAS ranks among the bottom-10 defenses for REB; he went over 2.5 in 7 of 12 games against that tier",
+    "Best price: -160 at Hard Rock (DraftKings -170; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 59.7,
+   "p_model": 50.6,
+   "ev": -3.0,
+   "score": 59.7,
+   "best": null,
+   "book": "hardrockbet",
+   "dk_price": -170,
+   "p_fair": 58.5,
+   "player": "Payton Pritchard",
+   "team": "BOS",
+   "stat": "REB",
+   "date": "2026-12-11",
+   "attempt": 17,
+   "day": 1,
+   "stake": 10,
+   "to_win": 6.25,
+   "picked_at": "2026-12-11 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 59.7% to win, -3% expected value (best price: Hard Rock -160, DraftKings -170)",
+   "open_line": 2.5,
+   "open_price": -160,
+   "close_line": 2.5,
+   "close_price": -170,
+   "close_at": "2026-12-11 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 1.4,
+    "beat": true,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Jonathan Kuminga Over 5.5 REB",
@@ -101,8 +199,14 @@
     "line": 0.0,
     "price": 6.5,
     "beat": true,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "L",
+   "actual": "4 REB",
+   "units": -1.0,
+   "graded_at": "2026-12-11 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -3370,6 +3474,14 @@
  ],
  "attempts": [
   {
+   "attempt": 16,
+   "start": "2026-12-06",
+   "end": "2026-12-10",
+   "days": 4,
+   "peak": 48.66,
+   "result": "Busted"
+  },
+  {
    "attempt": 15,
    "start": "2026-12-04",
    "end": "2026-12-05",
@@ -3490,5 +3602,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-06"
+ "attempt_started": "2026-12-11"
 }

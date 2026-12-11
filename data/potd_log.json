@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-11",
+   "player": "De'Aaron Fox",
+   "team": "SAS",
+   "stat": "REB",
+   "side": "Over",
+   "line": 2.5,
+   "price": -243,
+   "p_model": 67.2,
+   "alt_hit": [
+    10,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.125,
+   "role": 0,
+   "eid": "401909456",
+   "game": "SAS@BOS",
+   "time": "8:00 PM ET",
+   "home": "BOS",
+   "away": "SAS",
+   "model": 4.0,
+   "edge": 1.5,
+   "label": "De'Aaron Fox 3+ REB",
+   "hits": {
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     5.0,
+     2.0,
+     2.0,
+     2.0,
+     5.0,
+     0.0,
+     4.0,
+     3.0,
+     10.0,
+     4.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "GSW",
+     "DET",
+     "LAC",
+     "NOP",
+     "LAL",
+     "BOS",
+     "MIL",
+     "TOR",
+     "DAL",
+     "MEM"
+    ]
+   },
+   "p_fair": 70.8,
+   "p_adj": -0.7,
+   "learned": true,
+   "p_win": 70.2,
+   "ev": -0.9,
+   "score": 70.2,
+   "reasons": [
+    "Alt line 3+ REB at -243: 70.2% to hit (the market's main line across 8 books implies 70.8%, half trusted)",
+    "Confidence 70.2%: the market's fair chance is 70.8% (every book's price, cut removed, sharper books counted more), -0.7 points from what 8,933 graded bets have taught it. At -243 that's -0.9% expected value",
+    "No bet on today's board has value at its best price, so this is the highest win chance anyway",
+    "Cleared 3+ in 10 of his last 15 games",
+    "We project 4.0 REB (DraftKings main line 3.5)"
+   ],
+   "picked_at": "2026-12-11 10:00 AM ET",
+   "open_line": 2.5,
+   "open_price": -243,
+   "close_line": 3.5,
+   "close_price": -103,
+   "close_at": "2026-12-11 10:00 AM ET",
+   "clv": {
+    "line": 1.0,
+    "price": -20.1,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-10",
    "player": "Sidy Cissoko",
    "team": "POR",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-10 08:30 PM ET"
+   "locked_at": "2026-12-10 08:30 PM ET",
+   "result": "L",
+   "actual": "2 REB",
+   "units": -1.0,
+   "graded_at": "2026-12-11 10:00 AM ET"
   },
   {
    "type": "Prop",

@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 7,
- "bankroll": 10.0,
+ "bankroll": 15.29,
  "steps": [
   {
    "type": "Parlay",
@@ -134,7 +134,11 @@
      "score": 77.0,
      "player": "Deni Avdija",
      "team": "POR",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "W",
+     "actual": "9 REB",
+     "units": 0.3,
+     "graded_at": "2026-12-11 10:01 AM ET"
     }
    ],
    "date": "2026-12-10",
@@ -145,7 +149,12 @@
    "picked_at": "2026-12-10 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 68% to hit by our numbers (68% trusting only half our edge) at -189. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-10 10:00 AM ET",
-   "locked_at": "2026-12-10 08:30 PM ET"
+   "locked_at": "2026-12-10 08:30 PM ET",
+   "result": "W",
+   "actual": "Ausar Thompson 8+ PTS: 12 PTS \u2713 \u00b7 Deni Avdija 6+ REB: 9 REB \u2713",
+   "graded_at": "2026-12-11 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 15.29
   },
   {
    "type": "Parlay",
