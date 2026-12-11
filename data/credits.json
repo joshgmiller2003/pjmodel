@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "used_today": 31,
+ "used_today": 42,
  "calls": [
   {
    "time": "10:00 AM",
@@ -66,13 +66,33 @@
    "time": "02:01 PM",
    "call": "alt lines SAS@BOS",
    "cost": 4
+  },
+  {
+   "time": "05:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "05:00 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "props SAS@BOS",
+   "cost": 8
   }
  ],
- "remaining": 15561,
+ "remaining": 15470,
  "history": [
   {
    "date": "2026-12-11",
-   "used": 31,
+   "used": 42,
    "limit": 250
   },
   {
@@ -264,6 +284,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 24,
- "month_used": 793,
+ "month_used": 804,
  "month_limit": 5500
 }
