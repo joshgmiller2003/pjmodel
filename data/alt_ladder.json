@@ -5,6 +5,67 @@
  "bankroll": 15.29,
  "steps": [
   {
+   "type": "Prop",
+   "label": "Anthony Black 3+ AST",
+   "game": "ORL@PHI",
+   "eid": "401910092",
+   "time": "7:30 PM ET",
+   "home": "PHI",
+   "away": "ORL",
+   "side": "Over",
+   "line": 2.5,
+   "price": -198,
+   "model": 4.0,
+   "chart": {
+    "vals": [
+     5.0,
+     7.0,
+     6.0,
+     6.0,
+     2.0,
+     2.0,
+     5.0,
+     8.0,
+     3.0,
+     6.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "MIL",
+     "BOS",
+     "PHI",
+     "BKN",
+     "WAS",
+     "DET",
+     "DET",
+     "DAL",
+     "CLE",
+     "CHI"
+    ]
+   },
+   "reasons": [
+    "Alt line 3+ AST at -198: our chance 71.3% vs the book's 66.4% (+7.4% expected value)",
+    "Cleared 3+ in 13 of his last 15 games",
+    "We project 4.0 AST (DraftKings main line 3.5)"
+   ],
+   "p_win": 71.3,
+   "p_model": 71.3,
+   "ev": 7.4,
+   "score": 71.3,
+   "player": "Anthony Black",
+   "team": "ORL",
+   "stat": "AST",
+   "date": "2026-12-12",
+   "attempt": 7,
+   "day": 2,
+   "stake": 15.29,
+   "to_win": 7.72,
+   "picked_at": "2026-12-12 10:00 AM ET",
+   "why_ladder": "Single alt line: 71.3% to hit by our numbers (71% trusting only half our edge) at -198, +7.4% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
+  {
    "type": "Parlay",
    "label": "Ausar Thompson 8+ PTS + Deni Avdija 6+ REB",
    "game": "DET@PHI / POR@DAL",

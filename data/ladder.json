@@ -1,9 +1,105 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 17,
+ "attempt": 18,
  "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Onyeka Okongwu Over 1.5 3PM",
+   "game": "ATL@POR",
+   "eid": "401910097",
+   "time": "10:00 PM ET",
+   "home": "POR",
+   "away": "ATL",
+   "side": "Over",
+   "line": 1.5,
+   "price": -159,
+   "model": 1.9,
+   "edge": 0.4,
+   "edge_pct": 26.7,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     3.0,
+     5.0,
+     2.0,
+     1.0,
+     0.0,
+     2.0,
+     1.0,
+     1.0,
+     0.0,
+     5.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "3PM",
+    "opps": [
+     "MIL",
+     "OKC",
+     "CHA",
+     "DET",
+     "BOS",
+     "NYK",
+     "MIA",
+     "IND",
+     "PHI",
+     "BOS"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.9 3PM vs a line of 1.5 (+0.4, 27% edge)",
+    "Went over the line in 5 of his last 10 games (2/5 in the last 5)",
+    "Averaging 1.8 over the last 5 and 2.0 over the last 15",
+    "Minutes steady: 31 per game over the last 5 (32 over the last 15)",
+    "Matchup vs POR: -8.6% to his 3PM projection from their defense and pace (works against the over)",
+    "POR ranks among the top-10 defenses for 3PM; he went over 1.5 in 1 of 5 games against that tier",
+    "Teammate injury boost: Luguentz Dort out, +7.5% to his 3PM projection (extra minutes and usage)",
+    "Game script / rest: 3 days rest +1% (net +1%)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 61.5,
+   "p_model": 56.6,
+   "ev": 0.2,
+   "score": 61.5,
+   "best": null,
+   "p_fair": 60.1,
+   "player": "Onyeka Okongwu",
+   "team": "ATL",
+   "stat": "3PM",
+   "date": "2026-12-12",
+   "attempt": 18,
+   "day": 1,
+   "stake": 10,
+   "to_win": 6.29,
+   "picked_at": "2026-12-12 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 61.5% to win, +0.2% expected value",
+   "open_line": 1.5,
+   "open_price": -159,
+   "close_line": 1.5,
+   "close_price": -159,
+   "close_at": "2026-12-12 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Julian Champagnie Over 2.5 3PM",
@@ -103,7 +199,13 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-11 08:30 PM ET"
+   "locked_at": "2026-12-11 08:30 PM ET",
+   "result": "L",
+   "actual": "1 3PM",
+   "units": -1.0,
+   "graded_at": "2026-12-12 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -3477,6 +3579,14 @@
  ],
  "attempts": [
   {
+   "attempt": 17,
+   "start": "2026-12-11",
+   "end": "2026-12-11",
+   "days": 1,
+   "peak": 10,
+   "result": "Busted"
+  },
+  {
    "attempt": 16,
    "start": "2026-12-06",
    "end": "2026-12-10",
@@ -3605,5 +3715,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-11"
+ "attempt_started": "2026-12-12"
 }
