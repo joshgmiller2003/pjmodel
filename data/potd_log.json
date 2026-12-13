@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-13",
+   "player": "Jalen Green",
+   "team": "NOP",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 11.5,
+   "price": -247,
+   "p_model": 71.6,
+   "alt_hit": [
+    12,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.075,
+   "role": -1,
+   "eid": "401910103",
+   "game": "NOP@SAC",
+   "time": "9:00 PM ET",
+   "home": "SAC",
+   "away": "NOP",
+   "model": 15.6,
+   "edge": 4.1,
+   "label": "Jalen Green 12+ PTS",
+   "hits": {
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     16.0,
+     18.0,
+     14.0,
+     25.0,
+     16.0,
+     5.0,
+     15.0,
+     13.0,
+     19.0,
+     12.0
+    ],
+    "line": 11.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "DEN",
+     "SAC",
+     "UTA",
+     "NOP",
+     "HOU",
+     "DAL",
+     "UTA",
+     "LAC",
+     "GSW",
+     "BKN"
+    ]
+   },
+   "p_fair": 71.4,
+   "p_adj": 1.0,
+   "learned": true,
+   "p_win": 72.4,
+   "ev": 1.7,
+   "score": 72.4,
+   "reasons": [
+    "Alt line 12+ PTS at -247: 72.4% to hit (the market's main line across 7 books implies 71.4%, half trusted)",
+    "Confidence 72.4%: the market's fair chance is 71.4% (every book's price, cut removed, sharper books counted more), +1 points from what 9,452 graded bets have taught it. At -247 that's +1.7% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 12+ in 12 of his last 15 games",
+    "We project 15.6 PTS (DraftKings main line 14.5)"
+   ],
+   "picked_at": "2026-12-13 10:00 AM ET",
+   "open_line": 11.5,
+   "open_price": -247,
+   "close_line": 14.5,
+   "close_price": -112,
+   "close_at": "2026-12-13 10:00 AM ET",
+   "clv": {
+    "line": 3.0,
+    "price": -18.4,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-12",
    "player": "AJ Dybantsa",
    "team": "WAS",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-12 08:30 PM ET"
+   "locked_at": "2026-12-12 08:30 PM ET",
+   "result": "L",
+   "actual": "12 PTS",
+   "units": -1.0,
+   "graded_at": "2026-12-13 10:01 AM ET"
   },
   {
    "type": "Prop",

@@ -2,8 +2,69 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 7,
- "bankroll": 15.29,
+ "bankroll": 22.97,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Jabari Smith Jr 12+ PTS",
+   "game": "HOU@CHI",
+   "eid": "401910101",
+   "time": "6:00 PM ET",
+   "home": "CHI",
+   "away": "HOU",
+   "side": "Over",
+   "line": 11.5,
+   "price": -188,
+   "model": 15.4,
+   "chart": {
+    "vals": [
+     12.0,
+     17.0,
+     21.0,
+     13.0,
+     13.0,
+     17.0,
+     18.0,
+     14.0,
+     20.0,
+     17.0
+    ],
+    "line": 11.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "MIA",
+     "IND",
+     "DEN",
+     "LAC",
+     "PHX",
+     "PHI",
+     "LAL",
+     "TOR",
+     "PHX",
+     "LAC"
+    ]
+   },
+   "reasons": [
+    "Alt line 12+ PTS at -188: our chance 76.6% vs the book's 65.3% (+17.4% expected value)",
+    "Cleared 12+ in 13 of his last 15 games",
+    "We project 15.4 PTS (DraftKings main line 13.5)"
+   ],
+   "p_win": 76.6,
+   "p_model": 76.6,
+   "ev": 17.4,
+   "score": 76.6,
+   "player": "Jabari Smith Jr",
+   "team": "HOU",
+   "stat": "PTS",
+   "date": "2026-12-13",
+   "attempt": 7,
+   "day": 3,
+   "stake": 22.97,
+   "to_win": 12.22,
+   "picked_at": "2026-12-13 10:00 AM ET",
+   "why_ladder": "Single alt line: 76.6% to hit by our numbers (77% trusting only half our edge) at -188, +17.4% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Desmond Bane 12+ PTS + Charles Bassey 8+ PTS",
@@ -76,7 +137,11 @@
      "score": 86.2,
      "player": "Desmond Bane",
      "team": "ORL",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "20 PTS",
+     "units": 0.2,
+     "graded_at": "2026-12-13 10:01 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +195,11 @@
      "score": 80.5,
      "player": "Charles Bassey",
      "team": "GSW",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "12 PTS",
+     "units": 0.25,
+     "graded_at": "2026-12-13 10:01 AM ET"
     }
    ],
    "date": "2026-12-12",
@@ -141,7 +210,12 @@
    "picked_at": "2026-12-12 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 69% to hit by our numbers (69% trusting only half our edge) at -199. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-12 02:00 PM ET",
-   "locked_at": "2026-12-12 08:30 PM ET"
+   "locked_at": "2026-12-12 08:30 PM ET",
+   "result": "W",
+   "actual": "Desmond Bane 12+ PTS: 20 PTS \u2713 \u00b7 Charles Bassey 8+ PTS: 12 PTS \u2713",
+   "graded_at": "2026-12-13 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 22.97
   },
   {
    "type": "Parlay",
