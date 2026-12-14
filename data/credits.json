@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "used_today": 203,
+ "used_today": 206,
  "calls": [
   {
    "time": "10:01 AM",
@@ -181,13 +181,28 @@
    "time": "02:01 PM",
    "call": "alt lines NYK@HOU",
    "cost": 4
+  },
+  {
+   "time": "05:00 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "05:00 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "05:00 PM",
+   "call": "event list",
+   "cost": 0
   }
  ],
- "remaining": 12893,
+ "remaining": 12876,
  "history": [
   {
    "date": "2026-12-14",
-   "used": 203,
+   "used": 206,
    "limit": 250
   },
   {
@@ -394,6 +409,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 21,
- "month_used": 1371,
+ "month_used": 1374,
  "month_limit": 5500
 }
