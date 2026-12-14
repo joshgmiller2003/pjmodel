@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:30:38Z",
+ "generated_at": "2026-12-14T02:30:36Z",
  "season": "2026-27",
  "games": [
   {
@@ -181,8 +181,8 @@
    "total_edge": 3.5,
    "note": "Model SAS -8.3, total 224; leans SAS vs the market spread.",
    "score": {
-    "away": 64,
-    "home": 52
+    "away": 97,
+    "home": 97
    }
   },
   {
@@ -207,14 +207,18 @@
     "over_px": -114,
     "under_px": -106
    },
-   "status": "Upcoming",
+   "status": "Live",
    "rest": {
     "away": 2,
     "home": 2
    },
    "spread_edge": 4.6,
    "total_edge": -0.8,
-   "note": "Model SAC -0.1, total 228.7; leans SAC vs the market spread."
+   "note": "Model SAC -0.1, total 228.7; leans SAC vs the market spread.",
+   "score": {
+    "away": 20,
+    "home": 20
+   }
   },
   {
    "id": "TOR@CHA",
@@ -87250,7 +87254,7 @@
    "game": "WAS@BOS"
   }
  ],
- "injuries_updated": "12/13 08:30 PM ET",
+ "injuries_updated": "12/13 09:30 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -89509,255 +89513,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-04T19:00",
-   "games": [
-    {
-     "id": "PHI@ATL",
-     "matchup": "PHI @ ATL",
-     "model_spread": -2.6,
-     "model_total": 226.0,
-     "dk_spread": "+1.5",
-     "dk_total": 226.5
-    },
-    {
-     "id": "SAS@DAL",
-     "matchup": "SAS @ DAL",
-     "model_spread": 1.8,
-     "model_total": 224.2,
-     "dk_spread": "+8.5",
-     "dk_total": 224.5
-    },
-    {
-     "id": "BOS@DET",
-     "matchup": "BOS @ DET",
-     "model_spread": -1.5,
-     "model_total": 218.2,
-     "dk_spread": "+2.5",
-     "dk_total": 207.5
-    },
-    {
-     "id": "MEM@POR",
-     "matchup": "MEM @ POR",
-     "model_spread": -2.0,
-     "model_total": 225.6,
-     "dk_spread": "-5.5",
-     "dk_total": 224.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Stephon Castle",
-     "stat": "PRA",
-     "model": 37.6,
-     "dk": 28.5,
-     "edge": 9.1
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PA",
-     "model": 31.6,
-     "dk": 23.5,
-     "edge": 8.1
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PTS",
-     "model": 22.7,
-     "dk": 16.5,
-     "edge": 6.2
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PR",
-     "model": 28.5,
-     "dk": 22.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PRA",
-     "model": 52.1,
-     "dk": 46.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Julian Champagnie",
-     "stat": "PRA",
-     "model": 20.9,
-     "dk": 15.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Dominick Barlow",
-     "stat": "PR",
-     "model": 20.8,
-     "dk": 15.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Dominick Barlow",
-     "stat": "PTS",
-     "model": 13.6,
-     "dk": 8.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Julian Champagnie",
-     "stat": "PA",
-     "model": 15.5,
-     "dk": 10.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PA",
-     "model": 38.4,
-     "dk": 33.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PR",
-     "model": 48.3,
-     "dk": 43.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Julian Champagnie",
-     "stat": "PR",
-     "model": 19.0,
-     "dk": 14.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Kentavious Caldwell-Pope",
-     "stat": "PR",
-     "model": 10.9,
-     "dk": 6.5,
-     "edge": 4.4
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "PA",
-     "model": 22.6,
-     "dk": 18.5,
-     "edge": 4.1
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PTS",
-     "model": 34.6,
-     "dk": 30.5,
-     "edge": 4.1
-    },
-    {
-     "player": "Julian Champagnie",
-     "stat": "PTS",
-     "model": 13.5,
-     "dk": 9.5,
-     "edge": 4.0
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "PRA",
-     "model": 28.0,
-     "dk": 24.5,
-     "edge": 3.5
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PR",
-     "model": 28.9,
-     "dk": 25.5,
-     "edge": 3.4
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "RA",
-     "model": 14.9,
-     "dk": 11.5,
-     "edge": 3.4
-    },
-    {
-     "player": "Jalen Johnson",
-     "stat": "PRA",
-     "model": 37.3,
-     "dk": 40.5,
-     "edge": -3.2
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PRA",
-     "model": 35.7,
-     "dk": 32.5,
-     "edge": 3.2
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PTS",
-     "model": 21.6,
-     "dk": 18.5,
-     "edge": 3.1
-    },
-    {
-     "player": "Kentavious Caldwell-Pope",
-     "stat": "PTS",
-     "model": 7.6,
-     "dk": 4.5,
-     "edge": 3.1
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PRA",
-     "model": 13.4,
-     "dk": 16.5,
-     "edge": -3.1
-    },
-    {
-     "player": "Nickeil Alexander-Walker",
-     "stat": "PTS",
-     "model": 17.5,
-     "dk": 20.5,
-     "edge": -3.0
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PA",
-     "model": 28.4,
-     "dk": 25.5,
-     "edge": 2.9
-    },
-    {
-     "player": "P.J. Washington",
-     "stat": "PRA",
-     "model": 18.6,
-     "dk": 21.5,
-     "edge": -2.9
-    },
-    {
-     "player": "VJ Edgecombe",
-     "stat": "PTS",
-     "model": 16.3,
-     "dk": 13.5,
-     "edge": 2.8
-    },
-    {
-     "player": "Nickeil Alexander-Walker",
-     "stat": "PA",
-     "model": 20.7,
-     "dk": 23.5,
-     "edge": -2.8
-    },
-    {
-     "player": "Kyrie Irving",
-     "stat": "PRA",
-     "model": 27.7,
-     "dk": 30.5,
-     "edge": -2.8
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-04T20:30",
    "games": [
@@ -105432,6 +105187,327 @@
   },
   {
    "timestamp": "2026-12-13T20:30",
+   "games": [
+    {
+     "id": "LAC@SAS",
+     "matchup": "LAC @ SAS",
+     "model_spread": -8.3,
+     "model_total": 224.0,
+     "dk_spread": "-6.5",
+     "dk_total": 220.5
+    },
+    {
+     "id": "NOP@SAC",
+     "matchup": "NOP @ SAC",
+     "model_spread": -0.1,
+     "model_total": 228.7,
+     "dk_spread": "+4.5",
+     "dk_total": 229.5
+    },
+    {
+     "id": "TOR@CHA",
+     "matchup": "TOR @ CHA",
+     "model_spread": 1.0,
+     "model_total": 220.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "BKN@DET",
+     "matchup": "BKN @ DET",
+     "model_spread": -6.2,
+     "model_total": 223.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "PHI@ORL",
+     "matchup": "PHI @ ORL",
+     "model_spread": -2.0,
+     "model_total": 221.5,
+     "dk_spread": "+2.5",
+     "dk_total": 209.5
+    },
+    {
+     "id": "WAS@BOS",
+     "matchup": "WAS @ BOS",
+     "model_spread": -7.9,
+     "model_total": 220.1,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIA@CHI",
+     "matchup": "MIA @ CHI",
+     "model_spread": 0.6,
+     "model_total": 232.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIL@DAL",
+     "matchup": "MIL @ DAL",
+     "model_spread": -6.6,
+     "model_total": 227.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "GSW@MEM",
+     "matchup": "GSW @ MEM",
+     "model_spread": -4.8,
+     "model_total": 224.6,
+     "dk_spread": "+1.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "NYK@HOU",
+     "matchup": "NYK @ HOU",
+     "model_spread": -4.5,
+     "model_total": 222.5,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "ATL@PHX",
+     "matchup": "ATL @ PHX",
+     "model_spread": -0.2,
+     "model_total": 226.3,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIN@UTA",
+     "matchup": "MIN @ UTA",
+     "model_spread": 3.2,
+     "model_total": 224.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "NOP@LAL",
+     "matchup": "NOP @ LAL",
+     "model_spread": -6.7,
+     "model_total": 230.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Scottie Barnes",
+     "stat": "PTS",
+     "model": 33.9,
+     "dk": 24.5,
+     "edge": 9.4
+    },
+    {
+     "player": "Scottie Barnes",
+     "stat": "PA",
+     "model": 40.4,
+     "dk": 31.5,
+     "edge": 8.9
+    },
+    {
+     "player": "Scottie Barnes",
+     "stat": "PR",
+     "model": 40.2,
+     "dk": 31.5,
+     "edge": 8.7
+    },
+    {
+     "player": "Scottie Barnes",
+     "stat": "PRA",
+     "model": 46.7,
+     "dk": 38.5,
+     "edge": 8.2
+    },
+    {
+     "player": "Zach LaVine",
+     "stat": "PRA",
+     "model": 25.7,
+     "dk": 19.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PRA",
+     "model": 36.6,
+     "dk": 30.5,
+     "edge": 6.1
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PA",
+     "model": 26.6,
+     "dk": 20.5,
+     "edge": 6.1
+    },
+    {
+     "player": "Ausar Thompson",
+     "stat": "PRA",
+     "model": 31.5,
+     "dk": 25.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PRA",
+     "model": 30.2,
+     "dk": 24.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Zach LaVine",
+     "stat": "PR",
+     "model": 23.2,
+     "dk": 17.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Danny Wolf",
+     "stat": "PRA",
+     "model": 22.0,
+     "dk": 16.5,
+     "edge": 5.5
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PA",
+     "model": 29.9,
+     "dk": 24.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PR",
+     "model": 31.9,
+     "dk": 26.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Danny Wolf",
+     "stat": "PR",
+     "model": 19.9,
+     "dk": 14.5,
+     "edge": 5.4
+    },
+    {
+     "player": "RJ Barrett",
+     "stat": "PRA",
+     "model": 30.9,
+     "dk": 25.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Ausar Thompson",
+     "stat": "PA",
+     "model": 21.8,
+     "dk": 16.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Luke Kornet",
+     "stat": "PRA",
+     "model": 11.2,
+     "dk": 16.5,
+     "edge": -5.3
+    },
+    {
+     "player": "Luke Kornet",
+     "stat": "PR",
+     "model": 9.3,
+     "dk": 14.5,
+     "edge": -5.2
+    },
+    {
+     "player": "Julius Randle",
+     "stat": "PTS",
+     "model": 25.4,
+     "dk": 20.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PTS",
+     "model": 17.4,
+     "dk": 12.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PA",
+     "model": 18.4,
+     "dk": 13.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Andrew Nembhard",
+     "stat": "PR",
+     "model": 11.6,
+     "dk": 16.5,
+     "edge": -4.9
+    },
+    {
+     "player": "Domantas Sabonis",
+     "stat": "PR",
+     "model": 32.4,
+     "dk": 27.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Domantas Sabonis",
+     "stat": "PRA",
+     "model": 37.4,
+     "dk": 32.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PTS",
+     "model": 22.3,
+     "dk": 17.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PR",
+     "model": 22.3,
+     "dk": 17.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Zach LaVine",
+     "stat": "PTS",
+     "model": 19.3,
+     "dk": 14.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Alex Caruso",
+     "stat": "PA",
+     "model": 15.2,
+     "dk": 10.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Ausar Thompson",
+     "stat": "PR",
+     "model": 24.2,
+     "dk": 19.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PRA",
+     "model": 23.2,
+     "dk": 18.5,
+     "edge": 4.7
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-13T21:30",
    "games": [
     {
      "id": "LAC@SAS",
@@ -128408,8 +128484,9 @@
     "line": 3.0,
     "price": -18.4,
     "beat": true,
-    "final": false
-   }
+    "final": true
+   },
+   "locked_at": "2026-12-13 09:30 PM ET"
   },
   {
    "type": "Prop",
@@ -132544,9 +132621,9 @@
  ],
  "board": {
   "date": "2026-12-13",
-  "qualified": 48,
-  "positive": 9,
-  "top_win": 85.7,
+  "qualified": 0,
+  "positive": 0,
+  "top_win": null,
   "trust": {
    "s": 0.04488835612339832,
    "n": 70,
@@ -132554,39 +132631,39 @@
    "raw": 76.4
   },
   "brain": {
-   "n": 9837,
-   "updated": "2026-12-13 08:30 PM ET",
+   "n": 9904,
+   "updated": "2026-12-13 09:30 PM ET",
    "active": true,
    "recent": {
-    "n": 3441,
-    "said": 50.2,
-    "hit": 51.7
+    "n": 3508,
+    "said": 50.0,
+    "hit": 51.3
    },
    "weights": {
-    "base": -0.202,
-    "price odds": 1.013,
-    "model edge (main lines)": 0.045,
-    "recent hit rate vs price (main lines)": -0.346,
-    "under": 0.141,
-    "alt line": 0.005,
-    "combo stat": 0.016,
-    "minutes trend": -0.109,
+    "base": -0.199,
+    "price odds": 1.024,
+    "model edge (main lines)": 0.03,
+    "recent hit rate vs price (main lines)": -0.349,
+    "under": 0.133,
+    "alt line": 0.003,
+    "combo stat": 0.012,
+    "minutes trend": -0.118,
     "model edge (alt lines)": 0.129,
-    "recent hit rate vs price (alt lines)": -0.004,
-    "price odds (alt lines)": 0.075,
-    "game line": 0.041,
-    "usage trend": -0.082,
-    "starter shift": -0.062,
-    "market fair vs price": 1.064,
-    "chance trend": -0.009
+    "recent hit rate vs price (alt lines)": -0.003,
+    "price odds (alt lines)": 0.066,
+    "game line": 0.056,
+    "usage trend": -0.087,
+    "starter shift": -0.053,
+    "market fair vs price": 1.096,
+    "chance trend": -0.008
    },
    "by_kind": {
-    "main": 7521,
+    "main": 7584,
     "alt": 1941,
-    "game": 375
+    "game": 379
    }
   },
-  "note": null
+  "note": "Nothing on today's board passed the filters, so no pick today."
  },
  "h2h": {
   "Jalen Green|SAC": [
@@ -133779,3009 +133856,8 @@
  },
  "hotcold": {
   "date": "2026-12-13",
-  "players": [
-   {
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 35.0,
-    "min15": 33.9,
-    "usg5": 27.3,
-    "usg15": 25.9,
-    "stats": {
-     "PTS": {
-      "l5": 27.4,
-      "l10": 24.8,
-      "l15": 24.0,
-      "pct": 14.2,
-      "tag": "No clear cause",
-      "why": [],
-      "tonight": {
-       "line": 23.5,
-       "over": -115,
-       "under": -110,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 26.5,
-       "best_over": [
-        -105,
-        "BetMGM"
-       ],
-       "win_over": 47.7,
-       "best_under": [
-        -110,
-        "DraftKings"
-       ],
-       "win_under": 51.9
-      }
-     },
-     "REB": {
-      "l5": 7.6,
-      "l10": 6.7,
-      "l15": 6.1,
-      "pct": 23.9,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 69.8 a game last 10 vs 65.8 season"
-      ],
-      "tonight": {
-       "line": 5.5,
-       "over": -145,
-       "under": 110,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 6.8,
-       "best_over": [
-        -130,
-        "ESPN BET"
-       ],
-       "win_over": 53.0,
-       "best_under": [
-        110,
-        "BetMGM"
-       ],
-       "win_under": 46.5
-      }
-     },
-     "AST": {
-      "l5": 4.8,
-      "l10": 3.6,
-      "l15": 3.3,
-      "pct": 44.0,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 21.2 a game last 10 vs 21.9 season"
-      ],
-      "tonight": {
-       "line": 3.5,
-       "over": -105,
-       "under": -125,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 3.8,
-       "best_over": [
-        -104,
-        "FanDuel"
-       ],
-       "win_over": 48.2,
-       "best_under": [
-        -120,
-        "BetRivers"
-       ],
-       "win_under": 51.4
-      }
-     },
-     "PR": {
-      "l5": 35.0,
-      "l10": 31.5,
-      "l15": 30.1,
-      "pct": 16.2,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 69.8 a game last 10 vs 65.8 season"
-      ],
-      "tonight": {
-       "line": 29.5,
-       "over": -122,
-       "under": -108,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 33.2,
-       "best_over": [
-        -108,
-        "FanDuel"
-       ],
-       "win_over": 49.0,
-       "best_under": [
-        -108,
-        "DraftKings"
-       ],
-       "win_under": 50.5
-      }
-     },
-     "PA": {
-      "l5": 32.2,
-      "l10": 28.4,
-      "l15": 27.3,
-      "pct": 17.8,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 21.2 a game last 10 vs 21.9 season"
-      ],
-      "tonight": {
-       "line": 27.5,
-       "over": -111,
-       "under": -119,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 30.1,
-       "best_over": [
-        -105,
-        "ESPN BET"
-       ],
-       "win_over": 48.4,
-       "best_under": [
-        -119,
-        "DraftKings"
-       ],
-       "win_under": 51.3
-      }
-     },
-     "RA": {
-      "l5": 12.4,
-      "l10": 10.3,
-      "l15": 9.5,
-      "pct": 31.0,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 69.8 a game last 10 vs 65.8 season",
-       "Assist chances steady: 21.2 a game last 10 vs 21.9 season"
-      ],
-      "tonight": {
-       "line": 9.5,
-       "over": -112,
-       "under": -118,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 10.5,
-       "best_over": [
-        -102,
-        "FanDuel"
-       ],
-       "win_over": 48.2,
-       "best_under": [
-        -113,
-        "betPARX"
-       ],
-       "win_under": 51.3
-      }
-     },
-     "PRA": {
-      "l5": 39.8,
-      "l10": 35.1,
-      "l15": 33.5,
-      "pct": 18.9,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 69.8 a game last 10 vs 65.8 season",
-       "Assist chances steady: 21.2 a game last 10 vs 21.9 season"
-      ],
-      "tonight": {
-       "line": 33.5,
-       "over": -114,
-       "under": -115,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 36.9,
-       "best_over": [
-        -105,
-        "ESPN BET"
-       ],
-       "win_over": 48.8,
-       "best_under": [
-        -115,
-        "DraftKings"
-       ],
-       "win_under": 50.8
-      }
-     },
-     "MIN": {
-      "l5": 35.0,
-      "l10": 34.0,
-      "l15": 33.9,
-      "pct": 3.3,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Yves Missi",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 18.6,
-    "min15": 21.1,
-    "usg5": 15.7,
-    "usg15": 13.5,
-    "stats": {
-     "REB": {
-      "l5": 7.2,
-      "l10": 8.4,
-      "l15": 8.2,
-      "pct": -12.5,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 45.6 a game last 10 vs 44.4 season"
-      ],
-      "tonight": {
-       "line": 5.5,
-       "over": -137,
-       "under": 104,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 8.0,
-       "best_over": [
-        -114,
-        "FanDuel"
-       ],
-       "win_over": 52.3,
-       "best_under": [
-        104,
-        "DraftKings"
-       ],
-       "win_under": 49.1
-      }
-     },
-     "PR": {
-      "l5": 10.2,
-      "l10": 12.6,
-      "l15": 13.2,
-      "pct": -22.5,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 45.6 a game last 10 vs 44.4 season",
-       "Shooting cold: 25% true shooting last 5 vs 43% season"
-      ],
-      "tonight": {
-       "line": 11.5,
-       "over": -106,
-       "under": -124,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 12.0,
-       "best_over": [
-        -106,
-        "DraftKings"
-       ],
-       "win_over": 47.7,
-       "best_under": [
-        -124,
-        "DraftKings"
-       ],
-       "win_under": 50.3
-      }
-     },
-     "RA": {
-      "l5": 8.2,
-      "l10": 9.3,
-      "l15": 9.4,
-      "pct": -12.6,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 45.6 a game last 10 vs 44.4 season",
-       "Assist chances steady: 16.2 a game last 10 vs 15.9 season"
-      ]
-     },
-     "PRA": {
-      "l5": 11.2,
-      "l10": 13.5,
-      "l15": 14.3,
-      "pct": -21.7,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 45.6 a game last 10 vs 44.4 season",
-       "Assist chances steady: 16.2 a game last 10 vs 15.9 season",
-       "Shooting cold: 25% true shooting last 5 vs 43% season"
-      ]
-     },
-     "MIN": {
-      "l5": 18.6,
-      "l10": 21.3,
-      "l15": 21.1,
-      "pct": -11.8,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 31.4,
-    "min15": 32.1,
-    "usg5": 23.8,
-    "usg15": 25.3,
-    "stats": {
-     "PTS": {
-      "l5": 14.0,
-      "l10": 15.5,
-      "l15": 15.3,
-      "pct": -8.7,
-      "tag": "No clear cause",
-      "why": [
-       "Shooting cold: 42% true shooting last 5 vs 49% season"
-      ],
-      "tonight": {
-       "line": 14.5,
-       "over": -119,
-       "under": -107,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 14.2,
-       "best_over": [
-        -107,
-        "BetRivers"
-       ],
-       "win_over": 49.8,
-       "best_under": [
-        -107,
-        "DraftKings"
-       ],
-       "win_under": 50.7
-      }
-     },
-     "REB": {
-      "l5": 3.6,
-      "l10": 4.2,
-      "l15": 4.5,
-      "pct": -20.6,
-      "tag": "No clear cause",
-      "why": [
-       "More rebound chances: 68.5 a game last 10 vs 61.8 season"
-      ],
-      "tonight": {
-       "line": 3.5,
-       "over": -159,
-       "under": 120,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 4.1,
-       "best_over": [
-        -143,
-        "BetRivers"
-       ],
-       "win_over": 57.1,
-       "best_under": [
-        125,
-        "BetMGM"
-       ],
-       "win_under": 43.4
-      }
-     },
-     "AST": {
-      "l5": 5.2,
-      "l10": 5.4,
-      "l15": 6.1,
-      "pct": -14.3,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 22.4 a game last 10 vs 21.1 season"
-      ],
-      "tonight": {
-       "line": 4.5,
-       "over": -160,
-       "under": 121,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 5.6,
-       "best_over": [
-        -155,
-        "Hard Rock"
-       ],
-       "win_over": 59.3,
-       "best_under": [
-        121,
-        "DraftKings"
-       ],
-       "win_under": 56.6
-      }
-     },
-     "3PM": {
-      "l5": 0.6,
-      "l10": 1.0,
-      "l15": 1.0,
-      "pct": -40.0,
-      "tag": "Buy low",
-      "why": [
-       "Shooting cold: 42% true shooting last 5 vs 49% season"
-      ],
-      "tonight": {
-       "line": 1.5,
-       "over": 133,
-       "under": -177,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 0.9,
-       "best_over": [
-        154,
-        "FanDuel"
-       ],
-       "win_over": 38.1,
-       "best_under": [
-        -177,
-        "DraftKings"
-       ],
-       "win_under": 62.4
-      }
-     },
-     "PR": {
-      "l5": 17.6,
-      "l10": 19.7,
-      "l15": 19.9,
-      "pct": -11.4,
-      "tag": "Buy low",
-      "why": [
-       "Shooting cold: 42% true shooting last 5 vs 49% season",
-       "More rebound chances: 68.5 a game last 10 vs 61.8 season"
-      ],
-      "tonight": {
-       "line": 18.5,
-       "over": -126,
-       "under": -105,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 18.3,
-       "best_over": [
-        -108,
-        "BetRivers"
-       ],
-       "win_over": 50.5,
-       "best_under": [
-        -105,
-        "DraftKings"
-       ],
-       "win_under": 50.0
-      }
-     },
-     "PA": {
-      "l5": 19.2,
-      "l10": 20.9,
-      "l15": 21.4,
-      "pct": -10.3,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 22.4 a game last 10 vs 21.1 season",
-       "Shooting cold: 42% true shooting last 5 vs 49% season"
-      ],
-      "tonight": {
-       "line": 19.5,
-       "over": -125,
-       "under": -105,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 19.8,
-       "best_over": [
-        -114,
-        "BetRivers"
-       ],
-       "win_over": 51.3,
-       "best_under": [
-        -105,
-        "DraftKings"
-       ],
-       "win_under": 49.2
-      }
-     },
-     "RA": {
-      "l5": 8.8,
-      "l10": 9.6,
-      "l15": 10.6,
-      "pct": -17.0,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 22.4 a game last 10 vs 21.1 season",
-       "More rebound chances: 68.5 a game last 10 vs 61.8 season"
-      ],
-      "tonight": {
-       "line": 9.5,
-       "over": 105,
-       "under": -138,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 9.7,
-       "best_over": [
-        114,
-        "FanDuel"
-       ],
-       "win_over": 47.1,
-       "best_under": [
-        -138,
-        "DraftKings"
-       ],
-       "win_under": 53.4
-      }
-     },
-     "PRA": {
-      "l5": 22.8,
-      "l10": 25.1,
-      "l15": 25.9,
-      "pct": -12.1,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 22.4 a game last 10 vs 21.1 season",
-       "Shooting cold: 42% true shooting last 5 vs 49% season",
-       "More rebound chances: 68.5 a game last 10 vs 61.8 season"
-      ],
-      "tonight": {
-       "line": 24.5,
-       "over": -106,
-       "under": -124,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 23.9,
-       "best_over": [
-        -106,
-        "DraftKings"
-       ],
-       "win_over": 47.7,
-       "best_under": [
-        -124,
-        "DraftKings"
-       ],
-       "win_under": 49.3
-      }
-     },
-     "MIN": {
-      "l5": 31.4,
-      "l10": 32.8,
-      "l15": 32.1,
-      "pct": -2.1,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Herbert Jones",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 26.2,
-    "min15": 25.8,
-    "usg5": 12.7,
-    "usg15": 14.5,
-    "stats": {
-     "REB": {
-      "l5": 4.0,
-      "l10": 3.1,
-      "l15": 3.0,
-      "pct": 33.3,
-      "tag": "Real role change",
-      "why": [
-       "More rebound chances: 57.0 a game last 10 vs 50.1 season"
-      ]
-     },
-     "AST": {
-      "l5": 2.2,
-      "l10": 2.3,
-      "l15": 2.1,
-      "pct": 6.5,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 20.1 a game last 10 vs 18.9 season"
-      ]
-     },
-     "3PM": {
-      "l5": 0.8,
-      "l10": 1.5,
-      "l15": 1.1,
-      "pct": -29.4,
-      "tag": "Buy low",
-      "why": [
-       "Shooting cold: 35% true shooting last 5 vs 42% season"
-      ]
-     },
-     "PA": {
-      "l5": 6.6,
-      "l10": 8.8,
-      "l15": 8.0,
-      "pct": -17.5,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 20.1 a game last 10 vs 18.9 season",
-       "Shooting cold: 35% true shooting last 5 vs 42% season"
-      ]
-     },
-     "RA": {
-      "l5": 6.2,
-      "l10": 5.4,
-      "l15": 5.1,
-      "pct": 22.4,
-      "tag": "Real role change",
-      "why": [
-       "More rebound chances: 57.0 a game last 10 vs 50.1 season",
-       "Assist chances steady: 20.1 a game last 10 vs 18.9 season"
-      ]
-     },
-     "MIN": {
-      "l5": 26.2,
-      "l10": 27.2,
-      "l15": 25.8,
-      "pct": 1.6,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 30.2,
-    "min15": 32.6,
-    "usg5": 18.3,
-    "usg15": 19.2,
-    "stats": {
-     "PTS": {
-      "l5": 11.2,
-      "l10": 11.8,
-      "l15": 14.1,
-      "pct": -20.4,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Shooting cold: 46% true shooting last 5 vs 54% season"
-      ],
-      "tonight": {
-       "line": 12.5,
-       "over": -107,
-       "under": -119,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 10.8,
-       "best_over": [
-        100,
-        "FanDuel"
-       ],
-       "win_over": 51.8,
-       "best_under": [
-        -115,
-        "BetMGM"
-       ],
-       "win_under": 49.6
-      }
-     },
-     "REB": {
-      "l5": 4.4,
-      "l10": 5.1,
-      "l15": 4.9,
-      "pct": -10.8,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench",
-       "More rebound chances: 67.6 a game last 10 vs 60.7 season"
-      ],
-      "tonight": {
-       "line": 3.5,
-       "over": -154,
-       "under": 117,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 4.6,
-       "best_over": [
-        -125,
-        "BetMGM"
-       ],
-       "win_over": 56.2,
-       "best_under": [
-        117,
-        "DraftKings"
-       ],
-       "win_under": 45.1
-      }
-     },
-     "AST": {
-      "l5": 2.8,
-      "l10": 3.1,
-      "l15": 2.9,
-      "pct": -4.5,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench",
-       "Assist chances steady: 23.3 a game last 10 vs 21.3 season"
-      ]
-     },
-     "3PM": {
-      "l5": 2.0,
-      "l10": 1.8,
-      "l15": 2.3,
-      "pct": -14.3,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Shooting cold: 46% true shooting last 5 vs 54% season"
-      ],
-      "tonight": {
-       "line": 1.5,
-       "over": -152,
-       "under": 115,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 1.7,
-       "best_over": [
-        -135,
-        "BetMGM"
-       ],
-       "win_over": 57.5,
-       "best_under": [
-        120,
-        "Caesars"
-       ],
-       "win_under": 43.9
-      }
-     },
-     "PR": {
-      "l5": 15.6,
-      "l10": 16.9,
-      "l15": 19.0,
-      "pct": -17.9,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench",
-       "More rebound chances: 67.6 a game last 10 vs 60.7 season",
-       "Shooting cold: 46% true shooting last 5 vs 54% season"
-      ],
-      "tonight": {
-       "line": 16.5,
-       "over": -112,
-       "under": -117,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 15.4,
-       "best_over": [
-        -104,
-        "FanDuel"
-       ],
-       "win_over": 51.3,
-       "best_under": [
-        -117,
-        "DraftKings"
-       ],
-       "win_under": 50.1
-      }
-     },
-     "PA": {
-      "l5": 14.0,
-      "l10": 14.9,
-      "l15": 17.0,
-      "pct": -17.6,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Assist chances steady: 23.3 a game last 10 vs 21.3 season",
-       "Shooting cold: 46% true shooting last 5 vs 54% season"
-      ]
-     },
-     "RA": {
-      "l5": 7.2,
-      "l10": 8.2,
-      "l15": 7.9,
-      "pct": -8.5,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench",
-       "More rebound chances: 67.6 a game last 10 vs 60.7 season",
-       "Assist chances steady: 23.3 a game last 10 vs 21.3 season"
-      ]
-     },
-     "PRA": {
-      "l5": 18.4,
-      "l10": 20.0,
-      "l15": 21.9,
-      "pct": -16.1,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench",
-       "More rebound chances: 67.6 a game last 10 vs 60.7 season",
-       "Assist chances steady: 23.3 a game last 10 vs 21.3 season",
-       "Shooting cold: 46% true shooting last 5 vs 54% season"
-      ]
-     },
-     "MIN": {
-      "l5": 30.2,
-      "l10": 32.7,
-      "l15": 32.6,
-      "pct": -7.4,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench"
-      ]
-     }
-    }
-   },
-   {
-    "player": "Derik Queen",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 21.8,
-    "min15": 21.5,
-    "usg5": 23.1,
-    "usg15": 23.8,
-    "stats": {
-     "PTS": {
-      "l5": 12.4,
-      "l10": 11.9,
-      "l15": 12.1,
-      "pct": 2.8,
-      "tag": "No clear cause",
-      "why": [],
-      "tonight": {
-       "line": 9.5,
-       "over": -129,
-       "under": 101,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 11.4,
-       "best_over": [
-        -129,
-        "DraftKings"
-       ],
-       "win_over": 52.7,
-       "best_under": [
-        102,
-        "FanDuel"
-       ],
-       "win_under": 47.4
-      }
-     },
-     "REB": {
-      "l5": 7.0,
-      "l10": 7.9,
-      "l15": 6.9,
-      "pct": 1.0,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 45.9 a game last 10 vs 43.8 season"
-      ],
-      "tonight": {
-       "line": 5.5,
-       "over": -140,
-       "under": 106,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 7.4,
-       "best_over": [
-        -136,
-        "FanDuel"
-       ],
-       "win_over": 55.7,
-       "best_under": [
-        115,
-        "BetMGM"
-       ],
-       "win_under": 44.3
-      }
-     },
-     "PR": {
-      "l5": 19.4,
-      "l10": 19.8,
-      "l15": 19.0,
-      "pct": 2.1,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 45.9 a game last 10 vs 43.8 season"
-      ],
-      "tonight": {
-       "line": 16.5,
-       "over": -104,
-       "under": -127,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 18.8,
-       "best_over": [
-        -104,
-        "DraftKings"
-       ],
-       "win_over": 46.8,
-       "best_under": [
-        -125,
-        "ESPN BET"
-       ],
-       "win_under": 53.3
-      }
-     },
-     "PA": {
-      "l5": 14.0,
-      "l10": 13.4,
-      "l15": 13.5,
-      "pct": 4.0,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 14.7 a game last 10 vs 15.6 season"
-      ]
-     },
-     "RA": {
-      "l5": 8.6,
-      "l10": 9.4,
-      "l15": 8.3,
-      "pct": 3.2,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 45.9 a game last 10 vs 43.8 season",
-       "Assist chances steady: 14.7 a game last 10 vs 15.6 season"
-      ]
-     },
-     "PRA": {
-      "l5": 21.0,
-      "l10": 21.3,
-      "l15": 20.4,
-      "pct": 2.9,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 45.9 a game last 10 vs 43.8 season",
-       "Assist chances steady: 14.7 a game last 10 vs 15.6 season"
-      ]
-     },
-     "MIN": {
-      "l5": 21.8,
-      "l10": 21.8,
-      "l15": 21.5,
-      "pct": 1.6,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Jalen Green",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 26.4,
-    "min15": 27.1,
-    "usg5": 24.1,
-    "usg15": 24.8,
-    "stats": {
-     "PTS": {
-      "l5": 12.8,
-      "l10": 15.3,
-      "l15": 13.9,
-      "pct": -8.1,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench"
-      ],
-      "tonight": {
-       "line": 14.5,
-       "over": -112,
-       "under": -114,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 16.8,
-       "best_over": [
-        -110,
-        "FanDuel"
-       ],
-       "win_over": 52.1,
-       "best_under": [
-        -110,
-        "Caesars"
-       ],
-       "win_under": 48.4
-      }
-     },
-     "REB": {
-      "l5": 3.2,
-      "l10": 3.9,
-      "l15": 3.9,
-      "pct": -17.2,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Rebound chances steady: 57.5 a game last 10 vs 55.3 season"
-      ],
-      "tonight": {
-       "line": 3.5,
-       "over": -101,
-       "under": -131,
-       "tier": "mid",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 4.5,
-       "best_over": [
-        105,
-        "BetMGM"
-       ],
-       "win_over": 48.1,
-       "best_under": [
-        -120,
-        "FanDuel"
-       ],
-       "win_under": 52.4
-      }
-     },
-     "AST": {
-      "l5": 2.4,
-      "l10": 3.0,
-      "l15": 2.8,
-      "pct": -14.3,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Assist chances steady: 20.4 a game last 10 vs 20.4 season"
-      ],
-      "tonight": {
-       "line": 2.5,
-       "over": -142,
-       "under": 108,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 3.4,
-       "best_over": [
-        -142,
-        "DraftKings"
-       ],
-       "win_over": 58.4,
-       "best_under": [
-        118,
-        "FanDuel"
-       ],
-       "win_under": 42.3
-      }
-     },
-     "3PM": {
-      "l5": 1.6,
-      "l10": 1.8,
-      "l15": 1.5,
-      "pct": 4.3,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench"
-      ],
-      "tonight": {
-       "line": 1.5,
-       "over": -116,
-       "under": -113,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 2.1,
-       "best_over": [
-        105,
-        "BetMGM"
-       ],
-       "win_over": 50.9,
-       "best_under": [
-        -113,
-        "DraftKings"
-       ],
-       "win_under": 49.5
-      }
-     },
-     "PR": {
-      "l5": 16.0,
-      "l10": 19.2,
-      "l15": 17.8,
-      "pct": -10.1,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Rebound chances steady: 57.5 a game last 10 vs 55.3 season"
-      ],
-      "tonight": {
-       "line": 18.5,
-       "over": -103,
-       "under": -127,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 21.3,
-       "best_over": [
-        -103,
-        "DraftKings"
-       ],
-       "win_over": 49.9,
-       "best_under": [
-        -125,
-        "FanDuel"
-       ],
-       "win_under": 50.8
-      }
-     },
-     "PA": {
-      "l5": 15.2,
-      "l10": 18.3,
-      "l15": 16.7,
-      "pct": -9.2,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench",
-       "Assist chances steady: 20.4 a game last 10 vs 20.4 season"
-      ],
-      "tonight": {
-       "line": 17.5,
-       "over": -112,
-       "under": -118,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 20.2,
-       "best_over": [
-        -112,
-        "DraftKings"
-       ],
-       "win_over": 52.0,
-       "best_under": [
-        -113,
-        "betPARX"
-       ],
-       "win_under": 48.6
-      }
-     },
-     "RA": {
-      "l5": 5.6,
-      "l10": 6.9,
-      "l15": 6.7,
-      "pct": -16.0,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Rebound chances steady: 57.5 a game last 10 vs 55.3 season",
-       "Assist chances steady: 20.4 a game last 10 vs 20.4 season"
-      ],
-      "tonight": {
-       "line": 6.5,
-       "over": -101,
-       "under": -130,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 7.9,
-       "best_over": [
-        100,
-        "BetMGM"
-       ],
-       "win_over": 50.0,
-       "best_under": [
-        -112,
-        "FanDuel"
-       ],
-       "win_under": 50.5
-      }
-     },
-     "PRA": {
-      "l5": 18.4,
-      "l10": 22.2,
-      "l15": 20.6,
-      "pct": -10.7,
-      "tag": "Real drop",
-      "why": [
-       "Moved to the bench",
-       "Rebound chances steady: 57.5 a game last 10 vs 55.3 season",
-       "Assist chances steady: 20.4 a game last 10 vs 20.4 season"
-      ],
-      "tonight": {
-       "line": 20.5,
-       "over": -125,
-       "under": -105,
-       "tier": "soft",
-       "inj_out": [
-        "Luke Kennard"
-       ],
-       "model": 24.7,
-       "best_over": [
-        -125,
-        "DraftKings"
-       ],
-       "win_over": 53.8,
-       "best_under": [
-        100,
-        "BetRivers"
-       ],
-       "win_under": 46.8
-      }
-     },
-     "MIN": {
-      "l5": 26.4,
-      "l10": 28.6,
-      "l15": 27.1,
-      "pct": -2.7,
-      "tag": "No clear cause",
-      "why": [
-       "Moved to the bench"
-      ]
-     }
-    }
-   },
-   {
-    "player": "Domantas Sabonis",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 27.8,
-    "min15": 30.3,
-    "usg5": 20.7,
-    "usg15": 19.5,
-    "stats": {
-     "PTS": {
-      "l5": 10.8,
-      "l10": 14.3,
-      "l15": 13.9,
-      "pct": -22.1,
-      "tag": "Buy low",
-      "why": [
-       "Shooting cold: 50% true shooting last 5 vs 66% season"
-      ],
-      "tonight": {
-       "line": 14.5,
-       "over": -112,
-       "under": -113,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 15.8,
-       "best_over": [
-        -105,
-        "BetMGM"
-       ],
-       "win_over": 49.9,
-       "best_under": [
-        -113,
-        "DraftKings"
-       ],
-       "win_under": 51.7
-      }
-     },
-     "REB": {
-      "l5": 12.6,
-      "l10": 13.1,
-      "l15": 12.5,
-      "pct": 1.1,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 62.0 a game last 10 vs 64.2 season"
-      ],
-      "tonight": {
-       "line": 12.5,
-       "over": -102,
-       "under": -129,
-       "tier": "soft",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 16.6,
-       "best_over": [
-        112,
-        "FanDuel"
-       ],
-       "win_over": 46.7,
-       "best_under": [
-        -129,
-        "DraftKings"
-       ],
-       "win_under": 54.7
-      }
-     },
-     "AST": {
-      "l5": 3.2,
-      "l10": 4.3,
-      "l15": 4.1,
-      "pct": -22.6,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 20.6 a game last 10 vs 22.4 season"
-      ],
-      "tonight": {
-       "line": 4.5,
-       "over": -153,
-       "under": 116,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 4.9,
-       "best_over": [
-        -122,
-        "BetRivers"
-       ],
-       "win_over": 56.2,
-       "best_under": [
-        116,
-        "DraftKings"
-       ],
-       "win_under": 45.2
-      }
-     },
-     "PR": {
-      "l5": 23.4,
-      "l10": 27.4,
-      "l15": 26.3,
-      "pct": -11.1,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 62.0 a game last 10 vs 64.2 season",
-       "Shooting cold: 50% true shooting last 5 vs 66% season"
-      ],
-      "tonight": {
-       "line": 27.5,
-       "over": -106,
-       "under": -124,
-       "tier": "mid",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 32.4,
-       "best_over": [
-        -106,
-        "DraftKings"
-       ],
-       "win_over": 48.7,
-       "best_under": [
-        -124,
-        "DraftKings"
-       ],
-       "win_under": 49.3
-      }
-     },
-     "PA": {
-      "l5": 14.0,
-      "l10": 18.6,
-      "l15": 18.0,
-      "pct": -22.2,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 20.6 a game last 10 vs 22.4 season",
-       "Shooting cold: 50% true shooting last 5 vs 66% season"
-      ],
-      "tonight": {
-       "line": 19.5,
-       "over": -123,
-       "under": -107,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 20.7,
-       "best_over": [
-        102,
-        "BetRivers"
-       ],
-       "win_over": 51.0,
-       "best_under": [
-        -107,
-        "DraftKings"
-       ],
-       "win_under": 50.4
-      }
-     },
-     "RA": {
-      "l5": 15.8,
-      "l10": 17.4,
-      "l15": 16.6,
-      "pct": -4.8,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 62.0 a game last 10 vs 64.2 season",
-       "Assist chances steady: 20.6 a game last 10 vs 22.4 season"
-      ],
-      "tonight": {
-       "line": 17.5,
-       "over": -110,
-       "under": -119,
-       "tier": "mid",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 21.6,
-       "best_over": [
-        100,
-        "Hard Rock"
-       ],
-       "win_over": 50.7,
-       "best_under": [
-        -119,
-        "DraftKings"
-       ],
-       "win_under": 50.8
-      }
-     },
-     "PRA": {
-      "l5": 26.6,
-      "l10": 31.7,
-      "l15": 30.5,
-      "pct": -12.7,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 62.0 a game last 10 vs 64.2 season",
-       "Assist chances steady: 20.6 a game last 10 vs 22.4 season",
-       "Shooting cold: 50% true shooting last 5 vs 66% season"
-      ],
-      "tonight": {
-       "line": 32.5,
-       "over": -111,
-       "under": -118,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 37.4,
-       "best_over": [
-        -111,
-        "DraftKings"
-       ],
-       "win_over": 49.8,
-       "best_under": [
-        -118,
-        "DraftKings"
-       ],
-       "win_under": 50.3
-      }
-     },
-     "MIN": {
-      "l5": 27.8,
-      "l10": 30.0,
-      "l15": 30.3,
-      "pct": -8.1,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "De'Andre Hunter",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 35.0,
-    "min15": 36.4,
-    "usg5": 21.3,
-    "usg15": 18.6,
-    "stats": {
-     "PTS": {
-      "l5": 14.2,
-      "l10": 15.8,
-      "l15": 15.4,
-      "pct": -7.8,
-      "tag": "No clear cause",
-      "why": [
-       "Shooting cold: 48% true shooting last 5 vs 57% season"
-      ],
-      "tonight": {
-       "line": 15.5,
-       "over": -111,
-       "under": -115,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 17.4,
-       "best_over": [
-        -110,
-        "BetMGM"
-       ],
-       "win_over": 51.0,
-       "best_under": [
-        -110,
-        "ESPN BET"
-       ],
-       "win_under": 49.9
-      }
-     },
-     "REB": {
-      "l5": 4.0,
-      "l10": 4.7,
-      "l15": 4.5,
-      "pct": -11.8,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 75.4 a game last 10 vs 69.0 season"
-      ],
-      "tonight": {
-       "line": 4.5,
-       "over": -132,
-       "under": 100,
-       "tier": "soft",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 5.4,
-       "best_over": [
-        -110,
-        "BetMGM"
-       ],
-       "win_over": 52.6,
-       "best_under": [
-        100,
-        "FanDuel"
-       ],
-       "win_under": 48.3
-      }
-     },
-     "AST": {
-      "l5": 2.2,
-      "l10": 3.0,
-      "l15": 2.6,
-      "pct": -15.4,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 25.0 a game last 10 vs 24.1 season"
-      ]
-     },
-     "3PM": {
-      "l5": 1.4,
-      "l10": 1.9,
-      "l15": 1.8,
-      "pct": -22.2,
-      "tag": "Buy low",
-      "why": [
-       "Shooting cold: 48% true shooting last 5 vs 57% season"
-      ],
-      "tonight": {
-       "line": 1.5,
-       "over": -159,
-       "under": 120,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 2.0,
-       "best_over": [
-        -155,
-        "BetMGM"
-       ],
-       "win_over": 58.4,
-       "best_under": [
-        125,
-        "Hard Rock"
-       ],
-       "win_under": 42.5
-      }
-     },
-     "PR": {
-      "l5": 18.2,
-      "l10": 20.5,
-      "l15": 19.9,
-      "pct": -8.7,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 75.4 a game last 10 vs 69.0 season",
-       "Shooting cold: 48% true shooting last 5 vs 57% season"
-      ],
-      "tonight": {
-       "line": 20.5,
-       "over": -113,
-       "under": -116,
-       "tier": "mid",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 22.9,
-       "best_over": [
-        -110,
-        "ESPN BET"
-       ],
-       "win_over": 48.9,
-       "best_under": [
-        -112,
-        "FanDuel"
-       ],
-       "win_under": 52.1
-      }
-     },
-     "PA": {
-      "l5": 16.4,
-      "l10": 18.8,
-      "l15": 18.0,
-      "pct": -8.9,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 25.0 a game last 10 vs 24.1 season",
-       "Shooting cold: 48% true shooting last 5 vs 57% season"
-      ]
-     },
-     "RA": {
-      "l5": 6.2,
-      "l10": 7.7,
-      "l15": 7.1,
-      "pct": -13.1,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 75.4 a game last 10 vs 69.0 season",
-       "Assist chances steady: 25.0 a game last 10 vs 24.1 season"
-      ]
-     },
-     "PRA": {
-      "l5": 20.4,
-      "l10": 23.5,
-      "l15": 22.5,
-      "pct": -9.5,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 75.4 a game last 10 vs 69.0 season",
-       "Assist chances steady: 25.0 a game last 10 vs 24.1 season",
-       "Shooting cold: 48% true shooting last 5 vs 57% season"
-      ]
-     },
-     "MIN": {
-      "l5": 35.0,
-      "l10": 36.5,
-      "l15": 36.4,
-      "pct": -3.8,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Keegan Murray",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 31.2,
-    "min15": 32.1,
-    "usg5": 16.4,
-    "usg15": 17.8,
-    "stats": {
-     "PTS": {
-      "l5": 10.8,
-      "l10": 12.6,
-      "l15": 12.1,
-      "pct": -10.5,
-      "tag": "No clear cause",
-      "why": []
-     },
-     "REB": {
-      "l5": 5.8,
-      "l10": 6.1,
-      "l15": 4.9,
-      "pct": 17.6,
-      "tag": "Real role change",
-      "why": [
-       "More rebound chances: 71.7 a game last 10 vs 64.4 season"
-      ]
-     },
-     "3PM": {
-      "l5": 1.6,
-      "l10": 1.4,
-      "l15": 1.3,
-      "pct": 20.0,
-      "tag": "No clear cause",
-      "why": []
-     },
-     "PR": {
-      "l5": 16.6,
-      "l10": 18.7,
-      "l15": 17.0,
-      "pct": -2.4,
-      "tag": "No clear cause",
-      "why": [
-       "More rebound chances: 71.7 a game last 10 vs 64.4 season"
-      ]
-     },
-     "PA": {
-      "l5": 12.4,
-      "l10": 14.4,
-      "l15": 13.8,
-      "pct": -10.1,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 24.2 a game last 10 vs 22.3 season"
-      ]
-     },
-     "RA": {
-      "l5": 7.4,
-      "l10": 7.9,
-      "l15": 6.7,
-      "pct": 11.0,
-      "tag": "Real role change",
-      "why": [
-       "More rebound chances: 71.7 a game last 10 vs 64.4 season",
-       "Assist chances steady: 24.2 a game last 10 vs 22.3 season"
-      ]
-     },
-     "PRA": {
-      "l5": 18.2,
-      "l10": 20.5,
-      "l15": 18.7,
-      "pct": -2.8,
-      "tag": "No clear cause",
-      "why": [
-       "More rebound chances: 71.7 a game last 10 vs 64.4 season",
-       "Assist chances steady: 24.2 a game last 10 vs 22.3 season"
-      ]
-     },
-     "MIN": {
-      "l5": 31.2,
-      "l10": 34.8,
-      "l15": 32.1,
-      "pct": -2.9,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 33.4,
-    "min15": 32.9,
-    "usg5": 20.2,
-    "usg15": 23.6,
-    "stats": {
-     "PTS": {
-      "l5": 16.0,
-      "l10": 18.4,
-      "l15": 19.8,
-      "pct": -19.2,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 24%"
-      ],
-      "tonight": {
-       "line": 14.5,
-       "over": -121,
-       "under": -106,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 19.3,
-       "best_over": [
-        -121,
-        "BetRivers"
-       ],
-       "win_over": 52.3,
-       "best_under": [
-        100,
-        "BetMGM"
-       ],
-       "win_under": 47.6
-      }
-     },
-     "REB": {
-      "l5": 4.8,
-      "l10": 4.3,
-      "l15": 3.7,
-      "pct": 28.6,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 63.5 a game last 10 vs 65.0 season"
-      ],
-      "tonight": {
-       "line": 2.5,
-       "over": -115,
-       "under": -114,
-       "tier": "tough",
-       "inj_out": [],
-       "model": 3.9,
-       "best_over": [
-        -105,
-        "BetMGM"
-       ],
-       "win_over": 49.7,
-       "best_under": [
-        110,
-        "BetRivers"
-       ],
-       "win_under": 50.0
-      }
-     },
-     "AST": {
-      "l5": 2.8,
-      "l10": 2.3,
-      "l15": 2.5,
-      "pct": 10.5,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 21.6 a game last 10 vs 22.2 season"
-      ],
-      "tonight": {
-       "line": 2.5,
-       "over": 123,
-       "under": -163,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 2.5,
-       "best_over": [
-        145,
-        "BetMGM"
-       ],
-       "win_over": 43.2,
-       "best_under": [
-        -159,
-        "BetRivers"
-       ],
-       "win_under": 56.6
-      }
-     },
-     "3PM": {
-      "l5": 2.2,
-      "l10": 2.7,
-      "l15": 2.6,
-      "pct": -15.4,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 24%"
-      ],
-      "tonight": {
-       "line": 1.5,
-       "over": -178,
-       "under": 134,
-       "tier": "mid",
-       "inj_out": [],
-       "model": 2.8,
-       "best_over": [
-        -170,
-        "Fanatics"
-       ],
-       "win_over": 59.7,
-       "best_under": [
-        140,
-        "Hard Rock"
-       ],
-       "win_under": 40.2
-      }
-     },
-     "PR": {
-      "l5": 20.8,
-      "l10": 22.7,
-      "l15": 23.5,
-      "pct": -11.6,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 24%",
-       "Rebound chances steady: 63.5 a game last 10 vs 65.0 season"
-      ],
-      "tonight": {
-       "line": 17.5,
-       "over": -114,
-       "under": -115,
-       "tier": "tough",
-       "inj_out": [],
-       "model": 23.2,
-       "best_over": [
-        -114,
-        "DraftKings"
-       ],
-       "win_over": 50.4,
-       "best_under": [
-        -110,
-        "FanDuel"
-       ],
-       "win_under": 49.6
-      }
-     },
-     "PA": {
-      "l5": 18.8,
-      "l10": 20.7,
-      "l15": 22.3,
-      "pct": -15.8,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 24%",
-       "Assist chances steady: 21.6 a game last 10 vs 22.2 season"
-      ],
-      "tonight": {
-       "line": 17.5,
-       "over": -106,
-       "under": -124,
-       "tier": "soft",
-       "inj_out": [],
-       "model": 21.8,
-       "best_over": [
-        -105,
-        "ESPN BET"
-       ],
-       "win_over": 48.3,
-       "best_under": [
-        -118,
-        "FanDuel"
-       ],
-       "win_under": 51.6
-      }
-     },
-     "RA": {
-      "l5": 7.6,
-      "l10": 6.6,
-      "l15": 6.3,
-      "pct": 21.3,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 63.5 a game last 10 vs 65.0 season",
-       "Assist chances steady: 21.6 a game last 10 vs 22.2 season"
-      ],
-      "tonight": {
-       "line": 4.5,
-       "over": -141,
-       "under": 107,
-       "tier": "tough",
-       "inj_out": [],
-       "model": 6.4,
-       "best_over": [
-        -120,
-        "BetMGM"
-       ],
-       "win_over": 52.4,
-       "best_under": [
-        107,
-        "DraftKings"
-       ],
-       "win_under": 47.4
-      }
-     },
-     "PRA": {
-      "l5": 23.6,
-      "l10": 25.0,
-      "l15": 26.1,
-      "pct": -9.5,
-      "tag": "No clear cause",
-      "why": [
-       "Usage down: 20% last 5 vs 24%",
-       "Rebound chances steady: 63.5 a game last 10 vs 65.0 season",
-       "Assist chances steady: 21.6 a game last 10 vs 22.2 season"
-      ],
-      "tonight": {
-       "line": 19.5,
-       "over": -123,
-       "under": -107,
-       "tier": "tough",
-       "inj_out": [],
-       "model": 25.7,
-       "best_over": [
-        -120,
-        "BetMGM"
-       ],
-       "win_over": 50.4,
-       "best_under": [
-        -107,
-        "DraftKings"
-       ],
-       "win_under": 52.8
-      }
-     },
-     "MIN": {
-      "l5": 33.4,
-      "l10": 32.3,
-      "l15": 32.9,
-      "pct": 1.6,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 38.0,
-    "min15": 36.7,
-    "usg5": 31.7,
-    "usg15": 32.5,
-    "stats": {
-     "PTS": {
-      "l5": 27.4,
-      "l10": 24.6,
-      "l15": 24.8,
-      "pct": 10.5,
-      "tag": "No clear cause",
-      "why": [],
-      "tonight": {
-       "line": 25.5,
-       "over": -112,
-       "under": -114,
-       "tier": "soft",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 27.4,
-       "best_over": [
-        -104,
-        "FanDuel"
-       ],
-       "win_over": 49.8,
-       "best_under": [
-        -114,
-        "DraftKings"
-       ],
-       "win_under": 49.7
-      }
-     },
-     "REB": {
-      "l5": 4.4,
-      "l10": 3.8,
-      "l15": 3.6,
-      "pct": 22.2,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 76.8 a game last 10 vs 73.6 season"
-      ],
-      "tonight": {
-       "line": 3.5,
-       "over": 105,
-       "under": -138,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 3.7,
-       "best_over": [
-        105,
-        "BetMGM"
-       ],
-       "win_over": 47.2,
-       "best_under": [
-        -114,
-        "FanDuel"
-       ],
-       "win_under": 52.2
-      }
-     },
-     "AST": {
-      "l5": 5.6,
-      "l10": 6.7,
-      "l15": 6.9,
-      "pct": -18.4,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 22.6 a game last 10 vs 22.7 season"
-      ],
-      "tonight": {
-       "line": 7.5,
-       "over": -110,
-       "under": -120,
-       "tier": "mid",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 7.1,
-       "best_over": [
-        -105,
-        "BetMGM"
-       ],
-       "win_over": 50.9,
-       "best_under": [
-        -113,
-        "Caesars"
-       ],
-       "win_under": 48.6
-      }
-     },
-     "3PM": {
-      "l5": 2.8,
-      "l10": 2.7,
-      "l15": 2.9,
-      "pct": -2.3,
-      "tag": "No clear cause",
-      "why": [],
-      "tonight": {
-       "line": 3.5,
-       "over": 123,
-       "under": -162,
-       "tier": "mid",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 3.0,
-       "best_over": [
-        123,
-        "DraftKings"
-       ],
-       "win_over": 42.7,
-       "best_under": [
-        -162,
-        "DraftKings"
-       ],
-       "win_under": 41.0
-      }
-     },
-     "PR": {
-      "l5": 31.8,
-      "l10": 28.4,
-      "l15": 28.4,
-      "pct": 12.0,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 76.8 a game last 10 vs 73.6 season"
-      ],
-      "tonight": {
-       "line": 29.5,
-       "over": -105,
-       "under": -125,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 31.2,
-       "best_over": [
-        100,
-        "BetRivers"
-       ],
-       "win_over": 49.0,
-       "best_under": [
-        -125,
-        "DraftKings"
-       ],
-       "win_under": 46.5
-      }
-     },
-     "PA": {
-      "l5": 33.0,
-      "l10": 31.3,
-      "l15": 31.7,
-      "pct": 4.2,
-      "tag": "No clear cause",
-      "why": [
-       "Assist chances steady: 22.6 a game last 10 vs 22.7 season"
-      ],
-      "tonight": {
-       "line": 33.5,
-       "over": -114,
-       "under": -115,
-       "tier": "soft",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 34.5,
-       "best_over": [
-        -105,
-        "ESPN BET"
-       ],
-       "win_over": 49.4,
-       "best_under": [
-        -115,
-        "DraftKings"
-       ],
-       "win_under": 50.1
-      }
-     },
-     "RA": {
-      "l5": 10.0,
-      "l10": 10.5,
-      "l15": 10.5,
-      "pct": -4.5,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 76.8 a game last 10 vs 73.6 season",
-       "Assist chances steady: 22.6 a game last 10 vs 22.7 season"
-      ],
-      "tonight": {
-       "line": 10.5,
-       "over": -136,
-       "under": 103,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 10.8,
-       "best_over": [
-        -125,
-        "ESPN BET"
-       ],
-       "win_over": 52.8,
-       "best_under": [
-        103,
-        "DraftKings"
-       ],
-       "win_under": 46.7
-      }
-     },
-     "PRA": {
-      "l5": 37.4,
-      "l10": 35.1,
-      "l15": 35.3,
-      "pct": 6.0,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 76.8 a game last 10 vs 73.6 season",
-       "Assist chances steady: 22.6 a game last 10 vs 22.7 season"
-      ],
-      "tonight": {
-       "line": 36.5,
-       "over": -121,
-       "under": -109,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 38.2,
-       "best_over": [
-        -114,
-        "BetRivers"
-       ],
-       "win_over": 51.4,
-       "best_under": [
-        -109,
-        "DraftKings"
-       ],
-       "win_under": 48.1
-      }
-     },
-     "MIN": {
-      "l5": 38.0,
-      "l10": 37.1,
-      "l15": 36.7,
-      "pct": 3.4,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Precious Achiuwa",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 22.4,
-    "min15": 20.7,
-    "usg5": 20.4,
-    "usg15": 18.8,
-    "stats": {
-     "PTS": {
-      "l5": 10.4,
-      "l10": 8.7,
-      "l15": 8.1,
-      "pct": 27.9,
-      "tag": "No clear cause",
-      "why": [],
-      "tonight": {
-       "line": 11.5,
-       "over": -102,
-       "under": -125,
-       "tier": "tough",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 11.9,
-       "best_over": [
-        -102,
-        "DraftKings"
-       ],
-       "win_over": 49.5,
-       "best_under": [
-        -125,
-        "DraftKings"
-       ],
-       "win_under": 45.1
-      }
-     },
-     "REB": {
-      "l5": 5.2,
-      "l10": 4.3,
-      "l15": 5.3,
-      "pct": -1.3,
-      "tag": "No clear cause",
-      "why": [
-       "Fewer rebound chances: 38.2 a game last 10 vs 45.9 season"
-      ],
-      "tonight": {
-       "line": 6.5,
-       "over": -142,
-       "under": 108,
-       "tier": "soft",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 6.5,
-       "best_over": [
-        -130,
-        "ESPN BET"
-       ],
-       "win_over": 54.6,
-       "best_under": [
-        108,
-        "DraftKings"
-       ],
-       "win_under": 44.7
-      }
-     },
-     "PR": {
-      "l5": 15.6,
-      "l10": 13.0,
-      "l15": 13.4,
-      "pct": 16.4,
-      "tag": "No clear cause",
-      "why": [
-       "Fewer rebound chances: 38.2 a game last 10 vs 45.9 season"
-      ],
-      "tonight": {
-       "line": 18.5,
-       "over": -110,
-       "under": -120,
-       "tier": "mid",
-       "inj_out": [
-        "Keegan Murray"
-       ],
-       "model": 18.4,
-       "best_over": [
-        -110,
-        "DraftKings"
-       ],
-       "win_over": 50.8,
-       "best_under": [
-        -120,
-        "DraftKings"
-       ],
-       "win_under": 46.5
-      }
-     },
-     "PA": {
-      "l5": 12.0,
-      "l10": 9.8,
-      "l15": 9.3,
-      "pct": 28.6,
-      "tag": "No clear cause",
-      "why": [
-       "Fewer assist chances: 12.9 a game last 10 vs 16.6 season"
-      ]
-     },
-     "RA": {
-      "l5": 6.8,
-      "l10": 5.4,
-      "l15": 6.5,
-      "pct": 5.2,
-      "tag": "No clear cause",
-      "why": [
-       "Fewer rebound chances: 38.2 a game last 10 vs 45.9 season",
-       "Fewer assist chances: 12.9 a game last 10 vs 16.6 season"
-      ]
-     },
-     "PRA": {
-      "l5": 17.2,
-      "l10": 14.1,
-      "l15": 14.6,
-      "pct": 17.8,
-      "tag": "No clear cause",
-      "why": [
-       "Fewer rebound chances: 38.2 a game last 10 vs 45.9 season",
-       "Fewer assist chances: 12.9 a game last 10 vs 16.6 season"
-      ]
-     },
-     "MIN": {
-      "l5": 22.4,
-      "l10": 18.3,
-      "l15": 20.7,
-      "pct": 8.4,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Daeqwon Plowden",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 16.4,
-    "min15": 16.4,
-    "usg5": 13.5,
-    "usg15": 10.4,
-    "stats": {
-     "3PM": {
-      "l5": 1.2,
-      "l10": 0.9,
-      "l15": 0.9,
-      "pct": 35.0,
-      "tag": "Real role change",
-      "why": [
-       "Usage up: 13% last 5 vs 10%"
-      ]
-     },
-     "MIN": {
-      "l5": 16.4,
-      "l10": 16.4,
-      "l15": 16.4,
-      "pct": -0.3,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Emanuel Sharp",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 17.8,
-    "min15": 17.1,
-    "usg5": 15.2,
-    "usg15": 17.1,
-    "stats": {
-     "PTS": {
-      "l5": 8.2,
-      "l10": 6.2,
-      "l15": 6.1,
-      "pct": 35.2,
-      "tag": "Shooting luck",
-      "why": [
-       "Shooting hot: 77% true shooting last 5 vs 54% season"
-      ]
-     },
-     "3PM": {
-      "l5": 1.6,
-      "l10": 1.4,
-      "l15": 1.3,
-      "pct": 26.3,
-      "tag": "Shooting luck",
-      "why": [
-       "Shooting hot: 77% true shooting last 5 vs 54% season"
-      ]
-     },
-     "MIN": {
-      "l5": 17.8,
-      "l10": 16.7,
-      "l15": 17.1,
-      "pct": 3.9,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Malik Monk",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 15.6,
-    "min15": 18.1,
-    "usg5": 19.7,
-    "usg15": 23.5,
-    "stats": {
-     "PTS": {
-      "l5": 8.4,
-      "l10": 8.2,
-      "l15": 9.4,
-      "pct": -10.6,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 23%",
-       "Shooting hot: 60% true shooting last 5 vs 51% season"
-      ]
-     },
-     "AST": {
-      "l5": 2.2,
-      "l10": 3.2,
-      "l15": 3.5,
-      "pct": -37.7,
-      "tag": "Buy low",
-      "why": [
-       "Assist chances steady: 12.8 a game last 10 vs 12.6 season"
-      ]
-     },
-     "3PM": {
-      "l5": 1.4,
-      "l10": 1.0,
-      "l15": 1.3,
-      "pct": 5.0,
-      "tag": "No clear cause",
-      "why": [
-       "Usage down: 20% last 5 vs 23%",
-       "Shooting hot: 60% true shooting last 5 vs 51% season"
-      ]
-     },
-     "PR": {
-      "l5": 9.8,
-      "l10": 9.7,
-      "l15": 10.7,
-      "pct": -8.1,
-      "tag": "No clear cause",
-      "why": [
-       "Usage down: 20% last 5 vs 23%",
-       "Rebound chances steady: 35.8 a game last 10 vs 34.1 season",
-       "Shooting hot: 60% true shooting last 5 vs 51% season"
-      ]
-     },
-     "PA": {
-      "l5": 10.6,
-      "l10": 11.4,
-      "l15": 12.9,
-      "pct": -18.0,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 23%",
-       "Assist chances steady: 12.8 a game last 10 vs 12.6 season",
-       "Shooting hot: 60% true shooting last 5 vs 51% season"
-      ]
-     },
-     "PRA": {
-      "l5": 12.0,
-      "l10": 12.9,
-      "l15": 14.2,
-      "pct": -15.5,
-      "tag": "Real drop",
-      "why": [
-       "Usage down: 20% last 5 vs 23%",
-       "Rebound chances steady: 35.8 a game last 10 vs 34.1 season",
-       "Assist chances steady: 12.8 a game last 10 vs 12.6 season",
-       "Shooting hot: 60% true shooting last 5 vs 51% season"
-      ]
-     },
-     "MIN": {
-      "l5": 15.6,
-      "l10": 17.8,
-      "l15": 18.1,
-      "pct": -14.0,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Leaky Black",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 16.2,
-    "min15": 19.4,
-    "usg5": 9.2,
-    "usg15": 9.8,
-    "stats": {
-     "REB": {
-      "l5": 2.8,
-      "l10": 3.3,
-      "l15": 3.3,
-      "pct": -16.0,
-      "tag": "No clear cause",
-      "why": [
-       "Minutes down: 16 last 5 vs 19",
-       "Moved into the starting lineup",
-       "Rebound chances steady: 35.7 a game last 10 vs 37.2 season"
-      ]
-     },
-     "3PM": {
-      "l5": 0.2,
-      "l10": 0.8,
-      "l15": 0.9,
-      "pct": -78.6,
-      "tag": "No clear cause",
-      "why": [
-       "Minutes down: 16 last 5 vs 19",
-       "Moved into the starting lineup"
-      ]
-     },
-     "MIN": {
-      "l5": 16.2,
-      "l10": 17.9,
-      "l15": 19.4,
-      "pct": -16.5,
-      "tag": "No clear cause",
-      "why": [
-       "Minutes down: 16 last 5 vs 19",
-       "Moved into the starting lineup"
-      ]
-     }
-    }
-   },
-   {
-    "player": "Bryce McGowens",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 19.4,
-    "min15": 16.5,
-    "usg5": 13.7,
-    "usg15": 15.3,
-    "stats": {
-     "PTS": {
-      "l5": 11.0,
-      "l10": 8.1,
-      "l15": 8.1,
-      "pct": 35.8,
-      "tag": "Shooting luck",
-      "why": [
-       "Shooting hot: 79% true shooting last 5 vs 70% season"
-      ]
-     },
-     "3PM": {
-      "l5": 1.8,
-      "l10": 1.1,
-      "l15": 1.1,
-      "pct": 63.6,
-      "tag": "Shooting luck",
-      "why": [
-       "Shooting hot: 79% true shooting last 5 vs 70% season"
-      ]
-     },
-     "PR": {
-      "l5": 13.6,
-      "l10": 9.9,
-      "l15": 9.9,
-      "pct": 37.4,
-      "tag": "Shooting luck",
-      "why": [
-       "Shooting hot: 79% true shooting last 5 vs 70% season",
-       "Rebound chances steady: 33.3 a game last 10 vs 33.3 season"
-      ]
-     },
-     "PA": {
-      "l5": 12.4,
-      "l10": 9.2,
-      "l15": 9.2,
-      "pct": 34.8,
-      "tag": "Shooting luck",
-      "why": [
-       "Shooting hot: 79% true shooting last 5 vs 70% season",
-       "Assist chances steady: 11.7 a game last 10 vs 11.7 season"
-      ]
-     },
-     "MIN": {
-      "l5": 19.4,
-      "l10": 16.5,
-      "l15": 16.5,
-      "pct": 17.6,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Trendon Watford",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 19.2,
-    "min15": 18.4,
-    "usg5": 10.8,
-    "usg15": 12.4,
-    "stats": {
-     "REB": {
-      "l5": 3.6,
-      "l10": 4.0,
-      "l15": 3.8,
-      "pct": -4.0,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 38.5 a game last 10 vs 37.3 season"
-      ]
-     },
-     "PR": {
-      "l5": 8.8,
-      "l10": 9.4,
-      "l15": 9.5,
-      "pct": -7.4,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 38.5 a game last 10 vs 37.3 season"
-      ]
-     },
-     "RA": {
-      "l5": 4.8,
-      "l10": 5.3,
-      "l15": 5.0,
-      "pct": -4.0,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 38.5 a game last 10 vs 37.3 season",
-       "Assist chances steady: 14.3 a game last 10 vs 14.6 season"
-      ]
-     },
-     "MIN": {
-      "l5": 19.2,
-      "l10": 18.6,
-      "l15": 18.4,
-      "pct": 4.3,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   },
-   {
-    "player": "Dylan Cardwell",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "time": "9:00 PM ET",
-    "min5": 14.4,
-    "min15": 14.8,
-    "usg5": 10.4,
-    "usg15": 12.2,
-    "stats": {
-     "REB": {
-      "l5": 5.0,
-      "l10": 4.3,
-      "l15": 5.1,
-      "pct": -1.4,
-      "tag": "No clear cause",
-      "why": [
-       "Rebound chances steady: 26.3 a game last 10 vs 29.1 season"
-      ]
-     },
-     "RA": {
-      "l5": 5.0,
-      "l10": 4.8,
-      "l15": 5.9,
-      "pct": -15.7,
-      "tag": "Buy low",
-      "why": [
-       "Rebound chances steady: 26.3 a game last 10 vs 29.1 season",
-       "Assist chances steady: 10.0 a game last 10 vs 11.0 season"
-      ]
-     },
-     "MIN": {
-      "l5": 14.4,
-      "l10": 13.2,
-      "l15": 14.8,
-      "pct": -2.6,
-      "tag": "No clear cause",
-      "why": []
-     }
-    }
-   }
-  ],
-  "streaks": [
-   {
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "kind": "line",
-    "side": "Over",
-    "line": 2.5,
-    "n": 10,
-    "hit10": 10,
-    "price": -105,
-    "book": "BetMGM",
-    "win": 49.7,
-    "tag": "No clear cause",
-    "label": "Over 2.5 REB in 10 straight",
-    "why": [
-     "Rebound chances steady: 63.5 a game last 10 vs 65.0 season"
-    ]
-   },
-   {
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "kind": "line",
-    "side": "Over",
-    "line": 1.5,
-    "n": 6,
-    "hit10": 8,
-    "price": -170,
-    "book": "Fanatics",
-    "win": 59.7,
-    "tag": "No clear cause",
-    "label": "Over 1.5 3PM in 6 straight",
-    "why": [
-     "Usage down: 20% last 5 vs 24%"
-    ]
-   },
-   {
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "kind": "line",
-    "side": "Under",
-    "line": 7.5,
-    "n": 5,
-    "hit10": 7,
-    "price": -113,
-    "book": "Caesars",
-    "win": 48.6,
-    "tag": "No clear cause",
-    "label": "Under 7.5 AST in 5 straight",
-    "why": [
-     "Assist chances steady: 22.6 a game last 10 vs 22.7 season"
-    ]
-   },
-   {
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "RA",
-    "kind": "line",
-    "side": "Over",
-    "line": 9.5,
-    "n": 5,
-    "hit10": 6,
-    "price": -102,
-    "book": "FanDuel",
-    "win": 48.2,
-    "tag": "No clear cause",
-    "label": "Over 9.5 RA in 5 straight",
-    "why": [
-     "Rebound chances steady: 69.8 a game last 10 vs 65.8 season",
-     "Assist chances steady: 21.2 a game last 10 vs 21.9 season"
-    ]
-   },
-   {
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "kind": "line",
-    "side": "Over",
-    "line": 1.5,
-    "n": 4,
-    "hit10": 7,
-    "price": -135,
-    "book": "BetMGM",
-    "win": 57.5,
-    "tag": "No clear cause",
-    "label": "Over 1.5 3PM in 4 straight",
-    "why": [
-     "Moved to the bench",
-     "Shooting cold: 46% true shooting last 5 vs 54% season"
-    ]
-   },
-   {
-    "player": "Domantas Sabonis",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "RA",
-    "kind": "line",
-    "side": "Under",
-    "line": 17.5,
-    "n": 4,
-    "hit10": 6,
-    "price": -119,
-    "book": "DraftKings",
-    "win": 50.8,
-    "tag": "No clear cause",
-    "label": "Under 17.5 RA in 4 straight",
-    "why": [
-     "Rebound chances steady: 62.0 a game last 10 vs 64.2 season",
-     "Assist chances steady: 20.6 a game last 10 vs 22.4 season"
-    ]
-   },
-   {
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "MIN",
-    "kind": "threshold",
-    "side": "Over",
-    "line": 31.5,
-    "n": 15,
-    "hit10": 10,
-    "price": null,
-    "win": null,
-    "tag": "No clear cause",
-    "label": "32+ minutes in 15 straight",
-    "why": []
-   },
-   {
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "MIN",
-    "kind": "threshold",
-    "side": "Over",
-    "line": 27.5,
-    "n": 6,
-    "hit10": 9,
-    "price": null,
-    "win": null,
-    "tag": "No clear cause",
-    "label": "28+ minutes in 6 straight",
-    "why": []
-   },
-   {
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PR",
-    "kind": "threshold",
-    "side": "Over",
-    "line": 24.5,
-    "n": 6,
-    "hit10": 8,
-    "price": null,
-    "win": null,
-    "tag": "No clear cause",
-    "label": "25+ PR in 6 straight",
-    "why": [
-     "Rebound chances steady: 76.8 a game last 10 vs 73.6 season"
-    ]
-   },
-   {
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PRA",
-    "kind": "threshold",
-    "side": "Over",
-    "line": 29.5,
-    "n": 6,
-    "hit10": 9,
-    "price": null,
-    "win": null,
-    "tag": "No clear cause",
-    "label": "30+ PRA in 6 straight",
-    "why": [
-     "Rebound chances steady: 76.8 a game last 10 vs 73.6 season",
-     "Assist chances steady: 22.6 a game last 10 vs 22.7 season"
-    ]
-   },
-   {
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "kind": "threshold",
-    "side": "Over",
-    "line": 2.5,
-    "n": 5,
-    "hit10": 6,
-    "price": null,
-    "win": null,
-    "tag": "No clear cause",
-    "label": "3+ AST in 5 straight",
-    "why": [
-     "Assist chances steady: 21.2 a game last 10 vs 21.9 season"
-    ]
-   }
-  ],
+  "players": [],
+  "streaks": [],
   "tracked": {
    "record": {
     "line|No clear cause": {
@@ -137927,7 +135003,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/13 08:30 PM ET",
+  "updated": "12/13 09:30 PM ET",
   "games": 368,
   "learn": {
    "tip_first": 0.623,
@@ -143849,194 +140925,6 @@
   ],
   "preds": [
    {
-    "eid": "401910103",
-    "game": "NOP@SAC",
-    "date": "2026-12-13",
-    "time": "9:00 PM ET",
-    "away": "NOP",
-    "home": "SAC",
-    "tip": {
-     "NOP": 47.3,
-     "SAC": 52.7
-    },
-    "first": {
-     "NOP": 46.4,
-     "SAC": 53.6
-    },
-    "jumpers": {
-     "NOP": {
-      "player": "Yves Missi",
-      "won": 3,
-      "jumps": 13,
-      "rate": 33.3
-     },
-     "SAC": {
-      "player": "Domantas Sabonis",
-      "won": 6,
-      "jumps": 20,
-      "rate": 35.7
-     }
-    },
-    "missing": {
-     "NOP": [],
-     "SAC": [
-      "Keegan Murray"
-     ]
-    },
-    "players": [
-     {
-      "player": "Darius Acuff Jr.",
-      "team": "SAC",
-      "p": 12.7,
-      "share": 23.7,
-      "ppg": 24.8,
-      "fair": 687,
-      "fb": 3,
-      "starts": 23,
-      "fb_won": 3,
-      "start_won": 7,
-      "fb_lost": 0,
-      "start_lost": 15,
-      "jumper": false
-     },
-     {
-      "player": "Zion Williamson",
-      "team": "NOP",
-      "p": 11.5,
-      "share": 24.9,
-      "ppg": 24.0,
-      "fair": 768,
-      "fb": 4,
-      "starts": 22,
-      "fb_won": 3,
-      "start_won": 8,
-      "fb_lost": 1,
-      "start_lost": 14,
-      "jumper": false
-     },
-     {
-      "player": "De'Andre Hunter",
-      "team": "SAC",
-      "p": 10.6,
-      "share": 19.8,
-      "ppg": 15.4,
-      "fair": 843,
-      "fb": 3,
-      "starts": 21,
-      "fb_won": 1,
-      "start_won": 7,
-      "fb_lost": 1,
-      "start_lost": 13,
-      "jumper": false
-     },
-     {
-      "player": "Trey Murphy III",
-      "team": "NOP",
-      "p": 10.2,
-      "share": 22.0,
-      "ppg": 17.3,
-      "fair": 883,
-      "fb": 2,
-      "starts": 16,
-      "fb_won": 0,
-      "start_won": 6,
-      "fb_lost": 2,
-      "start_lost": 10,
-      "jumper": false
-     },
-     {
-      "player": "Domantas Sabonis",
-      "team": "SAC",
-      "p": 10.2,
-      "share": 19.0,
-      "ppg": 13.9,
-      "fair": 881,
-      "fb": 1,
-      "starts": 22,
-      "fb_won": 0,
-      "start_won": 6,
-      "fb_lost": 1,
-      "start_lost": 15,
-      "jumper": true
-     },
-     {
-      "player": "Jeremiah Fears",
-      "team": "NOP",
-      "p": 9.7,
-      "share": 21.0,
-      "ppg": 15.3,
-      "fair": 929,
-      "fb": 2,
-      "starts": 25,
-      "fb_won": 0,
-      "start_won": 8,
-      "fb_lost": 2,
-      "start_lost": 17,
-      "jumper": false
-     },
-     {
-      "player": "Emanuel Sharp",
-      "team": "SAC",
-      "p": 9.6,
-      "share": 17.8,
-      "ppg": 11.7,
-      "fair": 946,
-      "fb": 0,
-      "starts": 3,
-      "fb_won": 0,
-      "start_won": 1,
-      "fb_lost": 0,
-      "start_lost": 2,
-      "jumper": false
-     },
-     {
-      "player": "Precious Achiuwa",
-      "team": "SAC",
-      "p": 9.0,
-      "share": 16.7,
-      "ppg": 9.8,
-      "fair": 1014,
-      "fb": 1,
-      "starts": 11,
-      "fb_won": 0,
-      "start_won": 5,
-      "fb_lost": 1,
-      "start_lost": 6,
-      "jumper": false
-     },
-     {
-      "player": "Herbert Jones",
-      "team": "NOP",
-      "p": 7.1,
-      "share": 15.3,
-      "ppg": 6.4,
-      "fair": 1313,
-      "fb": 1,
-      "starts": 17,
-      "fb_won": 1,
-      "start_won": 6,
-      "fb_lost": 0,
-      "start_lost": 11,
-      "jumper": false
-     },
-     {
-      "player": "Yves Missi",
-      "team": "NOP",
-      "p": 6.5,
-      "share": 14.0,
-      "ppg": 4.9,
-      "fair": 1444,
-      "fb": 2,
-      "starts": 13,
-      "fb_won": 1,
-      "start_won": 3,
-      "fb_lost": 1,
-      "start_lost": 10,
-      "jumper": true
-     }
-    ]
-   },
-   {
     "eid": "401910104",
     "game": "TOR@CHA",
     "date": "2026-12-14",
@@ -146821,203 +143709,12 @@
  },
  "best_bets": {
   "date": "2026-12-13",
-  "bets": [
-   {
-    "kind": "Market value",
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "side": "Over",
-    "line": 2.5,
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "price": 145,
-    "dk_price": 123,
-    "fair": 42.2,
-    "p_est": 43.9,
-    "ev": 7.4,
-    "stake": 1.28,
-    "books_n": 5,
-    "check": false,
-    "model": 2.5,
-    "label": "Zach LaVine Over 2.5 AST",
-    "move": [
-     [
-      "10:00 AM",
-      0.602
-     ],
-     [
-      "2:00 PM",
-      0.4179
-     ],
-     [
-      "5:00 PM",
-      0.4155
-     ]
-    ],
-    "reasons": [
-     "Fair price from the other 5 books (sharper books count more): Over 42.2% (+137)",
-     "Best price: BetMGM +145 -> +7.4% expected value",
-     "Learned from past results: +1.6 points on top of the market",
-     "Usage 20% over the last 5 (23% over the last 10)",
-     "63.5 rebound chances a game over his last 10 (season 65.0); turns 6% into rebounds",
-     "21.6 assist chances a game over his last 10 (season 22.2); turns 11% into assists"
-    ],
-    "tag": "No clear cause"
-   },
-   {
-    "kind": "Market value",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Over",
-    "line": 1.5,
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "price": 105,
-    "dk_price": -116,
-    "fair": 49.9,
-    "p_est": 51.5,
-    "ev": 5.5,
-    "stake": 1.31,
-    "books_n": 7,
-    "check": false,
-    "model": 2.1,
-    "label": "Jalen Green Over 1.5 3PM",
-    "move": [
-     [
-      "10:00 AM",
-      0.4975
-     ],
-     [
-      "2:00 PM",
-      0.497
-     ],
-     [
-      "5:00 PM",
-      0.4941
-     ]
-    ],
-    "reasons": [
-     "Fair price from the other 7 books (sharper books count more): Over 49.9% (+100)",
-     "Best price: BetMGM +105 -> +5.5% expected value",
-     "Learned from past results: +1.5 points on top of the market",
-     "Moved to the bench last game: projected 29 minutes (was averaging 29)",
-     "Usage 24% over the last 5 (25% over the last 10)",
-     "57.5 rebound chances a game over his last 10 (season 55.3); turns 7% into rebounds",
-     "20.4 assist chances a game over his last 10 (season 20.4); turns 14% into assists"
-    ],
-    "tag": "No clear cause"
-   },
-   {
-    "kind": "Market value",
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "opp": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 12.5,
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "price": 100,
-    "dk_price": -107,
-    "fair": 48.3,
-    "p_est": 51.9,
-    "ev": 3.9,
-    "stake": 0.97,
-    "books_n": 7,
-    "check": false,
-    "model": 10.8,
-    "label": "Saddiq Bey Over 12.5 PTS",
-    "move": [
-     [
-      "10:00 AM",
-      0.4787
-     ],
-     [
-      "2:00 PM",
-      0.4785
-     ],
-     [
-      "5:00 PM",
-      0.4809
-     ]
-    ],
-    "reasons": [
-     "Fair price from the other 7 books (sharper books count more): Over 48.3% (+107)",
-     "Best price: FanDuel +100 -> +3.9% expected value",
-     "Learned from past results: +3.7 points on top of the market",
-     "Usage 18% over the last 5 (19% over the last 10)",
-     "67.6 rebound chances a game over his last 10 (season 60.7); turns 7% into rebounds",
-     "23.3 assist chances a game over his last 10 (season 21.3); turns 13% into assists"
-    ],
-    "tag": "Real drop"
-   },
-   {
-    "kind": "Market value",
-    "player": "Domantas Sabonis",
-    "team": "SAC",
-    "opp": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "side": "Over",
-    "line": 4.5,
-    "book": "betrivers",
-    "book_name": "BetRivers",
-    "price": -122,
-    "dk_price": -153,
-    "fair": 54.9,
-    "p_est": 56.7,
-    "ev": 3.1,
-    "stake": 0.94,
-    "books_n": 8,
-    "check": false,
-    "model": 4.9,
-    "label": "Domantas Sabonis Over 4.5 AST",
-    "move": [
-     [
-      "10:00 AM",
-      0.5492
-     ],
-     [
-      "2:00 PM",
-      0.5401
-     ],
-     [
-      "5:00 PM",
-      0.5448
-     ]
-    ],
-    "reasons": [
-     "Fair price from the other 8 books (sharper books count more): Over 54.9% (-122)",
-     "Best price: BetRivers -122 -> +3.1% expected value",
-     "Learned from past results: +1.7 points on top of the market",
-     "Usage 21% over the last 5 (21% over the last 10)",
-     "62.0 rebound chances a game over his last 10 (season 64.2); turns 20% into rebounds",
-     "20.6 assist chances a game over his last 10 (season 22.4); turns 21% into assists",
-     "Hot & Cold: Buy low (Assist chances steady: 20.6 a game last 10 vs 22.4 season)"
-    ],
-    "tag": "Buy low"
-   }
-  ],
-  "found": 7,
+  "bets": [],
+  "found": 0,
   "kinds": {
    "News": 0,
    "Stale line": 0,
-   "Market value": 7,
+   "Market value": 0,
    "Alt value": 0
   },
   "tracked": {
@@ -148308,872 +145005,8 @@
  },
  "parlays": {
   "date": "2026-12-13",
-  "legs": [
-   {
-    "id": "jalen green|3PM|Over|1.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Over",
-    "line": 1.5,
-    "alt": false,
-    "label": "Jalen Green Over 1.5 3PM",
-    "p": 51.9,
-    "src": "market fair from 8 books, +2.5 learned",
-    "books": {
-     "fanduel": -112,
-     "williamhill_us": -113,
-     "espnbet": -115,
-     "betrivers": -117,
-     "ballybet": -117,
-     "betparx": -117,
-     "betmgm": 105,
-     "hardrockbet": -115,
-     "draftkings": -116
-    },
-    "best": "betmgm",
-    "ev": 6.4,
-    "edge": true
-   },
-   {
-    "id": "zach lavine|REB|Over|2.5",
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 2.5,
-    "alt": false,
-    "label": "Zach LaVine Over 2.5 REB",
-    "p": 53.8,
-    "src": "market fair from 7 books, +1.7 learned",
-    "books": {
-     "fanduel": -130,
-     "williamhill_us": -127,
-     "espnbet": -120,
-     "betrivers": -150,
-     "ballybet": -148,
-     "betparx": -148,
-     "betmgm": -105,
-     "hardrockbet": -120,
-     "draftkings": -115
-    },
-    "best": "betmgm",
-    "ev": 5.1,
-    "edge": true
-   },
-   {
-    "id": "saddiq bey|REB|Over|3.5",
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 3.5,
-    "alt": false,
-    "label": "Saddiq Bey Over 3.5 REB",
-    "p": 58.3,
-    "src": "market fair from 8 books, +2.9 learned",
-    "books": {
-     "fanduel": -152,
-     "williamhill_us": -150,
-     "espnbet": -150,
-     "betrivers": -143,
-     "ballybet": -143,
-     "betparx": -143,
-     "betmgm": -125,
-     "hardrockbet": -150,
-     "draftkings": -154
-    },
-    "best": "betmgm",
-    "ev": 5.0,
-    "edge": true
-   },
-   {
-    "id": "zach lavine|AST|Over|2.5",
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "side": "Over",
-    "line": 2.5,
-    "alt": false,
-    "label": "Zach LaVine Over 2.5 AST",
-    "p": 42.3,
-    "src": "market fair from 6 books, +0.7 learned",
-    "books": {
-     "williamhill_us": 122,
-     "espnbet": 125,
-     "betrivers": 118,
-     "ballybet": 117,
-     "betparx": 118,
-     "betmgm": 145,
-     "hardrockbet": 125,
-     "draftkings": 123
-    },
-    "best": "betmgm",
-    "ev": 3.6,
-    "edge": true
-   },
-   {
-    "id": "jalen green|REB|Over|3.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 3.5,
-    "alt": false,
-    "label": "Jalen Green Over 3.5 REB",
-    "p": 49.9,
-    "src": "market fair from 8 books, +2.6 learned",
-    "books": {
-     "fanduel": -110,
-     "williamhill_us": -104,
-     "espnbet": -105,
-     "betrivers": 100,
-     "ballybet": 100,
-     "betparx": 100,
-     "betmgm": 105,
-     "hardrockbet": -105,
-     "draftkings": -101
-    },
-    "best": "betmgm",
-    "ev": 2.3,
-    "edge": true
-   },
-   {
-    "id": "domantas sabonis|REB|Over|9.5",
-    "player": "Domantas Sabonis",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 9.5,
-    "alt": true,
-    "label": "Domantas Sabonis 10+ REB",
-    "p": 76.3,
-    "src": "market fair from the main line (4 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -294
-    },
-    "best": "draftkings",
-    "ev": 2.3,
-    "edge": true
-   },
-   {
-    "id": "domantas sabonis|REB|Over|10.5",
-    "player": "Domantas Sabonis",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 10.5,
-    "alt": true,
-    "label": "Domantas Sabonis 11+ REB",
-    "p": 66.5,
-    "src": "market fair from the main line (4 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -186
-    },
-    "best": "draftkings",
-    "ev": 2.3,
-    "edge": true
-   },
-   {
-    "id": "saddiq bey|3PM|Over|1.5",
-    "player": "Saddiq Bey",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Over",
-    "line": 1.5,
-    "alt": false,
-    "label": "Saddiq Bey Over 1.5 3PM",
-    "p": 58.5,
-    "src": "market fair from 8 books, +2.1 learned",
-    "books": {
-     "fanduel": -158,
-     "williamhill_us": -162,
-     "espnbet": -160,
-     "betrivers": -152,
-     "ballybet": -152,
-     "betparx": -152,
-     "betmgm": -135,
-     "hardrockbet": -155,
-     "draftkings": -152
-    },
-    "best": "betmgm",
-    "ev": 1.9,
-    "edge": true
-   },
-   {
-    "id": "jalen green|RA|Over|6.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "RA",
-    "side": "Over",
-    "line": 6.5,
-    "alt": false,
-    "label": "Jalen Green Over 6.5 RA",
-    "p": 50.9,
-    "src": "market fair from 6 books, +2.6 learned",
-    "books": {
-     "fanduel": -118,
-     "espnbet": -110,
-     "betrivers": -105,
-     "ballybet": -105,
-     "betparx": -105,
-     "betmgm": 100,
-     "hardrockbet": -110,
-     "draftkings": -101
-    },
-    "best": "betmgm",
-    "ev": 1.8,
-    "edge": true
-   },
-   {
-    "id": "zach lavine|RA|Over|4.5",
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "RA",
-    "side": "Over",
-    "line": 4.5,
-    "alt": false,
-    "label": "Zach LaVine Over 4.5 RA",
-    "p": 55.5,
-    "src": "market fair from 4 books, +1.8 learned",
-    "books": {
-     "espnbet": -140,
-     "betmgm": -120,
-     "hardrockbet": -140,
-     "draftkings": -141
-    },
-    "best": "betmgm",
-    "ev": 1.7,
-    "edge": true
-   },
-   {
-    "id": "domantas sabonis|PA|Over|19.5",
-    "player": "Domantas Sabonis",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PA",
-    "side": "Over",
-    "line": 19.5,
-    "alt": false,
-    "label": "Domantas Sabonis Over 19.5 PA",
-    "p": 50.2,
-    "src": "market fair from 5 books, +0.7 learned",
-    "books": {
-     "fanduel": -114,
-     "espnbet": -115,
-     "betrivers": 102,
-     "ballybet": 102,
-     "betparx": 102,
-     "hardrockbet": -115,
-     "draftkings": -123
-    },
-    "best": "betrivers",
-    "ev": 1.4,
-    "edge": true
-   },
-   {
-    "id": "zion williamson|PTS|Over|19.5",
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 19.5,
-    "alt": true,
-    "label": "Zion Williamson 20+ PTS",
-    "p": 73.9,
-    "src": "market fair from the main line (8 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -281
-    },
-    "best": "draftkings",
-    "ev": 0.2,
-    "edge": false
-   },
-   {
-    "id": "jalen green|PTS|Over|11.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 11.5,
-    "alt": true,
-    "label": "Jalen Green 12+ PTS",
-    "p": 72.2,
-    "src": "market fair from the main line (8 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -254
-    },
-    "best": "draftkings",
-    "ev": 0.6,
-    "edge": false
-   },
-   {
-    "id": "derik queen|PTS|Over|7.5",
-    "player": "Derik Queen",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 7.5,
-    "alt": true,
-    "label": "Derik Queen 8+ PTS",
-    "p": 71.6,
-    "src": "market fair from the main line (4 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -253
-    },
-    "best": "draftkings",
-    "ev": -0.0,
-    "edge": false
-   },
-   {
-    "id": "jalen green|REB|Over|2.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 2.5,
-    "alt": true,
-    "label": "Jalen Green 3+ REB",
-    "p": 69.3,
-    "src": "market fair from the main line (8 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -232
-    },
-    "best": "draftkings",
-    "ev": -0.8,
-    "edge": false
-   },
-   {
-    "id": "jeremiah fears|3PM|Under|1.5",
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Under",
-    "line": 1.5,
-    "alt": false,
-    "label": "Jeremiah Fears Under 1.5 3PM",
-    "p": 62.1,
-    "src": "market fair from 7 books, +0.6 learned",
-    "books": {
-     "fanduel": -210,
-     "williamhill_us": -197,
-     "espnbet": -195,
-     "betrivers": -190,
-     "betparx": -190,
-     "hardrockbet": -195,
-     "draftkings": -177
-    },
-    "best": "draftkings",
-    "ev": -2.8,
-    "edge": false
-   },
-   {
-    "id": "zach lavine|3PM|Over|1.5",
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Over",
-    "line": 1.5,
-    "alt": false,
-    "label": "Zach LaVine Over 1.5 3PM",
-    "p": 61.1,
-    "src": "market fair from 8 books, +1.3 learned",
-    "books": {
-     "fanduel": -182,
-     "fanatics": -170,
-     "williamhill_us": -182,
-     "espnbet": -180,
-     "betrivers": -177,
-     "ballybet": -175,
-     "betparx": -175,
-     "hardrockbet": -180,
-     "draftkings": -178
-    },
-    "best": "fanatics",
-    "ev": -3.0,
-    "edge": false
-   },
-   {
-    "id": "jalen green|AST|Over|2.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "side": "Over",
-    "line": 2.5,
-    "alt": false,
-    "label": "Jalen Green Over 2.5 AST",
-    "p": 58.5,
-    "src": "market fair from 7 books, +2.3 learned",
-    "books": {
-     "fanduel": -158,
-     "williamhill_us": -154,
-     "espnbet": -150,
-     "betrivers": -152,
-     "ballybet": -157,
-     "betparx": -152,
-     "betmgm": -155,
-     "hardrockbet": -150,
-     "draftkings": -142
-    },
-    "best": "draftkings",
-    "ev": -0.3,
-    "edge": false
-   },
-   {
-    "id": "jeremiah fears|AST|Over|4.5",
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "side": "Over",
-    "line": 4.5,
-    "alt": false,
-    "label": "Jeremiah Fears Over 4.5 AST",
-    "p": 58.4,
-    "src": "DraftKings price, cut removed, +0.7 learned",
-    "books": {
-     "hardrockbet": -155,
-     "draftkings": -160
-    },
-    "best": "hardrockbet",
-    "ev": -4.0,
-    "edge": false
-   },
-   {
-    "id": "darius acuff|3PM|Under|3.5",
-    "player": "Darius Acuff Jr.",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Under",
-    "line": 3.5,
-    "alt": false,
-    "label": "Darius Acuff Jr. Under 3.5 3PM",
-    "p": 57.6,
-    "src": "DraftKings price, cut removed",
-    "books": {
-     "draftkings": -162
-    },
-    "best": "draftkings",
-    "ev": -6.9,
-    "edge": false
-   },
-   {
-    "id": "deandre hunter|3PM|Over|1.5",
-    "player": "De'Andre Hunter",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "3PM",
-    "side": "Over",
-    "line": 1.5,
-    "alt": false,
-    "label": "De'Andre Hunter Over 1.5 3PM",
-    "p": 57.5,
-    "src": "market fair from 8 books",
-    "books": {
-     "fanduel": -162,
-     "williamhill_us": -162,
-     "espnbet": -160,
-     "betrivers": -167,
-     "ballybet": -167,
-     "betparx": -167,
-     "betmgm": -155,
-     "hardrockbet": -160,
-     "draftkings": -159
-    },
-    "best": "betmgm",
-    "ev": -5.4,
-    "edge": false
-   },
-   {
-    "id": "zach lavine|AST|Under|2.5",
-    "player": "Zach LaVine",
-    "team": "SAC",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "AST",
-    "side": "Under",
-    "line": 2.5,
-    "alt": false,
-    "label": "Zach LaVine Under 2.5 AST",
-    "p": 57.3,
-    "src": "market fair from 6 books, -1.1 learned",
-    "books": {
-     "espnbet": -165,
-     "betrivers": -159,
-     "betparx": -159,
-     "betmgm": -200,
-     "hardrockbet": -160,
-     "draftkings": -163
-    },
-    "best": "betrivers",
-    "ev": -6.7,
-    "edge": false
-   },
-   {
-    "id": "jeremiah fears|REB|Over|3.5",
-    "player": "Jeremiah Fears",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 3.5,
-    "alt": false,
-    "label": "Jeremiah Fears Over 3.5 REB",
-    "p": 57.2,
-    "src": "market fair from 8 books",
-    "books": {
-     "fanduel": -158,
-     "williamhill_us": -157,
-     "espnbet": -160,
-     "betrivers": -143,
-     "ballybet": -143,
-     "betparx": -143,
-     "betmgm": -165,
-     "hardrockbet": -150,
-     "draftkings": -159
-    },
-    "best": "betrivers",
-    "ev": -2.8,
-    "edge": false
-   },
-   {
-    "id": "jalen green|PRA|Over|20.5",
-    "player": "Jalen Green",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PRA",
-    "side": "Over",
-    "line": 20.5,
-    "alt": false,
-    "label": "Jalen Green Over 20.5 PRA",
-    "p": 55.9,
-    "src": "market fair from 3 books, +2.8 learned",
-    "books": {
-     "betrivers": -136,
-     "ballybet": -136,
-     "betparx": -136,
-     "draftkings": -125
-    },
-    "best": "draftkings",
-    "ev": 0.6,
-    "edge": false
-   },
-   {
-    "id": "derik queen|REB|Over|5.5",
-    "player": "Derik Queen",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 5.5,
-    "alt": false,
-    "label": "Derik Queen Over 5.5 REB",
-    "p": 55.9,
-    "src": "market fair from 6 books, +0.9 learned",
-    "books": {
-     "fanduel": -136,
-     "williamhill_us": -148,
-     "espnbet": -140,
-     "betmgm": -155,
-     "hardrockbet": -140,
-     "draftkings": -140
-    },
-    "best": "fanduel",
-    "ev": -2.9,
-    "edge": false
-   },
-   {
-    "id": "derik queen|PTS|Over|9.5",
-    "player": "Derik Queen",
-    "team": "NOP",
-    "game": "NOP@SAC",
-    "eid": "401910103",
-    "time": "9:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 9.5,
-    "alt": true,
-    "label": "Derik Queen 10+ PTS",
-    "p": 55.0,
-    "src": "market fair from the main line (4 books), half trusted",
-    "mkt": true,
-    "books": {
-     "draftkings": -131
-    },
-    "best": "draftkings",
-    "ev": -3.1,
-    "edge": false
-   }
-  ],
-  "corr": {
-   "jalen green|3PM|Over|1.5~saddiq bey|REB|Over|3.5": 0.23,
-   "jalen green|3PM|Over|1.5~saddiq bey|3PM|Over|1.5": 0.07,
-   "jalen green|3PM|Over|1.5~domantas sabonis|PA|Over|19.5": -0.13,
-   "jalen green|3PM|Over|1.5~zion williamson|PTS|Over|19.5": 0.12,
-   "jalen green|3PM|Over|1.5~derik queen|PTS|Over|7.5": -0.27,
-   "jalen green|3PM|Over|1.5~jeremiah fears|3PM|Under|1.5": -0.16,
-   "jalen green|3PM|Over|1.5~jeremiah fears|AST|Over|4.5": -0.05,
-   "jalen green|3PM|Over|1.5~darius acuff|3PM|Under|3.5": -0.15,
-   "jalen green|3PM|Over|1.5~deandre hunter|3PM|Over|1.5": -0.08,
-   "jalen green|3PM|Over|1.5~jeremiah fears|REB|Over|3.5": 0.12,
-   "jalen green|3PM|Over|1.5~derik queen|PTS|Over|9.5": -0.27,
-   "zach lavine|REB|Over|2.5~saddiq bey|REB|Over|3.5": -0.09,
-   "zach lavine|REB|Over|2.5~domantas sabonis|REB|Over|9.5": 0.07,
-   "zach lavine|REB|Over|2.5~domantas sabonis|REB|Over|10.5": 0.07,
-   "zach lavine|REB|Over|2.5~saddiq bey|3PM|Over|1.5": 0.18,
-   "zach lavine|REB|Over|2.5~domantas sabonis|PA|Over|19.5": 0.15,
-   "zach lavine|REB|Over|2.5~zion williamson|PTS|Over|19.5": 0.28,
-   "zach lavine|REB|Over|2.5~derik queen|PTS|Over|7.5": 0.06,
-   "zach lavine|REB|Over|2.5~jeremiah fears|3PM|Under|1.5": -0.07,
-   "zach lavine|REB|Over|2.5~jeremiah fears|AST|Over|4.5": -0.08,
-   "zach lavine|REB|Over|2.5~darius acuff|3PM|Under|3.5": 0.35,
-   "zach lavine|REB|Over|2.5~derik queen|PTS|Over|9.5": 0.06,
-   "saddiq bey|REB|Over|3.5~zach lavine|AST|Over|2.5": 0.26,
-   "saddiq bey|REB|Over|3.5~jalen green|REB|Over|3.5": 0.12,
-   "saddiq bey|REB|Over|3.5~jalen green|RA|Over|6.5": 0.12,
-   "saddiq bey|REB|Over|3.5~zach lavine|RA|Over|4.5": 0.13,
-   "saddiq bey|REB|Over|3.5~zion williamson|PTS|Over|19.5": -0.22,
-   "saddiq bey|REB|Over|3.5~jalen green|PTS|Over|11.5": 0.08,
-   "saddiq bey|REB|Over|3.5~jalen green|REB|Over|2.5": 0.12,
-   "saddiq bey|REB|Over|3.5~jeremiah fears|3PM|Under|1.5": 0.07,
-   "saddiq bey|REB|Over|3.5~jalen green|AST|Over|2.5": 0.12,
-   "saddiq bey|REB|Over|3.5~jeremiah fears|AST|Over|4.5": 0.05,
-   "saddiq bey|REB|Over|3.5~darius acuff|3PM|Under|3.5": -0.19,
-   "saddiq bey|REB|Over|3.5~deandre hunter|3PM|Over|1.5": 0.09,
-   "saddiq bey|REB|Over|3.5~zach lavine|AST|Under|2.5": -0.26,
-   "saddiq bey|REB|Over|3.5~jeremiah fears|REB|Over|3.5": 0.09,
-   "saddiq bey|REB|Over|3.5~jalen green|PRA|Over|20.5": 0.15,
-   "saddiq bey|REB|Over|3.5~derik queen|REB|Over|5.5": 0.12,
-   "zach lavine|AST|Over|2.5~saddiq bey|3PM|Over|1.5": 0.35,
-   "zach lavine|AST|Over|2.5~derik queen|PTS|Over|7.5": -0.26,
-   "zach lavine|AST|Over|2.5~jeremiah fears|AST|Over|4.5": 0.19,
-   "zach lavine|AST|Over|2.5~darius acuff|3PM|Under|3.5": 0.14,
-   "zach lavine|AST|Over|2.5~deandre hunter|3PM|Over|1.5": 0.29,
-   "zach lavine|AST|Over|2.5~jeremiah fears|REB|Over|3.5": 0.16,
-   "zach lavine|AST|Over|2.5~derik queen|REB|Over|5.5": -0.29,
-   "zach lavine|AST|Over|2.5~derik queen|PTS|Over|9.5": -0.26,
-   "jalen green|REB|Over|3.5~domantas sabonis|REB|Over|9.5": -0.27,
-   "jalen green|REB|Over|3.5~domantas sabonis|REB|Over|10.5": -0.27,
-   "jalen green|REB|Over|3.5~saddiq bey|3PM|Over|1.5": 0.13,
-   "jalen green|REB|Over|3.5~domantas sabonis|PA|Over|19.5": -0.15,
-   "jalen green|REB|Over|3.5~derik queen|PTS|Over|7.5": 0.14,
-   "jalen green|REB|Over|3.5~jeremiah fears|3PM|Under|1.5": -0.07,
-   "jalen green|REB|Over|3.5~jeremiah fears|AST|Over|4.5": 0.24,
-   "jalen green|REB|Over|3.5~darius acuff|3PM|Under|3.5": -0.23,
-   "jalen green|REB|Over|3.5~deandre hunter|3PM|Over|1.5": -0.12,
-   "jalen green|REB|Over|3.5~jeremiah fears|REB|Over|3.5": 0.09,
-   "jalen green|REB|Over|3.5~derik queen|REB|Over|5.5": -0.14,
-   "jalen green|REB|Over|3.5~derik queen|PTS|Over|9.5": 0.14,
-   "domantas sabonis|REB|Over|9.5~saddiq bey|3PM|Over|1.5": -0.16,
-   "domantas sabonis|REB|Over|9.5~jalen green|RA|Over|6.5": -0.18,
-   "domantas sabonis|REB|Over|9.5~zach lavine|RA|Over|4.5": 0.07,
-   "domantas sabonis|REB|Over|9.5~zion williamson|PTS|Over|19.5": -0.17,
-   "domantas sabonis|REB|Over|9.5~jalen green|PTS|Over|11.5": 0.07,
-   "domantas sabonis|REB|Over|9.5~derik queen|PTS|Over|7.5": 0.16,
-   "domantas sabonis|REB|Over|9.5~jalen green|REB|Over|2.5": -0.27,
-   "domantas sabonis|REB|Over|9.5~jeremiah fears|3PM|Under|1.5": -0.33,
-   "domantas sabonis|REB|Over|9.5~zach lavine|3PM|Over|1.5": -0.34,
-   "domantas sabonis|REB|Over|9.5~jalen green|AST|Over|2.5": -0.08,
-   "domantas sabonis|REB|Over|9.5~jeremiah fears|AST|Over|4.5": -0.27,
-   "domantas sabonis|REB|Over|9.5~darius acuff|3PM|Under|3.5": 0.12,
-   "domantas sabonis|REB|Over|9.5~jeremiah fears|REB|Over|3.5": -0.14,
-   "domantas sabonis|REB|Over|9.5~jalen green|PRA|Over|20.5": -0.07,
-   "domantas sabonis|REB|Over|9.5~derik queen|REB|Over|5.5": 0.28,
-   "domantas sabonis|REB|Over|9.5~derik queen|PTS|Over|9.5": 0.16,
-   "domantas sabonis|REB|Over|10.5~saddiq bey|3PM|Over|1.5": -0.16,
-   "domantas sabonis|REB|Over|10.5~jalen green|RA|Over|6.5": -0.18,
-   "domantas sabonis|REB|Over|10.5~zach lavine|RA|Over|4.5": 0.07,
-   "domantas sabonis|REB|Over|10.5~zion williamson|PTS|Over|19.5": -0.17,
-   "domantas sabonis|REB|Over|10.5~jalen green|PTS|Over|11.5": 0.07,
-   "domantas sabonis|REB|Over|10.5~derik queen|PTS|Over|7.5": 0.16,
-   "domantas sabonis|REB|Over|10.5~jalen green|REB|Over|2.5": -0.27,
-   "domantas sabonis|REB|Over|10.5~jeremiah fears|3PM|Under|1.5": -0.33,
-   "domantas sabonis|REB|Over|10.5~zach lavine|3PM|Over|1.5": -0.34,
-   "domantas sabonis|REB|Over|10.5~jalen green|AST|Over|2.5": -0.08,
-   "domantas sabonis|REB|Over|10.5~jeremiah fears|AST|Over|4.5": -0.27,
-   "domantas sabonis|REB|Over|10.5~darius acuff|3PM|Under|3.5": 0.12,
-   "domantas sabonis|REB|Over|10.5~jeremiah fears|REB|Over|3.5": -0.14,
-   "domantas sabonis|REB|Over|10.5~jalen green|PRA|Over|20.5": -0.07,
-   "domantas sabonis|REB|Over|10.5~derik queen|REB|Over|5.5": 0.28,
-   "domantas sabonis|REB|Over|10.5~derik queen|PTS|Over|9.5": 0.16,
-   "saddiq bey|3PM|Over|1.5~jalen green|RA|Over|6.5": 0.13,
-   "saddiq bey|3PM|Over|1.5~zach lavine|RA|Over|4.5": 0.36,
-   "saddiq bey|3PM|Over|1.5~domantas sabonis|PA|Over|19.5": 0.18,
-   "saddiq bey|3PM|Over|1.5~zion williamson|PTS|Over|19.5": -0.13,
-   "saddiq bey|3PM|Over|1.5~jalen green|PTS|Over|11.5": 0.16,
-   "saddiq bey|3PM|Over|1.5~derik queen|PTS|Over|7.5": -0.08,
-   "saddiq bey|3PM|Over|1.5~jalen green|REB|Over|2.5": 0.13,
-   "saddiq bey|3PM|Over|1.5~jeremiah fears|3PM|Under|1.5": 0.12,
-   "saddiq bey|3PM|Over|1.5~zach lavine|3PM|Over|1.5": 0.12,
-   "saddiq bey|3PM|Over|1.5~jalen green|AST|Over|2.5": 0.11,
-   "saddiq bey|3PM|Over|1.5~jeremiah fears|AST|Over|4.5": 0.08,
-   "saddiq bey|3PM|Over|1.5~deandre hunter|3PM|Over|1.5": 0.13,
-   "saddiq bey|3PM|Over|1.5~zach lavine|AST|Under|2.5": -0.35,
-   "saddiq bey|3PM|Over|1.5~jeremiah fears|REB|Over|3.5": 0.22,
-   "saddiq bey|3PM|Over|1.5~jalen green|PRA|Over|20.5": 0.22,
-   "saddiq bey|3PM|Over|1.5~derik queen|REB|Over|5.5": -0.17,
-   "saddiq bey|3PM|Over|1.5~derik queen|PTS|Over|9.5": -0.08,
-   "jalen green|RA|Over|6.5~domantas sabonis|PA|Over|19.5": -0.08,
-   "jalen green|RA|Over|6.5~derik queen|PTS|Over|7.5": 0.12,
-   "jalen green|RA|Over|6.5~jeremiah fears|3PM|Under|1.5": -0.08,
-   "jalen green|RA|Over|6.5~jeremiah fears|AST|Over|4.5": 0.13,
-   "jalen green|RA|Over|6.5~darius acuff|3PM|Under|3.5": -0.23,
-   "jalen green|RA|Over|6.5~deandre hunter|3PM|Over|1.5": -0.11,
-   "jalen green|RA|Over|6.5~derik queen|REB|Over|5.5": -0.17,
-   "jalen green|RA|Over|6.5~derik queen|PTS|Over|9.5": 0.12,
-   "zach lavine|RA|Over|4.5~domantas sabonis|PA|Over|19.5": 0.13,
-   "zach lavine|RA|Over|4.5~zion williamson|PTS|Over|19.5": 0.17,
-   "zach lavine|RA|Over|4.5~derik queen|PTS|Over|7.5": -0.14,
-   "zach lavine|RA|Over|4.5~jeremiah fears|3PM|Under|1.5": -0.08,
-   "zach lavine|RA|Over|4.5~jeremiah fears|AST|Over|4.5": 0.08,
-   "zach lavine|RA|Over|4.5~darius acuff|3PM|Under|3.5": 0.34,
-   "zach lavine|RA|Over|4.5~deandre hunter|3PM|Over|1.5": 0.2,
-   "zach lavine|RA|Over|4.5~jeremiah fears|REB|Over|3.5": 0.1,
-   "zach lavine|RA|Over|4.5~derik queen|REB|Over|5.5": -0.23,
-   "zach lavine|RA|Over|4.5~derik queen|PTS|Over|9.5": -0.14,
-   "domantas sabonis|PA|Over|19.5~zion williamson|PTS|Over|19.5": -0.3,
-   "domantas sabonis|PA|Over|19.5~jalen green|PTS|Over|11.5": 0.23,
-   "domantas sabonis|PA|Over|19.5~derik queen|PTS|Over|7.5": -0.1,
-   "domantas sabonis|PA|Over|19.5~jalen green|REB|Over|2.5": -0.15,
-   "domantas sabonis|PA|Over|19.5~zach lavine|3PM|Over|1.5": -0.25,
-   "domantas sabonis|PA|Over|19.5~darius acuff|3PM|Under|3.5": 0.12,
-   "domantas sabonis|PA|Over|19.5~jalen green|PRA|Over|20.5": 0.14,
-   "domantas sabonis|PA|Over|19.5~derik queen|REB|Over|5.5": 0.16,
-   "domantas sabonis|PA|Over|19.5~derik queen|PTS|Over|9.5": -0.1,
-   "zion williamson|PTS|Over|19.5~derik queen|PTS|Over|7.5": -0.08,
-   "zion williamson|PTS|Over|19.5~jeremiah fears|3PM|Under|1.5": -0.06,
-   "zion williamson|PTS|Over|19.5~zach lavine|3PM|Over|1.5": 0.32,
-   "zion williamson|PTS|Over|19.5~jeremiah fears|AST|Over|4.5": -0.15,
-   "zion williamson|PTS|Over|19.5~darius acuff|3PM|Under|3.5": 0.21,
-   "zion williamson|PTS|Over|19.5~deandre hunter|3PM|Over|1.5": -0.12,
-   "zion williamson|PTS|Over|19.5~jeremiah fears|REB|Over|3.5": -0.33,
-   "zion williamson|PTS|Over|19.5~derik queen|REB|Over|5.5": -0.26,
-   "zion williamson|PTS|Over|19.5~derik queen|PTS|Over|9.5": -0.08,
-   "jalen green|PTS|Over|11.5~jeremiah fears|3PM|Under|1.5": -0.12,
-   "jalen green|PTS|Over|11.5~jeremiah fears|AST|Over|4.5": 0.11,
-   "jalen green|PTS|Over|11.5~deandre hunter|3PM|Over|1.5": -0.13,
-   "jalen green|PTS|Over|11.5~jeremiah fears|REB|Over|3.5": 0.33,
-   "jalen green|PTS|Over|11.5~derik queen|REB|Over|5.5": 0.09,
-   "derik queen|PTS|Over|7.5~jalen green|REB|Over|2.5": 0.14,
-   "derik queen|PTS|Over|7.5~jeremiah fears|3PM|Under|1.5": 0.16,
-   "derik queen|PTS|Over|7.5~zach lavine|3PM|Over|1.5": 0.39,
-   "derik queen|PTS|Over|7.5~jalen green|AST|Over|2.5": 0.1,
-   "derik queen|PTS|Over|7.5~darius acuff|3PM|Under|3.5": 0.15,
-   "derik queen|PTS|Over|7.5~deandre hunter|3PM|Over|1.5": -0.21,
-   "derik queen|PTS|Over|7.5~zach lavine|AST|Under|2.5": 0.26,
-   "jalen green|REB|Over|2.5~jeremiah fears|3PM|Under|1.5": -0.07,
-   "jalen green|REB|Over|2.5~jeremiah fears|AST|Over|4.5": 0.24,
-   "jalen green|REB|Over|2.5~darius acuff|3PM|Under|3.5": -0.23,
-   "jalen green|REB|Over|2.5~deandre hunter|3PM|Over|1.5": -0.12,
-   "jalen green|REB|Over|2.5~jeremiah fears|REB|Over|3.5": 0.09,
-   "jalen green|REB|Over|2.5~derik queen|REB|Over|5.5": -0.14,
-   "jalen green|REB|Over|2.5~derik queen|PTS|Over|9.5": 0.14,
-   "jeremiah fears|3PM|Under|1.5~zach lavine|3PM|Over|1.5": 0.13,
-   "jeremiah fears|3PM|Under|1.5~jalen green|AST|Over|2.5": -0.08,
-   "jeremiah fears|3PM|Under|1.5~deandre hunter|3PM|Over|1.5": -0.36,
-   "jeremiah fears|3PM|Under|1.5~jalen green|PRA|Over|20.5": -0.15,
-   "jeremiah fears|3PM|Under|1.5~derik queen|REB|Over|5.5": 0.14,
-   "jeremiah fears|3PM|Under|1.5~derik queen|PTS|Over|9.5": 0.16,
-   "zach lavine|3PM|Over|1.5~darius acuff|3PM|Under|3.5": 0.2,
-   "zach lavine|3PM|Over|1.5~jeremiah fears|REB|Over|3.5": -0.13,
-   "zach lavine|3PM|Over|1.5~derik queen|PTS|Over|9.5": 0.39,
-   "jalen green|AST|Over|2.5~darius acuff|3PM|Under|3.5": -0.2,
-   "jalen green|AST|Over|2.5~deandre hunter|3PM|Over|1.5": -0.09,
-   "jalen green|AST|Over|2.5~derik queen|REB|Over|5.5": -0.19,
-   "jalen green|AST|Over|2.5~derik queen|PTS|Over|9.5": 0.1,
-   "jeremiah fears|AST|Over|4.5~deandre hunter|3PM|Over|1.5": 0.09,
-   "jeremiah fears|AST|Over|4.5~zach lavine|AST|Under|2.5": -0.19,
-   "jeremiah fears|AST|Over|4.5~jalen green|PRA|Over|20.5": 0.18,
-   "jeremiah fears|AST|Over|4.5~derik queen|REB|Over|5.5": -0.11,
-   "darius acuff|3PM|Under|3.5~deandre hunter|3PM|Over|1.5": -0.06,
-   "darius acuff|3PM|Under|3.5~zach lavine|AST|Under|2.5": -0.14,
-   "darius acuff|3PM|Under|3.5~jeremiah fears|REB|Over|3.5": -0.08,
-   "darius acuff|3PM|Under|3.5~jalen green|PRA|Over|20.5": -0.13,
-   "darius acuff|3PM|Under|3.5~derik queen|REB|Over|5.5": 0.14,
-   "darius acuff|3PM|Under|3.5~derik queen|PTS|Over|9.5": 0.15,
-   "deandre hunter|3PM|Over|1.5~zach lavine|AST|Under|2.5": -0.29,
-   "deandre hunter|3PM|Over|1.5~jeremiah fears|REB|Over|3.5": 0.27,
-   "deandre hunter|3PM|Over|1.5~jalen green|PRA|Over|20.5": -0.22,
-   "deandre hunter|3PM|Over|1.5~derik queen|REB|Over|5.5": -0.15,
-   "deandre hunter|3PM|Over|1.5~derik queen|PTS|Over|9.5": -0.21,
-   "zach lavine|AST|Under|2.5~jeremiah fears|REB|Over|3.5": -0.16,
-   "zach lavine|AST|Under|2.5~derik queen|REB|Over|5.5": 0.29,
-   "zach lavine|AST|Under|2.5~derik queen|PTS|Over|9.5": 0.26,
-   "jeremiah fears|REB|Over|3.5~jalen green|PRA|Over|20.5": 0.3
-  },
+  "legs": [],
+  "corr": {},
   "suggested": [],
   "tracked": {
    "record": {
@@ -161833,10 +157666,10 @@
  },
  "clv": {
   "potd": {
-   "bets": 35,
-   "beat": 12,
-   "avg_line": 0.31,
-   "avg_price": -2.31
+   "bets": 36,
+   "beat": 13,
+   "avg_line": 0.39,
+   "avg_price": -2.76
   },
   "ladder": {
    "bets": 36,
@@ -161845,10 +157678,10 @@
    "avg_price": 0.55
   },
   "all": {
-   "bets": 71,
-   "beat": 21,
-   "avg_line": 0.15,
-   "avg_price": -0.86
+   "bets": 72,
+   "beat": 22,
+   "avg_line": 0.19,
+   "avg_price": -1.1
   }
  },
  "credits": {
@@ -162385,7 +158218,7 @@
      "line": 3.0,
      "price": -18.4,
      "beat": true,
-     "final": false
+     "final": true
     },
     "open": [
      11.5,
