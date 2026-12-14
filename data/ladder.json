@@ -2,7 +2,7 @@
  "start": 10,
  "goal": 1000,
  "attempt": 18,
- "bankroll": 16.29,
+ "bankroll": 25.6,
  "steps": [
   {
    "type": "Prop",
@@ -101,7 +101,13 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-13 05:00 PM ET"
+   "locked_at": "2026-12-13 05:00 PM ET",
+   "result": "W",
+   "actual": "3 3PM",
+   "units": 0.57,
+   "graded_at": "2026-12-13 07:00 PM ET",
+   "applied": true,
+   "bankroll_after": 25.6
   },
   {
    "type": "Prop",
