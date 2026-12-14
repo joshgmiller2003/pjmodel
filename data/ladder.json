@@ -6,6 +6,104 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Davion Mitchell Over 1.5 3PM",
+   "game": "MIA@CHI",
+   "eid": "401910108",
+   "time": "8:00 PM ET",
+   "home": "CHI",
+   "away": "MIA",
+   "side": "Over",
+   "line": 1.5,
+   "price": -138,
+   "model": 1.9,
+   "edge": 0.4,
+   "edge_pct": 26.7,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     6.0,
+     1.0,
+     3.0,
+     1.0,
+     1.0,
+     3.0,
+     2.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "3PM",
+    "opps": [
+     "MIL",
+     "OKC",
+     "PHI",
+     "NYK",
+     "CLE",
+     "ATL",
+     "WAS",
+     "IND",
+     "CLE",
+     "NYK"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.9 3PM vs a line of 1.5 (+0.4, 27% edge)",
+    "Went over the line in 4 of his last 10 games (2/5 in the last 5)",
+    "Averaging 1.6 over the last 5 and 2.1 over the last 15",
+    "Minutes steady: 34 per game over the last 5 (36 over the last 15)",
+    "Matchup vs CHI: -1.1% to his 3PM projection from their defense and pace (works against the over)",
+    "CHI ranks among the top-10 defenses for 3PM; he went over 1.5 in 7 of 9 games against that tier",
+    "Game script / rest: blowout risk (8.5-pt spread) -0.25%, opponent on a back-to-back +1.5% (net +1.2%)",
+    "Best price: -138 at FanDuel (DraftKings -164; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 59.4,
+   "p_model": 56.6,
+   "ev": 2.4,
+   "score": 59.4,
+   "best": null,
+   "book": "fanduel",
+   "dk_price": -164,
+   "p_fair": 57.3,
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "stat": "3PM",
+   "date": "2026-12-14",
+   "attempt": 18,
+   "day": 3,
+   "stake": 25.6,
+   "to_win": 18.55,
+   "picked_at": "2026-12-14 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 59.4% to win, +2.4% expected value (best price: FanDuel -138, DraftKings -164)",
+   "open_line": 1.5,
+   "open_price": -138,
+   "close_line": 1.5,
+   "close_price": -164,
+   "close_at": "2026-12-14 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 4.1,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Ja'Kobe Walter Over 1.5 3PM",
    "game": "TOR@OKC",
    "eid": "401910099",

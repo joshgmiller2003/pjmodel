@@ -6,6 +6,67 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Jabari Smith Jr 12+ PTS",
+   "game": "NYK@HOU",
+   "eid": "401910111",
+   "time": "8:30 PM ET",
+   "home": "HOU",
+   "away": "NYK",
+   "side": "Over",
+   "line": 11.5,
+   "price": -195,
+   "model": 14.6,
+   "chart": {
+    "vals": [
+     17.0,
+     21.0,
+     13.0,
+     13.0,
+     17.0,
+     18.0,
+     14.0,
+     20.0,
+     17.0,
+     9.0
+    ],
+    "line": 11.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "IND",
+     "DEN",
+     "LAC",
+     "PHX",
+     "PHI",
+     "LAL",
+     "TOR",
+     "PHX",
+     "LAC",
+     "CHI"
+    ]
+   },
+   "reasons": [
+    "Alt line 12+ PTS at -195: our chance 71.2% vs the book's 66.1% (+7.7% expected value)",
+    "Cleared 12+ in 12 of his last 15 games",
+    "We project 14.6 PTS (DraftKings main line 13.5)"
+   ],
+   "p_win": 71.2,
+   "p_model": 71.2,
+   "ev": 7.7,
+   "score": 71.2,
+   "player": "Jabari Smith Jr",
+   "team": "HOU",
+   "stat": "PTS",
+   "date": "2026-12-14",
+   "attempt": 7,
+   "day": 4,
+   "stake": 34.63,
+   "to_win": 17.76,
+   "picked_at": "2026-12-14 10:00 AM ET",
+   "why_ladder": "Single alt line: 71.2% to hit by our numbers (71% trusting only half our edge) at -195, +7.7% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
+  {
+   "type": "Prop",
    "label": "Julius Randle 18+ PTS",
    "game": "BOS@BKN",
    "eid": "401910098",
