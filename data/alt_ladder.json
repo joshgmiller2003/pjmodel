@@ -2,8 +2,69 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 7,
- "bankroll": 34.63,
+ "bankroll": 52.39,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Sidy Cissoko 3+ REB",
+   "game": "DEN@POR",
+   "eid": "401910116",
+   "time": "11:00 PM ET",
+   "home": "POR",
+   "away": "DEN",
+   "side": "Over",
+   "line": 2.5,
+   "price": -200,
+   "model": 4.1,
+   "chart": {
+    "vals": [
+     2.0,
+     4.0,
+     4.0,
+     3.0,
+     6.0,
+     3.0,
+     4.0,
+     4.0,
+     2.0,
+     7.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "NYK",
+     "PHI",
+     "SAS",
+     "GSW",
+     "NOP",
+     "MIN",
+     "UTA",
+     "MEM",
+     "DAL",
+     "ATL"
+    ]
+   },
+   "reasons": [
+    "Alt line 3+ REB at -200: our chance 71.8% vs the book's 66.7% (+7.8% expected value)",
+    "Cleared 3+ in 12 of his last 15 games",
+    "We project 4.1 REB (DraftKings main line 3.5)"
+   ],
+   "p_win": 71.8,
+   "p_model": 71.8,
+   "ev": 7.8,
+   "score": 71.8,
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "REB",
+   "date": "2026-12-15",
+   "attempt": 7,
+   "day": 5,
+   "stake": 52.39,
+   "to_win": 26.2,
+   "picked_at": "2026-12-15 10:00 AM ET",
+   "why_ladder": "Single alt line: 71.8% to hit by our numbers (72% trusting only half our edge) at -200, +7.8% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Prop",
    "label": "Jabari Smith Jr 12+ PTS",
@@ -65,7 +126,13 @@
    "picked_at": "2026-12-14 08:30 PM ET",
    "why_ladder": "Single alt line: 71.2% to hit by our numbers (71% trusting only half our edge) at -195, +7.7% expected value. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-14 10:00 AM ET",
-   "locked_at": "2026-12-14 09:30 PM ET"
+   "locked_at": "2026-12-14 09:30 PM ET",
+   "result": "W",
+   "actual": "17 PTS",
+   "units": 0.51,
+   "graded_at": "2026-12-15 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 52.39
   },
   {
    "type": "Prop",

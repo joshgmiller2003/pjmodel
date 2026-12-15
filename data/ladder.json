@@ -2,8 +2,104 @@
  "start": 10,
  "goal": 1000,
  "attempt": 18,
- "bankroll": 25.6,
+ "bankroll": 43.89,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Ja Morant Over 2.5 REB",
+   "game": "DEN@POR",
+   "eid": "401910116",
+   "time": "11:00 PM ET",
+   "home": "POR",
+   "away": "DEN",
+   "side": "Over",
+   "line": 2.5,
+   "price": -176,
+   "model": 2.9,
+   "edge": 0.4,
+   "edge_pct": 16.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     6,
+     10
+    ]
+   },
+   "chart": {
+    "vals": [
+     5.0,
+     3.0,
+     0.0,
+     2.0,
+     3.0,
+     4.0,
+     1.0,
+     3.0,
+     3.0,
+     1.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "PHX",
+     "SAC",
+     "LAL",
+     "MEM",
+     "NOP",
+     "MIN",
+     "UTA",
+     "MEM",
+     "DAL",
+     "ATL"
+    ]
+   },
+   "reasons": [
+    "Model projects 2.9 REB vs a line of 2.5 (+0.4, 16% edge)",
+    "Went over the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 2.4 over the last 5 and 2.5 over the last 10",
+    "Minutes steady: 32 per game over the last 5 (29 over the last 10)",
+    "62.4 rebound chances a game over his last 10 (season 62.4); turns 4% into rebounds",
+    "Matchup vs DEN: +1.3% to his REB projection from their defense and pace (helps the over)",
+    "DEN ranks among the middle-10 defenses for REB; he went over 2.5 in 2 of 4 games against that tier",
+    "Teammate injury boost: Jrue Holiday out, +9% to his REB projection (extra minutes and usage)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 59.1,
+   "p_model": 55.4,
+   "ev": -7.3,
+   "score": 59.1,
+   "best": null,
+   "p_fair": 59.8,
+   "player": "Ja Morant",
+   "team": "POR",
+   "stat": "REB",
+   "date": "2026-12-15",
+   "attempt": 18,
+   "day": 4,
+   "stake": 43.89,
+   "to_win": 24.94,
+   "picked_at": "2026-12-15 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 59.1% to win, -7.3% expected value",
+   "open_line": 2.5,
+   "open_price": -176,
+   "close_line": 2.5,
+   "close_price": -176,
+   "close_at": "2026-12-15 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Davion Mitchell Over 1.5 3PM",
@@ -102,7 +198,13 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-14 08:30 PM ET"
+   "locked_at": "2026-12-14 08:30 PM ET",
+   "result": "W",
+   "actual": "2 3PM",
+   "units": 0.71,
+   "graded_at": "2026-12-15 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 43.89
   },
   {
    "type": "Prop",
