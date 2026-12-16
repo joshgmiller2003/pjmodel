@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:01:07Z",
+ "generated_at": "2026-12-16T22:00:57Z",
  "season": "2026-27",
  "games": [
   {
@@ -15,14 +15,10 @@
     "ml_away": 0.24
    },
    "dk": {
-    "ml_home": "-543",
-    "ml_away": "+409",
     "spread": "-11.5",
-    "spread_px_home": -115,
-    "spread_px_away": -105,
     "total": 217.5,
-    "over_px": -110,
-    "under_px": -110
+    "ml_away": "+409",
+    "ml_home": "-543"
    },
    "status": "Upcoming",
    "rest": {
@@ -46,14 +42,10 @@
     "ml_away": 0.43
    },
    "dk": {
-    "ml_home": "-160",
-    "ml_away": "+135",
     "spread": "-3.5",
-    "spread_px_home": -109,
-    "spread_px_away": -111,
-    "total": 211.5,
-    "over_px": -107,
-    "under_px": -113
+    "total": 210.5,
+    "ml_away": "+135",
+    "ml_home": "-160"
    },
    "status": "Upcoming",
    "rest": {
@@ -61,7 +53,7 @@
     "home": 1
    },
    "spread_edge": -1.5,
-   "total_edge": 8.6,
+   "total_edge": 9.6,
    "note": "Model CHA -2, total 220.1; leans LAC vs the market spread."
   },
   {
@@ -77,14 +69,10 @@
     "ml_away": 0.35
    },
    "dk": {
-    "ml_home": "-202",
-    "ml_away": "+168",
     "spread": "-5.5",
-    "spread_px_home": -103,
-    "spread_px_away": -118,
-    "total": 215.5,
-    "over_px": -105,
-    "under_px": -115
+    "total": 214.5,
+    "ml_away": "+168",
+    "ml_home": "-202"
    },
    "status": "Upcoming",
    "rest": {
@@ -92,7 +80,7 @@
     "home": 1
    },
    "spread_edge": -0.7,
-   "total_edge": 7.4,
+   "total_edge": 8.4,
    "note": "Model DET -4.8, total 222.9; leans PHX vs the market spread."
   },
   {
@@ -108,22 +96,18 @@
     "ml_away": 0.44
    },
    "dk": {
-    "ml_home": "-178",
-    "ml_away": "+149",
-    "spread": "-4.5",
-    "spread_px_home": -108,
-    "spread_px_away": -112,
-    "total": 228.5,
-    "over_px": -107,
-    "under_px": -113
+    "spread": "-5.5",
+    "total": 226.5,
+    "ml_away": "+178",
+    "ml_home": "-214"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 2
    },
-   "spread_edge": -2.7,
-   "total_edge": -2.0,
+   "spread_edge": -3.7,
+   "total_edge": 0.0,
    "note": "Model IND -1.8, total 226.5; leans GSW vs the market spread."
   },
   {
@@ -139,14 +123,10 @@
     "ml_away": 0.38
    },
    "dk": {
-    "ml_home": "-142",
-    "ml_away": "+120",
     "spread": "-2.5",
-    "spread_px_home": -113,
-    "spread_px_away": -107,
-    "total": 219.5,
-    "over_px": -115,
-    "under_px": -105
+    "total": 220.5,
+    "ml_away": "+120",
+    "ml_home": "-142"
    },
    "status": "Upcoming",
    "rest": {
@@ -154,7 +134,7 @@
     "home": 1
    },
    "spread_edge": 1.2,
-   "total_edge": 5.9,
+   "total_edge": 4.9,
    "note": "Model ORL -3.7, total 225.4; leans ORL vs the market spread."
   },
   {
@@ -170,14 +150,10 @@
     "ml_away": 0.51
    },
    "dk": {
-    "ml_home": "+154",
-    "ml_away": "-184",
     "spread": "+4.5",
-    "spread_px_home": -110,
-    "spread_px_away": -110,
-    "total": 225.5,
-    "over_px": -110,
-    "under_px": -110
+    "total": 224.5,
+    "ml_away": "-191",
+    "ml_home": "+159"
    },
    "status": "Upcoming",
    "rest": {
@@ -185,7 +161,7 @@
     "home": 1
    },
    "spread_edge": 4.2,
-   "total_edge": 0.3,
+   "total_edge": 1.3,
    "note": "Model BKN +0.3, total 225.8; leans BKN vs the market spread."
   },
   {
@@ -201,21 +177,17 @@
     "ml_away": 0.54
    },
    "dk": {
-    "ml_home": "-160",
-    "ml_away": "+135",
-    "spread": "-3.5",
-    "spread_px_home": -108,
-    "spread_px_away": -112,
+    "spread": "-4.5",
     "total": 217.5,
-    "over_px": -110,
-    "under_px": -110
+    "ml_away": "+145",
+    "ml_home": "-173"
    },
    "status": "Upcoming",
    "rest": {
     "away": 0,
     "home": 1
    },
-   "spread_edge": -4.6,
+   "spread_edge": -5.6,
    "total_edge": 6.5,
    "note": "Model TOR +1.1, total 224; leans SAS vs the market spread."
   },
@@ -232,14 +204,10 @@
     "ml_away": 0.42
    },
    "dk": {
-    "ml_home": "-108",
-    "ml_away": "-110",
     "spread": "+1.5",
-    "spread_px_home": -121,
-    "spread_px_away": 100,
     "total": 236.5,
-    "over_px": -112,
-    "under_px": -107
+    "ml_away": "-110",
+    "ml_home": "-108"
    },
    "status": "Upcoming",
    "rest": {
@@ -263,14 +231,10 @@
     "ml_away": 0.36
    },
    "dk": {
-    "ml_home": "+105",
-    "ml_away": "-125",
     "spread": "+1.5",
-    "spread_px_home": -106,
-    "spread_px_away": -114,
-    "total": 227.5,
-    "over_px": -107,
-    "under_px": -113
+    "total": 228.5,
+    "ml_away": "-116",
+    "ml_home": "-102"
    },
    "status": "Upcoming",
    "rest": {
@@ -278,7 +242,7 @@
     "home": 1
    },
    "spread_edge": 5.6,
-   "total_edge": 1.7,
+   "total_edge": 0.7,
    "note": "Model MEM -4.1, total 229.2; leans MEM vs the market spread."
   },
   {
@@ -294,14 +258,10 @@
     "ml_away": 0.54
    },
    "dk": {
-    "ml_home": "+199",
-    "ml_away": "-242",
     "spread": "+6.5",
-    "spread_px_home": -112,
-    "spread_px_away": -108,
     "total": 224.5,
-    "over_px": -107,
-    "under_px": -113
+    "ml_away": "-242",
+    "ml_home": "+199"
    },
    "status": "Upcoming",
    "rest": {
@@ -325,22 +285,18 @@
     "ml_away": 0.26
    },
    "dk": {
-    "ml_home": "-700",
+    "spread": "-14.5",
+    "total": 224.5,
     "ml_away": "+503",
-    "spread": "-13.5",
-    "spread_px_home": -114,
-    "spread_px_away": -106,
-    "total": 225.5,
-    "over_px": -107,
-    "under_px": -113
+    "ml_home": "-700"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": -5.6,
-   "total_edge": -0.9,
+   "spread_edge": -6.6,
+   "total_edge": 0.1,
    "note": "Model OKC -7.9, total 224.6; leans SAC vs the market spread."
   },
   {
@@ -356,14 +312,10 @@
     "ml_away": 0.21
    },
    "dk": {
-    "ml_home": "-920",
-    "ml_away": "+620",
     "spread": "-15.5",
-    "spread_px_home": -104,
-    "spread_px_away": -116,
-    "total": 228.5,
-    "over_px": -110,
-    "under_px": -110
+    "total": 229.5,
+    "ml_away": "+620",
+    "ml_home": "-920"
    },
    "status": "Upcoming",
    "rest": {
@@ -371,7 +323,7 @@
     "home": 1
    },
    "spread_edge": -6.0,
-   "total_edge": -0.3,
+   "total_edge": -1.3,
    "note": "Model HOU -9.5, total 228.2; leans MIL vs the market spread."
   },
   {
@@ -387,14 +339,10 @@
     "ml_away": 0.38
    },
    "dk": {
-    "ml_home": "-154",
-    "ml_away": "+130",
     "spread": "-3.5",
-    "spread_px_home": -108,
-    "spread_px_away": -112,
-    "total": 224.5,
-    "over_px": -105,
-    "under_px": -115
+    "total": 223.5,
+    "ml_away": "+130",
+    "ml_home": "-154"
    },
    "status": "Upcoming",
    "rest": {
@@ -402,7 +350,7 @@
     "home": 1
    },
    "spread_edge": 0.1,
-   "total_edge": 1.3,
+   "total_edge": 2.3,
    "note": "Model and market are close; no strong spread lean."
   },
   {
@@ -193220,7 +193168,7 @@
   {
    "player": "Stephen Curry",
    "team": "GSW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Right Elbow",
    "game": "GSW@IND"
   },
@@ -193400,17 +193348,24 @@
    "game": "MIL@HOU"
   },
   {
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "status": "Out",
+   "reason": "Left Wrist",
+   "game": "LAL@MIN"
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Lower Leg",
+   "game": "LAL@MIN"
+  },
+  {
    "player": "Joan Beringer",
    "team": "MIN",
    "status": "Out",
    "reason": "Left Knee",
-   "game": "LAL@MIN"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "status": "Day-To-Day",
-   "reason": "Left Wrist",
    "game": "LAL@MIN"
   },
   {
@@ -193662,7 +193617,7 @@
    "player": "Victor Wembanyama",
    "team": "SAS",
    "status": "Day-To-Day",
-   "reason": "Back",
+   "reason": "Lower Body",
    "game": "SAS@TOR"
   },
   {
@@ -193750,7 +193705,7 @@
    "game": "WAS@BOS"
   }
  ],
- "injuries_updated": "12/16 02:00 PM ET",
+ "injuries_updated": "12/16 05:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -196027,271 +195982,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-07T10:00",
-   "games": [
-    {
-     "id": "MIA@IND",
-     "matchup": "MIA @ IND",
-     "model_spread": -0.8,
-     "model_total": 230.0,
-     "dk_spread": "-1.5",
-     "dk_total": 235.5
-    },
-    {
-     "id": "CHA@TOR",
-     "matchup": "CHA @ TOR",
-     "model_spread": -5.5,
-     "model_total": 220.3,
-     "dk_spread": "-6.5",
-     "dk_total": 208.5
-    },
-    {
-     "id": "BKN@CHI",
-     "matchup": "BKN @ CHI",
-     "model_spread": -3.1,
-     "model_total": 230.7,
-     "dk_spread": "-3.5",
-     "dk_total": 228.5
-    },
-    {
-     "id": "GSW@NOP",
-     "matchup": "GSW @ NOP",
-     "model_spread": -0.2,
-     "model_total": 227.9,
-     "dk_spread": "+2.5",
-     "dk_total": 231.5
-    },
-    {
-     "id": "BOS@ATL",
-     "matchup": "BOS @ ATL",
-     "model_spread": -0.4,
-     "model_total": 221.7,
-     "dk_spread": "+3.5",
-     "dk_total": 215.5
-    },
-    {
-     "id": "SAS@MEM",
-     "matchup": "SAS @ MEM",
-     "model_spread": -1.1,
-     "model_total": 224.8,
-     "dk_spread": "+7.5",
-     "dk_total": 221.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PRA",
-     "model": 33.9,
-     "dk": 24.5,
-     "edge": 9.4
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PA",
-     "model": 29.8,
-     "dk": 21.5,
-     "edge": 8.3
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PR",
-     "model": 25.0,
-     "dk": 17.5,
-     "edge": 7.5
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PTS",
-     "model": 20.8,
-     "dk": 13.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PR",
-     "model": 23.2,
-     "dk": 16.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PRA",
-     "model": 24.1,
-     "dk": 17.5,
-     "edge": 6.6
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PTS",
-     "model": 30.9,
-     "dk": 24.5,
-     "edge": 6.4
-    },
-    {
-     "player": "Coby White",
-     "stat": "PA",
-     "model": 28.8,
-     "dk": 22.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Coby White",
-     "stat": "PRA",
-     "model": 31.8,
-     "dk": 25.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PTS",
-     "model": 18.6,
-     "dk": 12.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PA",
-     "model": 19.5,
-     "dk": 13.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PA",
-     "model": 36.5,
-     "dk": 30.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PRA",
-     "model": 42.5,
-     "dk": 36.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Immanuel Quickley",
-     "stat": "PRA",
-     "model": 33.4,
-     "dk": 27.5,
-     "edge": 5.9
-    },
-    {
-     "player": "Immanuel Quickley",
-     "stat": "PA",
-     "model": 29.2,
-     "dk": 23.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Coby White",
-     "stat": "PTS",
-     "model": 24.1,
-     "dk": 18.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Coby White",
-     "stat": "PR",
-     "model": 27.1,
-     "dk": 21.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PR",
-     "model": 36.9,
-     "dk": 31.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PRA",
-     "model": 35.8,
-     "dk": 30.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Trey Murphy III",
-     "stat": "PRA",
-     "model": 29.6,
-     "dk": 24.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PTS",
-     "model": 25.5,
-     "dk": 20.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Trey Murphy III",
-     "stat": "PR",
-     "model": 26.4,
-     "dk": 21.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Trey Murphy III",
-     "stat": "PA",
-     "model": 24.3,
-     "dk": 19.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PA",
-     "model": 29.2,
-     "dk": 24.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PR",
-     "model": 31.9,
-     "dk": 27.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Grayson Allen",
-     "stat": "PRA",
-     "model": 22.4,
-     "dk": 18.5,
-     "edge": 3.9
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PA",
-     "model": 32.4,
-     "dk": 28.5,
-     "edge": 3.9
-    },
-    {
-     "player": "Brandon Miller",
-     "stat": "PR",
-     "model": 20.7,
-     "dk": 24.5,
-     "edge": -3.8
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PTS",
-     "model": 27.3,
-     "dk": 23.5,
-     "edge": 3.8
-    },
-    {
-     "player": "Julius Randle",
-     "stat": "PR",
-     "model": 33.3,
-     "dk": 29.5,
-     "edge": 3.8
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-07T14:00",
    "games": [
@@ -212742,6 +212432,351 @@
      "model_total": 225.8,
      "dk_spread": "-3.5",
      "dk_total": 224.5
+    },
+    {
+     "id": "POR@IND",
+     "matchup": "POR @ IND",
+     "model_spread": -0.9,
+     "model_total": 225.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "DAL@PHI",
+     "matchup": "DAL @ PHI",
+     "model_spread": -1.4,
+     "model_total": 224.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "ATL@DEN",
+     "matchup": "ATL @ DEN",
+     "model_spread": -1.4,
+     "model_total": 228.0,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Brice Sensabaugh",
+     "stat": "PRA",
+     "model": 24.6,
+     "dk": 15.5,
+     "edge": 9.1
+    },
+    {
+     "player": "Brice Sensabaugh",
+     "stat": "PR",
+     "model": 22.4,
+     "dk": 13.5,
+     "edge": 8.9
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PR",
+     "model": 53.3,
+     "dk": 44.5,
+     "edge": 8.8
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PRA",
+     "model": 28.1,
+     "dk": 19.5,
+     "edge": 8.6
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 56.0,
+     "dk": 47.5,
+     "edge": 8.5
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PRA",
+     "model": 22.7,
+     "dk": 14.5,
+     "edge": 8.2
+    },
+    {
+     "player": "Dillon Brooks",
+     "stat": "PA",
+     "model": 27.6,
+     "dk": 19.5,
+     "edge": 8.1
+    },
+    {
+     "player": "Dillon Brooks",
+     "stat": "PRA",
+     "model": 31.6,
+     "dk": 23.5,
+     "edge": 8.1
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PA",
+     "model": 42.6,
+     "dk": 34.5,
+     "edge": 8.1
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PR",
+     "model": 20.3,
+     "dk": 12.5,
+     "edge": 7.8
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PR",
+     "model": 24.3,
+     "dk": 16.5,
+     "edge": 7.8
+    },
+    {
+     "player": "Brice Sensabaugh",
+     "stat": "PA",
+     "model": 20.1,
+     "dk": 12.5,
+     "edge": 7.6
+    },
+    {
+     "player": "Dillon Brooks",
+     "stat": "PTS",
+     "model": 25.0,
+     "dk": 17.5,
+     "edge": 7.5
+    },
+    {
+     "player": "Dillon Brooks",
+     "stat": "PR",
+     "model": 28.9,
+     "dk": 21.5,
+     "edge": 7.4
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PTS",
+     "model": 39.8,
+     "dk": 32.5,
+     "edge": 7.3
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PTS",
+     "model": 19.8,
+     "dk": 12.5,
+     "edge": 7.3
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PA",
+     "model": 23.8,
+     "dk": 16.5,
+     "edge": 7.3
+    },
+    {
+     "player": "Brice Sensabaugh",
+     "stat": "PTS",
+     "model": 17.6,
+     "dk": 10.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Jaxson Hayes",
+     "stat": "PR",
+     "model": 21.6,
+     "dk": 14.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Noah Clowney",
+     "stat": "PRA",
+     "model": 21.2,
+     "dk": 14.5,
+     "edge": 6.7
+    },
+    {
+     "player": "Scottie Barnes",
+     "stat": "PA",
+     "model": 38.1,
+     "dk": 31.5,
+     "edge": 6.6
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PA",
+     "model": 15.8,
+     "dk": 9.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Scottie Barnes",
+     "stat": "PTS",
+     "model": 31.8,
+     "dk": 25.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Noah Clowney",
+     "stat": "PA",
+     "model": 16.7,
+     "dk": 10.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PA",
+     "model": 40.6,
+     "dk": 34.5,
+     "edge": 6.1
+    },
+    {
+     "player": "Noah Clowney",
+     "stat": "PR",
+     "model": 19.6,
+     "dk": 13.5,
+     "edge": 6.1
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PRA",
+     "model": 47.3,
+     "dk": 41.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PTS",
+     "model": 13.2,
+     "dk": 7.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "PA",
+     "model": 23.2,
+     "dk": 17.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Jaxson Hayes",
+     "stat": "PTS",
+     "model": 14.2,
+     "dk": 8.5,
+     "edge": 5.7
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-16T17:00",
+   "games": [
+    {
+     "id": "WAS@BOS",
+     "matchup": "WAS @ BOS",
+     "model_spread": -8.6,
+     "model_total": 220.6,
+     "dk_spread": "-11.5",
+     "dk_total": 217.5
+    },
+    {
+     "id": "LAC@CHA",
+     "matchup": "LAC @ CHA",
+     "model_spread": -2.0,
+     "model_total": 220.1,
+     "dk_spread": "-3.5",
+     "dk_total": 210.5
+    },
+    {
+     "id": "PHX@DET",
+     "matchup": "PHX @ DET",
+     "model_spread": -4.8,
+     "model_total": 222.9,
+     "dk_spread": "-5.5",
+     "dk_total": 214.5
+    },
+    {
+     "id": "GSW@IND",
+     "matchup": "GSW @ IND",
+     "model_spread": -1.8,
+     "model_total": 226.5,
+     "dk_spread": "-5.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "CLE@ORL",
+     "matchup": "CLE @ ORL",
+     "model_spread": -3.7,
+     "model_total": 225.4,
+     "dk_spread": "-2.5",
+     "dk_total": 220.5
+    },
+    {
+     "id": "DAL@BKN",
+     "matchup": "DAL @ BKN",
+     "model_spread": 0.3,
+     "model_total": 225.8,
+     "dk_spread": "+4.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "SAS@TOR",
+     "matchup": "SAS @ TOR",
+     "model_spread": 1.1,
+     "model_total": 224.0,
+     "dk_spread": "-4.5",
+     "dk_total": 217.5
+    },
+    {
+     "id": "UTA@CHI",
+     "matchup": "UTA @ CHI",
+     "model_spread": -2.3,
+     "model_total": 229.2,
+     "dk_spread": "+1.5",
+     "dk_total": 236.5
+    },
+    {
+     "id": "MIA@MEM",
+     "matchup": "MIA @ MEM",
+     "model_spread": -4.1,
+     "model_total": 229.2,
+     "dk_spread": "+1.5",
+     "dk_total": 228.5
+    },
+    {
+     "id": "NYK@NOP",
+     "matchup": "NYK @ NOP",
+     "model_spread": 1.1,
+     "model_total": 225.1,
+     "dk_spread": "+6.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "SAC@OKC",
+     "matchup": "SAC @ OKC",
+     "model_spread": -7.9,
+     "model_total": 224.6,
+     "dk_spread": "-14.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "MIL@HOU",
+     "matchup": "MIL @ HOU",
+     "model_spread": -9.5,
+     "model_total": 228.2,
+     "dk_spread": "-15.5",
+     "dk_total": 229.5
+    },
+    {
+     "id": "LAL@MIN",
+     "matchup": "LAL @ MIN",
+     "model_spread": -3.6,
+     "model_total": 225.8,
+     "dk_spread": "-3.5",
+     "dk_total": 223.5
     },
     {
      "id": "POR@IND",
@@ -235630,13 +235665,13 @@
     "Cleared 3+ in 11 of his last 15 games",
     "We project 4.0 AST (DraftKings main line 3.5)"
    ],
-   "picked_at": "2026-12-16 02:00 PM ET",
+   "picked_at": "2026-12-16 05:00 PM ET",
    "open_line": 2.5,
    "open_price": -209,
    "first_picked_at": "2026-12-16 10:00 AM ET",
    "close_line": 3.5,
    "close_price": 116,
-   "close_at": "2026-12-16 02:00 PM ET",
+   "close_at": "2026-12-16 05:00 PM ET",
    "clv": {
     "line": 1.0,
     "price": -21.3,
@@ -239607,7 +239642,7 @@
     "LAC ranks among the bottom-10 defenses for REB; he went under 3.5 in 2 of 5 games against that tier",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 697,
+   "candidates_considered": 691,
    "p_model": 73.6,
    "p_win_raw": 62.3,
    "p_honest": 51.4,
@@ -239740,7 +239775,7 @@
     "Best price: -160 at BetMGM (DraftKings -176; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 697,
+   "candidates_considered": 691,
    "p_model": 73.6,
    "p_win_raw": 68.1,
    "p_honest": 51.9,
@@ -239870,7 +239905,7 @@
     "Best price: -150 at Hard Rock (DraftKings -160; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 697,
+   "candidates_considered": 691,
    "p_model": 76.5,
    "p_win_raw": 77.9,
    "p_honest": 52.2,
@@ -239886,7 +239921,7 @@
  ],
  "board": {
   "date": "2026-12-16",
-  "qualified": 700,
+  "qualified": 693,
   "positive": 95,
   "top_win": 88.5,
   "trust": {
@@ -239897,7 +239932,7 @@
   },
   "brain": {
    "n": 10412,
-   "updated": "2026-12-16 02:01 PM ET",
+   "updated": "2026-12-16 05:00 PM ET",
    "active": true,
    "recent": {
     "n": 3040,
@@ -290903,7 +290938,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/16 02:00 PM ET",
+  "updated": "12/16 05:00 PM ET",
   "games": 383,
   "learn": {
    "tip_first": 0.627,
@@ -297501,19 +297536,19 @@
     "away": "GSW",
     "home": "IND",
     "tip": {
-     "GSW": 31.4,
-     "IND": 68.6
+     "GSW": 51.9,
+     "IND": 48.1
     },
     "first": {
-     "GSW": 42.8,
-     "IND": 57.2
+     "GSW": 48.0,
+     "IND": 52.0
     },
     "jumpers": {
      "GSW": {
-      "player": "Yaxel Lendeborg",
-      "won": 0,
-      "jumps": 2,
-      "rate": 40.0
+      "player": "Charles Bassey",
+      "won": 7,
+      "jumps": 10,
+      "rate": 61.1
      },
      "IND": {
       "player": "Ivica Zubac",
@@ -297523,17 +297558,19 @@
      }
     },
     "missing": {
-     "GSW": [],
+     "GSW": [
+      "Stephen Curry"
+     ],
      "IND": []
     },
     "players": [
      {
       "player": "Pascal Siakam",
       "team": "IND",
-      "p": 12.8,
+      "p": 11.7,
       "share": 22.4,
       "ppg": 23.0,
-      "fair": 680,
+      "fair": 757,
       "fb": 2,
       "starts": 24,
       "fb_won": 1,
@@ -297545,10 +297582,10 @@
      {
       "player": "Tyrese Haliburton",
       "team": "IND",
-      "p": 12.4,
+      "p": 11.2,
       "share": 21.6,
       "ppg": 20.9,
-      "fair": 709,
+      "fair": 790,
       "fb": 0,
       "starts": 7,
       "fb_won": 0,
@@ -297558,27 +297595,57 @@
       "jumper": false
      },
      {
-      "player": "Stephen Curry",
+      "player": "Yaxel Lendeborg",
       "team": "GSW",
-      "p": 11.0,
-      "share": 25.8,
-      "ppg": 29.4,
-      "fair": 806,
-      "fb": 2,
-      "starts": 14,
+      "p": 11.1,
+      "share": 23.1,
+      "ppg": 17.9,
+      "fair": 802,
+      "fb": 0,
+      "starts": 25,
       "fb_won": 0,
-      "start_won": 3,
-      "fb_lost": 2,
-      "start_lost": 11,
+      "start_won": 10,
+      "fb_lost": 0,
+      "start_lost": 15,
       "jumper": false
+     },
+     {
+      "player": "Brandin Podziemski",
+      "team": "GSW",
+      "p": 10.8,
+      "share": 22.5,
+      "ppg": 16.7,
+      "fair": 826,
+      "fb": 3,
+      "starts": 23,
+      "fb_won": 3,
+      "start_won": 10,
+      "fb_lost": 0,
+      "start_lost": 13,
+      "jumper": false
+     },
+     {
+      "player": "Charles Bassey",
+      "team": "GSW",
+      "p": 9.5,
+      "share": 19.7,
+      "ppg": 11.7,
+      "fair": 957,
+      "fb": 1,
+      "starts": 10,
+      "fb_won": 1,
+      "start_won": 7,
+      "fb_lost": 0,
+      "start_lost": 3,
+      "jumper": true
      },
      {
       "player": "Ivica Zubac",
       "team": "IND",
-      "p": 10.4,
+      "p": 9.5,
       "share": 18.2,
       "ppg": 13.3,
-      "fair": 860,
+      "fair": 955,
       "fb": 6,
       "starts": 20,
       "fb_won": 6,
@@ -297590,10 +297657,10 @@
      {
       "player": "Aaron Nesmith",
       "team": "IND",
-      "p": 10.0,
+      "p": 9.1,
       "share": 17.4,
       "ppg": 11.8,
-      "fair": 902,
+      "fair": 1002,
       "fb": 1,
       "starts": 21,
       "fb_won": 0,
@@ -297605,10 +297672,10 @@
      {
       "player": "Andrew Nembhard",
       "team": "IND",
-      "p": 9.9,
+      "p": 9.0,
       "share": 17.3,
       "ppg": 11.5,
-      "fair": 911,
+      "fair": 1011,
       "fb": 2,
       "starts": 21,
       "fb_won": 1,
@@ -297618,42 +297685,12 @@
       "jumper": false
      },
      {
-      "player": "Yaxel Lendeborg",
-      "team": "GSW",
-      "p": 9.1,
-      "share": 21.3,
-      "ppg": 17.9,
-      "fair": 997,
-      "fb": 0,
-      "starts": 25,
-      "fb_won": 0,
-      "start_won": 10,
-      "fb_lost": 0,
-      "start_lost": 15,
-      "jumper": true
-     },
-     {
-      "player": "Brandin Podziemski",
-      "team": "GSW",
-      "p": 8.9,
-      "share": 20.7,
-      "ppg": 16.7,
-      "fair": 1026,
-      "fb": 3,
-      "starts": 23,
-      "fb_won": 3,
-      "start_won": 10,
-      "fb_lost": 0,
-      "start_lost": 13,
-      "jumper": false
-     },
-     {
       "player": "Gui Santos",
       "team": "GSW",
-      "p": 6.8,
-      "share": 15.9,
+      "p": 8.3,
+      "share": 17.3,
       "ppg": 8.1,
-      "fair": 1369,
+      "fair": 1108,
       "fb": 1,
       "starts": 11,
       "fb_won": 1,
@@ -297665,10 +297702,10 @@
      {
       "player": "Draymond Green",
       "team": "GSW",
-      "p": 5.7,
-      "share": 13.3,
+      "p": 6.9,
+      "share": 14.4,
       "ppg": 4.8,
-      "fair": 1658,
+      "fair": 1346,
       "fb": 1,
       "starts": 20,
       "fb_won": 1,
@@ -299214,6 +299251,7 @@
     "missing": {
      "LAL": [],
      "MIN": [
+      "Terrence Shannon Jr.",
       "Joan Beringer"
      ]
     },
@@ -299249,12 +299287,27 @@
       "jumper": false
      },
      {
-      "player": "Ayo Dosunmu",
+      "player": "LaMelo Ball",
       "team": "MIN",
       "p": 10.7,
-      "share": 20.9,
+      "share": 21.0,
+      "ppg": 19.4,
+      "fair": 832,
+      "fb": 5,
+      "starts": 20,
+      "fb_won": 5,
+      "start_won": 11,
+      "fb_lost": 0,
+      "start_lost": 9,
+      "jumper": false
+     },
+     {
+      "player": "Ayo Dosunmu",
+      "team": "MIN",
+      "p": 10.5,
+      "share": 20.5,
       "ppg": 18.3,
-      "fair": 837,
+      "fair": 852,
       "fb": 2,
       "starts": 23,
       "fb_won": 1,
@@ -299266,10 +299319,10 @@
      {
       "player": "Jaden McDaniels",
       "team": "MIN",
-      "p": 10.5,
-      "share": 20.5,
+      "p": 10.3,
+      "share": 20.2,
       "ppg": 17.5,
-      "fair": 853,
+      "fair": 868,
       "fb": 4,
       "starts": 26,
       "fb_won": 1,
@@ -299279,27 +299332,12 @@
       "jumper": false
      },
      {
-      "player": "Terrence Shannon Jr.",
-      "team": "MIN",
-      "p": 10.1,
-      "share": 19.8,
-      "ppg": 15.8,
-      "fair": 890,
-      "fb": 0,
-      "starts": 6,
-      "fb_won": 0,
-      "start_won": 4,
-      "fb_lost": 0,
-      "start_lost": 2,
-      "jumper": false
-     },
-     {
       "player": "Jonathan Kuminga",
       "team": "MIN",
-      "p": 10.0,
-      "share": 19.5,
+      "p": 9.8,
+      "share": 19.2,
       "ppg": 15.3,
-      "fair": 902,
+      "fair": 918,
       "fb": 4,
       "starts": 26,
       "fb_won": 4,
@@ -299326,10 +299364,10 @@
      {
       "player": "Rudy Gobert",
       "team": "MIN",
-      "p": 8.4,
-      "share": 16.3,
+      "p": 8.2,
+      "share": 16.1,
       "ppg": 9.5,
-      "fair": 1097,
+      "fair": 1117,
       "fb": 2,
       "starts": 25,
       "fb_won": 1,
@@ -301375,11 +301413,11 @@
     "tag": "Real role change"
    }
   ],
-  "found": 124,
+  "found": 121,
   "kinds": {
    "News": 0,
    "Stale line": 2,
-   "Market value": 115,
+   "Market value": 112,
    "Alt value": 7
   },
   "tracked": {
@@ -302787,35 +302825,6 @@
     "edge": true
    },
    {
-    "id": "terrence shannon|AST|Over|2.5",
-    "player": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "game": "LAL@MIN",
-    "eid": "401910129",
-    "time": "9:30 PM ET",
-    "stat": "AST",
-    "side": "Over",
-    "line": 2.5,
-    "alt": false,
-    "label": "Terrence Shannon Jr. Over 2.5 AST",
-    "p": 42.6,
-    "src": "market fair from 7 books, +1.9 learned",
-    "books": {
-     "fanduel": 154,
-     "williamhill_us": 131,
-     "betmgm": 120,
-     "espnbet": 140,
-     "hardrockbet": 130,
-     "ballybet": 123,
-     "betparx": 123,
-     "betrivers": 123,
-     "draftkings": 125
-    },
-    "best": "fanduel",
-    "ev": 8.2,
-    "edge": true
-   },
-   {
     "id": "saddiq bey|3PM|Over|1.5",
     "player": "Saddiq Bey",
     "team": "NOP",
@@ -302842,32 +302851,6 @@
     },
     "best": "betmgm",
     "ev": 8.1,
-    "edge": true
-   },
-   {
-    "id": "terrence shannon|RA|Over|4.5",
-    "player": "Terrence Shannon Jr.",
-    "team": "MIN",
-    "game": "LAL@MIN",
-    "eid": "401910129",
-    "time": "9:30 PM ET",
-    "stat": "RA",
-    "side": "Over",
-    "line": 4.5,
-    "alt": false,
-    "label": "Terrence Shannon Jr. Over 4.5 RA",
-    "p": 53.2,
-    "src": "market fair from 4 books, +2.3 learned",
-    "books": {
-     "fanduel": 102,
-     "hardrockbet": -125,
-     "ballybet": -136,
-     "betparx": -136,
-     "betrivers": -136,
-     "draftkings": -121
-    },
-    "best": "fanduel",
-    "ev": 7.4,
     "edge": true
    },
    {
@@ -303896,34 +303879,6 @@
     "edge": true
    },
    {
-    "id": "stephen curry|3PM|Over|4.5",
-    "player": "Stephen Curry",
-    "team": "GSW",
-    "game": "GSW@IND",
-    "eid": "401910120",
-    "time": "7:00 PM ET",
-    "stat": "3PM",
-    "side": "Over",
-    "line": 4.5,
-    "alt": false,
-    "label": "Stephen Curry Over 4.5 3PM",
-    "p": 47.7,
-    "src": "market fair from 7 books, +3.5 learned",
-    "books": {
-     "fanduel": 110,
-     "espnbet": 110,
-     "ballybet": 112,
-     "betrivers": 112,
-     "betparx": 112,
-     "williamhill_us": 106,
-     "hardrockbet": 115,
-     "draftkings": 119
-    },
-    "best": "draftkings",
-    "ev": 4.4,
-    "edge": true
-   },
-   {
     "id": "dennis schroder|PR|Under|7.5",
     "player": "Dennis Schroder",
     "team": "CHA",
@@ -304303,6 +304258,89 @@
     },
     "best": "draftkings",
     "ev": 3.2,
+    "edge": true
+   },
+   {
+    "id": "dennis schroder|PRA|Under|10.5",
+    "player": "Dennis Schroder",
+    "team": "CHA",
+    "game": "LAC@CHA",
+    "eid": "401910118",
+    "time": "7:00 PM ET",
+    "stat": "PRA",
+    "side": "Under",
+    "line": 10.5,
+    "alt": false,
+    "label": "Dennis Schroder Under 10.5 PRA",
+    "p": 54.0,
+    "src": "market fair from 6 books, +3.0 learned",
+    "books": {
+     "fanduel": -118,
+     "betrivers": -132,
+     "betparx": -132,
+     "espnbet": -115,
+     "hardrockbet": -115,
+     "draftkings": -110
+    },
+    "best": "draftkings",
+    "ev": 3.1,
+    "edge": true
+   },
+   {
+    "id": "desmond bane|3PM|Over|3.5",
+    "player": "Desmond Bane",
+    "team": "ORL",
+    "game": "CLE@ORL",
+    "eid": "401910121",
+    "time": "7:00 PM ET",
+    "stat": "3PM",
+    "side": "Over",
+    "line": 3.5,
+    "alt": false,
+    "label": "Desmond Bane Over 3.5 3PM",
+    "p": 54.0,
+    "src": "market fair from 8 books, +2.8 learned",
+    "books": {
+     "williamhill_us": -125,
+     "fanduel": -120,
+     "betmgm": -135,
+     "betparx": -110,
+     "ballybet": -110,
+     "betrivers": -110,
+     "espnbet": -125,
+     "hardrockbet": -120,
+     "draftkings": -135
+    },
+    "best": "betparx",
+    "ev": 3.1,
+    "edge": true
+   },
+   {
+    "id": "jaylen wells|REB|Over|2.5",
+    "player": "Jaylen Wells",
+    "team": "MEM",
+    "game": "MIA@MEM",
+    "eid": "401910125",
+    "time": "8:00 PM ET",
+    "stat": "REB",
+    "side": "Over",
+    "line": 2.5,
+    "alt": false,
+    "label": "Jaylen Wells Over 2.5 REB",
+    "p": 59.9,
+    "src": "market fair from 6 books, +2.6 learned",
+    "books": {
+     "williamhill_us": -154,
+     "betmgm": -165,
+     "betparx": -175,
+     "betrivers": -175,
+     "hardrockbet": -155,
+     "ballybet": -175,
+     "espnbet": -145,
+     "draftkings": -139
+    },
+    "best": "draftkings",
+    "ev": 3.1,
     "edge": true
    },
    {
@@ -304742,6 +304780,8 @@
    "brook lopez|PTS|Over|11.5~moussa diabate|REB|Over|8.5": -0.06,
    "brook lopez|PTS|Over|11.5~brandon ingram|AST|Over|3.5": -0.13,
    "brook lopez|PTS|Over|11.5~moussa diabate|REB|Over|9.5": -0.06,
+   "dennis schroder|PRA|Under|10.5~moussa diabate|REB|Over|8.5": 0.22,
+   "dennis schroder|PRA|Under|10.5~moussa diabate|REB|Over|9.5": 0.22,
    "max strus|REB|Over|2.5~moussa diabate|REB|Over|8.5": -0.09,
    "max strus|REB|Over|2.5~brandon ingram|AST|Over|3.5": 0.07,
    "max strus|REB|Over|2.5~moussa diabate|REB|Over|9.5": -0.09,
@@ -304755,14 +304795,6 @@
    "og anunoby|REB|Over|5.5~saddiq bey|PR|Over|11.5": -0.07,
    "og anunoby|REB|Over|5.5~karlanthony towns|AST|Over|3.5": -0.24,
    "mikal bridges|PA|Over|16.5~karlanthony towns|AST|Over|3.5": 0.06,
-   "terrence shannon|AST|Over|2.5~jaden mcdaniels|REB|Over|5.5": -0.06,
-   "terrence shannon|AST|Over|2.5~jaden mcdaniels|AST|Over|3.5": -0.16,
-   "terrence shannon|AST|Over|2.5~jaden mcdaniels|AST|Over|2.5": -0.16,
-   "terrence shannon|RA|Over|4.5~jaden mcdaniels|REB|Over|5.5": -0.2,
-   "terrence shannon|RA|Over|4.5~jaden mcdaniels|AST|Over|3.5": -0.21,
-   "terrence shannon|RA|Over|4.5~jaden mcdaniels|AST|Over|2.5": -0.21,
-   "jaden mcdaniels|REB|Over|5.5~luka doncic|AST|Over|5.5": 0.2,
-   "jaden mcdaniels|REB|Over|5.5~luka doncic|AST|Over|6.5": 0.2,
    "devin vassell|PTS|Over|11.5~dylan harper|REB|Under|4.5": 0.18,
    "devin vassell|PTS|Over|11.5~immanuel quickley|AST|Over|5.5": -0.13,
    "devin vassell|PTS|Over|11.5~victor wembanyama|REB|Over|9.5": -0.08,
@@ -304834,31 +304866,42 @@
    "anthony black|REB|Over|4.5~tristan da silva|PTS|Over|14.5": 0.17,
    "anthony black|REB|Over|4.5~wendell carter|PRA|Over|21.5": 0.11,
    "anthony black|REB|Over|4.5~tristan da silva|3PM|Over|2.5": 0.32,
+   "anthony black|REB|Over|4.5~desmond bane|3PM|Over|3.5": 0.2,
    "jalen suggs|REB|Over|4.5~anthony black|3PM|Over|1.5": 0.3,
    "jalen suggs|REB|Over|4.5~tristan da silva|PTS|Over|14.5": -0.07,
    "jalen suggs|REB|Over|4.5~desmond bane|PA|Over|24.5": -0.12,
    "jalen suggs|REB|Over|4.5~tristan da silva|3PM|Over|2.5": -0.12,
    "jalen suggs|REB|Over|4.5~anthony black|AST|Over|4.5": 0.24,
+   "jalen suggs|REB|Over|4.5~desmond bane|3PM|Over|3.5": -0.16,
    "anthony black|3PM|Over|1.5~wendell carter|PR|Over|19.5": -0.11,
    "anthony black|3PM|Over|1.5~desmond bane|PA|Over|24.5": 0.13,
    "anthony black|3PM|Over|1.5~wendell carter|PRA|Over|21.5": -0.13,
    "anthony black|3PM|Over|1.5~tristan da silva|3PM|Over|2.5": -0.09,
+   "anthony black|3PM|Over|1.5~desmond bane|3PM|Over|3.5": 0.06,
    "wendell carter|PR|Over|19.5~tristan da silva|PTS|Over|14.5": -0.13,
    "wendell carter|PR|Over|19.5~desmond bane|PA|Over|24.5": -0.26,
    "wendell carter|PR|Over|19.5~anthony black|RA|Over|9.5": 0.16,
    "wendell carter|PR|Over|19.5~tristan da silva|3PM|Over|2.5": -0.1,
    "wendell carter|PR|Over|19.5~anthony black|AST|Over|4.5": 0.12,
+   "wendell carter|PR|Over|19.5~desmond bane|3PM|Over|3.5": -0.16,
    "tristan da silva|PTS|Over|14.5~desmond bane|PA|Over|24.5": -0.08,
    "tristan da silva|PTS|Over|14.5~wendell carter|PRA|Over|21.5": -0.09,
    "tristan da silva|PTS|Over|14.5~anthony black|AST|Over|4.5": -0.21,
+   "tristan da silva|PTS|Over|14.5~desmond bane|3PM|Over|3.5": -0.11,
    "desmond bane|PA|Over|24.5~wendell carter|PRA|Over|21.5": -0.27,
    "desmond bane|PA|Over|24.5~anthony black|RA|Over|9.5": 0.16,
    "desmond bane|PA|Over|24.5~anthony black|AST|Over|4.5": 0.3,
    "wendell carter|PRA|Over|21.5~anthony black|RA|Over|9.5": 0.14,
    "wendell carter|PRA|Over|21.5~tristan da silva|3PM|Over|2.5": -0.06,
    "wendell carter|PRA|Over|21.5~anthony black|AST|Over|4.5": 0.09,
+   "wendell carter|PRA|Over|21.5~desmond bane|3PM|Over|3.5": -0.18,
    "anthony black|RA|Over|9.5~tristan da silva|3PM|Over|2.5": 0.15,
+   "anthony black|RA|Over|9.5~desmond bane|3PM|Over|3.5": 0.38,
    "tristan da silva|3PM|Over|2.5~anthony black|AST|Over|4.5": -0.12,
+   "tristan da silva|3PM|Over|2.5~desmond bane|3PM|Over|3.5": -0.06,
+   "anthony black|AST|Over|4.5~desmond bane|3PM|Over|3.5": 0.38,
+   "jaden mcdaniels|REB|Over|5.5~luka doncic|AST|Over|5.5": 0.2,
+   "jaden mcdaniels|REB|Over|5.5~luka doncic|AST|Over|6.5": 0.2,
    "baylor scheierman|REB|Over|4.5~payton pritchard|3PM|Under|2.5": 0.12,
    "isaac okoro|PA|Under|10.5~josh giddey|3PM|Under|1.5": 0.12,
    "ace bailey|PTS|Over|13.5~isaac okoro|PTS|Under|8.5": 0.07,
@@ -306674,14 +306717,14 @@
     "day": 5,
     "stake": 77.91,
     "to_win": 49.94,
-    "picked_at": "2026-12-16 02:00 PM ET",
+    "picked_at": "2026-12-16 05:00 PM ET",
     "why_ladder": "Highest win chance on the board at a ladder-friendly price: 62.8% to win, +3.1% expected value",
     "open_line": 3.5,
     "open_price": -160,
     "first_picked_at": "2026-12-16 10:00 AM ET",
     "close_line": 3.5,
     "close_price": -156,
-    "close_at": "2026-12-16 02:00 PM ET",
+    "close_at": "2026-12-16 05:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": -0.6,
@@ -310700,7 +310743,7 @@
     "day": 6,
     "stake": 81.33,
     "to_win": 42.36,
-    "picked_at": "2026-12-16 02:00 PM ET",
+    "picked_at": "2026-12-16 05:00 PM ET",
     "why_ladder": "Single alt line: 72.5% to hit by our numbers (72% trusting only half our edge) at -192, +10.2% expected value. The most likely winner on today's alt lines at a ladder price",
     "first_picked_at": "2026-12-16 10:00 AM ET"
    },
@@ -318903,27 +318946,26 @@
  "credits": {
   "limit": 250,
   "used_today": 211,
-  "remaining": 12405,
+  "remaining": 12395,
   "allowed_now": 2,
   "skipped": [
+   "game lines",
+   "props WAS@BOS",
+   "props LAC@CHA",
+   "props PHX@DET",
+   "props GSW@IND",
+   "props CLE@ORL",
+   "props DAL@BKN",
+   "props SAS@TOR",
+   "props UTA@CHI",
+   "props MIA@MEM",
+   "props NYK@NOP",
+   "props SAC@OKC",
    "props MIL@HOU",
-   "props LAL@MIN",
-   "alt lines LAL@MIN",
-   "alt lines LAC@CHA",
-   "alt lines MIL@HOU"
+   "props LAL@MIN"
   ],
-  "slot": "morning",
+  "slot": "pretip",
   "calls": [
-   {
-    "time": "10:01 AM",
-    "call": "championship odds",
-    "cost": 1
-   },
-   {
-    "time": "10:01 AM",
-    "call": "event list",
-    "cost": 0
-   },
    {
     "time": "10:01 AM",
     "call": "alt lines SAS@TOR",
@@ -319013,12 +319055,22 @@
     "time": "02:01 PM",
     "call": "event list",
     "cost": 0
+   },
+   {
+    "time": "05:00 PM",
+    "call": "balance check",
+    "cost": 0
+   },
+   {
+    "time": "05:00 PM",
+    "call": "event list",
+    "cost": 0
    }
   ],
   "history": [
    {
     "date": "2026-12-16",
-    "used": 120,
+    "used": 211,
     "limit": 250
    },
    {
@@ -319306,11 +319358,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 8981,
+     "bets": 8961,
      "won": 4124,
      "lost": 4387,
      "push": 96,
-     "pending": 374,
+     "pending": 354,
      "units": -841.41
     },
     "Alt Ladder": {
@@ -319348,11 +319400,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 2956,
+     "bets": 2936,
      "won": 1225,
      "lost": 1343,
      "push": 14,
-     "pending": 374,
+     "pending": 354,
      "units": -282.43
     },
     "Alt Ladder": {
@@ -319434,7 +319486,7 @@
     "actual": null,
     "units": null,
     "why": "Alt line 3+ AST at -209: 67.9% to hit (the market's main line across 8 books implies 66.9%, half trusted) | Confidence 67.9%: the market's fair chance is 66.9% (every book's price, cut removed, sharper books counted more), +1 points from what 10,412 graded bets have taught it. At -209 that's +0.4% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 3+ in 11 of his last 15 games | We project 4.0 AST (DraftKings main line 3.5)",
-    "picked_at": "2026-12-16 02:00 PM ET",
+    "picked_at": "2026-12-16 05:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 1.0,
@@ -319482,7 +319534,7 @@
     "actual": null,
     "units": null,
     "why": "Highest win chance on the board at a ladder-friendly price: 62.8% to win, +3.1% expected value | Model projects 2.6 REB vs a line of 3.5 (-0.9, 26% edge) | Went under the line in 4 of his last 10 games (2/5 in the last 5) | Averaging 2.4 over the last 5 and 2.6 over the last 11 | Minutes steady: 20 per game over the last 5 (21 over the last 11) | 41.0 rebound chances a game over his last 10 (season 40.4); turns 7% into rebounds | Matchup vs LAC: +3.7% to his REB projection from their defense and pace (works against the under) | LAC ranks among the bottom-10 defenses for REB; he went under 3.5 in 2 of 5 games against that tier | Not on the injury report at pick time",
-    "picked_at": "2026-12-16 02:00 PM ET",
+    "picked_at": "2026-12-16 05:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -319530,7 +319582,7 @@
     "actual": null,
     "units": null,
     "why": "Single alt line: 72.5% to hit by our numbers (72% trusting only half our edge) at -192, +10.2% expected value. The most likely winner on today's alt lines at a ladder price | Alt line 3+ AST at -192: our chance 72.5% vs the book's 65.8% (+10.2% expected value) | Cleared 3+ in 13 of his last 15 games | We project 4.0 AST (DraftKings main line 3.5)",
-    "picked_at": "2026-12-16 02:00 PM ET",
+    "picked_at": "2026-12-16 05:00 PM ET",
     "graded_at": null,
     "clv": null,
     "open": [
@@ -320035,510 +320087,6 @@
     "graded_at": null,
     "rungs_n": 2,
     "rungs_hit": null
-   },
-   {
-    "id": "model|2026-12-16|WAS @ BOS|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "WAS @ BOS",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "WAS +11.5",
-    "player": null,
-    "team": "WAS",
-    "opp": "BOS",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 11.5,
-    "price": -105,
-    "model": -8.6,
-    "edge": -2.9,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -8.6 vs DraftKings 11.5 (edge -2.9)"
-   },
-   {
-    "id": "model|2026-12-16|WAS @ BOS|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "WAS @ BOS",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 217.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 217.5,
-    "price": -110,
-    "model": 220.6,
-    "edge": 3.1,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 220.6 vs DraftKings 217.5 (edge 3.1)"
-   },
-   {
-    "id": "model|2026-12-16|LAC @ CHA|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "LAC @ CHA",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 211.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 211.5,
-    "price": -107,
-    "model": 220.1,
-    "edge": 8.6,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 220.1 vs DraftKings 211.5 (edge 8.6)"
-   },
-   {
-    "id": "model|2026-12-16|PHX @ DET|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "PHX @ DET",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 215.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 215.5,
-    "price": -105,
-    "model": 222.9,
-    "edge": 7.4,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 222.9 vs DraftKings 215.5 (edge 7.4)"
-   },
-   {
-    "id": "model|2026-12-16|LAC @ CHA|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "LAC @ CHA",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "LAC +3.5",
-    "player": null,
-    "team": "LAC",
-    "opp": "CHA",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 3.5,
-    "price": -111,
-    "model": -2.0,
-    "edge": -1.5,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -2.0 vs DraftKings 3.5 (edge -1.5)"
-   },
-   {
-    "id": "model|2026-12-16|GSW @ IND|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "GSW @ IND",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "GSW +4.5",
-    "player": null,
-    "team": "GSW",
-    "opp": "IND",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 4.5,
-    "price": -112,
-    "model": -1.8,
-    "edge": -2.7,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -1.8 vs DraftKings 4.5 (edge -2.7)"
-   },
-   {
-    "id": "model|2026-12-16|GSW @ IND|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "GSW @ IND",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Under 228.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Under",
-    "line": 228.5,
-    "price": -113,
-    "model": 226.5,
-    "edge": -2.0,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 226.5 vs DraftKings 228.5 (edge -2.0)"
-   },
-   {
-    "id": "model|2026-12-16|CLE @ ORL|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "CLE @ ORL",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 219.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 219.5,
-    "price": -115,
-    "model": 225.4,
-    "edge": 5.9,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 225.4 vs DraftKings 219.5 (edge 5.9)"
-   },
-   {
-    "id": "model|2026-12-16|DAL @ BKN|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "DAL @ BKN",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "BKN +4.5",
-    "player": null,
-    "team": "BKN",
-    "opp": "DAL",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 4.5,
-    "price": -110,
-    "model": -0.3,
-    "edge": 4.2,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -0.3 vs DraftKings 4.5 (edge 4.2)"
-   },
-   {
-    "id": "model|2026-12-16|SAS @ TOR|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "SAS @ TOR",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "SAS +3.5",
-    "player": null,
-    "team": "SAS",
-    "opp": "TOR",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 3.5,
-    "price": -112,
-    "model": 1.1,
-    "edge": -4.6,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 1.1 vs DraftKings 3.5 (edge -4.6)"
-   },
-   {
-    "id": "model|2026-12-16|SAS @ TOR|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "SAS @ TOR",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 217.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 217.5,
-    "price": -110,
-    "model": 224.0,
-    "edge": 6.5,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 224.0 vs DraftKings 217.5 (edge 6.5)"
-   },
-   {
-    "id": "model|2026-12-16|UTA @ CHI|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "UTA @ CHI",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Under 236.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Under",
-    "line": 236.5,
-    "price": -107,
-    "model": 229.2,
-    "edge": -7.3,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 229.2 vs DraftKings 236.5 (edge -7.3)"
-   },
-   {
-    "id": "model|2026-12-16|MIA @ MEM|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "MIA @ MEM",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "MEM +1.5",
-    "player": null,
-    "team": "MEM",
-    "opp": "MIA",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 1.5,
-    "price": -106,
-    "model": 4.1,
-    "edge": 5.6,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 4.1 vs DraftKings 1.5 (edge 5.6)"
-   },
-   {
-    "id": "model|2026-12-16|MIA @ MEM|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "MIA @ MEM",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 227.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 227.5,
-    "price": -107,
-    "model": 229.2,
-    "edge": 1.7,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 229.2 vs DraftKings 227.5 (edge 1.7)"
-   },
-   {
-    "id": "model|2026-12-16|NYK @ NOP|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "NYK @ NOP",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "NOP +6.5",
-    "player": null,
-    "team": "NOP",
-    "opp": "NYK",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 6.5,
-    "price": -112,
-    "model": -1.1,
-    "edge": 5.4,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -1.1 vs DraftKings 6.5 (edge 5.4)"
-   },
-   {
-    "id": "model|2026-12-16|SAC @ OKC|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "SAC @ OKC",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "SAC +13.5",
-    "player": null,
-    "team": "SAC",
-    "opp": "OKC",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 13.5,
-    "price": -106,
-    "model": -7.9,
-    "edge": -5.6,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -7.9 vs DraftKings 13.5 (edge -5.6)"
-   },
-   {
-    "id": "model|2026-12-16|MIL @ HOU|Spread",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "MIL @ HOU",
-    "market": "Spread",
-    "type": "Spread",
-    "pick": "MIL +15.5",
-    "player": null,
-    "team": "MIL",
-    "opp": "HOU",
-    "stat": "Spread",
-    "dir": "Cover",
-    "line": 15.5,
-    "price": -116,
-    "model": -9.5,
-    "edge": -6.0,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model -9.5 vs DraftKings 15.5 (edge -6.0)"
-   },
-   {
-    "id": "model|2026-12-16|LAL @ MIN|Total",
-    "source": "Model bet",
-    "date": "2026-12-16",
-    "game": "LAL @ MIN",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Over 224.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Over",
-    "line": 224.5,
-    "price": -105,
-    "model": 225.8,
-    "edge": 1.3,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 225.8 vs DraftKings 224.5 (edge 1.3)"
    },
    {
     "id": "model|2026-12-16|WAS @ BOS|Trae Young|PTS",
@@ -329820,6 +329368,600 @@
     "actual": null,
     "units": null,
     "why": "Model 15.1 vs DraftKings 11.5 (edge 3.6)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Rudy Gobert|PTS",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Rudy Gobert Over 9.5 PTS",
+    "player": "Rudy Gobert",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -115,
+    "model": 11.1,
+    "edge": 1.6,
+    "confidence": 57.8,
+    "win_chance": 49.1,
+    "price_book": "draftkings",
+    "fair": 0.5204,
+    "sig": {
+     "usg_tr": 0.044,
+     "role": 0,
+     "ch_tr": 0.0,
+     "mt": 0.3
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 11.1 vs DraftKings 9.5 (edge 1.6)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Jake LaRavia|PTS",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jake LaRavia Over 6.5 PTS",
+    "player": "Jake LaRavia",
+    "team": "LAL",
+    "opp": "MIN",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 6.5,
+    "price": -101,
+    "model": 7.9,
+    "edge": 1.4,
+    "confidence": 59.9,
+    "win_chance": 49.5,
+    "price_book": "draftkings",
+    "fair": 0.4771,
+    "sig": {
+     "usg_tr": 0.16,
+     "role": 0,
+     "ch_tr": 0.0,
+     "mt": -0.347
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 7.9 vs DraftKings 6.5 (edge 1.4)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Matisse Thybulle|PTS",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Matisse Thybulle Over 5.5 PTS",
+    "player": "Matisse Thybulle",
+    "team": "LAL",
+    "opp": "MIN",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 5.5,
+    "price": -127,
+    "model": 6.9,
+    "edge": 1.4,
+    "confidence": 75.2,
+    "win_chance": 51.3,
+    "price_book": "draftkings",
+    "fair": 0.5263,
+    "sig": {
+     "usg_tr": 0.132,
+     "role": 0,
+     "ch_tr": 0.0,
+     "mt": -0.187
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 6.9 vs DraftKings 5.5 (edge 1.4)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Ayo Dosunmu|PA",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Ayo Dosunmu Over 20.5 PA",
+    "player": "Ayo Dosunmu",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 20.5,
+    "price": -110,
+    "model": 22.3,
+    "edge": 1.8,
+    "confidence": 42.4,
+    "win_chance": 49.9,
+    "price_book": "draftkings",
+    "fair": 0.4922,
+    "sig": {
+     "usg_tr": -0.105,
+     "role": 0,
+     "ch_tr": 0.081,
+     "mt": -0.033
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 22.3 vs DraftKings 20.5 (edge 1.8)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Rudy Gobert|PA",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Rudy Gobert Over 11.5 PA",
+    "player": "Rudy Gobert",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 11.5,
+    "price": -109,
+    "model": 13.8,
+    "edge": 2.3,
+    "confidence": 63.5,
+    "win_chance": 50.2,
+    "price_book": "draftkings",
+    "fair": 0.511,
+    "sig": {
+     "usg_tr": 0.044,
+     "role": 0,
+     "ch_tr": 0.051,
+     "mt": 0.3
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 13.8 vs DraftKings 11.5 (edge 2.3)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Walker Kessler|PR",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Walker Kessler Under 23.5 PR",
+    "player": "Walker Kessler",
+    "team": "LAL",
+    "opp": "MIN",
+    "stat": "PR",
+    "dir": "Under",
+    "line": 23.5,
+    "price": -110,
+    "model": 20.5,
+    "edge": -3.0,
+    "confidence": 64.2,
+    "win_chance": 51.9,
+    "price_book": "draftkings",
+    "fair": 0.5013,
+    "sig": {
+     "usg_tr": -0.303,
+     "role": 0,
+     "ch_tr": 0.074,
+     "mt": 0.053
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 20.5 vs DraftKings 23.5 (edge -3.0)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Terrence Shannon Jr.|PR",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Terrence Shannon Jr. Over 13.5 PR",
+    "player": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 13.5,
+    "price": -126,
+    "model": 17.8,
+    "edge": 4.3,
+    "confidence": 87.2,
+    "win_chance": 52.0,
+    "price_book": "draftkings",
+    "fair": null,
+    "sig": {
+     "usg_tr": -0.199,
+     "role": 0,
+     "ch_tr": 0.05,
+     "mt": 0.38
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 17.8 vs DraftKings 13.5 (edge 4.3)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Jake LaRavia|PR",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jake LaRavia Over 10.5 PR",
+    "player": "Jake LaRavia",
+    "team": "LAL",
+    "opp": "MIN",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 10.5,
+    "price": -126,
+    "model": 12.6,
+    "edge": 2.1,
+    "confidence": 67.2,
+    "win_chance": 50.8,
+    "price_book": "draftkings",
+    "fair": 0.5187,
+    "sig": {
+     "usg_tr": 0.16,
+     "role": 0,
+     "ch_tr": 0.06,
+     "mt": -0.347
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 12.6 vs DraftKings 10.5 (edge 2.1)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Matisse Thybulle|PR",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Matisse Thybulle Over 8.5 PR",
+    "player": "Matisse Thybulle",
+    "team": "LAL",
+    "opp": "MIN",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 8.5,
+    "price": -110,
+    "model": 9.4,
+    "edge": 0.9,
+    "confidence": 48.4,
+    "win_chance": 49.6,
+    "price_book": "draftkings",
+    "fair": 0.4898,
+    "sig": {
+     "usg_tr": 0.132,
+     "role": 0,
+     "ch_tr": -0.031,
+     "mt": -0.187
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 9.4 vs DraftKings 8.5 (edge 0.9)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Terrence Shannon Jr.|PRA",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Terrence Shannon Jr. Over 16.5 PRA",
+    "player": "Terrence Shannon Jr.",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 16.5,
+    "price": -109,
+    "model": 21.2,
+    "edge": 4.7,
+    "confidence": 88.1,
+    "win_chance": 52.1,
+    "price_book": "draftkings",
+    "fair": 0.4937,
+    "sig": {
+     "usg_tr": -0.199,
+     "role": 0,
+     "ch_tr": 0.126,
+     "mt": 0.38
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 21.2 vs DraftKings 16.5 (edge 4.7)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Jaden McDaniels|REB",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jaden McDaniels Over 5.5 REB",
+    "player": "Jaden McDaniels",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 5.5,
+    "price": -142,
+    "model": 7.4,
+    "edge": 1.9,
+    "confidence": 77.1,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "fair": 0.54,
+    "sig": {
+     "usg_tr": -0.257,
+     "role": 0,
+     "ch_tr": -0.034,
+     "mt": 0.107
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 7.4 vs DraftKings 5.5 (edge 1.9)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|LaMelo Ball|REB",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "LaMelo Ball Over 4.5 REB",
+    "player": "LaMelo Ball",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 4.5,
+    "price": -134,
+    "model": 5.5,
+    "edge": 1.0,
+    "confidence": 72.1,
+    "win_chance": 51.2,
+    "price_book": "draftkings",
+    "fair": 0.5103,
+    "sig": {
+     "usg_tr": -0.269,
+     "role": 0,
+     "ch_tr": 0.005,
+     "mt": 0.16
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 5.5 vs DraftKings 4.5 (edge 1.0)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|LaMelo Ball|RA",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "LaMelo Ball Over 10.5 RA",
+    "player": "LaMelo Ball",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "RA",
+    "dir": "Over",
+    "line": 10.5,
+    "price": -127,
+    "model": 11.7,
+    "edge": 1.2,
+    "confidence": 59.1,
+    "win_chance": 51.5,
+    "price_book": "draftkings",
+    "fair": 0.5111,
+    "sig": {
+     "usg_tr": -0.269,
+     "role": 0,
+     "ch_tr": 0.002,
+     "mt": 0.16
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 11.7 vs DraftKings 10.5 (edge 1.2)"
+   },
+   {
+    "id": "model|2026-12-16|LAL @ MIN|Jaden McDaniels|RA",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "LAL @ MIN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jaden McDaniels Over 9.5 RA",
+    "player": "Jaden McDaniels",
+    "team": "MIN",
+    "opp": "LAL",
+    "stat": "RA",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -101,
+    "model": 11.9,
+    "edge": 2.4,
+    "confidence": 77.1,
+    "win_chance": 51.5,
+    "price_book": "draftkings",
+    "fair": 0.4705,
+    "sig": {
+     "usg_tr": -0.257,
+     "role": 0,
+     "ch_tr": -0.003,
+     "mt": 0.107
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 11.9 vs DraftKings 9.5 (edge 2.4)"
+   },
+   {
+    "id": "model|2026-12-16|WAS @ BOS|Jayson Tatum|AST",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "WAS @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jayson Tatum Over 6.5 AST",
+    "player": "Jayson Tatum",
+    "team": "BOS",
+    "opp": "WAS",
+    "stat": "AST",
+    "dir": "Over",
+    "line": 6.5,
+    "price": -140,
+    "model": 7.4,
+    "edge": 0.9,
+    "confidence": 56.1,
+    "win_chance": 49.7,
+    "price_book": "draftkings",
+    "fair": 0.5625,
+    "sig": {
+     "usg_tr": -0.173,
+     "role": 0,
+     "ch_tr": 0.021,
+     "mt": 0.213
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 7.4 vs DraftKings 6.5 (edge 0.9)"
+   },
+   {
+    "id": "model|2026-12-16|WAS @ BOS|Alex Sarr|PTS",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "WAS @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Alex Sarr Over 7.5 PTS",
+    "player": "Alex Sarr",
+    "team": "WAS",
+    "opp": "BOS",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 7.5,
+    "price": -125,
+    "model": 8.7,
+    "edge": 1.2,
+    "confidence": 55.4,
+    "win_chance": 49.6,
+    "price_book": "draftkings",
+    "fair": 0.5285,
+    "sig": {
+     "usg_tr": -0.114,
+     "role": 0,
+     "ch_tr": 0.0,
+     "mt": 0.007
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 8.7 vs DraftKings 7.5 (edge 1.2)"
+   },
+   {
+    "id": "model|2026-12-16|WAS @ BOS|Mitchell Robinson|PTS",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "WAS @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Mitchell Robinson Over 5.5 PTS",
+    "player": "Mitchell Robinson",
+    "team": "BOS",
+    "opp": "WAS",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 5.5,
+    "price": -110,
+    "model": 6.8,
+    "edge": 1.3,
+    "confidence": 67.3,
+    "win_chance": 50.4,
+    "price_book": "draftkings",
+    "fair": 0.5097,
+    "sig": {
+     "usg_tr": -0.271,
+     "role": 1,
+     "ch_tr": 0.0,
+     "mt": 0.433
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 6.8 vs DraftKings 5.5 (edge 1.3)"
+   },
+   {
+    "id": "model|2026-12-16|WAS @ BOS|Neemias Queta|PA",
+    "source": "Model bet",
+    "date": "2026-12-16",
+    "game": "WAS @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Neemias Queta Over 12.5 PA",
+    "player": "Neemias Queta",
+    "team": "BOS",
+    "opp": "WAS",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 12.5,
+    "price": -115,
+    "model": 15.8,
+    "edge": 3.3,
+    "confidence": 65.2,
+    "win_chance": 51.7,
+    "price_book": "draftkings",
+    "fair": 0.5095,
+    "sig": {
+     "usg_tr": 0.034,
+     "role": 0,
+     "ch_tr": 0.042,
+     "mt": -0.113
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 15.8 vs DraftKings 12.5 (edge 3.3)"
    },
    {
     "id": "potd|2026-12-15",
