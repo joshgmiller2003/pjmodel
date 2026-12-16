@@ -2,8 +2,69 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 7,
- "bankroll": 52.39,
+ "bankroll": 81.33,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "R.J. Barrett 3+ AST",
+   "game": "SAS@TOR",
+   "eid": "401910123",
+   "time": "7:30 PM ET",
+   "home": "TOR",
+   "away": "SAS",
+   "side": "Over",
+   "line": 2.5,
+   "price": -192,
+   "model": 4.0,
+   "chart": {
+    "vals": [
+     3.0,
+     3.0,
+     5.0,
+     2.0,
+     7.0,
+     5.0,
+     6.0,
+     5.0,
+     3.0,
+     5.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "LAC",
+     "DEN",
+     "MIL",
+     "MEM",
+     "BOS",
+     "PHI",
+     "NYK",
+     "NYK",
+     "MIL",
+     "OKC"
+    ]
+   },
+   "reasons": [
+    "Alt line 3+ AST at -192: our chance 72.5% vs the book's 65.8% (+10.2% expected value)",
+    "Cleared 3+ in 13 of his last 15 games",
+    "We project 4.0 AST (DraftKings main line 3.5)"
+   ],
+   "p_win": 72.5,
+   "p_model": 72.5,
+   "ev": 10.2,
+   "score": 72.5,
+   "player": "R.J. Barrett",
+   "team": "TOR",
+   "stat": "AST",
+   "date": "2026-12-16",
+   "attempt": 7,
+   "day": 6,
+   "stake": 81.33,
+   "to_win": 42.36,
+   "picked_at": "2026-12-16 10:00 AM ET",
+   "why_ladder": "Single alt line: 72.5% to hit by our numbers (72% trusting only half our edge) at -192, +10.2% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Prop",
    "label": "Victor Wembanyama 30+ PTS",
@@ -65,7 +126,13 @@
    "picked_at": "2026-12-15 07:00 PM ET",
    "why_ladder": "Single alt line: 72.3% to hit by our numbers (72% trusting only half our edge) at -181, +12.2% expected value. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-15 02:00 PM ET",
-   "locked_at": "2026-12-15 08:30 PM ET"
+   "locked_at": "2026-12-15 08:30 PM ET",
+   "result": "W",
+   "actual": "39 PTS",
+   "units": 0.55,
+   "graded_at": "2026-12-16 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 81.33
   },
   {
    "type": "Prop",

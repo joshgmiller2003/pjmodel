@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-16",
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "stat": "AST",
+   "side": "Over",
+   "line": 2.5,
+   "price": -209,
+   "p_model": 69.2,
+   "alt_hit": [
+    11,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.257,
+   "role": 0,
+   "eid": "401910129",
+   "game": "LAL@MIN",
+   "time": "9:30 PM ET",
+   "home": "MIN",
+   "away": "LAL",
+   "model": 4.0,
+   "edge": 1.5,
+   "label": "Jaden McDaniels 3+ AST",
+   "hits": {
+    "l15": [
+     11,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     4.0,
+     6.0,
+     5.0,
+     2.0,
+     2.0,
+     2.0,
+     7.0,
+     7.0,
+     4.0,
+     7.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "MEM",
+     "BKN",
+     "OKC",
+     "MEM",
+     "SAC",
+     "POR",
+     "LAC",
+     "SAC",
+     "PHX",
+     "UTA"
+    ]
+   },
+   "p_fair": 66.9,
+   "p_adj": 1.0,
+   "learned": true,
+   "p_win": 67.9,
+   "ev": 0.4,
+   "score": 67.9,
+   "reasons": [
+    "Alt line 3+ AST at -209: 67.9% to hit (the market's main line across 8 books implies 66.9%, half trusted)",
+    "Confidence 67.9%: the market's fair chance is 66.9% (every book's price, cut removed, sharper books counted more), +1 points from what 10,311 graded bets have taught it. At -209 that's +0.4% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 3+ in 11 of his last 15 games",
+    "We project 4.0 AST (DraftKings main line 3.5)"
+   ],
+   "picked_at": "2026-12-16 10:00 AM ET",
+   "open_line": 2.5,
+   "open_price": -209,
+   "close_line": 3.5,
+   "close_price": 116,
+   "close_at": "2026-12-16 10:00 AM ET",
+   "clv": {
+    "line": 1.0,
+    "price": -21.3,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-15",
    "player": "Stephon Castle",
    "team": "SAS",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-15 08:30 PM ET"
+   "locked_at": "2026-12-15 08:30 PM ET",
+   "result": "W",
+   "actual": "23 PTS",
+   "units": 0.42,
+   "graded_at": "2026-12-16 10:01 AM ET"
   },
   {
    "type": "Prop",

@@ -2,8 +2,103 @@
  "start": 10,
  "goal": 1000,
  "attempt": 18,
- "bankroll": 43.89,
+ "bankroll": 77.91,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Grant Williams Under 3.5 REB",
+   "game": "LAC@CHA",
+   "eid": "401910118",
+   "time": "7:00 PM ET",
+   "home": "CHA",
+   "away": "LAC",
+   "side": "Under",
+   "line": 3.5,
+   "price": -160,
+   "model": 2.6,
+   "edge": -0.9,
+   "edge_pct": 25.7,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     5,
+     11
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     4.0,
+     1.0,
+     4.0,
+     4.0,
+     4.0,
+     4.0,
+     0.0,
+     4.0,
+     0.0
+    ],
+    "line": 3.5,
+    "side": "Under",
+    "label": "REB",
+    "opps": [
+     "LAC",
+     "LAL",
+     "CHI",
+     "BKN",
+     "WAS",
+     "BOS",
+     "TOR",
+     "NYK",
+     "WAS",
+     "TOR"
+    ]
+   },
+   "reasons": [
+    "Model projects 2.6 REB vs a line of 3.5 (-0.9, 26% edge)",
+    "Went under the line in 4 of his last 10 games (2/5 in the last 5)",
+    "Averaging 2.4 over the last 5 and 2.6 over the last 11",
+    "Minutes steady: 20 per game over the last 5 (21 over the last 11)",
+    "41.0 rebound chances a game over his last 10 (season 40.4); turns 7% into rebounds",
+    "Matchup vs LAC: +3.7% to his REB projection from their defense and pace (works against the under)",
+    "LAC ranks among the bottom-10 defenses for REB; he went under 3.5 in 2 of 5 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 61.9,
+   "p_model": 73.6,
+   "ev": 0.6,
+   "score": 61.9,
+   "best": null,
+   "p_fair": 58.3,
+   "player": "Grant Williams",
+   "team": "CHA",
+   "stat": "REB",
+   "date": "2026-12-16",
+   "attempt": 18,
+   "day": 5,
+   "stake": 77.91,
+   "to_win": 48.69,
+   "picked_at": "2026-12-16 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 61.9% to win, +0.6% expected value",
+   "open_line": 3.5,
+   "open_price": -160,
+   "close_line": 3.5,
+   "close_price": -160,
+   "close_at": "2026-12-16 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Aaron Gordon Over 6.5 RA",
@@ -99,8 +194,14 @@
     "line": 0.0,
     "price": 0.0,
     "beat": false,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "W",
+   "actual": "10 RA",
+   "units": 0.78,
+   "graded_at": "2026-12-16 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 77.91
   },
   {
    "type": "Prop",

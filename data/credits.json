@@ -1,6 +1,6 @@
 {
- "date": "2026-12-15",
- "used_today": 74,
+ "date": "2026-12-16",
+ "used_today": 120,
  "calls": [
   {
    "time": "10:01 AM",
@@ -19,12 +19,67 @@
   },
   {
    "time": "10:01 AM",
-   "call": "props SAS@CLE",
+   "call": "props WAS@BOS",
    "cost": 8
   },
   {
    "time": "10:01 AM",
-   "call": "props DEN@POR",
+   "call": "props LAC@CHA",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props PHX@DET",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props GSW@IND",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props CLE@ORL",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props DAL@BKN",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props SAS@TOR",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props UTA@CHI",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props MIA@MEM",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props NYK@NOP",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props SAC@OKC",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props MIL@HOU",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props LAL@MIN",
    "cost": 8
   },
   {
@@ -39,82 +94,27 @@
   },
   {
    "time": "10:01 AM",
-   "call": "alt lines SAS@CLE",
+   "call": "alt lines SAS@TOR",
    "cost": 4
   },
   {
    "time": "10:01 AM",
-   "call": "alt lines DEN@POR",
+   "call": "alt lines LAL@MIN",
    "cost": 4
   },
   {
-   "time": "02:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "02:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props SAS@CLE",
-   "cost": 8
-  },
-  {
-   "time": "02:00 PM",
-   "call": "props DEN@POR",
-   "cost": 8
-  },
-  {
-   "time": "02:01 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "02:01 PM",
-   "call": "alt lines SAS@CLE",
+   "time": "10:01 AM",
+   "call": "alt lines LAC@CHA",
    "cost": 4
-  },
-  {
-   "time": "02:01 PM",
-   "call": "alt lines DEN@POR",
-   "cost": 4
-  },
-  {
-   "time": "05:00 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "05:00 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props SAS@CLE",
-   "cost": 8
-  },
-  {
-   "time": "05:00 PM",
-   "call": "props DEN@POR",
-   "cost": 8
   }
  ],
- "remaining": 12694,
+ "remaining": 12526,
  "history": [
+  {
+   "date": "2026-12-16",
+   "used": 120,
+   "limit": 250
+  },
   {
    "date": "2026-12-15",
    "used": 74,
@@ -328,7 +328,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 20,
- "month_used": 1448,
+ "days_to_reset": 19,
+ "month_used": 1568,
  "month_limit": 5500
 }
