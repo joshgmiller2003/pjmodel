@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:00:56Z",
+ "generated_at": "2026-12-16T00:00:37Z",
  "season": "2026-27",
  "games": [
   {
@@ -305,19 +305,19 @@
     "ml_away": 0.36
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+2.5",
+    "total": 230.5,
+    "ml_away": "-128",
+    "ml_home": "+108"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 6.6,
+   "total_edge": -1.3,
+   "note": "Model MEM -4.1, total 229.2; leans MEM vs the market spread."
   },
   {
    "id": "NYK@NOP",
@@ -435,12 +435,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "AST",
-   "model": 8.2,
-   "base": 8.5,
+   "model": 8.5,
+   "base": 8.8,
    "matchup": 4.9,
-   "injury": 11.2,
+   "injury": 15.1,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -502,7 +503,7 @@
      -127
     ]
    },
-   "model_classic": 8.2,
+   "model_classic": 8.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -624,10 +625,10 @@
      15
     ]
    },
-   "conf": 39.7,
+   "conf": 46.9,
    "win_raw": 53.2,
    "win_chance": 48.8,
-   "edge": 0.7,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.043,
@@ -866,228 +867,6 @@
    }
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "AST",
-   "model": 5.0,
-   "base": 5.0,
-   "matchup": 5.5,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.56,
-   "dk": 4.5,
-   "over": -123,
-   "under": -107,
-   "best_over": [
-    -113,
-    "fanduel"
-   ],
-   "best_under": [
-    102,
-    "betrivers"
-   ],
-   "books": {
-    "fanduel": [
-     -113,
-     -115
-    ],
-    "betrivers": [
-     -139,
-     102
-    ],
-    "ballybet": [
-     -141,
-     null
-    ],
-    "betparx": [
-     -139,
-     102
-    ],
-    "williamhill_us": [
-     -125,
-     -106
-    ],
-    "betmgm": [
-     -125,
-     -105
-    ],
-    "espnbet": [
-     -125,
-     -105
-    ],
-    "hardrockbet": [
-     -120,
-     -110
-    ],
-    "draftkings": [
-     -123,
-     -107
-    ]
-   },
-   "model_classic": 5.3,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 4.5,
-     "over": -124,
-     "under": -106,
-     "fair": 0.5282,
-     "n": 8,
-     "books": {
-      "fanduel": [
-       -130,
-       -102
-      ],
-      "betrivers": [
-       -136,
-       100
-      ],
-      "ballybet": [
-       -139,
-       null
-      ],
-      "betparx": [
-       -136,
-       100
-      ],
-      "williamhill_us": [
-       -132,
-       -102
-      ],
-      "betmgm": [
-       -135,
-       100
-      ],
-      "espnbet": [
-       -125,
-       -105
-      ],
-      "hardrockbet": [
-       -125,
-       -105
-      ],
-      "draftkings": [
-       -124,
-       -106
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 4.5,
-     "over": -124,
-     "under": -106,
-     "fair": 0.5226,
-     "n": 8
-    },
-    {
-     "t": "5:00 PM",
-     "line": 4.5,
-     "over": -123,
-     "under": -107,
-     "fair": 0.5213,
-     "n": 8,
-     "books": {
-      "fanduel": [
-       -113,
-       -115
-      ],
-      "betrivers": [
-       -139,
-       102
-      ],
-      "ballybet": [
-       -141,
-       null
-      ],
-      "betparx": [
-       -139,
-       102
-      ],
-      "williamhill_us": [
-       -125,
-       -106
-      ],
-      "betmgm": [
-       -125,
-       -105
-      ],
-      "espnbet": [
-       -125,
-       -105
-      ],
-      "hardrockbet": [
-       -120,
-       -110
-      ],
-      "draftkings": [
-       -123,
-       -107
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     3,
-     10
-    ],
-    "l15": [
-     4,
-     15
-    ]
-   },
-   "conf": 37.4,
-   "win_raw": 44.3,
-   "win_chance": 49.8,
-   "edge": 0.5,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": -0.07,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     4,
-     9
-    ],
-    "mid": [
-     3,
-     8
-    ],
-    "soft": [
-     1,
-     4
-    ]
-   }
-  },
-  {
    "player": "Donovan Mitchell",
    "team": "CLE",
    "opp": "SAS",
@@ -1307,12 +1086,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "AST",
-   "model": 3.4,
-   "base": 3.6,
+   "model": 3.6,
+   "base": 3.8,
    "matchup": 7.3,
-   "injury": 9.0,
+   "injury": 14.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -1374,7 +1154,7 @@
      -135
     ]
    },
-   "model_classic": 3.3,
+   "model_classic": 3.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -1484,23 +1264,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     8,
+     2,
      10
     ],
     "l15": [
-     10,
+     5,
      15
     ]
    },
-   "conf": 44.6,
-   "win_raw": 60.1,
-   "win_chance": 51.4,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 20.7,
+   "win_raw": 39.9,
+   "win_chance": 48.6,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.01,
     "role": 0,
@@ -1510,15 +1290,15 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     7,
+     6,
      13
     ],
     "mid": [
-     8,
+     1,
      9
     ],
     "soft": [
-     2,
+     1,
      3
     ]
    }
@@ -1529,12 +1309,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "AST",
-   "model": 3.7,
-   "base": 3.8,
+   "model": 3.8,
+   "base": 3.9,
    "matchup": 5.5,
-   "injury": 17.4,
+   "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -1592,7 +1373,7 @@
      -166
     ]
    },
-   "model_classic": 3.9,
+   "model_classic": 4.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -1694,10 +1475,10 @@
      15
     ]
    },
-   "conf": 22.2,
+   "conf": 27.3,
    "win_raw": 41.0,
    "win_chance": 48.7,
-   "edge": 0.2,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.008,
@@ -2071,12 +1852,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PTS",
-   "model": 42.4,
-   "base": 42.7,
+   "model": 44.0,
+   "base": 44.3,
    "matchup": 6.3,
-   "injury": 4.7,
+   "injury": 8.6,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -2138,7 +1920,7 @@
      -112
     ]
    },
-   "model_classic": 43.1,
+   "model_classic": 44.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -2263,7 +2045,7 @@
    "conf": 82.6,
    "win_raw": 70.8,
    "win_chance": 52.0,
-   "edge": 9.9,
+   "edge": 11.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.01,
@@ -2450,199 +2232,18 @@
    }
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "PTS",
-   "model": 21.9,
-   "base": 22.3,
-   "matchup": 2.3,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.667,
-   "dk": 18.5,
-   "over": -105,
-   "under": -121,
-   "best_over": [
-    100,
-    "fanduel"
-   ],
-   "best_under": [
-    -120,
-    "betrivers"
-   ],
-   "books": {
-    "fanduel": [
-     100,
-     -128
-    ],
-    "betrivers": [
-     -113,
-     -120
-    ],
-    "ballybet": [
-     -113,
-     null
-    ],
-    "betparx": [
-     -113,
-     -120
-    ],
-    "williamhill_us": [
-     -105,
-     -128
-    ],
-    "betmgm": [
-     -105,
-     -125
-    ],
-    "hardrockbet": [
-     -105,
-     -125
-    ],
-    "draftkings": [
-     -105,
-     -121
-    ]
-   },
-   "model_classic": 21.8,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 17.5,
-     "over": -124,
-     "under": -103,
-     "fair": 0.5218,
-     "n": 1,
-     "books": {
-      "draftkings": [
-       -124,
-       -103
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 17.5,
-     "over": -117,
-     "under": -109,
-     "fair": 0.5083,
-     "n": 1
-    },
-    {
-     "t": "5:00 PM",
-     "line": 18.5,
-     "over": -105,
-     "under": -121,
-     "fair": 0.4828,
-     "n": 7,
-     "books": {
-      "fanduel": [
-       100,
-       -128
-      ],
-      "betrivers": [
-       -113,
-       -120
-      ],
-      "ballybet": [
-       -113,
-       null
-      ],
-      "betparx": [
-       -113,
-       -120
-      ],
-      "williamhill_us": [
-       -105,
-       -128
-      ],
-      "betmgm": [
-       -105,
-       -125
-      ],
-      "hardrockbet": [
-       -105,
-       -125
-      ],
-      "draftkings": [
-       -105,
-       -121
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "conf": 61.5,
-   "win_raw": 58.7,
-   "win_chance": 51.3,
-   "edge": 3.4,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "mid",
-    "tough": [
-     3,
-     5
-    ],
-    "mid": [
-     3,
-     7
-    ],
-    "soft": [
-     4,
-     9
-    ]
-   }
-  },
-  {
    "player": "Stephon Castle",
    "team": "SAS",
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PTS",
-   "model": 21.5,
-   "base": 22.0,
+   "model": 22.1,
+   "base": 22.6,
    "matchup": 0.7,
-   "injury": 7.4,
+   "injury": 10.5,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -2700,7 +2301,7 @@
      -103
     ]
    },
-   "model_classic": 22.0,
+   "model_classic": 22.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -2818,10 +2419,10 @@
      15
     ]
    },
-   "conf": 71.4,
+   "conf": 75.2,
    "win_raw": 68.2,
    "win_chance": 51.9,
-   "edge": 4.0,
+   "edge": 4.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.043,
@@ -3223,12 +2824,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PTS",
-   "model": 14.3,
-   "base": 14.4,
+   "model": 14.7,
+   "base": 14.8,
    "matchup": 1.1,
-   "injury": 13.3,
+   "injury": 16.7,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -3290,7 +2892,7 @@
      -108
     ]
    },
-   "model_classic": 14.7,
+   "model_classic": 15.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -3380,10 +2982,10 @@
      15
     ]
    },
-   "conf": 57.1,
+   "conf": 62.8,
    "win_raw": 58.0,
    "win_chance": 51.3,
-   "edge": 1.8,
+   "edge": 2.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.008,
@@ -3731,6 +3333,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -4267,12 +3870,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PA",
-   "model": 45.9,
-   "base": 46.4,
+   "model": 47.6,
+   "base": 48.1,
    "matchup": 6.4,
-   "injury": 5.0,
+   "injury": 9.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -4306,7 +3910,7 @@
      -122
     ]
    },
-   "model_classic": 46.4,
+   "model_classic": 48.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -4399,7 +4003,7 @@
    "conf": 76.2,
    "win_raw": 66.3,
    "win_chance": 51.8,
-   "edge": 9.4,
+   "edge": 11.1,
    "side": "Over",
    "sig": {
     "usg_tr": 0.01,
@@ -4587,12 +4191,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PA",
-   "model": 29.6,
-   "base": 30.4,
+   "model": 30.5,
+   "base": 31.3,
    "matchup": 1.8,
-   "injury": 8.4,
+   "injury": 11.7,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -4650,7 +4255,7 @@
      -112
     ]
    },
-   "model_classic": 30.2,
+   "model_classic": 31.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -4744,10 +4349,10 @@
      15
     ]
    },
-   "conf": 52.8,
+   "conf": 59.1,
    "win_raw": 63.3,
    "win_chance": 51.6,
-   "edge": 4.1,
+   "edge": 5.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.043,
@@ -4942,168 +4547,6 @@
    }
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "PA",
-   "model": 26.9,
-   "base": 27.3,
-   "matchup": 2.8,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.655,
-   "dk": 23.5,
-   "over": -105,
-   "under": -125,
-   "best_under": [
-    -120,
-    "betparx"
-   ],
-   "books": {
-    "betrivers": [
-     -114,
-     null
-    ],
-    "ballybet": [
-     -114,
-     null
-    ],
-    "betparx": [
-     -114,
-     -120
-    ],
-    "betmgm": [
-     -105,
-     -125
-    ],
-    "espnbet": [
-     -105,
-     -125
-    ],
-    "draftkings": [
-     -105,
-     -125
-    ]
-   },
-   "model_classic": 27.1,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 22.5,
-     "over": -118,
-     "under": -111,
-     "fair": 0.5071,
-     "n": 1,
-     "books": {
-      "draftkings": [
-       -118,
-       -111
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 22.5,
-     "over": -116,
-     "under": -113,
-     "fair": 0.5129,
-     "n": 4
-    },
-    {
-     "t": "5:00 PM",
-     "line": 23.5,
-     "over": -105,
-     "under": -125,
-     "fair": 0.4835,
-     "n": 4,
-     "books": {
-      "betrivers": [
-       -114,
-       null
-      ],
-      "ballybet": [
-       -114,
-       null
-      ],
-      "betparx": [
-       -114,
-       -120
-      ],
-      "betmgm": [
-       -105,
-       -125
-      ],
-      "espnbet": [
-       -105,
-       -125
-      ],
-      "draftkings": [
-       -105,
-       -125
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "conf": 53.5,
-   "win_raw": 55.3,
-   "win_chance": 50.0,
-   "edge": 3.4,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": -0.07,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     2,
-     7
-    ],
-    "mid": [
-     6,
-     10
-    ],
-    "soft": [
-     0,
-     4
-    ]
-   }
-  },
-  {
    "player": "Evan Mobley",
    "team": "CLE",
    "opp": "SAS",
@@ -5263,12 +4706,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PA",
-   "model": 17.9,
-   "base": 18.2,
+   "model": 18.4,
+   "base": 18.7,
    "matchup": 1.9,
-   "injury": 14.1,
+   "injury": 17.3,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -5306,7 +4750,7 @@
      -130
     ]
    },
-   "model_classic": 18.5,
+   "model_classic": 19.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -5396,10 +4840,10 @@
      15
     ]
    },
-   "conf": 40.0,
+   "conf": 45.5,
    "win_raw": 51.9,
    "win_chance": 48.1,
-   "edge": 1.4,
+   "edge": 1.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.008,
@@ -5727,6 +5171,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -6081,12 +5526,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PR",
-   "model": 55.9,
-   "base": 56.4,
+   "model": 57.5,
+   "base": 58.0,
    "matchup": 2.8,
-   "injury": 4.9,
+   "injury": 7.8,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -6116,7 +5562,7 @@
      -123
     ]
    },
-   "model_classic": 56.3,
+   "model_classic": 57.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -6198,10 +5644,10 @@
      15
     ]
    },
-   "conf": 61.1,
+   "conf": 67.3,
    "win_raw": 60.9,
    "win_chance": 51.5,
-   "edge": 9.4,
+   "edge": 11.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.01,
@@ -6389,12 +5835,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PR",
-   "model": 28.0,
-   "base": 28.5,
+   "model": 28.7,
+   "base": 29.2,
    "matchup": 1.2,
-   "injury": 7.6,
+   "injury": 10.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -6444,7 +5891,7 @@
      -108
     ]
    },
-   "model_classic": 28.9,
+   "model_classic": 29.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -6530,10 +5977,10 @@
      15
     ]
    },
-   "conf": 61.1,
+   "conf": 66.4,
    "win_raw": 64.4,
    "win_chance": 51.7,
-   "edge": 4.5,
+   "edge": 5.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.043,
@@ -6554,168 +6001,6 @@
     "soft": [
      4,
      11
-    ]
-   }
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "PR",
-   "model": 27.0,
-   "base": 27.5,
-   "matchup": 2.4,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.695,
-   "dk": 22.5,
-   "over": -125,
-   "under": -105,
-   "best_over": [
-    -120,
-    "fanduel"
-   ],
-   "books": {
-    "fanduel": [
-     -120,
-     -106
-    ],
-    "betmgm": [
-     -120,
-     -110
-    ],
-    "espnbet": [
-     -120,
-     -110
-    ],
-    "hardrockbet": [
-     -120,
-     -110
-    ],
-    "draftkings": [
-     -125,
-     -105
-    ]
-   },
-   "model_classic": 26.8,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 22.5,
-     "over": -115,
-     "under": -115,
-     "fair": 0.5138,
-     "n": 3,
-     "books": {
-      "betmgm": [
-       -125,
-       -105
-      ],
-      "espnbet": [
-       -125,
-       -105
-      ],
-      "draftkings": [
-       -115,
-       -115
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 22.5,
-     "over": -112,
-     "under": -118,
-     "fair": 0.5088,
-     "n": 5
-    },
-    {
-     "t": "5:00 PM",
-     "line": 22.5,
-     "over": -125,
-     "under": -105,
-     "fair": 0.513,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       -120,
-       -106
-      ],
-      "betmgm": [
-       -120,
-       -110
-      ],
-      "espnbet": [
-       -120,
-       -110
-      ],
-      "hardrockbet": [
-       -120,
-       -110
-      ],
-      "draftkings": [
-       -125,
-       -105
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     8,
-     15
-    ]
-   },
-   "conf": 68.1,
-   "win_raw": 63.0,
-   "win_chance": 51.6,
-   "edge": 4.5,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": -0.074,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "mid",
-    "tough": [
-     4,
-     7
-    ],
-    "mid": [
-     3,
-     5
-    ],
-    "soft": [
-     5,
-     9
     ]
    }
   },
@@ -7223,12 +6508,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PR",
-   "model": 18.9,
-   "base": 19.0,
+   "model": 19.4,
+   "base": 19.5,
    "matchup": 1.5,
-   "injury": 13.4,
+   "injury": 16.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -7278,7 +6564,7 @@
      -105
     ]
    },
-   "model_classic": 19.3,
+   "model_classic": 19.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -7380,10 +6666,10 @@
      15
     ]
    },
-   "conf": 64.7,
+   "conf": 70.1,
    "win_raw": 65.5,
    "win_chance": 51.8,
-   "edge": 2.4,
+   "edge": 2.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.008,
@@ -7419,6 +6705,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -7971,12 +7258,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PRA",
-   "model": 59.3,
-   "base": 60.0,
+   "model": 61.1,
+   "base": 61.8,
    "matchup": 3.0,
-   "injury": 5.1,
+   "injury": 8.2,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -8014,7 +7302,7 @@
      -113
     ]
    },
-   "model_classic": 59.6,
+   "model_classic": 61.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -8112,10 +7400,10 @@
      15
     ]
    },
-   "conf": 66.8,
+   "conf": 73.3,
    "win_raw": 63.4,
    "win_chance": 51.6,
-   "edge": 9.8,
+   "edge": 11.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.01,
@@ -8283,12 +7571,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PRA",
-   "model": 36.2,
-   "base": 37.0,
+   "model": 37.1,
+   "base": 37.9,
    "matchup": 2.0,
-   "injury": 8.4,
+   "injury": 11.1,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -8326,7 +7615,7 @@
      -115
     ]
    },
-   "model_classic": 37.1,
+   "model_classic": 38.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -8420,10 +7709,10 @@
      15
     ]
    },
-   "conf": 47.0,
+   "conf": 52.2,
    "win_raw": 60.2,
    "win_chance": 51.4,
-   "edge": 4.7,
+   "edge": 5.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.043,
@@ -8634,168 +7923,6 @@
     "soft": [
      0,
      6
-    ]
-   }
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "PRA",
-   "model": 31.9,
-   "base": 32.5,
-   "matchup": 2.9,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.676,
-   "dk": 27.5,
-   "over": -123,
-   "under": -107,
-   "best_over": [
-    -115,
-    "fanduel"
-   ],
-   "books": {
-    "fanduel": [
-     -115,
-     -111
-    ],
-    "betmgm": [
-     -120,
-     -111
-    ],
-    "espnbet": [
-     -115,
-     -115
-    ],
-    "hardrockbet": [
-     -120,
-     -110
-    ],
-    "draftkings": [
-     -123,
-     -107
-    ]
-   },
-   "model_classic": 32.0,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 27.5,
-     "over": -111,
-     "under": -118,
-     "fair": 0.508,
-     "n": 3,
-     "books": {
-      "betmgm": [
-       -120,
-       -110
-      ],
-      "espnbet": [
-       -125,
-       -105
-      ],
-      "draftkings": [
-       -111,
-       -118
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 27.5,
-     "over": -111,
-     "under": -119,
-     "fair": 0.4996,
-     "n": 5
-    },
-    {
-     "t": "5:00 PM",
-     "line": 27.5,
-     "over": -123,
-     "under": -107,
-     "fair": 0.5078,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       -115,
-       -111
-      ],
-      "betmgm": [
-       -120,
-       -111
-      ],
-      "espnbet": [
-       -115,
-       -115
-      ],
-      "hardrockbet": [
-       -120,
-       -110
-      ],
-      "draftkings": [
-       -123,
-       -107
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "conf": 56.3,
-   "win_raw": 56.6,
-   "win_chance": 50.7,
-   "edge": 4.4,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": -0.144,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     3,
-     7
-    ],
-    "mid": [
-     4,
-     7
-    ],
-    "soft": [
-     2,
-     7
     ]
    }
   },
@@ -9145,12 +8272,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "PRA",
-   "model": 22.6,
-   "base": 22.9,
+   "model": 23.1,
+   "base": 23.4,
    "matchup": 2.1,
-   "injury": 14.1,
+   "injury": 16.7,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -9196,7 +8324,7 @@
      -121
     ]
    },
-   "model_classic": 23.0,
+   "model_classic": 23.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -9290,10 +8418,10 @@
      15
     ]
    },
-   "conf": 50.5,
+   "conf": 54.9,
    "win_raw": 59.7,
    "win_chance": 51.4,
-   "edge": 2.1,
+   "edge": 2.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.008,
@@ -9329,6 +8457,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -9817,12 +8946,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "REB",
-   "model": 13.4,
-   "base": 13.6,
+   "model": 13.5,
+   "base": 13.7,
    "matchup": -7.0,
-   "injury": 5.3,
+   "injury": 5.5,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -9990,10 +9120,10 @@
      15
     ]
    },
-   "conf": 25.2,
+   "conf": 23.8,
    "win_raw": 53.1,
    "win_chance": 48.7,
-   "edge": -0.1,
+   "edge": 0.0,
    "side": "Under",
    "sig": {
     "usg_tr": 0.01,
@@ -10442,9 +9572,10 @@
    "model": 6.6,
    "base": 6.6,
    "matchup": 3.0,
-   "injury": 8.1,
+   "injury": 8.3,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -10667,6 +9798,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -11282,228 +10414,6 @@
    }
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "REB",
-   "model": 5.0,
-   "base": 5.2,
-   "matchup": 3.1,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.56,
-   "dk": 4.5,
-   "over": -117,
-   "under": -113,
-   "best_over": [
-    100,
-    "betmgm"
-   ],
-   "best_under": [
-    -112,
-    "betrivers"
-   ],
-   "books": {
-    "fanduel": [
-     -113,
-     -113
-    ],
-    "betrivers": [
-     -121,
-     -112
-    ],
-    "ballybet": [
-     -121,
-     null
-    ],
-    "betparx": [
-     -121,
-     -112
-    ],
-    "williamhill_us": [
-     -117,
-     -114
-    ],
-    "betmgm": [
-     100,
-     -135
-    ],
-    "espnbet": [
-     -115,
-     -115
-    ],
-    "hardrockbet": [
-     -115,
-     -115
-    ],
-    "draftkings": [
-     -117,
-     -113
-    ]
-   },
-   "model_classic": 4.8,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 4.5,
-     "over": -116,
-     "under": -113,
-     "fair": 0.501,
-     "n": 8,
-     "books": {
-      "fanduel": [
-       -122,
-       -108
-      ],
-      "betrivers": [
-       -118,
-       -114
-      ],
-      "ballybet": [
-       -118,
-       null
-      ],
-      "betparx": [
-       -118,
-       -114
-      ],
-      "williamhill_us": [
-       -117,
-       -114
-      ],
-      "betmgm": [
-       -105,
-       -125
-      ],
-      "espnbet": [
-       -115,
-       -115
-      ],
-      "hardrockbet": [
-       -115,
-       -115
-      ],
-      "draftkings": [
-       -116,
-       -113
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 4.5,
-     "over": -114,
-     "under": -115,
-     "fair": 0.4973,
-     "n": 8
-    },
-    {
-     "t": "5:00 PM",
-     "line": 4.5,
-     "over": -117,
-     "under": -113,
-     "fair": 0.4991,
-     "n": 8,
-     "books": {
-      "fanduel": [
-       -113,
-       -113
-      ],
-      "betrivers": [
-       -121,
-       -112
-      ],
-      "ballybet": [
-       -121,
-       null
-      ],
-      "betparx": [
-       -121,
-       -112
-      ],
-      "williamhill_us": [
-       -117,
-       -114
-      ],
-      "betmgm": [
-       100,
-       -135
-      ],
-      "espnbet": [
-       -115,
-       -115
-      ],
-      "hardrockbet": [
-       -115,
-       -115
-      ],
-      "draftkings": [
-       -117,
-       -113
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     1,
-     5
-    ],
-    "l10": [
-     3,
-     10
-    ],
-    "l15": [
-     7,
-     15
-    ]
-   },
-   "conf": 37.4,
-   "win_raw": 52.3,
-   "win_chance": 48.3,
-   "edge": 0.5,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": -0.074,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     2,
-     7
-    ],
-    "mid": [
-     6,
-     8
-    ],
-    "soft": [
-     4,
-     6
-    ]
-   }
-  },
-  {
    "player": "Peyton Watson",
    "team": "CLE",
    "opp": "SAS",
@@ -11698,9 +10608,10 @@
    "model": 4.7,
    "base": 4.7,
    "matchup": 2.8,
-   "injury": 14.0,
+   "injury": 14.1,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -12083,12 +10994,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "RA",
-   "model": 16.9,
-   "base": 17.3,
+   "model": 17.1,
+   "base": 17.5,
    "matchup": -4.4,
-   "injury": 6.1,
+   "injury": 7.2,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -12138,7 +11050,7 @@
      -106
     ]
    },
-   "model_classic": 16.5,
+   "model_classic": 16.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -12244,10 +11156,10 @@
      15
     ]
    },
-   "conf": 23.6,
+   "conf": 25.8,
    "win_raw": 48.3,
    "win_chance": 52.0,
-   "edge": 0.4,
+   "edge": 0.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.01,
@@ -12277,12 +11189,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "RA",
-   "model": 14.7,
-   "base": 15.0,
+   "model": 15.1,
+   "base": 15.4,
    "matchup": 4.0,
-   "injury": 9.8,
+   "injury": 12.1,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -12336,7 +11249,7 @@
      -134
     ]
    },
-   "model_classic": 15.0,
+   "model_classic": 15.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -12434,10 +11347,10 @@
      15
     ]
    },
-   "conf": 30.7,
+   "conf": 36.0,
    "win_raw": 47.4,
    "win_chance": 51.5,
-   "edge": 1.2,
+   "edge": 1.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.043,
@@ -12940,204 +11853,6 @@
    }
   },
   {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "RA",
-   "model": 10.0,
-   "base": 10.2,
-   "matchup": 4.3,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.549,
-   "dk": 9.5,
-   "over": -108,
-   "under": -122,
-   "best_over": [
-    106,
-    "fanduel"
-   ],
-   "best_under": [
-    -114,
-    "betparx"
-   ],
-   "books": {
-    "fanduel": [
-     106,
-     -136
-    ],
-    "betrivers": [
-     -118,
-     null
-    ],
-    "ballybet": [
-     -118,
-     null
-    ],
-    "betparx": [
-     -118,
-     -114
-    ],
-    "espnbet": [
-     100,
-     -130
-    ],
-    "hardrockbet": [
-     100,
-     -130
-    ],
-    "draftkings": [
-     -108,
-     -122
-    ]
-   },
-   "model_classic": 10.1,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 9.5,
-     "over": -108,
-     "under": -122,
-     "fair": 0.4901,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       -108,
-       -122
-      ],
-      "betrivers": [
-       -115,
-       null
-      ],
-      "ballybet": [
-       -115,
-       null
-      ],
-      "betparx": [
-       -115,
-       -117
-      ],
-      "espnbet": [
-       -110,
-       -120
-      ],
-      "hardrockbet": [
-       -110,
-       -120
-      ],
-      "draftkings": [
-       -108,
-       -122
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 9.5,
-     "over": -107,
-     "under": -123,
-     "fair": 0.4781,
-     "n": 5
-    },
-    {
-     "t": "5:00 PM",
-     "line": 9.5,
-     "over": -108,
-     "under": -122,
-     "fair": 0.4776,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       106,
-       -136
-      ],
-      "betrivers": [
-       -118,
-       null
-      ],
-      "ballybet": [
-       -118,
-       null
-      ],
-      "betparx": [
-       -118,
-       -114
-      ],
-      "espnbet": [
-       100,
-       -130
-      ],
-      "hardrockbet": [
-       100,
-       -130
-      ],
-      "draftkings": [
-       -108,
-       -122
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     4,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "conf": 31.5,
-   "win_raw": 48.9,
-   "win_chance": 51.6,
-   "edge": 0.5,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": -0.144,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     5,
-     9
-    ],
-    "mid": [
-     4,
-     7
-    ],
-    "soft": [
-     1,
-     5
-    ]
-   }
-  },
-  {
    "player": "Donovan Mitchell",
    "team": "CLE",
    "opp": "SAS",
@@ -13329,12 +12044,13 @@
    "opp": "CLE",
    "game": "SAS@CLE",
    "stat": "RA",
-   "model": 8.4,
-   "base": 8.5,
+   "model": 8.5,
+   "base": 8.6,
    "matchup": 4.0,
-   "injury": 15.5,
+   "injury": 16.7,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -13384,7 +12100,7 @@
      -136
     ]
    },
-   "model_classic": 8.4,
+   "model_classic": 8.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -13490,10 +12206,10 @@
      15
     ]
    },
-   "conf": 47.3,
+   "conf": 49.7,
    "win_raw": 57.2,
    "win_chance": 51.1,
-   "edge": 0.9,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.008,
@@ -13529,6 +12245,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -14007,6 +12724,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -14229,6 +12947,7 @@
    "injury": 4.7,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -14871,6 +13590,7 @@
    "injury": 13.3,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -15081,6 +13801,7 @@
    "injury": 7.4,
    "inj_out": [
     "De'Aaron Fox",
+    "Dylan Harper",
     "Keldon Johnson",
     "Luke Kornet"
    ],
@@ -16108,196 +14829,6 @@
     "soft": [
      3,
      6
-    ]
-   }
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "opp": "CLE",
-   "game": "SAS@CLE",
-   "stat": "3PM",
-   "model": 1.1,
-   "base": 1.2,
-   "matchup": 4.5,
-   "injury": 20.0,
-   "inj_out": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 29% over the last 5 (27% over the last 10)",
-   "trk_notes": [
-    "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-    "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists"
-   ],
-   "p_over": 0.301,
-   "dk": 1.5,
-   "over": 162,
-   "under": -216,
-   "best_over": [
-    182,
-    "fanduel"
-   ],
-   "books": {
-    "fanduel": [
-     182,
-     -240
-    ],
-    "betrivers": [
-     180,
-     -250
-    ],
-    "ballybet": [
-     180,
-     null
-    ],
-    "betparx": [
-     180,
-     -250
-    ],
-    "espnbet": [
-     165,
-     -225
-    ],
-    "hardrockbet": [
-     175,
-     -230
-    ],
-    "draftkings": [
-     162,
-     -216
-    ]
-   },
-   "model_classic": 1.1,
-   "mkt_hist": [
-    {
-     "t": "10:00 AM",
-     "line": 1.5,
-     "over": 168,
-     "under": -224,
-     "fair": 0.3423,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       182,
-       -250
-      ],
-      "betrivers": [
-       175,
-       -245
-      ],
-      "ballybet": [
-       175,
-       null
-      ],
-      "betparx": [
-       175,
-       -245
-      ],
-      "espnbet": [
-       165,
-       -225
-      ],
-      "draftkings": [
-       168,
-       -224
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 1.5,
-     "over": 163,
-     "under": -217,
-     "fair": 0.3414,
-     "n": 6
-    },
-    {
-     "t": "5:00 PM",
-     "line": 1.5,
-     "over": 162,
-     "under": -216,
-     "fair": 0.342,
-     "n": 6,
-     "books": {
-      "fanduel": [
-       182,
-       -240
-      ],
-      "betrivers": [
-       180,
-       -250
-      ],
-      "ballybet": [
-       180,
-       null
-      ],
-      "betparx": [
-       180,
-       -250
-      ],
-      "espnbet": [
-       165,
-       -225
-      ],
-      "hardrockbet": [
-       175,
-       -230
-      ],
-      "draftkings": [
-       162,
-       -216
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "De'Aaron Fox",
-    "Keldon Johnson",
-    "Luke Kornet"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     11,
-     15
-    ]
-   },
-   "conf": 79.8,
-   "win_raw": 71.3,
-   "win_chance": 52.0,
-   "edge": -0.4,
-   "side": "Under",
-   "sig": {
-    "usg_tr": 0.549,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": -0.22
-   },
-   "tiers": {
-    "tonight": "mid",
-    "tough": [
-     5,
-     9
-    ],
-    "mid": [
-     5,
-     8
-    ],
-    "soft": [
-     4,
-     4
     ]
    }
   },
@@ -34816,13 +33347,6 @@
    "game": "WAS@BOS"
   },
   {
-   "player": "Trey Murphy III",
-   "team": "BKN",
-   "status": "Day-To-Day",
-   "reason": "Knee",
-   "game": "DAL@BKN"
-  },
-  {
    "player": "Moritz Wagner",
    "team": "BKN",
    "status": "Out",
@@ -34872,6 +33396,13 @@
    "game": "CLE@ORL"
   },
   {
+   "player": "Sergio de Larrea",
+   "team": "DAL",
+   "status": "Out",
+   "reason": "Right Knee",
+   "game": "DAL@BKN"
+  },
+  {
    "player": "P.J. Washington",
    "team": "DAL",
    "status": "Day-To-Day",
@@ -34883,13 +33414,6 @@
    "team": "DAL",
    "status": "Day-To-Day",
    "reason": "Left Thumb",
-   "game": "DAL@BKN"
-  },
-  {
-   "player": "Sergio de Larrea",
-   "team": "DAL",
-   "status": "Out",
-   "reason": "Right Knee",
    "game": "DAL@BKN"
   },
   {
@@ -34921,10 +33445,10 @@
    "game": "DEN@POR"
   },
   {
-   "player": "Jalen Duren",
+   "player": "Paul Reed",
    "team": "DET",
    "status": "Out",
-   "reason": "Left Ankle",
+   "reason": "Right Ankle",
    "game": "PHX@DET"
   },
   {
@@ -34935,10 +33459,10 @@
    "game": "PHX@DET"
   },
   {
-   "player": "Paul Reed",
+   "player": "Jalen Duren",
    "team": "DET",
    "status": "Out",
-   "reason": "Right Ankle",
+   "reason": "Left Ankle",
    "game": "PHX@DET"
   },
   {
@@ -34954,6 +33478,13 @@
    "status": "Out",
    "reason": "Right Knee",
    "game": "PHX@DET"
+  },
+  {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "Day-To-Day",
+   "reason": "Right Shoulder",
+   "game": "GSW@IND"
   },
   {
    "player": "Moses Moody",
@@ -34977,18 +33508,18 @@
    "game": "GSW@IND"
   },
   {
-   "player": "Fred VanVleet",
-   "team": "HOU",
-   "status": "Day-To-Day",
-   "reason": "Right Rest",
-   "game": "MIL@HOU"
-  },
-  {
    "player": "Alperen Sengun",
    "team": "HOU",
    "status": "Day-To-Day",
    "reason": "Illness",
    "game": "MIL@HOU"
+  },
+  {
+   "player": "Johnny Furphy",
+   "team": "IND",
+   "status": "Out",
+   "reason": "Knee",
+   "game": "GSW@IND"
   },
   {
    "player": "Tyrese Haliburton",
@@ -35012,6 +33543,13 @@
    "game": "GSW@IND"
   },
   {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "status": "Out",
+   "reason": "Right Toe",
+   "game": "LAC@CHA"
+  },
+  {
    "player": "Bradley Beal",
    "team": "LAC",
    "status": "Out",
@@ -35028,7 +33566,7 @@
   {
    "player": "Bronny James",
    "team": "LAL",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Illness",
    "game": "LAL@MIN"
   },
@@ -35040,17 +33578,17 @@
    "game": "LAL@MIN"
   },
   {
+   "player": "Karim Lopez",
+   "team": "MEM",
+   "status": "Out",
+   "reason": "Right Hamstring",
+   "game": "MIA@MEM"
+  },
+  {
    "player": "Lawson Lovering",
    "team": "MEM",
    "status": "Day-To-Day",
    "reason": "Right Toe",
-   "game": "MIA@MEM"
-  },
-  {
-   "player": "Karim Lopez",
-   "team": "MEM",
-   "status": "Day-To-Day",
-   "reason": "Right Hamstring",
    "game": "MIA@MEM"
   },
   {
@@ -35082,10 +33620,24 @@
    "game": "MIA@MEM"
   },
   {
-   "player": "Kasparas Jakucionis",
+   "player": "Nikola Jovic",
+   "team": "MIA",
+   "status": "Day-To-Day",
+   "reason": "Left Elbow",
+   "game": "MIA@MEM"
+  },
+  {
+   "player": "Nate Ament",
    "team": "MIL",
    "status": "Day-To-Day",
-   "reason": "Not Injury Related",
+   "reason": "Back",
+   "game": "MIL@HOU"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "status": "Out",
+   "reason": "Left Ankle",
    "game": "MIL@HOU"
   },
   {
@@ -35093,13 +33645,6 @@
    "team": "MIL",
    "status": "Day-To-Day",
    "reason": "Right Groin",
-   "game": "MIL@HOU"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "status": "Day-To-Day",
-   "reason": "Left Ankle",
    "game": "MIL@HOU"
   },
   {
@@ -35117,17 +33662,17 @@
    "game": "LAL@MIN"
   },
   {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "status": "Day-To-Day",
-   "reason": "Left Knee",
-   "game": "LAL@MIN"
-  },
-  {
    "player": "Jaylen Clark",
    "team": "MIN",
    "status": "Out",
    "reason": "Right Hamstring",
+   "game": "LAL@MIN"
+  },
+  {
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Left Knee",
    "game": "LAL@MIN"
   },
   {
@@ -35145,13 +33690,6 @@
    "game": "LAL@MIN"
   },
   {
-   "player": "Bennedict Mathurin",
-   "team": "NOP",
-   "status": "Out",
-   "reason": "Left Foot",
-   "game": "NYK@NOP"
-  },
-  {
    "player": "Karlo Matkovic",
    "team": "NOP",
    "status": "Out",
@@ -35159,16 +33697,16 @@
    "game": "NYK@NOP"
   },
   {
-   "player": "Miles McBride",
-   "team": "NYK",
-   "status": "Day-To-Day",
-   "reason": "Groin",
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Out",
+   "reason": "Left Foot",
    "game": "NYK@NOP"
   },
   {
    "player": "Mohamed Diawara",
    "team": "NYK",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Left Calf",
    "game": "NYK@NOP"
   },
@@ -35177,6 +33715,13 @@
    "team": "NYK",
    "status": "Out",
    "reason": "Right Foot",
+   "game": "NYK@NOP"
+  },
+  {
+   "player": "Miles McBride",
+   "team": "NYK",
+   "status": "Out",
+   "reason": "Left Groin",
    "game": "NYK@NOP"
   },
   {
@@ -35215,20 +33760,6 @@
    "game": "SAC@OKC"
   },
   {
-   "player": "Franz Wagner",
-   "team": "ORL",
-   "status": "Out",
-   "reason": "Left Ankle",
-   "game": "CLE@ORL"
-  },
-  {
-   "player": "Izaiyah Nelson",
-   "team": "ORL",
-   "status": "Out",
-   "reason": "Left Ankle",
-   "game": "CLE@ORL"
-  },
-  {
    "player": "Noah Penda",
    "team": "ORL",
    "status": "Out",
@@ -35250,6 +33781,20 @@
    "game": "CLE@ORL"
   },
   {
+   "player": "Franz Wagner",
+   "team": "ORL",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "CLE@ORL"
+  },
+  {
+   "player": "Izaiyah Nelson",
+   "team": "ORL",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "CLE@ORL"
+  },
+  {
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
@@ -35257,17 +33802,17 @@
    "game": "PHX@DET"
   },
   {
-   "player": "Collin Gillespie",
+   "player": "Koa Peat",
    "team": "PHX",
-   "status": "Day-To-Day",
-   "reason": "Right Ankle",
+   "status": "Out",
+   "reason": "Left Ankle",
    "game": "PHX@DET"
   },
   {
-   "player": "Koa Peat",
+   "player": "Collin Gillespie",
    "team": "PHX",
-   "status": "Day-To-Day",
-   "reason": "Left Ankle",
+   "status": "Out",
+   "reason": "Right Ankle",
    "game": "PHX@DET"
   },
   {
@@ -35336,7 +33881,7 @@
   {
    "player": "Dylan Harper",
    "team": "SAS",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Right Ankle",
    "game": "SAS@TOR"
   },
@@ -35432,7 +33977,7 @@
    "game": "WAS@BOS"
   }
  ],
- "injuries_updated": "12/15 05:00 PM ET",
+ "injuries_updated": "12/15 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -37703,311 +36248,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-06T14:00",
-   "games": [
-    {
-     "id": "PHX@HOU",
-     "matchup": "PHX @ HOU",
-     "model_spread": -6.1,
-     "model_total": 226.3,
-     "dk_spread": "-9.5",
-     "dk_total": 221.5
-    },
-    {
-     "id": "MIL@UTA",
-     "matchup": "MIL @ UTA",
-     "model_spread": -3.1,
-     "model_total": 226.0,
-     "dk_spread": "-2.5",
-     "dk_total": 231.5
-    },
-    {
-     "id": "ORL@CLE",
-     "matchup": "ORL @ CLE",
-     "model_spread": -3.0,
-     "model_total": 225.7,
-     "dk_spread": "-1.5",
-     "dk_total": 221.5
-    },
-    {
-     "id": "WAS@NYK",
-     "matchup": "WAS @ NYK",
-     "model_spread": -6.0,
-     "model_total": 222.1,
-     "dk_spread": "-10.5",
-     "dk_total": 217.5
-    },
-    {
-     "id": "LAC@MIN",
-     "matchup": "LAC @ MIN",
-     "model_spread": -8.0,
-     "model_total": 224.1,
-     "dk_spread": "-8.5",
-     "dk_total": 217.5
-    },
-    {
-     "id": "LAL@OKC",
-     "matchup": "LAL @ OKC",
-     "model_spread": -0.9,
-     "model_total": 225.9,
-     "dk_spread": "-1.5",
-     "dk_total": 224.5
-    },
-    {
-     "id": "SAC@DEN",
-     "matchup": "SAC @ DEN",
-     "model_spread": -6.6,
-     "model_total": 226.8,
-     "dk_spread": "-14.5",
-     "dk_total": 230.5
-    },
-    {
-     "id": "MIA@IND",
-     "matchup": "MIA @ IND",
-     "model_spread": -0.8,
-     "model_total": 230.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "CHA@TOR",
-     "matchup": "CHA @ TOR",
-     "model_spread": -5.5,
-     "model_total": 220.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "BKN@CHI",
-     "matchup": "BKN @ CHI",
-     "model_spread": -3.1,
-     "model_total": 230.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "GSW@NOP",
-     "matchup": "GSW @ NOP",
-     "model_spread": -0.2,
-     "model_total": 227.9,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Brayden Burries",
-     "stat": "PRA",
-     "model": 26.9,
-     "dk": 18.5,
-     "edge": 8.4
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PR",
-     "model": 23.9,
-     "dk": 16.5,
-     "edge": 7.4
-    },
-    {
-     "player": "Aday Mara",
-     "stat": "PR",
-     "model": 21.7,
-     "dk": 15.5,
-     "edge": 6.2
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PA",
-     "model": 19.6,
-     "dk": 13.5,
-     "edge": 6.1
-    },
-    {
-     "player": "James Harden",
-     "stat": "PA",
-     "model": 29.6,
-     "dk": 23.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Quentin Grimes",
-     "stat": "PA",
-     "model": 17.3,
-     "dk": 11.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Quentin Grimes",
-     "stat": "PRA",
-     "model": 20.2,
-     "dk": 14.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Alperen Sengun",
-     "stat": "PA",
-     "model": 33.0,
-     "dk": 27.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Alperen Sengun",
-     "stat": "PRA",
-     "model": 42.0,
-     "dk": 36.5,
-     "edge": 5.5
-    },
-    {
-     "player": "James Harden",
-     "stat": "PRA",
-     "model": 34.0,
-     "dk": 28.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Brook Lopez",
-     "stat": "PRA",
-     "model": 23.0,
-     "dk": 17.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Quentin Grimes",
-     "stat": "PTS",
-     "model": 14.0,
-     "dk": 8.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Christian Braun",
-     "stat": "PRA",
-     "model": 24.0,
-     "dk": 18.5,
-     "edge": 5.5
-    },
-    {
-     "player": "James Harden",
-     "stat": "PR",
-     "model": 26.8,
-     "dk": 21.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Quentin Grimes",
-     "stat": "PR",
-     "model": 16.8,
-     "dk": 11.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Alperen Sengun",
-     "stat": "PTS",
-     "model": 25.7,
-     "dk": 20.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Alperen Sengun",
-     "stat": "PR",
-     "model": 34.7,
-     "dk": 29.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PTS",
-     "model": 16.7,
-     "dk": 11.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Kyle Kuzma",
-     "stat": "PR",
-     "model": 23.6,
-     "dk": 18.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PRA",
-     "model": 37.4,
-     "dk": 32.5,
-     "edge": 4.9
-    },
-    {
-     "player": "James Harden",
-     "stat": "PTS",
-     "model": 22.4,
-     "dk": 17.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Kel'el Ware",
-     "stat": "PR",
-     "model": 28.3,
-     "dk": 23.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Rui Hachimura",
-     "stat": "PRA",
-     "model": 25.3,
-     "dk": 20.5,
-     "edge": 4.8
-    },
-    {
-     "player": "Brook Lopez",
-     "stat": "PA",
-     "model": 17.2,
-     "dk": 12.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PA",
-     "model": 28.9,
-     "dk": 33.5,
-     "edge": -4.6
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PTS",
-     "model": 22.0,
-     "dk": 26.5,
-     "edge": -4.5
-    },
-    {
-     "player": "Aday Mara",
-     "stat": "PTS",
-     "model": 13.0,
-     "dk": 8.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Kyle Kuzma",
-     "stat": "PTS",
-     "model": 17.9,
-     "dk": 13.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Jalen Brunson",
-     "stat": "PRA",
-     "model": 32.1,
-     "dk": 36.5,
-     "edge": -4.4
-    },
-    {
-     "player": "Jaxson Hayes",
-     "stat": "PR",
-     "model": 19.8,
-     "dk": 15.5,
-     "edge": 4.3
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-06T17:00",
    "games": [
@@ -54405,6 +52645,343 @@
      "stat": "PA",
      "model": 26.2,
      "dk": 23.5,
+     "edge": 2.7
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-15T19:00",
+   "games": [
+    {
+     "id": "SAS@CLE",
+     "matchup": "SAS @ CLE",
+     "model_spread": 2.6,
+     "model_total": 227.0,
+     "dk_spread": "+5.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "DEN@POR",
+     "matchup": "DEN @ POR",
+     "model_spread": -3.9,
+     "model_total": 227.3,
+     "dk_spread": "+2.5",
+     "dk_total": 234.5
+    },
+    {
+     "id": "WAS@BOS",
+     "matchup": "WAS @ BOS",
+     "model_spread": -8.6,
+     "model_total": 220.6,
+     "dk_spread": "-11.5",
+     "dk_total": 217.5
+    },
+    {
+     "id": "LAC@CHA",
+     "matchup": "LAC @ CHA",
+     "model_spread": -2.0,
+     "model_total": 220.1,
+     "dk_spread": "-2.5",
+     "dk_total": 212.5
+    },
+    {
+     "id": "PHX@DET",
+     "matchup": "PHX @ DET",
+     "model_spread": -4.8,
+     "model_total": 222.9,
+     "dk_spread": "-4.5",
+     "dk_total": 215.5
+    },
+    {
+     "id": "GSW@IND",
+     "matchup": "GSW @ IND",
+     "model_spread": -1.8,
+     "model_total": 226.5,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "CLE@ORL",
+     "matchup": "CLE @ ORL",
+     "model_spread": -3.7,
+     "model_total": 225.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "DAL@BKN",
+     "matchup": "DAL @ BKN",
+     "model_spread": 0.3,
+     "model_total": 225.8,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "SAS@TOR",
+     "matchup": "SAS @ TOR",
+     "model_spread": 1.2,
+     "model_total": 223.8,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "UTA@CHI",
+     "matchup": "UTA @ CHI",
+     "model_spread": -2.3,
+     "model_total": 229.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIA@MEM",
+     "matchup": "MIA @ MEM",
+     "model_spread": -4.1,
+     "model_total": 229.2,
+     "dk_spread": "+2.5",
+     "dk_total": 230.5
+    },
+    {
+     "id": "NYK@NOP",
+     "matchup": "NYK @ NOP",
+     "model_spread": 1.1,
+     "model_total": 225.1,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "SAC@OKC",
+     "matchup": "SAC @ OKC",
+     "model_spread": -7.9,
+     "model_total": 224.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIL@HOU",
+     "matchup": "MIL @ HOU",
+     "model_spread": -9.5,
+     "model_total": 228.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "LAL@MIN",
+     "matchup": "LAL @ MIN",
+     "model_spread": -3.6,
+     "model_total": 225.8,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 61.1,
+     "dk": 49.5,
+     "edge": 11.6
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PTS",
+     "model": 44.0,
+     "dk": 32.5,
+     "edge": 11.5
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PA",
+     "model": 47.6,
+     "dk": 36.5,
+     "edge": 11.1
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PR",
+     "model": 57.5,
+     "dk": 46.5,
+     "edge": 11.0
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PRA",
+     "model": 37.1,
+     "dk": 31.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PR",
+     "model": 28.7,
+     "dk": 23.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PA",
+     "model": 30.5,
+     "dk": 25.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Stephon Castle",
+     "stat": "PTS",
+     "model": 22.1,
+     "dk": 17.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Julian Strawther",
+     "stat": "PR",
+     "model": 15.1,
+     "dk": 10.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Deni Avdija",
+     "stat": "PRA",
+     "model": 45.0,
+     "dk": 40.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Julian Strawther",
+     "stat": "PRA",
+     "model": 17.0,
+     "dk": 12.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Julian Strawther",
+     "stat": "PA",
+     "model": 13.5,
+     "dk": 9.5,
+     "edge": 4.0
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PRA",
+     "model": 24.4,
+     "dk": 20.5,
+     "edge": 3.9
+    },
+    {
+     "player": "Deni Avdija",
+     "stat": "PR",
+     "model": 37.3,
+     "dk": 33.5,
+     "edge": 3.8
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PR",
+     "model": 22.3,
+     "dk": 18.5,
+     "edge": 3.8
+    },
+    {
+     "player": "Julian Strawther",
+     "stat": "PTS",
+     "model": 12.0,
+     "dk": 8.5,
+     "edge": 3.5
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PA",
+     "model": 19.0,
+     "dk": 15.5,
+     "edge": 3.5
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PTS",
+     "model": 16.9,
+     "dk": 13.5,
+     "edge": 3.4
+    },
+    {
+     "player": "Nikola Jokic",
+     "stat": "PR",
+     "model": 34.2,
+     "dk": 37.5,
+     "edge": -3.3
+    },
+    {
+     "player": "Nikola Jokic",
+     "stat": "PRA",
+     "model": 43.2,
+     "dk": 46.5,
+     "edge": -3.3
+    },
+    {
+     "player": "Jarrett Allen",
+     "stat": "PRA",
+     "model": 19.4,
+     "dk": 22.5,
+     "edge": -3.1
+    },
+    {
+     "player": "Deni Avdija",
+     "stat": "PTS",
+     "model": 28.5,
+     "dk": 25.5,
+     "edge": 3.0
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PRA",
+     "model": 24.5,
+     "dk": 21.5,
+     "edge": 3.0
+    },
+    {
+     "player": "Devin Vassell",
+     "stat": "PR",
+     "model": 19.4,
+     "dk": 16.5,
+     "edge": 2.9
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "PRA",
+     "model": 30.4,
+     "dk": 27.5,
+     "edge": 2.9
+    },
+    {
+     "player": "Jarrett Allen",
+     "stat": "PR",
+     "model": 17.7,
+     "dk": 20.5,
+     "edge": -2.8
+    },
+    {
+     "player": "James Harden",
+     "stat": "PA",
+     "model": 26.2,
+     "dk": 23.5,
+     "edge": 2.7
+    },
+    {
+     "player": "Deni Avdija",
+     "stat": "PA",
+     "model": 36.2,
+     "dk": 33.5,
+     "edge": 2.7
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PR",
+     "model": 21.2,
+     "dk": 18.5,
+     "edge": 2.7
+    },
+    {
+     "player": "Donovan Clingan",
+     "stat": "RA",
+     "model": 17.2,
+     "dk": 14.5,
      "edge": 2.7
     }
    ]
@@ -77059,13 +75636,13 @@
     "Cleared 15+ in 12 of his last 15 games",
     "We project 19.8 PTS (DraftKings main line 17.5)"
    ],
-   "picked_at": "2026-12-15 05:00 PM ET",
+   "picked_at": "2026-12-15 07:00 PM ET",
    "open_line": 14.5,
    "open_price": -224,
    "first_picked_at": "2026-12-15 10:00 AM ET",
    "close_line": 17.5,
    "close_price": -124,
-   "close_at": "2026-12-15 05:00 PM ET",
+   "close_at": "2026-12-15 07:00 PM ET",
    "clv": {
     "line": 3.0,
     "price": -13.8,
@@ -81026,7 +79603,7 @@
     "Teammate injury boost: Spencer Jones out, +5.5% to his RA projection (extra minutes and usage)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 118,
+   "candidates_considered": 119,
    "p_model": 63.1,
    "p_win_raw": 56.5,
    "p_honest": 50.7,
@@ -81134,11 +79711,11 @@
     "22.8 assist chances a game over his last 10 (season 21.9); turns 8% into assists",
     "Matchup vs CLE: -2.7% to his RA projection from their defense and pace (works against the over)",
     "CLE ranks among the middle-10 defenses for RA; he went over 6.5 in 2 of 9 games against that tier",
-    "Teammate injury boost: De'Aaron Fox, Keldon Johnson, Luke Kornet out, +20% to his RA projection (extra minutes and usage)",
+    "Teammate injury boost: De'Aaron Fox, Dylan Harper, Keldon Johnson, Luke Kornet out, +20% to his RA projection (extra minutes and usage)",
     "Best price: -130 at ESPN BET (DraftKings -134; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 118,
+   "candidates_considered": 119,
    "p_model": 78.2,
    "p_win_raw": 68.2,
    "p_honest": 51.9,
@@ -81154,7 +79731,7 @@
  ],
  "board": {
   "date": "2026-12-15",
-  "qualified": 125,
+  "qualified": 124,
   "positive": 22,
   "top_win": 86.9,
   "trust": {
@@ -81165,7 +79742,7 @@
   },
   "brain": {
    "n": 10311,
-   "updated": "2026-12-15 05:00 PM ET",
+   "updated": "2026-12-15 07:00 PM ET",
    "active": true,
    "recent": {
     "n": 3260,
@@ -82353,10 +80930,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 42.4,
+       "model": 44.0,
        "best_over": [
         -106,
         "FanDuel"
@@ -82386,10 +80964,11 @@
        "tier": "tough",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 13.4,
+       "model": 13.5,
        "best_over": [
         110,
         "FanDuel"
@@ -82419,10 +80998,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 3.4,
+       "model": 3.6,
        "best_over": [
         125,
         "BetRivers"
@@ -82451,6 +81031,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -82484,10 +81065,11 @@
        "tier": "tough",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 55.9,
+       "model": 57.5,
        "best_over": [
         -107,
         "DraftKings"
@@ -82517,10 +81099,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 45.9,
+       "model": 47.6,
        "best_over": [
         -108,
         "DraftKings"
@@ -82551,10 +81134,11 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 16.9,
+       "model": 17.1,
        "best_over": [
         -112,
         "BetRivers"
@@ -82585,10 +81169,11 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 59.3,
+       "model": 61.1,
        "best_over": [
         -106,
         "FanDuel"
@@ -82746,10 +81331,11 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 14.3,
+       "model": 14.7,
        "best_over": [
         -103,
         "BetRivers"
@@ -82778,6 +81364,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -82810,10 +81397,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 3.7,
+       "model": 3.8,
        "best_over": [
         126,
         "DraftKings"
@@ -82842,6 +81430,7 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -82875,10 +81464,11 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 18.9,
+       "model": 19.4,
        "best_over": [
         -109,
         "BetRivers"
@@ -82908,10 +81498,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 17.9,
+       "model": 18.4,
        "best_over": [
         -101,
         "DraftKings"
@@ -82941,10 +81532,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 8.4,
+       "model": 8.5,
        "best_over": [
         103,
         "DraftKings"
@@ -82975,10 +81567,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 22.6,
+       "model": 23.1,
        "best_over": [
         -105,
         "BetMGM"
@@ -83026,10 +81619,11 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 21.5,
+       "model": 22.1,
        "best_over": [
         -112,
         "betPARX"
@@ -83058,6 +81652,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83090,10 +81685,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 8.2,
+       "model": 8.5,
        "best_over": [
         102,
         "BetRivers"
@@ -83120,6 +81716,7 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83152,10 +81749,11 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 28.0,
+       "model": 28.7,
        "best_over": [
         -109,
         "BetRivers"
@@ -83184,10 +81782,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 29.6,
+       "model": 30.5,
        "best_over": [
         -103,
         "BetRivers"
@@ -83217,10 +81816,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 14.7,
+       "model": 15.1,
        "best_over": [
         105,
         "BetRivers"
@@ -83250,10 +81850,11 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
-       "model": 36.2,
+       "model": 37.1,
        "best_over": [
         -114,
         "DraftKings"
@@ -83295,29 +81896,7 @@
       "tag": "No clear cause",
       "why": [
        "Usage up: 31% last 5 vs 25%"
-      ],
-      "tonight": {
-       "line": 18.5,
-       "over": -105,
-       "under": -121,
-       "tier": "mid",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 21.9,
-       "best_over": [
-        100,
-        "FanDuel"
-       ],
-       "win_over": 49.5,
-       "best_under": [
-        -120,
-        "BetRivers"
-       ],
-       "win_under": 52.5
-      }
+      ]
      },
      "REB": {
       "l5": 3.4,
@@ -83327,29 +81906,7 @@
       "tag": "Buy low",
       "why": [
        "Rebound chances steady: 57.9 a game last 10 vs 62.5 season"
-      ],
-      "tonight": {
-       "line": 4.5,
-       "over": -117,
-       "under": -113,
-       "tier": "soft",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 5.0,
-       "best_over": [
-        100,
-        "BetMGM"
-       ],
-       "win_over": 51.7,
-       "best_under": [
-        -112,
-        "BetRivers"
-       ],
-       "win_under": 50.3
-      }
+      ]
      },
      "AST": {
       "l5": 4.2,
@@ -83359,29 +81916,7 @@
       "tag": "No clear cause",
       "why": [
        "Assist chances steady: 19.8 a game last 10 vs 21.3 season"
-      ],
-      "tonight": {
-       "line": 4.5,
-       "over": -123,
-       "under": -107,
-       "tier": "soft",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 5.0,
-       "best_over": [
-        -113,
-        "FanDuel"
-       ],
-       "win_over": 53.9,
-       "best_under": [
-        102,
-        "BetRivers"
-       ],
-       "win_under": 48.2
-      }
+      ]
      },
      "3PM": {
       "l5": 1.0,
@@ -83391,29 +81926,7 @@
       "tag": "No clear cause",
       "why": [
        "Usage up: 31% last 5 vs 25%"
-      ],
-      "tonight": {
-       "line": 1.5,
-       "over": 162,
-       "under": -216,
-       "tier": "mid",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 1.1,
-       "best_over": [
-        182,
-        "FanDuel"
-       ],
-       "win_over": 32.8,
-       "best_under": [
-        -216,
-        "DraftKings"
-       ],
-       "win_under": 69.1
-      }
+      ]
      },
      "PR": {
       "l5": 23.2,
@@ -83424,29 +81937,7 @@
       "why": [
        "Usage up: 31% last 5 vs 25%",
        "Rebound chances steady: 57.9 a game last 10 vs 62.5 season"
-      ],
-      "tonight": {
-       "line": 22.5,
-       "over": -125,
-       "under": -105,
-       "tier": "mid",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 27.0,
-       "best_over": [
-        -120,
-        "FanDuel"
-       ],
-       "win_over": 52.0,
-       "best_under": [
-        -105,
-        "DraftKings"
-       ],
-       "win_under": 50.0
-      }
+      ]
      },
      "PA": {
       "l5": 24.0,
@@ -83457,29 +81948,7 @@
       "why": [
        "Usage up: 31% last 5 vs 25%",
        "Assist chances steady: 19.8 a game last 10 vs 21.3 season"
-      ],
-      "tonight": {
-       "line": 23.5,
-       "over": -105,
-       "under": -125,
-       "tier": "soft",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 26.9,
-       "best_over": [
-        -105,
-        "BetMGM"
-       ],
-       "win_over": 49.4,
-       "best_under": [
-        -120,
-        "betPARX"
-       ],
-       "win_under": 52.5
-      }
+      ]
      },
      "RA": {
       "l5": 7.6,
@@ -83490,29 +81959,7 @@
       "why": [
        "Rebound chances steady: 57.9 a game last 10 vs 62.5 season",
        "Assist chances steady: 19.8 a game last 10 vs 21.3 season"
-      ],
-      "tonight": {
-       "line": 9.5,
-       "over": -108,
-       "under": -122,
-       "tier": "soft",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 10.0,
-       "best_over": [
-        106,
-        "FanDuel"
-       ],
-       "win_over": 48.7,
-       "best_under": [
-        -114,
-        "betPARX"
-       ],
-       "win_under": 53.4
-      }
+      ]
      },
      "PRA": {
       "l5": 27.4,
@@ -83524,29 +81971,7 @@
        "Usage up: 31% last 5 vs 25%",
        "Rebound chances steady: 57.9 a game last 10 vs 62.5 season",
        "Assist chances steady: 19.8 a game last 10 vs 21.3 season"
-      ],
-      "tonight": {
-       "line": 27.5,
-       "over": -123,
-       "under": -107,
-       "tier": "soft",
-       "inj_out": [
-        "De'Aaron Fox",
-        "Keldon Johnson",
-        "Luke Kornet"
-       ],
-       "model": 31.9,
-       "best_over": [
-        -115,
-        "FanDuel"
-       ],
-       "win_over": 52.2,
-       "best_under": [
-        -107,
-        "DraftKings"
-       ],
-       "win_under": 49.8
-      }
+      ]
      },
      "MIN": {
       "l5": 26.6,
@@ -83726,6 +82151,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83758,6 +82184,7 @@
        "tier": "tough",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83791,6 +82218,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83825,6 +82253,7 @@
        "tier": "tough",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83859,6 +82288,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83892,6 +82322,7 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -83927,6 +82358,7 @@
        "tier": "mid",
        "inj_out": [
         "De'Aaron Fox",
+        "Dylan Harper",
         "Keldon Johnson",
         "Luke Kornet"
        ],
@@ -89560,28 +87992,6 @@
     ]
    },
    {
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "opp": "CLE",
-    "game": "SAS@CLE",
-    "eid": "401910115",
-    "time": "8:00 PM ET",
-    "stat": "REB",
-    "kind": "line",
-    "side": "Under",
-    "line": 4.5,
-    "n": 4,
-    "hit10": 7,
-    "price": -112,
-    "book": "BetRivers",
-    "win": 50.3,
-    "tag": "No clear cause",
-    "label": "Under 4.5 REB in 4 straight",
-    "why": [
-     "Rebound chances steady: 57.9 a game last 10 vs 62.5 season"
-    ]
-   },
-   {
     "player": "Stephon Castle",
     "team": "SAS",
     "opp": "CLE",
@@ -91188,7 +89598,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/15 05:00 PM ET",
+  "updated": "12/15 07:00 PM ET",
   "games": 381,
   "learn": {
    "tip_first": 0.625,
@@ -97238,7 +95648,8 @@
     },
     "missing": {
      "SAS": [
-      "De'Aaron Fox"
+      "De'Aaron Fox",
+      "Dylan Harper"
      ],
      "CLE": []
     },
@@ -97246,10 +95657,10 @@
      {
       "player": "Victor Wembanyama",
       "team": "SAS",
-      "p": 12.3,
-      "share": 23.2,
+      "p": 13.0,
+      "share": 24.6,
       "ppg": 34.1,
-      "fair": 714,
+      "fair": 670,
       "fb": 6,
       "starts": 25,
       "fb_won": 5,
@@ -97257,6 +95668,21 @@
       "fb_lost": 1,
       "start_lost": 3,
       "jumper": true
+     },
+     {
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "p": 11.1,
+      "share": 21.0,
+      "ppg": 19.8,
+      "fair": 801,
+      "fb": 3,
+      "starts": 26,
+      "fb_won": 2,
+      "start_won": 21,
+      "fb_lost": 1,
+      "start_lost": 4,
+      "jumper": false
      },
      {
       "player": "Donovan Mitchell",
@@ -97271,36 +95697,6 @@
       "start_won": 16,
       "fb_lost": 0,
       "start_lost": 8,
-      "jumper": false
-     },
-     {
-      "player": "Stephon Castle",
-      "team": "SAS",
-      "p": 10.5,
-      "share": 19.9,
-      "ppg": 19.8,
-      "fair": 853,
-      "fb": 3,
-      "starts": 26,
-      "fb_won": 2,
-      "start_won": 21,
-      "fb_lost": 1,
-      "start_lost": 4,
-      "jumper": false
-     },
-     {
-      "player": "Dylan Harper",
-      "team": "SAS",
-      "p": 10.3,
-      "share": 19.6,
-      "ppg": 18.7,
-      "fair": 868,
-      "fb": 1,
-      "starts": 19,
-      "fb_won": 1,
-      "start_won": 17,
-      "fb_lost": 0,
-      "start_lost": 2,
       "jumper": false
      },
      {
@@ -97321,10 +95717,10 @@
      {
       "player": "Devin Vassell",
       "team": "SAS",
-      "p": 9.1,
-      "share": 17.2,
+      "p": 9.6,
+      "share": 18.2,
       "ppg": 11.9,
-      "fair": 998,
+      "fair": 939,
       "fb": 3,
       "starts": 25,
       "fb_won": 3,
@@ -97336,10 +95732,10 @@
      {
       "player": "Julian Champagnie",
       "team": "SAS",
-      "p": 9.0,
-      "share": 17.1,
+      "p": 9.5,
+      "share": 18.1,
       "ppg": 11.6,
-      "fair": 1008,
+      "fair": 948,
       "fb": 2,
       "starts": 12,
       "fb_won": 1,
@@ -97376,6 +95772,21 @@
       "start_won": 13,
       "fb_lost": 0,
       "start_lost": 7,
+      "jumper": false
+     },
+     {
+      "player": "Harrison Barnes",
+      "team": "SAS",
+      "p": 8.0,
+      "share": 15.2,
+      "ppg": 6.0,
+      "fair": 1149,
+      "fb": 0,
+      "starts": 3,
+      "fb_won": 0,
+      "start_won": 1,
+      "fb_lost": 0,
+      "start_lost": 1,
       "jumper": false
      },
      {
@@ -97983,17 +96394,19 @@
      }
     },
     "missing": {
-     "PHX": [],
+     "PHX": [
+      "Collin Gillespie"
+     ],
      "DET": []
     },
     "players": [
      {
       "player": "Devin Booker",
       "team": "PHX",
-      "p": 11.7,
-      "share": 22.4,
+      "p": 12.0,
+      "share": 23.1,
       "ppg": 24.6,
-      "fair": 757,
+      "fair": 733,
       "fb": 2,
       "starts": 25,
       "fb_won": 1,
@@ -98005,10 +96418,10 @@
      {
       "player": "Dillon Brooks",
       "team": "PHX",
-      "p": 10.8,
-      "share": 20.8,
+      "p": 11.2,
+      "share": 21.4,
       "ppg": 19.0,
-      "fair": 823,
+      "fair": 797,
       "fb": 2,
       "starts": 25,
       "fb_won": 2,
@@ -98020,31 +96433,16 @@
      {
       "player": "Miles Bridges",
       "team": "PHX",
-      "p": 10.0,
-      "share": 19.2,
+      "p": 10.3,
+      "share": 19.8,
       "ppg": 14.3,
-      "fair": 899,
+      "fair": 871,
       "fb": 3,
       "starts": 25,
       "fb_won": 3,
       "start_won": 11,
       "fb_lost": 0,
       "start_lost": 14,
-      "jumper": false
-     },
-     {
-      "player": "Collin Gillespie",
-      "team": "PHX",
-      "p": 9.7,
-      "share": 18.5,
-      "ppg": 12.6,
-      "fair": 936,
-      "fb": 1,
-      "starts": 5,
-      "fb_won": 1,
-      "start_won": 3,
-      "fb_lost": 0,
-      "start_lost": 2,
       "jumper": false
      },
      {
@@ -98125,10 +96523,10 @@
      {
       "player": "Khaman Maluach",
       "team": "PHX",
-      "p": 8.3,
-      "share": 16.0,
+      "p": 8.6,
+      "share": 16.4,
       "ppg": 7.3,
-      "fair": 1102,
+      "fair": 1068,
       "fb": 1,
       "starts": 11,
       "fb_won": 1,
@@ -98136,6 +96534,21 @@
       "fb_lost": 0,
       "start_lost": 4,
       "jumper": true
+     },
+     {
+      "player": "Jordan Goodwin",
+      "team": "PHX",
+      "p": 8.5,
+      "share": 16.3,
+      "ppg": 7.0,
+      "fair": 1080,
+      "fb": 0,
+      "starts": 0,
+      "fb_won": 0,
+      "start_won": 0,
+      "fb_lost": 0,
+      "start_lost": 0,
+      "jumper": false
      }
     ]
    },
@@ -98730,7 +97143,8 @@
     },
     "missing": {
      "SAS": [
-      "De'Aaron Fox"
+      "De'Aaron Fox",
+      "Dylan Harper"
      ],
      "TOR": []
     },
@@ -98738,10 +97152,10 @@
      {
       "player": "Victor Wembanyama",
       "team": "SAS",
-      "p": 12.6,
-      "share": 23.2,
+      "p": 13.3,
+      "share": 24.6,
       "ppg": 34.1,
-      "fair": 695,
+      "fair": 652,
       "fb": 6,
       "starts": 25,
       "fb_won": 5,
@@ -98749,6 +97163,21 @@
       "fb_lost": 1,
       "start_lost": 3,
       "jumper": true
+     },
+     {
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "p": 11.4,
+      "share": 21.0,
+      "ppg": 19.8,
+      "fair": 780,
+      "fb": 3,
+      "starts": 26,
+      "fb_won": 2,
+      "start_won": 21,
+      "fb_lost": 1,
+      "start_lost": 4,
+      "jumper": false
      },
      {
       "player": "Scottie Barnes",
@@ -98766,42 +97195,12 @@
       "jumper": false
      },
      {
-      "player": "Stephon Castle",
-      "team": "SAS",
-      "p": 10.8,
-      "share": 19.9,
-      "ppg": 19.8,
-      "fair": 830,
-      "fb": 3,
-      "starts": 26,
-      "fb_won": 2,
-      "start_won": 21,
-      "fb_lost": 1,
-      "start_lost": 4,
-      "jumper": false
-     },
-     {
-      "player": "Dylan Harper",
-      "team": "SAS",
-      "p": 10.6,
-      "share": 19.6,
-      "ppg": 18.7,
-      "fair": 845,
-      "fb": 1,
-      "starts": 19,
-      "fb_won": 1,
-      "start_won": 17,
-      "fb_lost": 0,
-      "start_lost": 2,
-      "jumper": false
-     },
-     {
       "player": "Devin Vassell",
       "team": "SAS",
-      "p": 9.3,
-      "share": 17.2,
+      "p": 9.9,
+      "share": 18.2,
       "ppg": 11.9,
-      "fair": 973,
+      "fair": 915,
       "fb": 3,
       "starts": 25,
       "fb_won": 3,
@@ -98813,10 +97212,10 @@
      {
       "player": "Julian Champagnie",
       "team": "SAS",
-      "p": 9.2,
-      "share": 17.1,
+      "p": 9.8,
+      "share": 18.1,
       "ppg": 11.6,
-      "fair": 981,
+      "fair": 923,
       "fb": 2,
       "starts": 12,
       "fb_won": 1,
@@ -98854,6 +97253,21 @@
       "fb_lost": 2,
       "start_lost": 9,
       "jumper": true
+     },
+     {
+      "player": "Harrison Barnes",
+      "team": "SAS",
+      "p": 8.2,
+      "share": 15.2,
+      "ppg": 6.0,
+      "fair": 1120,
+      "fb": 0,
+      "starts": 3,
+      "fb_won": 0,
+      "start_won": 1,
+      "fb_lost": 0,
+      "start_lost": 1,
+      "jumper": false
      },
      {
       "player": "Ja'Kobe Walter",
@@ -99293,7 +97707,9 @@
      }
     },
     "missing": {
-     "NYK": [],
+     "NYK": [
+      "Mohamed Diawara"
+     ],
      "NOP": []
     },
     "players": [
@@ -99665,7 +98081,9 @@
      }
     },
     "missing": {
-     "MIL": [],
+     "MIL": [
+      "Jaime Jaquez Jr."
+     ],
      "HOU": []
     },
     "players": [
@@ -99700,6 +98118,21 @@
       "jumper": false
      },
      {
+      "player": "Tyler Herro",
+      "team": "MIL",
+      "p": 10.4,
+      "share": 22.1,
+      "ppg": 21.0,
+      "fair": 862,
+      "fb": 4,
+      "starts": 25,
+      "fb_won": 1,
+      "start_won": 13,
+      "fb_lost": 3,
+      "start_lost": 12,
+      "jumper": false
+     },
+     {
       "player": "Amen Thompson",
       "team": "HOU",
       "p": 10.4,
@@ -99712,21 +98145,6 @@
       "start_won": 16,
       "fb_lost": 2,
       "start_lost": 9,
-      "jumper": false
-     },
-     {
-      "player": "Tyler Herro",
-      "team": "MIL",
-      "p": 10.1,
-      "share": 21.5,
-      "ppg": 21.0,
-      "fair": 889,
-      "fb": 4,
-      "starts": 25,
-      "fb_won": 1,
-      "start_won": 13,
-      "fb_lost": 3,
-      "start_lost": 12,
       "jumper": false
      },
      {
@@ -99745,6 +98163,21 @@
       "jumper": false
      },
      {
+      "player": "Kyle Kuzma",
+      "team": "MIL",
+      "p": 9.4,
+      "share": 19.9,
+      "ppg": 14.5,
+      "fair": 969,
+      "fb": 1,
+      "starts": 23,
+      "fb_won": 1,
+      "start_won": 11,
+      "fb_lost": 0,
+      "start_lost": 12,
+      "jumper": false
+     },
+     {
       "player": "Fred VanVleet",
       "team": "HOU",
       "p": 9.3,
@@ -99760,42 +98193,12 @@
       "jumper": false
      },
      {
-      "player": "Kyle Kuzma",
-      "team": "MIL",
-      "p": 9.1,
-      "share": 19.3,
-      "ppg": 14.5,
-      "fair": 999,
-      "fb": 1,
-      "starts": 23,
-      "fb_won": 1,
-      "start_won": 11,
-      "fb_lost": 0,
-      "start_lost": 12,
-      "jumper": false
-     },
-     {
-      "player": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "p": 9.0,
-      "share": 19.2,
-      "ppg": 14.1,
-      "fair": 1006,
-      "fb": 4,
-      "starts": 19,
-      "fb_won": 2,
-      "start_won": 9,
-      "fb_lost": 2,
-      "start_lost": 10,
-      "jumper": false
-     },
-     {
       "player": "Kel'el Ware",
       "team": "MIL",
-      "p": 8.7,
-      "share": 18.5,
+      "p": 9.0,
+      "share": 19.0,
       "ppg": 12.4,
-      "fair": 1048,
+      "fair": 1017,
       "fb": 0,
       "starts": 8,
       "fb_won": 0,
@@ -99807,16 +98210,31 @@
      {
       "player": "Ryan Rollins",
       "team": "MIL",
-      "p": 8.6,
-      "share": 18.4,
+      "p": 8.9,
+      "share": 18.9,
       "ppg": 12.1,
-      "fair": 1056,
+      "fair": 1024,
       "fb": 2,
       "starts": 18,
       "fb_won": 2,
       "start_won": 10,
       "fb_lost": 0,
       "start_lost": 8,
+      "jumper": false
+     },
+     {
+      "player": "Nate Ament",
+      "team": "MIL",
+      "p": 8.0,
+      "share": 17.0,
+      "ppg": 8.2,
+      "fair": 1149,
+      "fb": 1,
+      "starts": 5,
+      "fb_won": 1,
+      "start_won": 3,
+      "fb_lost": 0,
+      "start_lost": 2,
       "jumper": false
      }
     ]
@@ -101033,7 +99451,7 @@
   "date": "2026-12-15",
   "bets": [
    {
-    "kind": "Stale line",
+    "kind": "News",
     "player": "Julian Champagnie",
     "team": "SAS",
     "opp": "CLE",
@@ -101070,7 +99488,7 @@
      ]
     ],
     "reasons": [
-     "The market moved toward the over since 10:00 AM (fair 44% -> 48%), but BetRivers is still at +108",
+     "Dylan Harper ruled out after these lines were posted: +20% to his projection. Prices shown are from the last update, so check they're still there",
      "Fair price from the other 7 books (sharper books count more): Over 48.0% (+108)",
      "Best price: BetRivers +108 -> +8.3% expected value",
      "Learned from past results: +4.0 points on top of the market",
@@ -101168,55 +99586,7 @@
     "tag": "No clear cause"
    },
    {
-    "kind": "Market value",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "opp": "CLE",
-    "game": "SAS@CLE",
-    "eid": "401910115",
-    "time": "8:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 4.5,
-    "book": "betmgm",
-    "book_name": "BetMGM",
-    "price": 100,
-    "dk_price": -117,
-    "fair": 50.4,
-    "p_est": 52.2,
-    "ev": 4.4,
-    "stake": 1.1,
-    "books_n": 7,
-    "check": false,
-    "model": 5.0,
-    "label": "Dylan Harper Over 4.5 REB",
-    "move": [
-     [
-      "10:00 AM",
-      0.501
-     ],
-     [
-      "2:00 PM",
-      0.4973
-     ],
-     [
-      "5:00 PM",
-      0.4991
-     ]
-    ],
-    "reasons": [
-     "Fair price from the other 7 books (sharper books count more): Over 50.4% (-102)",
-     "Best price: BetMGM +100 -> +4.4% expected value",
-     "Learned from past results: +1.8 points on top of the market",
-     "Usage 29% over the last 5 (27% over the last 10)",
-     "57.9 rebound chances a game over his last 10 (season 62.5); turns 8% into rebounds",
-     "19.8 assist chances a game over his last 10 (season 21.3); turns 21% into assists",
-     "Hot & Cold: Buy low (Rebound chances steady: 57.9 a game last 10 vs 62.5 season)"
-    ],
-    "tag": "Buy low"
-   },
-   {
-    "kind": "Market value",
+    "kind": "News",
     "player": "Victor Wembanyama",
     "team": "SAS",
     "opp": "CLE",
@@ -101236,7 +99606,7 @@
     "stake": 0.84,
     "books_n": 7,
     "check": false,
-    "model": 3.4,
+    "model": 3.6,
     "label": "Victor Wembanyama Over 3.5 AST",
     "move": [
      [
@@ -101253,6 +99623,7 @@
      ]
     ],
     "reasons": [
+     "Dylan Harper ruled out after these lines were posted: +14% to his projection. Prices shown are from the last update, so check they're still there",
      "Fair price from the other 7 books (sharper books count more): Over 46.0% (+117)",
      "Best price: BetRivers +125 -> +4.2% expected value",
      "Usage 38% over the last 5 (40% over the last 10)",
@@ -101479,13 +99850,61 @@
      "18.5 assist chances a game over his last 10 (season 17.8); turns 12% into assists"
     ],
     "tag": "No clear cause"
+   },
+   {
+    "kind": "Market value",
+    "player": "Peyton Watson",
+    "team": "CLE",
+    "opp": "SAS",
+    "game": "SAS@CLE",
+    "eid": "401910115",
+    "time": "8:00 PM ET",
+    "stat": "REB",
+    "side": "Over",
+    "line": 4.5,
+    "book": "williamhill_us",
+    "book_name": "Caesars",
+    "price": 105,
+    "dk_price": -105,
+    "fair": 46.7,
+    "p_est": 49.9,
+    "ev": 2.3,
+    "stake": 0.54,
+    "books_n": 7,
+    "check": false,
+    "model": 5.0,
+    "label": "Peyton Watson Over 4.5 REB",
+    "move": [
+     [
+      "10:00 AM",
+      0.5699
+     ],
+     [
+      "2:00 PM",
+      0.4726
+     ],
+     [
+      "5:00 PM",
+      0.4656
+     ]
+    ],
+    "reasons": [
+     "Fair price from the other 7 books (sharper books count more): Over 46.7% (+114)",
+     "Best price: Caesars +105 -> +2.3% expected value",
+     "Learned from past results: +3.2 points on top of the market",
+     "Moved to the bench last game: projected 29 minutes (was averaging 28)",
+     "Usage 20% over the last 5 (19% over the last 10)",
+     "54.0 rebound chances a game over his last 10 (season 55.9); turns 8% into rebounds",
+     "20.5 assist chances a game over his last 10 (season 21.1); turns 10% into assists"
+    ],
+    "tag": "Real drop"
    }
   ],
-  "found": 19,
+  "found": 17,
   "kinds": {
-   "News": 0,
-   "Stale line": 1,
-   "Market value": 17,
+   "News": 5,
+   "Stale line": 0,
+   "Market value": 11,
    "Alt value": 1
   },
   "tracked": {
@@ -103359,31 +101778,6 @@
     "edge": true
    },
    {
-    "id": "dylan harper|RA|Under|9.5",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "game": "SAS@CLE",
-    "eid": "401910115",
-    "time": "8:00 PM ET",
-    "stat": "RA",
-    "side": "Under",
-    "line": 9.5,
-    "alt": false,
-    "label": "Dylan Harper Under 9.5 RA",
-    "p": 54.0,
-    "src": "market fair from 5 books, +1.8 learned",
-    "books": {
-     "fanduel": -136,
-     "betparx": -114,
-     "espnbet": -130,
-     "hardrockbet": -130,
-     "draftkings": -122
-    },
-    "best": "betparx",
-    "ev": 1.4,
-    "edge": true
-   },
-   {
     "id": "jamal murray|3PM|Under|2.5",
     "player": "Jamal Murray",
     "team": "DEN",
@@ -103513,34 +101907,6 @@
     },
     "best": "betrivers",
     "ev": 1.1,
-    "edge": true
-   },
-   {
-    "id": "dylan harper|AST|Under|4.5",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "game": "SAS@CLE",
-    "eid": "401910115",
-    "time": "8:00 PM ET",
-    "stat": "AST",
-    "side": "Under",
-    "line": 4.5,
-    "alt": false,
-    "label": "Dylan Harper Under 4.5 AST",
-    "p": 50.0,
-    "src": "market fair from 8 books, +2.1 learned",
-    "books": {
-     "fanduel": -115,
-     "betrivers": 102,
-     "betparx": 102,
-     "williamhill_us": -106,
-     "betmgm": -105,
-     "espnbet": -105,
-     "hardrockbet": -110,
-     "draftkings": -107
-    },
-    "best": "betrivers",
-    "ev": 1.0,
     "edge": true
    },
    {
@@ -103810,32 +102176,6 @@
     },
     "best": "draftkings",
     "ev": -1.3,
-    "edge": false
-   },
-   {
-    "id": "dylan harper|3PM|Under|1.5",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "game": "SAS@CLE",
-    "eid": "401910115",
-    "time": "8:00 PM ET",
-    "stat": "3PM",
-    "side": "Under",
-    "line": 1.5,
-    "alt": false,
-    "label": "Dylan Harper Under 1.5 3PM",
-    "p": 68.5,
-    "src": "market fair from 6 books, +2.7 learned",
-    "books": {
-     "fanduel": -240,
-     "betrivers": -250,
-     "betparx": -250,
-     "espnbet": -225,
-     "hardrockbet": -230,
-     "draftkings": -216
-    },
-    "best": "draftkings",
-    "ev": 0.2,
     "edge": false
    },
    {
@@ -104286,6 +102626,75 @@
     "best": "draftkings",
     "ev": -2.7,
     "edge": false
+   },
+   {
+    "id": "devin vassell|REB|Under|4.5",
+    "player": "Devin Vassell",
+    "team": "SAS",
+    "game": "SAS@CLE",
+    "eid": "401910115",
+    "time": "8:00 PM ET",
+    "stat": "REB",
+    "side": "Under",
+    "line": 4.5,
+    "alt": false,
+    "label": "Devin Vassell Under 4.5 REB",
+    "p": 56.2,
+    "src": "market fair from 5 books, -1.9 learned",
+    "books": {
+     "fanduel": -156,
+     "betrivers": -167,
+     "betparx": -167,
+     "espnbet": -165,
+     "draftkings": -165
+    },
+    "best": "fanduel",
+    "ev": -7.8,
+    "edge": false
+   },
+   {
+    "id": "evan mobley|RA|Under|11.5",
+    "player": "Evan Mobley",
+    "team": "CLE",
+    "game": "SAS@CLE",
+    "eid": "401910115",
+    "time": "8:00 PM ET",
+    "stat": "RA",
+    "side": "Under",
+    "line": 11.5,
+    "alt": false,
+    "label": "Evan Mobley Under 11.5 RA",
+    "p": 56.1,
+    "src": "DraftKings price, cut removed, +2.7 learned",
+    "books": {
+     "betparx": -150,
+     "draftkings": -133
+    },
+    "best": "draftkings",
+    "ev": -1.6,
+    "edge": false
+   },
+   {
+    "id": "nikola jokic|PTS|Over|24.5",
+    "player": "Nikola Jokic",
+    "team": "DEN",
+    "game": "DEN@POR",
+    "eid": "401910116",
+    "time": "11:00 PM ET",
+    "stat": "PTS",
+    "side": "Over",
+    "line": 24.5,
+    "alt": true,
+    "label": "Nikola Jokic 25+ PTS",
+    "p": 56.0,
+    "src": "market fair from the main line (8 books), half trusted",
+    "mkt": true,
+    "books": {
+     "draftkings": -126
+    },
+    "best": "draftkings",
+    "ev": 0.4,
+    "edge": false
    }
   ],
   "corr": {
@@ -104366,6 +102775,7 @@
    "cameron johnson|AST|Over|2.5~jamal murray|REB|Under|4.5": 0.09,
    "cameron johnson|AST|Over|2.5~demar derozan|AST|Over|1.5": 0.08,
    "cameron johnson|AST|Over|2.5~scoot henderson|3PM|Under|2.5": -0.43,
+   "cameron johnson|AST|Over|2.5~nikola jokic|PTS|Over|24.5": 0.05,
    "sidy cissoko|REB|Over|3.5~aaron gordon|3PM|Under|0.5": -0.18,
    "sidy cissoko|REB|Over|3.5~jamal murray|AST|Under|4.5": 0.21,
    "sidy cissoko|REB|Over|3.5~deni avdija|PTS|Over|19.5": -0.06,
@@ -104412,6 +102822,7 @@
    "jamal murray|AST|Under|4.5~cameron johnson|3PM|Over|1.5": -0.17,
    "jamal murray|AST|Under|4.5~demar derozan|AST|Over|1.5": -0.31,
    "jamal murray|AST|Under|4.5~scoot henderson|3PM|Under|2.5": -0.2,
+   "jamal murray|AST|Under|4.5~nikola jokic|PTS|Over|24.5": -0.25,
    "deni avdija|PTS|Over|19.5~scoot henderson|PRA|Over|21.5": -0.1,
    "deni avdija|PTS|Over|19.5~christian braun|3PM|Over|1.5": 0.24,
    "deni avdija|PTS|Over|19.5~donovan clingan|REB|Over|9.5": 0.16,
@@ -104441,6 +102852,7 @@
    "scoot henderson|PRA|Over|21.5~cameron johnson|REB|Over|2.5": 0.06,
    "scoot henderson|PRA|Over|21.5~cameron johnson|3PM|Over|1.5": -0.07,
    "scoot henderson|PRA|Over|21.5~demar derozan|AST|Over|1.5": -0.12,
+   "scoot henderson|PRA|Over|21.5~nikola jokic|PTS|Over|24.5": -0.29,
    "christian braun|3PM|Over|1.5~donovan clingan|REB|Over|9.5": 0.14,
    "christian braun|3PM|Over|1.5~deni avdija|REB|Over|5.5": 0.15,
    "christian braun|3PM|Over|1.5~donovan clingan|REB|Over|10.5": 0.14,
@@ -104458,6 +102870,7 @@
    "christian braun|3PM|Over|1.5~cameron johnson|3PM|Over|1.5": 0.1,
    "christian braun|3PM|Over|1.5~demar derozan|AST|Over|1.5": 0.23,
    "christian braun|3PM|Over|1.5~scoot henderson|3PM|Under|2.5": -0.3,
+   "christian braun|3PM|Over|1.5~nikola jokic|PTS|Over|24.5": -0.1,
    "donovan clingan|REB|Over|9.5~deni avdija|REB|Over|5.5": -0.2,
    "donovan clingan|REB|Over|9.5~jamal murray|3PM|Under|2.5": -0.17,
    "donovan clingan|REB|Over|9.5~deni avdija|REB|Over|6.5": -0.2,
@@ -104474,6 +102887,7 @@
    "donovan clingan|REB|Over|9.5~cameron johnson|3PM|Over|1.5": -0.07,
    "donovan clingan|REB|Over|9.5~demar derozan|AST|Over|1.5": -0.25,
    "donovan clingan|REB|Over|9.5~scoot henderson|3PM|Under|2.5": -0.24,
+   "donovan clingan|REB|Over|9.5~nikola jokic|PTS|Over|24.5": 0.13,
    "deni avdija|REB|Over|5.5~donovan clingan|REB|Over|10.5": -0.2,
    "deni avdija|REB|Over|5.5~jamal murray|3PM|Under|2.5": 0.2,
    "deni avdija|REB|Over|5.5~christian braun|3PM|Over|0.5": 0.15,
@@ -104485,6 +102899,7 @@
    "deni avdija|REB|Over|5.5~ja morant|REB|Under|3.5": -0.33,
    "deni avdija|REB|Over|5.5~demar derozan|AST|Over|1.5": -0.1,
    "deni avdija|REB|Over|5.5~scoot henderson|3PM|Under|2.5": 0.11,
+   "deni avdija|REB|Over|5.5~nikola jokic|PTS|Over|24.5": -0.11,
    "donovan clingan|REB|Over|10.5~jamal murray|3PM|Under|2.5": -0.17,
    "donovan clingan|REB|Over|10.5~deni avdija|REB|Over|6.5": -0.2,
    "donovan clingan|REB|Over|10.5~aaron gordon|RA|Over|6.5": 0.15,
@@ -104500,6 +102915,7 @@
    "donovan clingan|REB|Over|10.5~cameron johnson|3PM|Over|1.5": -0.07,
    "donovan clingan|REB|Over|10.5~demar derozan|AST|Over|1.5": -0.25,
    "donovan clingan|REB|Over|10.5~scoot henderson|3PM|Under|2.5": -0.24,
+   "donovan clingan|REB|Over|10.5~nikola jokic|PTS|Over|24.5": 0.13,
    "jamal murray|3PM|Under|2.5~deni avdija|REB|Over|6.5": 0.2,
    "jamal murray|3PM|Under|2.5~aaron gordon|RA|Over|6.5": -0.23,
    "jamal murray|3PM|Under|2.5~christian braun|3PM|Over|0.5": -0.16,
@@ -104513,6 +102929,7 @@
    "jamal murray|3PM|Under|2.5~cameron johnson|3PM|Over|1.5": -0.24,
    "jamal murray|3PM|Under|2.5~demar derozan|AST|Over|1.5": -0.17,
    "jamal murray|3PM|Under|2.5~scoot henderson|3PM|Under|2.5": 0.28,
+   "jamal murray|3PM|Under|2.5~nikola jokic|PTS|Over|24.5": -0.12,
    "deni avdija|REB|Over|6.5~christian braun|3PM|Over|0.5": 0.15,
    "deni avdija|REB|Over|6.5~sidy cissoko|REB|Over|2.5": 0.09,
    "deni avdija|REB|Over|6.5~christian braun|PTS|Over|9.5": 0.09,
@@ -104522,6 +102939,7 @@
    "deni avdija|REB|Over|6.5~ja morant|REB|Under|3.5": -0.33,
    "deni avdija|REB|Over|6.5~demar derozan|AST|Over|1.5": -0.1,
    "deni avdija|REB|Over|6.5~scoot henderson|3PM|Under|2.5": 0.11,
+   "deni avdija|REB|Over|6.5~nikola jokic|PTS|Over|24.5": -0.11,
    "aaron gordon|RA|Over|6.5~christian braun|3PM|Over|0.5": 0.18,
    "aaron gordon|RA|Over|6.5~toumani camara|REB|Over|3.5": 0.33,
    "aaron gordon|RA|Over|6.5~sidy cissoko|REB|Over|2.5": -0.08,
@@ -104544,6 +102962,7 @@
    "christian braun|3PM|Over|0.5~cameron johnson|3PM|Over|1.5": 0.1,
    "christian braun|3PM|Over|0.5~demar derozan|AST|Over|1.5": 0.23,
    "christian braun|3PM|Over|0.5~scoot henderson|3PM|Under|2.5": -0.3,
+   "christian braun|3PM|Over|0.5~nikola jokic|PTS|Over|24.5": -0.1,
    "toumani camara|REB|Over|3.5~sidy cissoko|REB|Over|2.5": -0.07,
    "toumani camara|REB|Over|3.5~deni avdija|3PM|Over|1.5": -0.05,
    "toumani camara|REB|Over|3.5~christian braun|PTS|Over|9.5": 0.25,
@@ -104555,6 +102974,7 @@
    "toumani camara|REB|Over|3.5~cameron johnson|3PM|Over|1.5": 0.18,
    "toumani camara|REB|Over|3.5~demar derozan|AST|Over|1.5": -0.07,
    "toumani camara|REB|Over|3.5~scoot henderson|3PM|Under|2.5": -0.24,
+   "toumani camara|REB|Over|3.5~nikola jokic|PTS|Over|24.5": -0.2,
    "sidy cissoko|REB|Over|2.5~deni avdija|3PM|Over|1.5": -0.14,
    "sidy cissoko|REB|Over|2.5~christian braun|PTS|Over|9.5": 0.16,
    "sidy cissoko|REB|Over|2.5~aaron gordon|3PM|Over|0.5": 0.18,
@@ -104590,6 +103010,7 @@
    "donovan clingan|3PM|Over|0.5~cameron johnson|3PM|Over|1.5": 0.11,
    "donovan clingan|3PM|Over|0.5~demar derozan|AST|Over|1.5": -0.17,
    "donovan clingan|3PM|Over|0.5~scoot henderson|3PM|Under|2.5": 0.13,
+   "donovan clingan|3PM|Over|0.5~nikola jokic|PTS|Over|24.5": 0.16,
    "sidy cissoko|AST|Under|2.5~cameron johnson|AST|Under|2.5": 0.17,
    "sidy cissoko|AST|Under|2.5~cameron johnson|REB|Over|2.5": 0.12,
    "sidy cissoko|AST|Under|2.5~ja morant|REB|Under|3.5": -0.22,
@@ -104597,20 +103018,23 @@
    "cameron johnson|AST|Under|2.5~jamal murray|REB|Under|4.5": -0.09,
    "cameron johnson|AST|Under|2.5~demar derozan|AST|Over|1.5": -0.08,
    "cameron johnson|AST|Under|2.5~scoot henderson|3PM|Under|2.5": 0.43,
+   "cameron johnson|AST|Under|2.5~nikola jokic|PTS|Over|24.5": -0.05,
    "jamal murray|REB|Under|4.5~cameron johnson|REB|Over|2.5": -0.24,
    "jamal murray|REB|Under|4.5~cameron johnson|3PM|Over|1.5": 0.24,
    "jamal murray|REB|Under|4.5~demar derozan|AST|Over|1.5": 0.06,
+   "jamal murray|REB|Under|4.5~nikola jokic|PTS|Over|24.5": 0.17,
    "cameron johnson|REB|Over|2.5~demar derozan|AST|Over|1.5": 0.35,
    "cameron johnson|REB|Over|2.5~scoot henderson|3PM|Under|2.5": -0.27,
+   "cameron johnson|REB|Over|2.5~nikola jokic|PTS|Over|24.5": -0.17,
    "ja morant|REB|Under|3.5~scoot henderson|3PM|Under|2.5": -0.18,
    "cameron johnson|3PM|Over|1.5~demar derozan|AST|Over|1.5": 0.08,
+   "cameron johnson|3PM|Over|1.5~nikola jokic|PTS|Over|24.5": 0.06,
+   "scoot henderson|3PM|Under|2.5~nikola jokic|PTS|Over|24.5": 0.15,
    "julian champagnie|PA|Over|12.5~evan mobley|REB|Under|7.5": 0.22,
    "julian champagnie|PA|Over|12.5~meleek thomas|3PM|Over|1.5": -0.05,
    "julian champagnie|PA|Over|12.5~peyton watson|PR|Over|15.5": -0.11,
    "julian champagnie|PA|Over|12.5~victor wembanyama|PTS|Over|32.5": -0.08,
-   "julian champagnie|PA|Over|12.5~dylan harper|RA|Under|9.5": -0.16,
    "julian champagnie|PA|Over|12.5~stephon castle|3PM|Over|1.5": 0.24,
-   "julian champagnie|PA|Over|12.5~dylan harper|AST|Under|4.5": -0.15,
    "julian champagnie|PA|Over|12.5~donovan mitchell|PTS|Over|19.5": 0.11,
    "julian champagnie|PA|Over|12.5~victor wembanyama|REB|Over|10.5": -0.23,
    "julian champagnie|PA|Over|12.5~devin vassell|PTS|Over|9.5": 0.21,
@@ -104623,23 +103047,21 @@
    "julian champagnie|PA|Over|12.5~evan mobley|AST|Over|2.5": 0.2,
    "julian champagnie|PA|Over|12.5~victor wembanyama|PTS|Over|29.5": -0.08,
    "julian champagnie|PA|Over|12.5~donovan mitchell|PTS|Over|24.5": 0.11,
+   "julian champagnie|PA|Over|12.5~evan mobley|RA|Under|11.5": 0.16,
    "evan mobley|REB|Under|7.5~meleek thomas|3PM|Over|1.5": 0.24,
    "evan mobley|REB|Under|7.5~peyton watson|PR|Over|15.5": -0.28,
    "evan mobley|REB|Under|7.5~julian champagnie|RA|Over|6.5": -0.17,
    "evan mobley|REB|Under|7.5~julian champagnie|3PM|Over|2.5": 0.15,
    "evan mobley|REB|Under|7.5~james harden|RA|Over|10.5": -0.24,
    "evan mobley|REB|Under|7.5~james harden|REB|Over|4.5": -0.06,
-   "evan mobley|REB|Under|7.5~dylan harper|RA|Under|9.5": -0.08,
    "evan mobley|REB|Under|7.5~james harden|RA|Under|10.5": 0.24,
    "evan mobley|REB|Under|7.5~james harden|3PM|Over|2.5": 0.17,
    "evan mobley|REB|Under|7.5~stephon castle|3PM|Over|1.5": -0.32,
-   "evan mobley|REB|Under|7.5~dylan harper|AST|Under|4.5": -0.1,
    "evan mobley|REB|Under|7.5~donovan mitchell|PTS|Over|19.5": -0.32,
    "evan mobley|REB|Under|7.5~victor wembanyama|REB|Over|10.5": -0.14,
    "evan mobley|REB|Under|7.5~james harden|3PM|Over|1.5": 0.17,
    "evan mobley|REB|Under|7.5~victor wembanyama|3PM|Over|1.5": -0.06,
    "evan mobley|REB|Under|7.5~stephon castle|PTS|Over|14.5": -0.3,
-   "evan mobley|REB|Under|7.5~dylan harper|3PM|Under|1.5": 0.23,
    "evan mobley|REB|Under|7.5~victor wembanyama|REB|Over|11.5": -0.14,
    "evan mobley|REB|Under|7.5~donovan mitchell|PTS|Over|24.5": -0.32,
    "meleek thomas|3PM|Over|1.5~peyton watson|PR|Over|15.5": -0.13,
@@ -104648,18 +103070,15 @@
    "meleek thomas|3PM|Over|1.5~julian champagnie|3PM|Over|2.5": -0.08,
    "meleek thomas|3PM|Over|1.5~james harden|RA|Over|10.5": 0.06,
    "meleek thomas|3PM|Over|1.5~james harden|REB|Over|4.5": 0.1,
-   "meleek thomas|3PM|Over|1.5~dylan harper|RA|Under|9.5": 0.08,
    "meleek thomas|3PM|Over|1.5~james harden|RA|Under|10.5": -0.06,
    "meleek thomas|3PM|Over|1.5~james harden|3PM|Over|2.5": -0.21,
    "meleek thomas|3PM|Over|1.5~stephon castle|3PM|Over|1.5": -0.14,
-   "meleek thomas|3PM|Over|1.5~dylan harper|AST|Under|4.5": 0.19,
    "meleek thomas|3PM|Over|1.5~donovan mitchell|PTS|Over|19.5": -0.1,
    "meleek thomas|3PM|Over|1.5~victor wembanyama|REB|Over|10.5": -0.09,
    "meleek thomas|3PM|Over|1.5~devin vassell|PTS|Over|9.5": -0.34,
    "meleek thomas|3PM|Over|1.5~james harden|3PM|Over|1.5": -0.21,
    "meleek thomas|3PM|Over|1.5~victor wembanyama|3PM|Over|1.5": -0.23,
    "meleek thomas|3PM|Over|1.5~stephon castle|PTS|Over|14.5": -0.25,
-   "meleek thomas|3PM|Over|1.5~dylan harper|3PM|Under|1.5": 0.18,
    "meleek thomas|3PM|Over|1.5~devin vassell|3PM|Over|1.5": -0.16,
    "meleek thomas|3PM|Over|1.5~victor wembanyama|REB|Over|11.5": -0.09,
    "meleek thomas|3PM|Over|1.5~evan mobley|3PM|Under|1.5": 0.06,
@@ -104667,6 +103086,8 @@
    "meleek thomas|3PM|Over|1.5~evan mobley|AST|Over|2.5": 0.06,
    "meleek thomas|3PM|Over|1.5~victor wembanyama|PTS|Over|29.5": 0.06,
    "meleek thomas|3PM|Over|1.5~donovan mitchell|PTS|Over|24.5": -0.1,
+   "meleek thomas|3PM|Over|1.5~devin vassell|REB|Under|4.5": 0.14,
+   "meleek thomas|3PM|Over|1.5~evan mobley|RA|Under|11.5": 0.22,
    "peyton watson|PR|Over|15.5~julian champagnie|3PM|Over|2.5": 0.08,
    "peyton watson|PR|Over|15.5~james harden|3PM|Over|2.5": 0.11,
    "peyton watson|PR|Over|15.5~stephon castle|3PM|Over|1.5": -0.1,
@@ -104677,14 +103098,14 @@
    "peyton watson|PR|Over|15.5~devin vassell|3PM|Over|1.5": 0.22,
    "peyton watson|PR|Over|15.5~victor wembanyama|REB|Over|11.5": 0.2,
    "peyton watson|PR|Over|15.5~evan mobley|3PM|Under|1.5": -0.42,
+   "peyton watson|PR|Over|15.5~devin vassell|REB|Under|4.5": -0.08,
+   "peyton watson|PR|Over|15.5~evan mobley|RA|Under|11.5": -0.26,
    "julian champagnie|RA|Over|6.5~victor wembanyama|PTS|Over|32.5": -0.08,
    "julian champagnie|RA|Over|6.5~james harden|RA|Over|10.5": 0.34,
    "julian champagnie|RA|Over|6.5~james harden|REB|Over|4.5": 0.3,
-   "julian champagnie|RA|Over|6.5~dylan harper|RA|Under|9.5": 0.21,
    "julian champagnie|RA|Over|6.5~james harden|RA|Under|10.5": -0.34,
    "julian champagnie|RA|Over|6.5~james harden|3PM|Over|2.5": -0.13,
    "julian champagnie|RA|Over|6.5~stephon castle|3PM|Over|1.5": 0.25,
-   "julian champagnie|RA|Over|6.5~dylan harper|AST|Under|4.5": 0.13,
    "julian champagnie|RA|Over|6.5~donovan mitchell|PTS|Over|19.5": 0.09,
    "julian champagnie|RA|Over|6.5~victor wembanyama|REB|Over|10.5": 0.12,
    "julian champagnie|RA|Over|6.5~devin vassell|PTS|Over|9.5": 0.09,
@@ -104697,21 +103118,19 @@
    "julian champagnie|RA|Over|6.5~evan mobley|AST|Over|2.5": 0.07,
    "julian champagnie|RA|Over|6.5~victor wembanyama|PTS|Over|29.5": -0.08,
    "julian champagnie|RA|Over|6.5~donovan mitchell|PTS|Over|24.5": 0.09,
+   "julian champagnie|RA|Over|6.5~evan mobley|RA|Under|11.5": -0.19,
    "victor wembanyama|PTS|Over|32.5~julian champagnie|3PM|Over|2.5": -0.1,
-   "victor wembanyama|PTS|Over|32.5~dylan harper|RA|Under|9.5": 0.11,
    "victor wembanyama|PTS|Over|32.5~stephon castle|3PM|Over|1.5": -0.23,
-   "victor wembanyama|PTS|Over|32.5~dylan harper|AST|Under|4.5": 0.1,
    "victor wembanyama|PTS|Over|32.5~stephon castle|PTS|Over|14.5": -0.29,
-   "victor wembanyama|PTS|Over|32.5~dylan harper|3PM|Under|1.5": -0.14,
    "victor wembanyama|PTS|Over|32.5~devin vassell|3PM|Over|1.5": 0.11,
    "victor wembanyama|PTS|Over|32.5~evan mobley|3PM|Under|1.5": -0.08,
    "victor wembanyama|PTS|Over|32.5~evan mobley|AST|Over|2.5": -0.26,
+   "victor wembanyama|PTS|Over|32.5~devin vassell|REB|Under|4.5": -0.19,
+   "victor wembanyama|PTS|Over|32.5~evan mobley|RA|Under|11.5": 0.09,
    "julian champagnie|3PM|Over|2.5~james harden|RA|Over|10.5": -0.12,
    "julian champagnie|3PM|Over|2.5~james harden|REB|Over|4.5": -0.07,
-   "julian champagnie|3PM|Over|2.5~dylan harper|RA|Under|9.5": -0.15,
    "julian champagnie|3PM|Over|2.5~james harden|RA|Under|10.5": 0.12,
    "julian champagnie|3PM|Over|2.5~stephon castle|3PM|Over|1.5": 0.17,
-   "julian champagnie|3PM|Over|2.5~dylan harper|AST|Under|4.5": -0.12,
    "julian champagnie|3PM|Over|2.5~victor wembanyama|REB|Over|10.5": -0.24,
    "julian champagnie|3PM|Over|2.5~devin vassell|PTS|Over|9.5": 0.24,
    "julian champagnie|3PM|Over|2.5~victor wembanyama|3PM|Over|1.5": -0.13,
@@ -104720,62 +103139,46 @@
    "julian champagnie|3PM|Over|2.5~devin vassell|AST|Over|2.5": 0.47,
    "julian champagnie|3PM|Over|2.5~evan mobley|AST|Over|2.5": 0.19,
    "julian champagnie|3PM|Over|2.5~victor wembanyama|PTS|Over|29.5": -0.1,
-   "james harden|RA|Over|10.5~dylan harper|RA|Under|9.5": 0.26,
+   "julian champagnie|3PM|Over|2.5~evan mobley|RA|Under|11.5": 0.1,
    "james harden|RA|Over|10.5~stephon castle|3PM|Over|1.5": 0.26,
-   "james harden|RA|Over|10.5~dylan harper|AST|Under|4.5": 0.28,
    "james harden|RA|Over|10.5~donovan mitchell|PTS|Over|19.5": 0.08,
    "james harden|RA|Over|10.5~victor wembanyama|REB|Over|10.5": 0.06,
    "james harden|RA|Over|10.5~devin vassell|PTS|Over|9.5": -0.43,
    "james harden|RA|Over|10.5~victor wembanyama|3PM|Over|1.5": -0.27,
    "james harden|RA|Over|10.5~stephon castle|PTS|Over|14.5": 0.14,
-   "james harden|RA|Over|10.5~dylan harper|3PM|Under|1.5": -0.18,
    "james harden|RA|Over|10.5~devin vassell|3PM|Over|1.5": -0.26,
    "james harden|RA|Over|10.5~victor wembanyama|REB|Over|11.5": 0.06,
    "james harden|RA|Over|10.5~evan mobley|3PM|Under|1.5": -0.14,
    "james harden|RA|Over|10.5~devin vassell|AST|Over|2.5": 0.32,
    "james harden|RA|Over|10.5~donovan mitchell|PTS|Over|24.5": 0.08,
-   "james harden|REB|Over|4.5~dylan harper|RA|Under|9.5": 0.36,
+   "james harden|RA|Over|10.5~devin vassell|REB|Under|4.5": -0.17,
+   "james harden|RA|Over|10.5~evan mobley|RA|Under|11.5": -0.23,
    "james harden|REB|Over|4.5~stephon castle|3PM|Over|1.5": 0.18,
-   "james harden|REB|Over|4.5~dylan harper|AST|Under|4.5": 0.37,
    "james harden|REB|Over|4.5~donovan mitchell|PTS|Over|19.5": -0.12,
    "james harden|REB|Over|4.5~victor wembanyama|REB|Over|10.5": 0.14,
    "james harden|REB|Over|4.5~devin vassell|PTS|Over|9.5": -0.33,
    "james harden|REB|Over|4.5~victor wembanyama|3PM|Over|1.5": -0.17,
    "james harden|REB|Over|4.5~stephon castle|PTS|Over|14.5": 0.14,
-   "james harden|REB|Over|4.5~dylan harper|3PM|Under|1.5": -0.06,
    "james harden|REB|Over|4.5~devin vassell|3PM|Over|1.5": -0.11,
    "james harden|REB|Over|4.5~victor wembanyama|REB|Over|11.5": 0.14,
    "james harden|REB|Over|4.5~devin vassell|AST|Over|2.5": 0.31,
    "james harden|REB|Over|4.5~donovan mitchell|PTS|Over|24.5": -0.12,
-   "dylan harper|RA|Under|9.5~james harden|RA|Under|10.5": -0.26,
-   "dylan harper|RA|Under|9.5~james harden|3PM|Over|2.5": -0.22,
-   "dylan harper|RA|Under|9.5~stephon castle|3PM|Over|1.5": 0.16,
-   "dylan harper|RA|Under|9.5~donovan mitchell|PTS|Over|19.5": 0.14,
-   "dylan harper|RA|Under|9.5~victor wembanyama|REB|Over|10.5": 0.28,
-   "dylan harper|RA|Under|9.5~james harden|3PM|Over|1.5": -0.22,
-   "dylan harper|RA|Under|9.5~victor wembanyama|3PM|Over|1.5": 0.13,
-   "dylan harper|RA|Under|9.5~stephon castle|PTS|Over|14.5": 0.19,
-   "dylan harper|RA|Under|9.5~devin vassell|3PM|Over|1.5": 0.21,
-   "dylan harper|RA|Under|9.5~victor wembanyama|REB|Over|11.5": 0.28,
-   "dylan harper|RA|Under|9.5~devin vassell|AST|Over|2.5": 0.2,
-   "dylan harper|RA|Under|9.5~evan mobley|AST|Over|2.5": 0.12,
-   "dylan harper|RA|Under|9.5~victor wembanyama|PTS|Over|29.5": 0.11,
-   "dylan harper|RA|Under|9.5~donovan mitchell|PTS|Over|24.5": 0.14,
+   "james harden|REB|Over|4.5~devin vassell|REB|Under|4.5": -0.24,
+   "james harden|REB|Over|4.5~evan mobley|RA|Under|11.5": -0.07,
    "james harden|RA|Under|10.5~stephon castle|3PM|Over|1.5": -0.26,
-   "james harden|RA|Under|10.5~dylan harper|AST|Under|4.5": -0.28,
    "james harden|RA|Under|10.5~donovan mitchell|PTS|Over|19.5": -0.08,
    "james harden|RA|Under|10.5~victor wembanyama|REB|Over|10.5": -0.06,
    "james harden|RA|Under|10.5~devin vassell|PTS|Over|9.5": 0.43,
    "james harden|RA|Under|10.5~victor wembanyama|3PM|Over|1.5": 0.27,
    "james harden|RA|Under|10.5~stephon castle|PTS|Over|14.5": -0.14,
-   "james harden|RA|Under|10.5~dylan harper|3PM|Under|1.5": 0.18,
    "james harden|RA|Under|10.5~devin vassell|3PM|Over|1.5": 0.26,
    "james harden|RA|Under|10.5~victor wembanyama|REB|Over|11.5": -0.06,
    "james harden|RA|Under|10.5~evan mobley|3PM|Under|1.5": 0.14,
    "james harden|RA|Under|10.5~devin vassell|AST|Over|2.5": -0.32,
    "james harden|RA|Under|10.5~donovan mitchell|PTS|Over|24.5": -0.08,
+   "james harden|RA|Under|10.5~devin vassell|REB|Under|4.5": 0.17,
+   "james harden|RA|Under|10.5~evan mobley|RA|Under|11.5": 0.23,
    "james harden|3PM|Over|2.5~stephon castle|3PM|Over|1.5": -0.14,
-   "james harden|3PM|Over|2.5~dylan harper|AST|Under|4.5": -0.27,
    "james harden|3PM|Over|2.5~donovan mitchell|PTS|Over|19.5": -0.12,
    "james harden|3PM|Over|2.5~victor wembanyama|REB|Over|10.5": 0.05,
    "james harden|3PM|Over|2.5~devin vassell|PTS|Over|9.5": -0.12,
@@ -104785,13 +103188,13 @@
    "james harden|3PM|Over|2.5~evan mobley|3PM|Under|1.5": 0.13,
    "james harden|3PM|Over|2.5~devin vassell|AST|Over|2.5": -0.17,
    "james harden|3PM|Over|2.5~donovan mitchell|PTS|Over|24.5": -0.12,
-   "stephon castle|3PM|Over|1.5~dylan harper|AST|Under|4.5": 0.1,
+   "james harden|3PM|Over|2.5~devin vassell|REB|Under|4.5": -0.18,
+   "james harden|3PM|Over|2.5~evan mobley|RA|Under|11.5": 0.17,
    "stephon castle|3PM|Over|1.5~donovan mitchell|PTS|Over|19.5": 0.29,
    "stephon castle|3PM|Over|1.5~victor wembanyama|REB|Over|10.5": 0.14,
    "stephon castle|3PM|Over|1.5~devin vassell|PTS|Over|9.5": -0.13,
    "stephon castle|3PM|Over|1.5~james harden|3PM|Over|1.5": -0.14,
    "stephon castle|3PM|Over|1.5~victor wembanyama|3PM|Over|1.5": -0.23,
-   "stephon castle|3PM|Over|1.5~dylan harper|3PM|Under|1.5": 0.15,
    "stephon castle|3PM|Over|1.5~devin vassell|3PM|Over|1.5": 0.14,
    "stephon castle|3PM|Over|1.5~victor wembanyama|REB|Over|11.5": 0.14,
    "stephon castle|3PM|Over|1.5~evan mobley|3PM|Under|1.5": 0.16,
@@ -104799,38 +103202,29 @@
    "stephon castle|3PM|Over|1.5~evan mobley|AST|Over|2.5": 0.25,
    "stephon castle|3PM|Over|1.5~victor wembanyama|PTS|Over|29.5": -0.23,
    "stephon castle|3PM|Over|1.5~donovan mitchell|PTS|Over|24.5": 0.29,
-   "dylan harper|AST|Under|4.5~donovan mitchell|PTS|Over|19.5": 0.18,
-   "dylan harper|AST|Under|4.5~victor wembanyama|REB|Over|10.5": 0.27,
-   "dylan harper|AST|Under|4.5~devin vassell|PTS|Over|9.5": -0.15,
-   "dylan harper|AST|Under|4.5~james harden|3PM|Over|1.5": -0.27,
-   "dylan harper|AST|Under|4.5~victor wembanyama|3PM|Over|1.5": 0.11,
-   "dylan harper|AST|Under|4.5~stephon castle|PTS|Over|14.5": 0.17,
-   "dylan harper|AST|Under|4.5~devin vassell|3PM|Over|1.5": 0.06,
-   "dylan harper|AST|Under|4.5~victor wembanyama|REB|Over|11.5": 0.27,
-   "dylan harper|AST|Under|4.5~devin vassell|AST|Over|2.5": 0.2,
-   "dylan harper|AST|Under|4.5~evan mobley|AST|Over|2.5": 0.17,
-   "dylan harper|AST|Under|4.5~victor wembanyama|PTS|Over|29.5": 0.1,
-   "dylan harper|AST|Under|4.5~donovan mitchell|PTS|Over|24.5": 0.18,
+   "stephon castle|3PM|Over|1.5~devin vassell|REB|Under|4.5": 0.17,
+   "stephon castle|3PM|Over|1.5~evan mobley|RA|Under|11.5": -0.37,
    "donovan mitchell|PTS|Over|19.5~victor wembanyama|REB|Over|10.5": 0.08,
    "donovan mitchell|PTS|Over|19.5~james harden|3PM|Over|1.5": -0.12,
    "donovan mitchell|PTS|Over|19.5~stephon castle|PTS|Over|14.5": 0.3,
-   "donovan mitchell|PTS|Over|19.5~dylan harper|3PM|Under|1.5": -0.08,
    "donovan mitchell|PTS|Over|19.5~devin vassell|3PM|Over|1.5": 0.21,
    "donovan mitchell|PTS|Over|19.5~victor wembanyama|REB|Over|11.5": 0.08,
    "donovan mitchell|PTS|Over|19.5~evan mobley|3PM|Under|1.5": 0.15,
    "donovan mitchell|PTS|Over|19.5~devin vassell|AST|Over|2.5": 0.07,
    "donovan mitchell|PTS|Over|19.5~evan mobley|AST|Over|2.5": 0.11,
+   "donovan mitchell|PTS|Over|19.5~devin vassell|REB|Under|4.5": 0.08,
+   "donovan mitchell|PTS|Over|19.5~evan mobley|RA|Under|11.5": -0.36,
    "victor wembanyama|REB|Over|10.5~devin vassell|PTS|Over|9.5": -0.08,
    "victor wembanyama|REB|Over|10.5~james harden|3PM|Over|1.5": 0.05,
    "victor wembanyama|REB|Over|10.5~stephon castle|PTS|Over|14.5": 0.18,
-   "victor wembanyama|REB|Over|10.5~dylan harper|3PM|Under|1.5": 0.31,
    "victor wembanyama|REB|Over|10.5~devin vassell|3PM|Over|1.5": 0.07,
    "victor wembanyama|REB|Over|10.5~devin vassell|AST|Over|2.5": -0.05,
    "victor wembanyama|REB|Over|10.5~evan mobley|AST|Over|2.5": -0.18,
    "victor wembanyama|REB|Over|10.5~donovan mitchell|PTS|Over|24.5": 0.08,
+   "victor wembanyama|REB|Over|10.5~devin vassell|REB|Under|4.5": -0.3,
+   "victor wembanyama|REB|Over|10.5~evan mobley|RA|Under|11.5": -0.09,
    "devin vassell|PTS|Over|9.5~james harden|3PM|Over|1.5": -0.12,
    "devin vassell|PTS|Over|9.5~victor wembanyama|3PM|Over|1.5": 0.28,
-   "devin vassell|PTS|Over|9.5~dylan harper|3PM|Under|1.5": 0.1,
    "devin vassell|PTS|Over|9.5~victor wembanyama|REB|Over|11.5": -0.08,
    "james harden|3PM|Over|1.5~victor wembanyama|3PM|Over|1.5": -0.07,
    "james harden|3PM|Over|1.5~stephon castle|PTS|Over|14.5": -0.1,
@@ -104838,37 +103232,38 @@
    "james harden|3PM|Over|1.5~evan mobley|3PM|Under|1.5": 0.13,
    "james harden|3PM|Over|1.5~devin vassell|AST|Over|2.5": -0.17,
    "james harden|3PM|Over|1.5~donovan mitchell|PTS|Over|24.5": -0.12,
+   "james harden|3PM|Over|1.5~devin vassell|REB|Under|4.5": -0.18,
+   "james harden|3PM|Over|1.5~evan mobley|RA|Under|11.5": 0.17,
    "victor wembanyama|3PM|Over|1.5~stephon castle|PTS|Over|14.5": -0.11,
-   "victor wembanyama|3PM|Over|1.5~dylan harper|3PM|Under|1.5": -0.14,
    "victor wembanyama|3PM|Over|1.5~devin vassell|3PM|Over|1.5": 0.16,
    "victor wembanyama|3PM|Over|1.5~evan mobley|3PM|Under|1.5": -0.33,
    "victor wembanyama|3PM|Over|1.5~devin vassell|AST|Over|2.5": -0.15,
    "victor wembanyama|3PM|Over|1.5~evan mobley|AST|Over|2.5": -0.07,
-   "stephon castle|PTS|Over|14.5~dylan harper|3PM|Under|1.5": 0.07,
    "stephon castle|PTS|Over|14.5~devin vassell|3PM|Over|1.5": 0.14,
    "stephon castle|PTS|Over|14.5~victor wembanyama|REB|Over|11.5": 0.18,
    "stephon castle|PTS|Over|14.5~devin vassell|AST|Over|2.5": 0.06,
    "stephon castle|PTS|Over|14.5~evan mobley|AST|Over|2.5": 0.18,
    "stephon castle|PTS|Over|14.5~victor wembanyama|PTS|Over|29.5": -0.29,
    "stephon castle|PTS|Over|14.5~donovan mitchell|PTS|Over|24.5": 0.3,
-   "dylan harper|3PM|Under|1.5~devin vassell|3PM|Over|1.5": 0.24,
-   "dylan harper|3PM|Under|1.5~victor wembanyama|REB|Over|11.5": 0.31,
-   "dylan harper|3PM|Under|1.5~evan mobley|3PM|Under|1.5": 0.09,
-   "dylan harper|3PM|Under|1.5~devin vassell|AST|Over|2.5": 0.1,
-   "dylan harper|3PM|Under|1.5~evan mobley|AST|Over|2.5": 0.06,
-   "dylan harper|3PM|Under|1.5~victor wembanyama|PTS|Over|29.5": -0.14,
-   "dylan harper|3PM|Under|1.5~donovan mitchell|PTS|Over|24.5": -0.08,
+   "stephon castle|PTS|Over|14.5~devin vassell|REB|Under|4.5": 0.08,
+   "stephon castle|PTS|Over|14.5~evan mobley|RA|Under|11.5": -0.34,
    "devin vassell|3PM|Over|1.5~victor wembanyama|REB|Over|11.5": 0.07,
    "devin vassell|3PM|Over|1.5~victor wembanyama|PTS|Over|29.5": 0.11,
    "devin vassell|3PM|Over|1.5~donovan mitchell|PTS|Over|24.5": 0.21,
    "victor wembanyama|REB|Over|11.5~devin vassell|AST|Over|2.5": -0.05,
    "victor wembanyama|REB|Over|11.5~evan mobley|AST|Over|2.5": -0.18,
    "victor wembanyama|REB|Over|11.5~donovan mitchell|PTS|Over|24.5": 0.08,
+   "victor wembanyama|REB|Over|11.5~devin vassell|REB|Under|4.5": -0.3,
+   "victor wembanyama|REB|Over|11.5~evan mobley|RA|Under|11.5": -0.09,
    "evan mobley|3PM|Under|1.5~victor wembanyama|PTS|Over|29.5": -0.08,
    "evan mobley|3PM|Under|1.5~donovan mitchell|PTS|Over|24.5": 0.15,
    "devin vassell|AST|Over|2.5~donovan mitchell|PTS|Over|24.5": 0.07,
    "evan mobley|AST|Over|2.5~victor wembanyama|PTS|Over|29.5": -0.26,
-   "evan mobley|AST|Over|2.5~donovan mitchell|PTS|Over|24.5": 0.11
+   "evan mobley|AST|Over|2.5~donovan mitchell|PTS|Over|24.5": 0.11,
+   "victor wembanyama|PTS|Over|29.5~devin vassell|REB|Under|4.5": -0.19,
+   "victor wembanyama|PTS|Over|29.5~evan mobley|RA|Under|11.5": 0.09,
+   "donovan mitchell|PTS|Over|24.5~devin vassell|REB|Under|4.5": 0.08,
+   "donovan mitchell|PTS|Over|24.5~evan mobley|RA|Under|11.5": -0.36
   },
   "suggested": [
    {
@@ -104949,8 +103344,8 @@
       "price": 105
      }
     ],
-    "book": "betparx",
-    "book_name": "betPARX",
+    "book": "ballybet",
+    "book_name": "Bally Bet",
     "price": 291,
     "p": 28.2,
     "ev": 10.2,
@@ -106498,13 +104893,14 @@
     "day": 4,
     "stake": 43.89,
     "to_win": 34.02,
-    "picked_at": "2026-12-15 05:00 PM ET",
-    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 56.6% to win, +0.5% expected value Replaced the earlier pick (Ja Morant Over 2.5 REB), which is no longer playable.",
+    "picked_at": "2026-12-15 07:00 PM ET",
+    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 56.6% to win, +0.5% expected value",
     "open_line": 6.5,
     "open_price": -129,
+    "first_picked_at": "2026-12-15 05:00 PM ET",
     "close_line": 6.5,
     "close_price": -129,
-    "close_at": "2026-12-15 05:00 PM ET",
+    "close_at": "2026-12-15 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 0.0,
@@ -110419,7 +108815,7 @@
     "day": 5,
     "stake": 52.39,
     "to_win": 28.94,
-    "picked_at": "2026-12-15 05:00 PM ET",
+    "picked_at": "2026-12-15 07:00 PM ET",
     "why_ladder": "Single alt line: 72.3% to hit by our numbers (72% trusting only half our edge) at -181, +12.2% expected value. The most likely winner on today's alt lines at a ladder price",
     "first_picked_at": "2026-12-15 02:00 PM ET"
    },
@@ -118233,7 +116629,7 @@
   "remaining": 12694,
   "allowed_now": 132,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "10:01 AM",
@@ -118339,7 +116735,7 @@
   "history": [
    {
     "date": "2026-12-15",
-    "used": 55,
+    "used": 74,
     "limit": 250
    },
    {
@@ -118603,11 +116999,11 @@
   "summary": {
    "All": {
     "Model bet": {
-     "bets": 8615,
+     "bets": 8611,
      "won": 4097,
      "lost": 4342,
      "push": 96,
-     "pending": 80,
+     "pending": 76,
      "units": -819.47
     },
     "Pick of the Day": {
@@ -118645,11 +117041,11 @@
    },
    "2026-12": {
     "Model bet": {
-     "bets": 2590,
+     "bets": 2586,
      "won": 1198,
      "lost": 1298,
      "push": 14,
-     "pending": 80,
+     "pending": 76,
      "units": -260.49
     },
     "Pick of the Day": {
@@ -118867,7 +117263,7 @@
     "actual": null,
     "units": null,
     "why": "Alt line 15+ PTS at -237: 70.3% to hit (the market's main line across 8 books implies 69.7%, half trusted) | Confidence 70.3%: the market's fair chance is 69.7% (every book's price, cut removed, sharper books counted more), +0.7 points from what 10,311 graded bets have taught it. At -237 that's -0% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 15+ in 12 of his last 15 games | We project 19.8 PTS (DraftKings main line 17.5)",
-    "picked_at": "2026-12-15 05:00 PM ET",
+    "picked_at": "2026-12-15 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 3.0,
@@ -118914,8 +117310,8 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Highest win chance on the board at a ladder-friendly price: 56.6% to win, +0.5% expected value Replaced the earlier pick (Ja Morant Over 2.5 REB), which is no longer playable. | Model projects 7.5 RA vs a line of 6.5 (+1, 15% edge) | Went over the line in 6 of his last 10 games (3/5 in the last 5) | Averaging 7.0 over the last 5 and 6.9 over the last 15 | Minutes steady: 25 per game over the last 5 (28 over the last 15) | 53.2 rebound chances a game over his last 10 (season 55.0); turns 8% into rebounds | 22.3 assist chances a game over his last 10 (season 22.4); turns 11% into assists | Matchup vs POR: +1.1% to his RA projection from their defense and pace (helps the over) | POR ranks among the top-10 defenses for RA; he went over 6.5 in 4 of 8 games against that tier | Teammate injury boost: Spencer Jones out, +5.5% to his RA projection (extra minutes and usage) | Not on the injury report at pick time",
-    "picked_at": "2026-12-15 05:00 PM ET",
+    "why": "Highest win chance on the board at a ladder-friendly price: 56.6% to win, +0.5% expected value | Model projects 7.5 RA vs a line of 6.5 (+1, 15% edge) | Went over the line in 6 of his last 10 games (3/5 in the last 5) | Averaging 7.0 over the last 5 and 6.9 over the last 15 | Minutes steady: 25 per game over the last 5 (28 over the last 15) | 53.2 rebound chances a game over his last 10 (season 55.0); turns 8% into rebounds | 22.3 assist chances a game over his last 10 (season 22.4); turns 11% into assists | Matchup vs POR: +1.1% to his RA projection from their defense and pace (helps the over) | POR ranks among the top-10 defenses for RA; he went over 6.5 in 4 of 8 games against that tier | Teammate injury boost: Spencer Jones out, +5.5% to his RA projection (extra minutes and usage) | Not on the injury report at pick time",
+    "picked_at": "2026-12-15 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -118963,7 +117359,7 @@
     "actual": null,
     "units": null,
     "why": "Single alt line: 72.3% to hit by our numbers (72% trusting only half our edge) at -181, +12.2% expected value. The most likely winner on today's alt lines at a ladder price | Alt line 30+ PTS at -181: our chance 72.3% vs the book's 64.4% (+12.2% expected value) | Cleared 30+ in 11 of his last 15 games | We project 37.8 PTS (DraftKings main line 32.5)",
-    "picked_at": "2026-12-15 05:00 PM ET",
+    "picked_at": "2026-12-15 07:00 PM ET",
     "graded_at": null,
     "clv": null,
     "open": [
@@ -119348,72 +117744,6 @@
     "why": "Model 227.3 vs DraftKings 234.5 (edge -7.2)"
    },
    {
-    "id": "model|2026-12-15|SAS @ CLE|Victor Wembanyama|PTS",
-    "source": "Model bet",
-    "date": "2026-12-15",
-    "game": "SAS @ CLE",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Victor Wembanyama Over 32.5 PTS",
-    "player": "Victor Wembanyama",
-    "team": "SAS",
-    "opp": "CLE",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 32.5,
-    "price": -114,
-    "model": 42.4,
-    "edge": 9.9,
-    "confidence": 82.6,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "fair": 0.5038,
-    "sig": {
-     "usg_tr": 0.01,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.367
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 42.4 vs DraftKings 32.5 (edge 9.9)"
-   },
-   {
-    "id": "model|2026-12-15|SAS @ CLE|Dylan Harper|PTS",
-    "source": "Model bet",
-    "date": "2026-12-15",
-    "game": "SAS @ CLE",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dylan Harper Over 18.5 PTS",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "opp": "CLE",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 18.5,
-    "price": -105,
-    "model": 21.9,
-    "edge": 3.4,
-    "confidence": 61.5,
-    "win_chance": 51.3,
-    "price_book": "draftkings",
-    "fair": 0.4828,
-    "sig": {
-     "usg_tr": 0.549,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": -0.22
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 21.9 vs DraftKings 18.5 (edge 3.4)"
-   },
-   {
     "id": "model|2026-12-15|SAS @ CLE|Stephon Castle|PTS",
     "source": "Model bet",
     "date": "2026-12-15",
@@ -119428,9 +117758,9 @@
     "dir": "Over",
     "line": 17.5,
     "price": -124,
-    "model": 21.5,
-    "edge": 4.0,
-    "confidence": 71.4,
+    "model": 22.1,
+    "edge": 4.6,
+    "confidence": 75.2,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.5081,
@@ -119444,7 +117774,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 21.5 vs DraftKings 17.5 (edge 4.0)"
+    "why": "Model 22.1 vs DraftKings 17.5 (edge 4.6)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|James Harden|PTS",
@@ -119494,9 +117824,9 @@
     "dir": "Over",
     "line": 12.5,
     "price": -118,
-    "model": 14.3,
-    "edge": 1.8,
-    "confidence": 57.1,
+    "model": 14.7,
+    "edge": 2.2,
+    "confidence": 62.8,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "fair": 0.4988,
@@ -119510,7 +117840,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 14.3 vs DraftKings 12.5 (edge 1.8)"
+    "why": "Model 14.7 vs DraftKings 12.5 (edge 2.2)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Peyton Watson|PTS",
@@ -119560,8 +117890,8 @@
     "dir": "Over",
     "line": 36.5,
     "price": -108,
-    "model": 45.9,
-    "edge": 9.4,
+    "model": 47.6,
+    "edge": 11.1,
     "confidence": 76.2,
     "win_chance": 51.8,
     "price_book": "draftkings",
@@ -119576,7 +117906,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 45.9 vs DraftKings 36.5 (edge 9.4)"
+    "why": "Model 47.6 vs DraftKings 36.5 (edge 11.1)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Stephon Castle|PA",
@@ -119593,9 +117923,9 @@
     "dir": "Over",
     "line": 25.5,
     "price": -117,
-    "model": 29.6,
-    "edge": 4.1,
-    "confidence": 52.8,
+    "model": 30.5,
+    "edge": 5.0,
+    "confidence": 59.1,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "fair": 0.4996,
@@ -119609,40 +117939,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 29.6 vs DraftKings 25.5 (edge 4.1)"
-   },
-   {
-    "id": "model|2026-12-15|SAS @ CLE|Dylan Harper|PA",
-    "source": "Model bet",
-    "date": "2026-12-15",
-    "game": "SAS @ CLE",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dylan Harper Over 23.5 PA",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "opp": "CLE",
-    "stat": "PA",
-    "dir": "Over",
-    "line": 23.5,
-    "price": -105,
-    "model": 26.9,
-    "edge": 3.4,
-    "confidence": 53.5,
-    "win_chance": 50.0,
-    "price_book": "draftkings",
-    "fair": 0.4835,
-    "sig": {
-     "usg_tr": 0.549,
-     "role": 0,
-     "ch_tr": -0.07,
-     "mt": -0.22
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 26.9 vs DraftKings 23.5 (edge 3.4)"
+    "why": "Model 30.5 vs DraftKings 25.5 (edge 5.0)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Devin Vassell|PA",
@@ -119659,9 +117956,9 @@
     "dir": "Over",
     "line": 16.5,
     "price": -101,
-    "model": 17.9,
-    "edge": 1.4,
-    "confidence": 40.0,
+    "model": 18.4,
+    "edge": 1.9,
+    "confidence": 45.5,
     "win_chance": 48.1,
     "price_book": "draftkings",
     "fair": 0.4766,
@@ -119675,7 +117972,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 17.9 vs DraftKings 16.5 (edge 1.4)"
+    "why": "Model 18.4 vs DraftKings 16.5 (edge 1.9)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Victor Wembanyama|PR",
@@ -119692,9 +117989,9 @@
     "dir": "Over",
     "line": 46.5,
     "price": -107,
-    "model": 55.9,
-    "edge": 9.4,
-    "confidence": 61.1,
+    "model": 57.5,
+    "edge": 11.0,
+    "confidence": 67.3,
     "win_chance": 51.5,
     "price_book": "draftkings",
     "fair": 0.4991,
@@ -119708,7 +118005,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 55.9 vs DraftKings 46.5 (edge 9.4)"
+    "why": "Model 57.5 vs DraftKings 46.5 (edge 11.0)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Stephon Castle|PR",
@@ -119725,9 +118022,9 @@
     "dir": "Over",
     "line": 23.5,
     "price": -122,
-    "model": 28.0,
-    "edge": 4.5,
-    "confidence": 61.1,
+    "model": 28.7,
+    "edge": 5.2,
+    "confidence": 66.4,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.5059,
@@ -119741,40 +118038,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 28.0 vs DraftKings 23.5 (edge 4.5)"
-   },
-   {
-    "id": "model|2026-12-15|SAS @ CLE|Dylan Harper|PR",
-    "source": "Model bet",
-    "date": "2026-12-15",
-    "game": "SAS @ CLE",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dylan Harper Over 22.5 PR",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "opp": "CLE",
-    "stat": "PR",
-    "dir": "Over",
-    "line": 22.5,
-    "price": -125,
-    "model": 27.0,
-    "edge": 4.5,
-    "confidence": 68.1,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "fair": 0.513,
-    "sig": {
-     "usg_tr": 0.549,
-     "role": 0,
-     "ch_tr": -0.074,
-     "mt": -0.22
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 27.0 vs DraftKings 22.5 (edge 4.5)"
+    "why": "Model 28.7 vs DraftKings 23.5 (edge 5.2)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|James Harden|PR",
@@ -119824,9 +118088,9 @@
     "dir": "Over",
     "line": 16.5,
     "price": -126,
-    "model": 18.9,
-    "edge": 2.4,
-    "confidence": 64.7,
+    "model": 19.4,
+    "edge": 2.9,
+    "confidence": 70.1,
     "win_chance": 51.8,
     "price_book": "draftkings",
     "fair": 0.5089,
@@ -119840,7 +118104,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 18.9 vs DraftKings 16.5 (edge 2.4)"
+    "why": "Model 19.4 vs DraftKings 16.5 (edge 2.9)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Peyton Watson|PR",
@@ -119890,9 +118154,9 @@
     "dir": "Over",
     "line": 49.5,
     "price": -116,
-    "model": 59.3,
-    "edge": 9.8,
-    "confidence": 66.8,
+    "model": 61.1,
+    "edge": 11.6,
+    "confidence": 73.3,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "fair": 0.4946,
@@ -119906,7 +118170,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 59.3 vs DraftKings 49.5 (edge 9.8)"
+    "why": "Model 61.1 vs DraftKings 49.5 (edge 11.6)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Stephon Castle|PRA",
@@ -119923,9 +118187,9 @@
     "dir": "Over",
     "line": 31.5,
     "price": -114,
-    "model": 36.2,
-    "edge": 4.7,
-    "confidence": 47.0,
+    "model": 37.1,
+    "edge": 5.6,
+    "confidence": 52.2,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "fair": 0.5059,
@@ -119939,7 +118203,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 36.2 vs DraftKings 31.5 (edge 4.7)"
+    "why": "Model 37.1 vs DraftKings 31.5 (edge 5.6)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|James Harden|PRA",
@@ -119975,39 +118239,6 @@
     "why": "Model 30.8 vs DraftKings 28.5 (edge 2.3)"
    },
    {
-    "id": "model|2026-12-15|SAS @ CLE|Dylan Harper|PRA",
-    "source": "Model bet",
-    "date": "2026-12-15",
-    "game": "SAS @ CLE",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dylan Harper Over 27.5 PRA",
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "opp": "CLE",
-    "stat": "PRA",
-    "dir": "Over",
-    "line": 27.5,
-    "price": -123,
-    "model": 31.9,
-    "edge": 4.4,
-    "confidence": 56.3,
-    "win_chance": 50.7,
-    "price_book": "draftkings",
-    "fair": 0.5078,
-    "sig": {
-     "usg_tr": 0.549,
-     "role": 0,
-     "ch_tr": -0.144,
-     "mt": -0.22
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 31.9 vs DraftKings 27.5 (edge 4.4)"
-   },
-   {
     "id": "model|2026-12-15|SAS @ CLE|Devin Vassell|PRA",
     "source": "Model bet",
     "date": "2026-12-15",
@@ -120022,9 +118253,9 @@
     "dir": "Over",
     "line": 20.5,
     "price": -109,
-    "model": 22.6,
-    "edge": 2.1,
-    "confidence": 50.5,
+    "model": 23.1,
+    "edge": 2.6,
+    "confidence": 54.9,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "fair": 0.4873,
@@ -120038,7 +118269,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 22.6 vs DraftKings 20.5 (edge 2.1)"
+    "why": "Model 23.1 vs DraftKings 20.5 (edge 2.6)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Julian Champagnie|PRA",
@@ -120154,9 +118385,9 @@
     "dir": "Over",
     "line": 13.5,
     "price": 102,
-    "model": 14.7,
-    "edge": 1.2,
-    "confidence": 30.7,
+    "model": 15.1,
+    "edge": 1.6,
+    "confidence": 36.0,
     "win_chance": 51.5,
     "price_book": "draftkings",
     "fair": 0.4646,
@@ -120170,7 +118401,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 14.7 vs DraftKings 13.5 (edge 1.2)"
+    "why": "Model 15.1 vs DraftKings 13.5 (edge 1.6)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Devin Vassell|RA",
@@ -120187,9 +118418,9 @@
     "dir": "Over",
     "line": 7.5,
     "price": 103,
-    "model": 8.4,
-    "edge": 0.9,
-    "confidence": 47.3,
+    "model": 8.5,
+    "edge": 1.0,
+    "confidence": 49.7,
     "win_chance": 51.1,
     "price_book": "draftkings",
     "fair": 0.4748,
@@ -120203,7 +118434,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 8.4 vs DraftKings 7.5 (edge 0.9)"
+    "why": "Model 8.5 vs DraftKings 7.5 (edge 1.0)"
    },
    {
     "id": "model|2026-12-15|SAS @ CLE|Julian Champagnie|RA",
@@ -121722,6 +119953,39 @@
     "actual": null,
     "units": null,
     "why": "Model 7.4 vs DraftKings 5.5 (edge 1.9)"
+   },
+   {
+    "id": "model|2026-12-15|SAS @ CLE|Stephon Castle|AST",
+    "source": "Model bet",
+    "date": "2026-12-15",
+    "game": "SAS @ CLE",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Stephon Castle Over 7.5 AST",
+    "player": "Stephon Castle",
+    "team": "SAS",
+    "opp": "CLE",
+    "stat": "AST",
+    "dir": "Over",
+    "line": 7.5,
+    "price": -104,
+    "model": 8.5,
+    "edge": 1.0,
+    "confidence": 46.9,
+    "win_chance": 48.8,
+    "price_book": "draftkings",
+    "fair": 0.4778,
+    "sig": {
+     "usg_tr": -0.043,
+     "role": 0,
+     "ch_tr": 0.034,
+     "mt": 0.24
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 8.5 vs DraftKings 7.5 (edge 1.0)"
    },
    {
     "id": "potd|2026-12-14",
@@ -129296,6 +127560,138 @@
     "actual": "14 PR",
     "units": 0.85,
     "why": "Model 11.8 vs DraftKings 10.5 (edge 1.3)"
+   },
+   {
+    "id": "model|2026-12-14|NOP @ LAL|Matisse Thybulle|PR",
+    "source": "Model bet",
+    "date": "2026-12-14",
+    "game": "NOP @ LAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Matisse Thybulle Over 9.5 PR",
+    "player": "Matisse Thybulle",
+    "team": "LAL",
+    "opp": "NOP",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -109,
+    "model": 11.9,
+    "edge": 2.4,
+    "confidence": 70.7,
+    "win_chance": 51.4,
+    "price_book": "draftkings",
+    "fair": 0.5041,
+    "sig": {
+     "usg_tr": 0.072,
+     "role": 0,
+     "ch_tr": -0.004,
+     "mt": -0.247
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "11 PR",
+    "units": 0.92,
+    "why": "Model 11.9 vs DraftKings 9.5 (edge 2.4)"
+   },
+   {
+    "id": "model|2026-12-14|NOP @ LAL|Zion Williamson|PRA",
+    "source": "Model bet",
+    "date": "2026-12-14",
+    "game": "NOP @ LAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Zion Williamson Over 30.5 PRA",
+    "player": "Zion Williamson",
+    "team": "NOP",
+    "opp": "LAL",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 30.5,
+    "price": -120,
+    "model": 34.4,
+    "edge": 3.9,
+    "confidence": 56.9,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "fair": null,
+    "sig": {
+     "usg_tr": 0.131,
+     "role": 0,
+     "ch_tr": 0.064,
+     "mt": 0.213
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "32 PRA",
+    "units": 0.83,
+    "why": "Model 34.4 vs DraftKings 30.5 (edge 3.9)"
+   },
+   {
+    "id": "model|2026-12-14|NOP @ LAL|Walker Kessler|PRA",
+    "source": "Model bet",
+    "date": "2026-12-14",
+    "game": "NOP @ LAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Walker Kessler Over 27.5 PRA",
+    "player": "Walker Kessler",
+    "team": "LAL",
+    "opp": "NOP",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 27.5,
+    "price": -125,
+    "model": 30.9,
+    "edge": 3.4,
+    "confidence": 41.5,
+    "win_chance": 50.7,
+    "price_book": "draftkings",
+    "fair": 0.5047,
+    "sig": {
+     "usg_tr": -0.218,
+     "role": 0,
+     "ch_tr": 0.091,
+     "mt": 0.107
+    },
+    "result": "L",
+    "status": "Lost",
+    "actual": "22 PRA",
+    "units": -1.0,
+    "why": "Model 30.9 vs DraftKings 27.5 (edge 3.4)"
+   },
+   {
+    "id": "model|2026-12-14|NOP @ LAL|Michael Porter Jr.|PRA",
+    "source": "Model bet",
+    "date": "2026-12-14",
+    "game": "NOP @ LAL",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Michael Porter Jr. Over 27.5 PRA",
+    "player": "Michael Porter Jr.",
+    "team": "NOP",
+    "opp": "LAL",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 27.5,
+    "price": -118,
+    "model": 30.6,
+    "edge": 3.1,
+    "confidence": 59.7,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "fair": 0.5062,
+    "sig": {
+     "usg_tr": 0.076,
+     "role": 0,
+     "ch_tr": 0.101,
+     "mt": 0.313
+    },
+    "result": "L",
+    "status": "Lost",
+    "actual": "16 PRA",
+    "units": -1.0,
+    "why": "Model 30.6 vs DraftKings 27.5 (edge 3.1)"
    },
    {
     "id": "potd|2026-12-13",
