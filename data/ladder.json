@@ -6,6 +6,104 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Nikola Jokic Under 1.5 3PM",
+   "game": "ATL@DEN",
+   "eid": "401910132",
+   "time": "9:00 PM ET",
+   "home": "DEN",
+   "away": "ATL",
+   "side": "Under",
+   "line": 1.5,
+   "price": -135,
+   "model": 1.1,
+   "edge": -0.4,
+   "edge_pct": 26.7,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     1.0,
+     1.0,
+     2.0,
+     1.0,
+     2.0,
+     1.0,
+     2.0,
+     2.0,
+     0.0,
+     1.0
+    ],
+    "line": 1.5,
+    "side": "Under",
+    "label": "3PM",
+    "opps": [
+     "CHI",
+     "DAL",
+     "UTA",
+     "TOR",
+     "DET",
+     "PHI",
+     "SAC",
+     "GSW",
+     "UTA",
+     "POR"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.1 3PM vs a line of 1.5 (-0.4, 27% edge)",
+    "Went under the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 1.2 over the last 5 and 1.5 over the last 15",
+    "Minutes steady: 34 per game over the last 5 (36 over the last 15)",
+    "Matchup vs ATL: -5.9% to his 3PM projection from their defense and pace (helps the under)",
+    "ATL ranks among the top-10 defenses for 3PM; he went under 1.5 in 5 of 9 games against that tier",
+    "Teammate injury boost: Spencer Jones out, +2.2% to his 3PM projection (extra minutes and usage)",
+    "Best price: -135 at BetMGM (DraftKings -137; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 58.8,
+   "p_model": 69.9,
+   "ev": 2.4,
+   "score": 58.8,
+   "best": null,
+   "book": "betmgm",
+   "dk_price": -137,
+   "p_fair": 55.5,
+   "player": "Nikola Jokic",
+   "team": "DEN",
+   "stat": "3PM",
+   "date": "2026-12-17",
+   "attempt": 18,
+   "day": 6,
+   "stake": 127.85,
+   "to_win": 94.7,
+   "picked_at": "2026-12-17 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 58.8% to win, +2.4% expected value (best price: BetMGM -135, DraftKings -137)",
+   "open_line": 1.5,
+   "open_price": -135,
+   "close_line": 1.5,
+   "close_price": -137,
+   "close_at": "2026-12-17 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.4,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Grant Williams Under 3.5 REB",
    "game": "LAC@CHA",
    "eid": "401910118",

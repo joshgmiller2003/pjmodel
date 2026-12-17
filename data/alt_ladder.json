@@ -1,9 +1,70 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 7,
- "bankroll": 81.33,
+ "attempt": 8,
+ "bankroll": 10.0,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "VJ Edgecombe 4+ AST",
+   "game": "DAL@PHI",
+   "eid": "401910131",
+   "time": "7:00 PM ET",
+   "home": "PHI",
+   "away": "DAL",
+   "side": "Over",
+   "line": 3.5,
+   "price": -181,
+   "model": 5.2,
+   "chart": {
+    "vals": [
+     7.0,
+     5.0,
+     7.0,
+     7.0,
+     7.0,
+     4.0,
+     6.0,
+     3.0,
+     6.0,
+     4.0
+    ],
+    "line": 3.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "POR",
+     "MIA",
+     "IND",
+     "HOU",
+     "MEM",
+     "DEN",
+     "ATL",
+     "DET",
+     "ORL",
+     "ORL"
+    ]
+   },
+   "reasons": [
+    "Alt line 4+ AST at -181: our chance 74% vs the book's 64.4% (+14.9% expected value)",
+    "Cleared 4+ in 14 of his last 15 games",
+    "We project 5.2 AST (DraftKings main line 4.5)"
+   ],
+   "p_win": 74.0,
+   "p_model": 74.0,
+   "ev": 14.9,
+   "score": 74.0,
+   "player": "VJ Edgecombe",
+   "team": "PHI",
+   "stat": "AST",
+   "date": "2026-12-17",
+   "attempt": 8,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.52,
+   "picked_at": "2026-12-17 10:00 AM ET",
+   "why_ladder": "Single alt line: 74% to hit by our numbers (74% trusting only half our edge) at -181, +14.9% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Prop",
    "label": "R.J. Barrett 3+ AST",
@@ -65,7 +126,13 @@
    "picked_at": "2026-12-16 07:00 PM ET",
    "why_ladder": "Single alt line: 72.5% to hit by our numbers (72% trusting only half our edge) at -192, +10.2% expected value. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-16 10:00 AM ET",
-   "locked_at": "2026-12-16 08:30 PM ET"
+   "locked_at": "2026-12-16 08:30 PM ET",
+   "result": "L",
+   "actual": "2 AST",
+   "units": -1.0,
+   "graded_at": "2026-12-17 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -3780,6 +3847,14 @@
  ],
  "attempts": [
   {
+   "attempt": 7,
+   "start": "2026-12-10",
+   "end": "2026-12-16",
+   "days": 6,
+   "peak": 81.33,
+   "result": "Busted"
+  },
+  {
    "attempt": 6,
    "start": "2026-12-06",
    "end": "2026-12-07",
@@ -3828,5 +3903,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-10"
+ "attempt_started": "2026-12-17"
 }
