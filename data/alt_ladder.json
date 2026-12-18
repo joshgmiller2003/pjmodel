@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 8,
- "bankroll": 10.0,
+ "bankroll": 15.29,
  "steps": [
   {
    "type": "Prop",
@@ -65,7 +65,13 @@
    "picked_at": "2026-12-17 07:00 PM ET",
    "why_ladder": "Single alt line: 74% to hit by our numbers (74% trusting only half our edge) at -189, +13.2% expected value. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-17 10:00 AM ET",
-   "locked_at": "2026-12-17 08:30 PM ET"
+   "locked_at": "2026-12-17 08:30 PM ET",
+   "result": "W",
+   "actual": "4 AST",
+   "units": 0.53,
+   "graded_at": "2026-12-17 09:30 PM ET",
+   "applied": true,
+   "bankroll_after": 15.29
   },
   {
    "type": "Prop",
