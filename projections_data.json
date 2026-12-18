@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:01:10Z",
+ "generated_at": "2026-12-18T00:00:45Z",
  "season": "2026-27",
  "games": [
   {
@@ -197,19 +197,19 @@
     "ml_away": 0.24
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-13.5",
+    "total": 221.5,
+    "ml_away": "+544",
+    "ml_home": "-780"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -5.1,
+   "total_edge": 0.0,
+   "note": "Model BOS -8.4, total 221.5; leans UTA vs the market spread."
   },
   {
    "id": "ORL@BKN",
@@ -224,19 +224,19 @@
     "ml_away": 0.49
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+2.5",
+    "total": 215.5,
+    "ml_away": "-143",
+    "ml_home": "+121"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 2.8,
+   "total_edge": 8.4,
+   "note": "Model BKN -0.3, total 223.9; leans BKN vs the market spread."
   },
   {
    "id": "CLE@DET",
@@ -251,19 +251,19 @@
     "ml_away": 0.35
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-1.5",
+    "total": 223.5,
+    "ml_away": "-103",
+    "ml_home": "-115"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 3.1,
+   "total_edge": 1.8,
+   "note": "Model DET -4.6, total 225.3; leans DET vs the market spread."
   },
   {
    "id": "LAC@MIA",
@@ -278,19 +278,19 @@
     "ml_away": 0.32
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-10.5",
+    "total": 228.5,
+    "ml_away": "+390",
+    "ml_home": "-513"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -4.9,
+   "total_edge": -0.3,
+   "note": "Model MIA -5.6, total 228.2; leans LAC vs the market spread."
   },
   {
    "id": "HOU@MEM",
@@ -19103,13 +19103,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "AST",
-   "model": 6.0,
-   "base": 6.2,
+   "model": 6.2,
+   "base": 6.4,
    "matchup": 0.3,
-   "injury": 5.2,
+   "injury": 9.5,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -19155,7 +19154,7 @@
      119
     ]
    },
-   "model_classic": 6.1,
+   "model_classic": 6.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -19244,10 +19243,10 @@
      15
     ]
    },
-   "conf": 45.7,
+   "conf": 52.2,
    "win_raw": 54.6,
    "win_chance": 49.4,
-   "edge": 0.5,
+   "edge": 0.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.019,
@@ -19277,13 +19276,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "AST",
-   "model": 4.8,
-   "base": 5.1,
+   "model": 4.9,
+   "base": 5.2,
    "matchup": 3.4,
-   "injury": 3.8,
+   "injury": 4.8,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -19434,10 +19432,10 @@
      15
     ]
    },
-   "conf": 35.8,
+   "conf": 39.8,
    "win_raw": 52.8,
    "win_chance": 48.4,
-   "edge": 0.3,
+   "edge": 0.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.007,
@@ -19467,13 +19465,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "AST",
-   "model": 5.7,
-   "base": 5.8,
+   "model": 5.8,
+   "base": 5.9,
    "matchup": 3.5,
-   "injury": 3.8,
+   "injury": 4.7,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -19515,7 +19512,7 @@
      -152
     ]
    },
-   "model_classic": 6.0,
+   "model_classic": 6.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -19619,7 +19616,7 @@
    "conf": 79.8,
    "win_raw": 69.7,
    "win_chance": 51.9,
-   "edge": 1.2,
+   "edge": 1.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.057,
@@ -19649,11 +19646,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "AST",
-   "model": 4.6,
-   "base": 4.6,
+   "model": 4.8,
+   "base": 4.8,
    "matchup": -2.8,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 4.7,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -19710,7 +19709,7 @@
      -157
     ]
    },
-   "model_classic": 5.0,
+   "model_classic": 5.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -19808,10 +19807,10 @@
      15
     ]
    },
-   "conf": 31.5,
+   "conf": 39.5,
    "win_raw": 45.2,
    "win_chance": 50.5,
-   "edge": 0.1,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.231,
@@ -20807,13 +20806,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PTS",
-   "model": 22.0,
-   "base": 22.3,
+   "model": 22.1,
+   "base": 22.4,
    "matchup": 1.0,
-   "injury": 4.0,
+   "injury": 4.8,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -20847,7 +20845,7 @@
      -105
     ]
    },
-   "model_classic": 22.5,
+   "model_classic": 22.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -20920,10 +20918,10 @@
      15
     ]
    },
-   "conf": 35.2,
+   "conf": 34.4,
    "win_raw": 50.8,
    "win_chance": 48.8,
-   "edge": -0.5,
+   "edge": -0.4,
    "side": "Under",
    "sig": {
     "usg_tr": -0.007,
@@ -20953,11 +20951,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PTS",
-   "model": 19.0,
-   "base": 19.1,
+   "model": 19.9,
+   "base": 20.0,
    "matchup": -9.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 4.7,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -21006,7 +21006,7 @@
      -123
     ]
    },
-   "model_classic": 19.7,
+   "model_classic": 20.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -21108,10 +21108,10 @@
      15
     ]
    },
-   "conf": 43.4,
+   "conf": 35.5,
    "win_raw": 58.6,
    "win_chance": 51.1,
-   "edge": -1.5,
+   "edge": -0.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.231,
@@ -21141,13 +21141,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PTS",
-   "model": 21.5,
-   "base": 22.0,
+   "model": 22.4,
+   "base": 22.9,
    "matchup": 2.6,
-   "injury": 5.5,
+   "injury": 9.5,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -21205,7 +21204,7 @@
      -119
     ]
    },
-   "model_classic": 21.5,
+   "model_classic": 22.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -21317,7 +21316,7 @@
    "conf": 77.1,
    "win_raw": 69.8,
    "win_chance": 51.9,
-   "edge": 5.0,
+   "edge": 5.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.019,
@@ -21759,13 +21758,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PTS",
-   "model": 12.6,
-   "base": 13.2,
+   "model": 12.7,
+   "base": 13.3,
    "matchup": 1.0,
-   "injury": 4.0,
+   "injury": 4.7,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -21819,7 +21817,7 @@
      -121
     ]
    },
-   "model_classic": 12.8,
+   "model_classic": 12.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -21936,10 +21934,10 @@
      15
     ]
    },
-   "conf": 25.3,
+   "conf": 26.7,
    "win_raw": 51.8,
    "win_chance": 47.9,
-   "edge": 0.1,
+   "edge": 0.2,
    "side": "Over",
    "sig": {
     "usg_tr": 0.057,
@@ -22381,13 +22379,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PTS",
-   "model": 7.9,
-   "base": 8.2,
+   "model": 8.0,
+   "base": 8.3,
    "matchup": 1.3,
-   "injury": 3.8,
+   "injury": 4.5,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -22566,10 +22563,10 @@
      15
     ]
    },
-   "conf": 40.8,
+   "conf": 43.2,
    "win_raw": 58.2,
    "win_chance": 51.1,
-   "edge": 0.4,
+   "edge": 0.5,
    "side": "Over",
    "sig": {
     "usg_tr": -0.025,
@@ -22965,13 +22962,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PTS",
-   "model": 7.8,
-   "base": 7.9,
+   "model": 7.9,
+   "base": 8.0,
    "matchup": 1.2,
-   "injury": 3.7,
+   "injury": 4.4,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -23149,7 +23145,7 @@
    "conf": 78.9,
    "win_raw": 70.1,
    "win_chance": 51.9,
-   "edge": 2.3,
+   "edge": 2.4,
    "side": "Over",
    "sig": {
     "usg_tr": 0.157,
@@ -23377,13 +23373,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PA",
-   "model": 26.8,
-   "base": 27.4,
+   "model": 27.0,
+   "base": 27.6,
    "matchup": 1.4,
-   "injury": 4.0,
+   "injury": 4.8,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -23421,7 +23416,7 @@
      -126
     ]
    },
-   "model_classic": 27.3,
+   "model_classic": 27.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -23514,10 +23509,10 @@
      15
     ]
    },
-   "conf": 42.8,
+   "conf": 41.6,
    "win_raw": 57.3,
    "win_chance": 50.9,
-   "edge": -1.7,
+   "edge": -1.5,
    "side": "Under",
    "sig": {
     "usg_tr": -0.007,
@@ -23547,11 +23542,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PA",
-   "model": 23.6,
-   "base": 23.6,
+   "model": 24.7,
+   "base": 24.7,
    "matchup": -8.3,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 4.7,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -23604,7 +23601,7 @@
      -112
     ]
    },
-   "model_classic": 24.8,
+   "model_classic": 26.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -23702,7 +23699,7 @@
    "inj_at_line": [],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -23710,15 +23707,15 @@
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 36.9,
-   "win_raw": 56.5,
-   "win_chance": 50.5,
-   "edge": -0.9,
-   "side": "Under",
+   "conf": 26.2,
+   "win_raw": 43.5,
+   "win_chance": 49.5,
+   "edge": 0.2,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.231,
     "role": 0,
@@ -23728,15 +23725,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
+     2,
      5
     ],
     "mid": [
-     8,
+     1,
      9
     ],
     "soft": [
-     1,
+     5,
      6
     ]
    }
@@ -23747,13 +23744,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PA",
-   "model": 27.5,
-   "base": 28.2,
+   "model": 28.6,
+   "base": 29.3,
    "matchup": 2.1,
-   "injury": 5.5,
+   "injury": 9.5,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -23807,7 +23803,7 @@
      -114
     ]
    },
-   "model_classic": 27.6,
+   "model_classic": 28.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -23920,10 +23916,10 @@
      15
     ]
    },
-   "conf": 73.0,
+   "conf": 78.0,
    "win_raw": 70.0,
    "win_chance": 51.9,
-   "edge": 5.0,
+   "edge": 6.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.019,
@@ -23953,13 +23949,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PA",
-   "model": 18.3,
-   "base": 19.0,
+   "model": 18.5,
+   "base": 19.2,
    "matchup": 1.7,
-   "injury": 3.9,
+   "injury": 4.7,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -24009,7 +24004,7 @@
      -113
     ]
    },
-   "model_classic": 18.8,
+   "model_classic": 19.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -24118,10 +24113,10 @@
      15
     ]
    },
-   "conf": 51.7,
+   "conf": 53.9,
    "win_raw": 66.4,
    "win_chance": 51.9,
-   "edge": 1.8,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.057,
@@ -24988,10 +24983,9 @@
    "model": 9.4,
    "base": 9.5,
    "matchup": 1.5,
-   "injury": 3.7,
+   "injury": 4.4,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -25025,7 +25019,7 @@
      -114
     ]
    },
-   "model_classic": 8.8,
+   "model_classic": 8.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -25345,11 +25339,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PR",
-   "model": 28.1,
-   "base": 28.2,
+   "model": 29.6,
+   "base": 29.7,
    "matchup": -6.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.1,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -25390,7 +25386,7 @@
      -126
     ]
    },
-   "model_classic": 28.7,
+   "model_classic": 30.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -25476,7 +25472,7 @@
    "inj_at_line": [],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -25484,15 +25480,15 @@
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 38.8,
-   "win_raw": 57.9,
-   "win_chance": 51.1,
-   "edge": -1.4,
-   "side": "Under",
+   "conf": 25.4,
+   "win_raw": 42.1,
+   "win_chance": 48.9,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.231,
     "role": 0,
@@ -25502,11 +25498,11 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
+     0,
      4
     ],
     "mid": [
-     2,
+     4,
      6
     ],
     "soft": [
@@ -25521,13 +25517,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PR",
-   "model": 25.5,
-   "base": 25.8,
+   "model": 25.7,
+   "base": 26.0,
    "matchup": 1.6,
-   "injury": 4.0,
+   "injury": 5.0,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -25565,7 +25560,7 @@
      -121
     ]
    },
-   "model_classic": 26.3,
+   "model_classic": 26.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -25662,10 +25657,10 @@
      15
     ]
    },
-   "conf": 39.8,
+   "conf": 38.4,
    "win_raw": 57.7,
    "win_chance": 51.0,
-   "edge": -1.0,
+   "edge": -0.8,
    "side": "Under",
    "sig": {
     "usg_tr": -0.007,
@@ -25695,13 +25690,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PR",
-   "model": 27.4,
-   "base": 28.3,
+   "model": 28.5,
+   "base": 29.4,
    "matchup": 2.1,
-   "injury": 5.5,
+   "injury": 9.8,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -25759,7 +25753,7 @@
      -107
     ]
    },
-   "model_classic": 27.1,
+   "model_classic": 28.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -25860,10 +25854,10 @@
      15
     ]
    },
-   "conf": 72.2,
+   "conf": 78.0,
    "win_raw": 69.8,
    "win_chance": 51.9,
-   "edge": 4.9,
+   "edge": 6.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.019,
@@ -26035,13 +26029,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PR",
-   "model": 18.0,
-   "base": 18.8,
+   "model": 18.2,
+   "base": 19.0,
    "matchup": 2.4,
-   "injury": 3.9,
+   "injury": 5.1,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -26095,7 +26088,7 @@
      -110
     ]
    },
-   "model_classic": 18.0,
+   "model_classic": 18.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -26208,10 +26201,10 @@
      15
     ]
    },
-   "conf": 32.6,
+   "conf": 34.7,
    "win_raw": 55.8,
    "win_chance": 50.1,
-   "edge": 0.5,
+   "edge": 0.7,
    "side": "Over",
    "sig": {
     "usg_tr": 0.057,
@@ -27085,13 +27078,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PR",
-   "model": 10.4,
-   "base": 10.5,
+   "model": 10.5,
+   "base": 10.6,
    "matchup": 2.2,
-   "injury": 3.6,
+   "injury": 4.6,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -27141,7 +27133,7 @@
      -127
     ]
    },
-   "model_classic": 9.6,
+   "model_classic": 9.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27249,7 +27241,7 @@
    "conf": 78.9,
    "win_raw": 70.5,
    "win_chance": 52.0,
-   "edge": 2.9,
+   "edge": 3.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.157,
@@ -27453,11 +27445,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PRA",
-   "model": 32.7,
-   "base": 32.8,
+   "model": 34.3,
+   "base": 34.4,
    "matchup": -6.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.0,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -27514,7 +27508,7 @@
      -117
     ]
    },
-   "model_classic": 33.7,
+   "model_classic": 35.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27608,7 +27602,7 @@
    "inj_at_line": [],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -27616,15 +27610,15 @@
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 34.5,
-   "win_raw": 56.0,
-   "win_chance": 50.2,
-   "edge": -0.8,
-   "side": "Under",
+   "conf": 29.0,
+   "win_raw": 44.0,
+   "win_chance": 49.8,
+   "edge": 0.8,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.231,
     "role": 0,
@@ -27634,15 +27628,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     4,
+     2,
      6
     ],
     "mid": [
-     7,
+     2,
      9
     ],
     "soft": [
-     1,
+     4,
      5
     ]
    }
@@ -27653,13 +27647,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PRA",
-   "model": 30.3,
-   "base": 30.9,
+   "model": 30.6,
+   "base": 31.2,
    "matchup": 1.9,
-   "injury": 4.0,
+   "injury": 4.9,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -27697,7 +27690,7 @@
      -116
     ]
    },
-   "model_classic": 31.0,
+   "model_classic": 31.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27794,10 +27787,10 @@
      15
     ]
    },
-   "conf": 38.9,
+   "conf": 37.2,
    "win_raw": 55.1,
    "win_chance": 49.7,
-   "edge": -1.2,
+   "edge": -0.9,
    "side": "Under",
    "sig": {
     "usg_tr": -0.007,
@@ -27827,13 +27820,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PRA",
-   "model": 33.5,
-   "base": 34.5,
+   "model": 34.9,
+   "base": 35.9,
    "matchup": 1.8,
-   "injury": 5.4,
+   "injury": 9.7,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -27863,7 +27855,7 @@
      -123
     ]
    },
-   "model_classic": 33.3,
+   "model_classic": 34.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27940,10 +27932,10 @@
      15
     ]
    },
-   "conf": 58.3,
+   "conf": 66.9,
    "win_raw": 67.7,
    "win_chance": 51.9,
-   "edge": 4.0,
+   "edge": 5.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.019,
@@ -28175,13 +28167,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PRA",
-   "model": 23.7,
-   "base": 24.6,
+   "model": 24.0,
+   "base": 24.9,
    "matchup": 2.6,
-   "injury": 3.9,
+   "injury": 5.0,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -28203,7 +28194,7 @@
      -127
     ]
    },
-   "model_classic": 24.0,
+   "model_classic": 24.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -28292,10 +28283,10 @@
      15
     ]
    },
-   "conf": 40.8,
+   "conf": 43.2,
    "win_raw": 60.8,
    "win_chance": 51.4,
-   "edge": 1.2,
+   "edge": 1.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.057,
@@ -29001,13 +28992,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "PRA",
-   "model": 12.1,
-   "base": 12.1,
+   "model": 12.2,
+   "base": 12.2,
    "matchup": 2.3,
-   "injury": 3.6,
+   "injury": 4.6,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -29045,7 +29035,7 @@
      -105
     ]
    },
-   "model_classic": 11.1,
+   "model_classic": 11.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -29141,7 +29131,7 @@
    "conf": 82.6,
    "win_raw": 74.5,
    "win_chance": 52.0,
-   "edge": 3.6,
+   "edge": 3.7,
    "side": "Over",
    "sig": {
     "usg_tr": 0.157,
@@ -29171,11 +29161,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "REB",
-   "model": 9.2,
-   "base": 9.2,
+   "model": 9.7,
+   "base": 9.7,
    "matchup": 0.1,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.9,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -29236,7 +29228,7 @@
      -113
     ]
    },
-   "model_classic": 9.0,
+   "model_classic": 9.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -29354,10 +29346,10 @@
      15
     ]
    },
-   "conf": 43.2,
+   "conf": 53.8,
    "win_raw": 52.9,
    "win_chance": 48.5,
-   "edge": 0.7,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.231,
@@ -30061,13 +30053,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "REB",
-   "model": 5.9,
-   "base": 6.2,
+   "model": 6.3,
+   "base": 6.6,
    "matchup": 0.2,
-   "injury": 5.2,
+   "injury": 10.7,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -30121,7 +30112,7 @@
      -129
     ]
    },
-   "model_classic": 5.6,
+   "model_classic": 6.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -30206,10 +30197,10 @@
      15
     ]
    },
-   "conf": 47.8,
+   "conf": 36.7,
    "win_raw": 56.0,
    "win_chance": 50.2,
-   "edge": -0.6,
+   "edge": -0.2,
    "side": "Under",
    "sig": {
     "usg_tr": -0.019,
@@ -30239,13 +30230,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "REB",
-   "model": 5.4,
-   "base": 5.6,
+   "model": 5.5,
+   "base": 5.7,
    "matchup": 5.8,
-   "injury": 3.7,
+   "injury": 5.9,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -30307,7 +30297,7 @@
      -138
     ]
    },
-   "model_classic": 5.1,
+   "model_classic": 5.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -30408,10 +30398,10 @@
      15
     ]
    },
-   "conf": 38.1,
+   "conf": 34.8,
    "win_raw": 54.1,
    "win_chance": 49.2,
-   "edge": -0.1,
+   "edge": 0.0,
    "side": "Under",
    "sig": {
     "usg_tr": 0.057,
@@ -31009,13 +30999,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "REB",
-   "model": 3.5,
-   "base": 3.5,
+   "model": 3.6,
+   "base": 3.6,
    "matchup": 5.8,
-   "injury": 3.8,
+   "injury": 6.1,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -31178,23 +31167,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 30.3,
-   "win_raw": 56.2,
-   "win_chance": 50.3,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 29.9,
+   "win_raw": 43.8,
+   "win_chance": 49.7,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.007,
     "role": 0,
@@ -31208,11 +31197,11 @@
      10
     ],
     "mid": [
-     6,
+     5,
      11
     ],
     "soft": [
-     1,
+     4,
      5
     ]
    }
@@ -31397,13 +31386,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "REB",
-   "model": 2.5,
-   "base": 2.6,
+   "model": 2.6,
+   "base": 2.7,
    "matchup": 5.7,
-   "injury": 3.5,
+   "injury": 5.3,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -31538,23 +31526,23 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 38.5,
-   "win_raw": 56.6,
-   "win_chance": 50.6,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 23.7,
+   "win_raw": 43.4,
+   "win_chance": 49.4,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.157,
     "role": 1,
@@ -31568,11 +31556,11 @@
      10
     ],
     "mid": [
-     7,
+     5,
      12
     ],
     "soft": [
-     4,
+     1,
      5
     ]
    }
@@ -31749,11 +31737,13 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "RA",
-   "model": 13.7,
-   "base": 13.7,
+   "model": 14.5,
+   "base": 14.5,
    "matchup": -0.9,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 5.5,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -31806,7 +31796,7 @@
      -101
     ]
    },
-   "model_classic": 14.1,
+   "model_classic": 14.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -31916,10 +31906,10 @@
      15
     ]
    },
-   "conf": 55.8,
+   "conf": 67.3,
    "win_raw": 59.3,
    "win_chance": 51.2,
-   "edge": 1.2,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.231,
@@ -31949,13 +31939,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "RA",
-   "model": 11.9,
-   "base": 12.4,
+   "model": 12.5,
+   "base": 13.0,
    "matchup": 0.2,
-   "injury": 5.2,
+   "injury": 10.1,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -32013,7 +32002,7 @@
      -118
     ]
    },
-   "model_classic": 11.7,
+   "model_classic": 12.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -32126,10 +32115,10 @@
      15
     ]
    },
-   "conf": 47.1,
+   "conf": 38.5,
    "win_raw": 57.4,
    "win_chance": 51.0,
-   "edge": -0.6,
+   "edge": 0.0,
    "side": "Under",
    "sig": {
     "usg_tr": -0.019,
@@ -32159,13 +32148,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "RA",
-   "model": 11.1,
-   "base": 11.4,
+   "model": 11.3,
+   "base": 11.6,
    "matchup": 4.6,
-   "injury": 3.8,
+   "injury": 5.3,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -32223,7 +32211,7 @@
      -116
     ]
    },
-   "model_classic": 11.1,
+   "model_classic": 11.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -32336,10 +32324,10 @@
      15
     ]
    },
-   "conf": 65.1,
+   "conf": 68.9,
    "win_raw": 72.1,
    "win_chance": 52.0,
-   "edge": 1.6,
+   "edge": 1.8,
    "side": "Over",
    "sig": {
     "usg_tr": 0.057,
@@ -32733,13 +32721,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "RA",
-   "model": 8.4,
-   "base": 8.7,
+   "model": 8.5,
+   "base": 8.8,
    "matchup": 4.4,
-   "injury": 3.8,
+   "injury": 5.3,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -32793,7 +32780,7 @@
      -135
     ]
    },
-   "model_classic": 8.5,
+   "model_classic": 8.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -32890,10 +32877,10 @@
      15
     ]
    },
-   "conf": 40.6,
+   "conf": 38.5,
    "win_raw": 54.7,
    "win_chance": 49.5,
-   "edge": -0.1,
+   "edge": 0.0,
    "side": "Under",
    "sig": {
     "usg_tr": -0.007,
@@ -33481,13 +33468,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "RA",
-   "model": 4.2,
-   "base": 4.2,
+   "model": 4.3,
+   "base": 4.3,
    "matchup": 4.6,
-   "injury": 3.5,
+   "injury": 5.0,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -33634,10 +33620,10 @@
      15
     ]
    },
-   "conf": 67.2,
+   "conf": 72.3,
    "win_raw": 63.3,
    "win_chance": 51.6,
-   "edge": 0.7,
+   "edge": 0.8,
    "side": "Over",
    "sig": {
     "usg_tr": 0.157,
@@ -33670,10 +33656,9 @@
    "model": 1.1,
    "base": 1.2,
    "matchup": 3.8,
-   "injury": 3.8,
+   "injury": 4.8,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -34111,13 +34096,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "3PM",
-   "model": 1.5,
-   "base": 1.6,
+   "model": 1.6,
+   "base": 1.7,
    "matchup": 3.7,
-   "injury": 3.7,
+   "injury": 4.7,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -34179,7 +34163,7 @@
      -114
     ]
    },
-   "model_classic": 1.5,
+   "model_classic": 1.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -34288,23 +34272,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     11,
+     4,
      15
     ]
    },
-   "conf": 37.6,
-   "win_raw": 62.8,
-   "win_chance": 51.6,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 29.4,
+   "win_raw": 37.2,
+   "win_chance": 48.4,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.057,
     "role": 0,
@@ -34314,15 +34298,15 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     4,
+     3,
      7
     ],
     "mid": [
-     8,
+     3,
      11
     ],
     "soft": [
-     5,
+     3,
      8
     ]
    }
@@ -34336,10 +34320,9 @@
    "model": 2.0,
    "base": 2.1,
    "matchup": 4.0,
-   "injury": 3.5,
+   "injury": 4.5,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -34551,13 +34534,12 @@
    "opp": "DAL",
    "game": "DAL@PHI",
    "stat": "3PM",
-   "model": 2.7,
-   "base": 2.7,
+   "model": 2.9,
+   "base": 2.9,
    "matchup": 3.4,
-   "injury": 5.2,
+   "injury": 9.5,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -34615,7 +34597,7 @@
      -124
     ]
    },
-   "model_classic": 2.7,
+   "model_classic": 2.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -34739,7 +34721,7 @@
    "conf": 82.6,
    "win_raw": 66.4,
    "win_chance": 51.9,
-   "edge": 1.2,
+   "edge": 1.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.019,
@@ -35410,10 +35392,9 @@
    "model": 1.5,
    "base": 1.5,
    "matchup": 3.5,
-   "injury": 3.5,
+   "injury": 4.4,
    "inj_out": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "Jabari Walker"
    ],
    "sched": 1.5,
    "sched_notes": [
@@ -35616,8 +35597,10 @@
    "model": 0.5,
    "base": 0.5,
    "matchup": -7.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 4.7,
+   "inj_out": [
+    "Jabari Walker"
+   ],
    "sched": 1.5,
    "sched_notes": [
     "opponent on a back-to-back +1.5%"
@@ -52709,17 +52692,10 @@
    "game": "ATL@DEN"
   },
   {
-   "player": "Derrick White",
+   "player": "Baylor Scheierman",
    "team": "BOS",
    "status": "Day-To-Day",
    "reason": "Rest",
-   "game": "UTA@BOS"
-  },
-  {
-   "player": "Paul George",
-   "team": "BOS",
-   "status": "Day-To-Day",
-   "reason": "Knee",
    "game": "UTA@BOS"
   },
   {
@@ -52742,6 +52718,13 @@
    "status": "Out",
    "reason": "Right Hamstring",
    "game": "ORL@BKN"
+  },
+  {
+   "player": "Coby White",
+   "team": "CHA",
+   "status": "Out",
+   "reason": "Calf",
+   "game": "OKC@CHA"
   },
   {
    "player": "Kon Knueppel",
@@ -52772,17 +52755,17 @@
    "game": "CLE@DET"
   },
   {
+   "player": "Tobi Lawal",
+   "team": "DAL",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "DAL@PHI"
+  },
+  {
    "player": "Sergio de Larrea",
    "team": "DAL",
    "status": "Out",
    "reason": "Right Knee",
-   "game": "DAL@PHI"
-  },
-  {
-   "player": "Tobi Lawal",
-   "team": "DAL",
-   "status": "Day-To-Day",
-   "reason": "Left Ankle",
    "game": "DAL@PHI"
   },
   {
@@ -52849,17 +52832,17 @@
    "game": "ATL@DEN"
   },
   {
-   "player": "Isaiah Joe",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "CLE@DET"
-  },
-  {
    "player": "Paul Reed",
    "team": "DET",
    "status": "Out",
    "reason": "Right Ankle",
+   "game": "CLE@DET"
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "status": "Day-To-Day",
+   "reason": "Illness",
    "game": "CLE@DET"
   },
   {
@@ -52887,14 +52870,7 @@
    "player": "Draymond Green",
    "team": "GSW",
    "status": "Day-To-Day",
-   "reason": "Shoulder",
-   "game": "GSW@TOR"
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "status": "Day-To-Day",
-   "reason": "Right Elbow",
+   "reason": "Abdomen",
    "game": "GSW@TOR"
   },
   {
@@ -52902,6 +52878,13 @@
    "team": "GSW",
    "status": "Day-To-Day",
    "reason": "Left Knee",
+   "game": "GSW@TOR"
+  },
+  {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "Day-To-Day",
+   "reason": "Right Elbow",
    "game": "GSW@TOR"
   },
   {
@@ -52947,13 +52930,6 @@
    "game": "POR@IND"
   },
   {
-   "player": "T.J. McConnell",
-   "team": "IND",
-   "status": "Day-To-Day",
-   "reason": "Hamstring",
-   "game": "POR@IND"
-  },
-  {
    "player": "Quenton Jackson",
    "team": "IND",
    "status": "Out",
@@ -52970,22 +52946,15 @@
   {
    "player": "Zeke Nnaji",
    "team": "LAC",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Not Injury Related",
    "game": "LAC@MIA"
   },
   {
    "player": "Aaron Gordon",
    "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Not Injury Related",
-   "game": "LAC@MIA"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LAC",
    "status": "Out",
-   "reason": "Right Toe",
+   "reason": "Not Injury Related",
    "game": "LAC@MIA"
   },
   {
@@ -53003,16 +52972,16 @@
    "game": "LAC@MIA"
   },
   {
-   "player": "Bronny James",
+   "player": "Luka Doncic",
    "team": "LAL",
    "status": "Day-To-Day",
-   "reason": "Illness",
+   "reason": "Calf",
    "game": "LAL@MIN"
   },
   {
-   "player": "Cameron Carr",
+   "player": "Bronny James",
    "team": "LAL",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Illness",
    "game": "LAL@MIN"
   },
@@ -53066,24 +53035,24 @@
    "game": "HOU@MEM"
   },
   {
-   "player": "Nate Ament",
+   "player": "Kyle Kuzma",
    "team": "MIL",
-   "status": "Day-To-Day",
-   "reason": "Back",
+   "status": "Out",
+   "reason": "Right Groin",
    "game": "PHX@MIL"
   },
   {
    "player": "Jaime Jaquez Jr.",
    "team": "MIL",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Left Ankle",
    "game": "PHX@MIL"
   },
   {
-   "player": "Kyle Kuzma",
+   "player": "Nate Ament",
    "team": "MIL",
-   "status": "Out",
-   "reason": "Right Groin",
+   "status": "Day-To-Day",
+   "reason": "Back",
    "game": "PHX@MIL"
   },
   {
@@ -53094,17 +53063,24 @@
    "game": "PHX@MIL"
   },
   {
-   "player": "Bones Hyland",
-   "team": "MIN",
-   "status": "Day-To-Day",
-   "reason": "Lower Leg",
-   "game": "LAL@MIN"
-  },
-  {
    "player": "Terrence Shannon Jr.",
    "team": "MIN",
    "status": "Out",
    "reason": "Left Wrist",
+   "game": "LAL@MIN"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Right Ankle",
+   "game": "LAL@MIN"
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Lower Leg",
    "game": "LAL@MIN"
   },
   {
@@ -53178,16 +53154,9 @@
    "game": "NYK@WAS"
   },
   {
-   "player": "Isaiah Hartenstein",
-   "team": "OKC",
-   "status": "Day-To-Day",
-   "reason": "Back",
-   "game": "OKC@CHA"
-  },
-  {
    "player": "Alex Caruso",
    "team": "OKC",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Left Ankle",
    "game": "OKC@CHA"
   },
@@ -53255,31 +53224,10 @@
    "game": "ORL@BKN"
   },
   {
-   "player": "Labaron Philon Jr.",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "DAL@PHI"
-  },
-  {
    "player": "Jabari Walker",
    "team": "PHI",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Illness",
-   "game": "DAL@PHI"
-  },
-  {
-   "player": "Jaylen Brown",
-   "team": "PHI",
-   "status": "Out",
-   "reason": "Left Hamstring",
-   "game": "DAL@PHI"
-  },
-  {
-   "player": "Dean Wade",
-   "team": "PHI",
-   "status": "Out",
-   "reason": "Hamstring",
    "game": "DAL@PHI"
   },
   {
@@ -53299,14 +53247,14 @@
   {
    "player": "Koa Peat",
    "team": "PHX",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Left Ankle",
    "game": "PHX@MIL"
   },
   {
    "player": "Collin Gillespie",
    "team": "PHX",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Right Ankle",
    "game": "PHX@MIL"
   },
@@ -53318,17 +53266,17 @@
    "game": "PHX@MIL"
   },
   {
-   "player": "Yang Hansen",
-   "team": "POR",
-   "status": "Out",
-   "reason": "Left Ankle",
-   "game": "POR@IND"
-  },
-  {
    "player": "Jrue Holiday",
    "team": "POR",
    "status": "Out",
    "reason": "Left Shoulder",
+   "game": "POR@IND"
+  },
+  {
+   "player": "Yang Hansen",
+   "team": "POR",
+   "status": "Out",
+   "reason": "Left Ankle",
    "game": "POR@IND"
   },
   {
@@ -53353,25 +53301,18 @@
    "game": "POR@IND"
   },
   {
+   "player": "Keegan Murray",
+   "team": "SAC",
+   "status": "Out",
+   "reason": "Ankle",
+   "game": "SAC@NOP"
+  },
+  {
    "player": "Ben Simmons",
    "team": "SAC",
    "status": "Out",
    "reason": "Right Achilles",
    "game": "SAC@NOP"
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "SAS",
-   "status": "Day-To-Day",
-   "reason": "Personal",
-   "game": "CHI@SAS"
-  },
-  {
-   "player": "Tobias Harris",
-   "team": "SAS",
-   "status": "Day-To-Day",
-   "reason": "Calf",
-   "game": "CHI@SAS"
   },
   {
    "player": "Jayden Quaintance",
@@ -53472,7 +53413,7 @@
    "game": "NYK@WAS"
   }
  ],
- "injuries_updated": "12/17 05:00 PM ET",
+ "injuries_updated": "12/17 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -55755,271 +55696,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-07T21:30",
-   "games": [
-    {
-     "id": "MIA@IND",
-     "matchup": "MIA @ IND",
-     "model_spread": -0.8,
-     "model_total": 230.0,
-     "dk_spread": "-2.5",
-     "dk_total": 235.5
-    },
-    {
-     "id": "CHA@TOR",
-     "matchup": "CHA @ TOR",
-     "model_spread": -5.5,
-     "model_total": 220.3,
-     "dk_spread": "-6.5",
-     "dk_total": 207.5
-    },
-    {
-     "id": "BKN@CHI",
-     "matchup": "BKN @ CHI",
-     "model_spread": -3.1,
-     "model_total": 230.7,
-     "dk_spread": "-2.5",
-     "dk_total": 229.5
-    },
-    {
-     "id": "GSW@NOP",
-     "matchup": "GSW @ NOP",
-     "model_spread": -0.2,
-     "model_total": 227.9,
-     "dk_spread": "+3.5",
-     "dk_total": 235.5
-    },
-    {
-     "id": "BOS@ATL",
-     "matchup": "BOS @ ATL",
-     "model_spread": -0.4,
-     "model_total": 221.7,
-     "dk_spread": "+3.5",
-     "dk_total": 215.5
-    },
-    {
-     "id": "SAS@MEM",
-     "matchup": "SAS @ MEM",
-     "model_spread": -1.1,
-     "model_total": 224.8,
-     "dk_spread": "+7.5",
-     "dk_total": 220.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PRA",
-     "model": 33.8,
-     "dk": 23.5,
-     "edge": 10.3
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PA",
-     "model": 29.7,
-     "dk": 20.5,
-     "edge": 9.2
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PR",
-     "model": 24.9,
-     "dk": 16.5,
-     "edge": 8.4
-    },
-    {
-     "player": "Bam Adebayo",
-     "stat": "PRA",
-     "model": 42.0,
-     "dk": 34.5,
-     "edge": 7.5
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PA",
-     "model": 37.0,
-     "dk": 29.5,
-     "edge": 7.5
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PRA",
-     "model": 36.8,
-     "dk": 29.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Tyrese Haliburton",
-     "stat": "PTS",
-     "model": 20.7,
-     "dk": 13.5,
-     "edge": 7.2
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PTS",
-     "model": 31.6,
-     "dk": 24.5,
-     "edge": 7.1
-    },
-    {
-     "player": "Davion Mitchell",
-     "stat": "PRA",
-     "model": 32.2,
-     "dk": 25.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PTS",
-     "model": 18.1,
-     "dk": 11.5,
-     "edge": 6.6
-    },
-    {
-     "player": "Davion Mitchell",
-     "stat": "PA",
-     "model": 29.1,
-     "dk": 22.5,
-     "edge": 6.6
-    },
-    {
-     "player": "Bam Adebayo",
-     "stat": "PR",
-     "model": 37.1,
-     "dk": 30.5,
-     "edge": 6.6
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PRA",
-     "model": 43.0,
-     "dk": 36.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Tre Jones",
-     "stat": "PA",
-     "model": 24.0,
-     "dk": 17.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Tre Jones",
-     "stat": "PRA",
-     "model": 26.9,
-     "dk": 20.5,
-     "edge": 6.4
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PR",
-     "model": 32.9,
-     "dk": 26.5,
-     "edge": 6.4
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PA",
-     "model": 29.8,
-     "dk": 23.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PR",
-     "model": 22.7,
-     "dk": 16.5,
-     "edge": 6.2
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PRA",
-     "model": 23.7,
-     "dk": 17.5,
-     "edge": 6.2
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PR",
-     "model": 37.6,
-     "dk": 31.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Jalen Smith",
-     "stat": "PRA",
-     "model": 31.6,
-     "dk": 25.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Tre Jones",
-     "stat": "PR",
-     "model": 20.3,
-     "dk": 14.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Coby White",
-     "stat": "PA",
-     "model": 28.2,
-     "dk": 22.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Coby White",
-     "stat": "PRA",
-     "model": 31.2,
-     "dk": 25.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Jalen Smith",
-     "stat": "PA",
-     "model": 23.2,
-     "dk": 17.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PA",
-     "model": 19.1,
-     "dk": 13.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Trey Murphy III",
-     "stat": "PRA",
-     "model": 31.1,
-     "dk": 25.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Zion Williamson",
-     "stat": "PTS",
-     "model": 26.0,
-     "dk": 20.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Bam Adebayo",
-     "stat": "PA",
-     "model": 29.9,
-     "dk": 24.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Buddy Hield",
-     "stat": "PR",
-     "model": 23.9,
-     "dk": 18.5,
-     "edge": 5.4
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-08T10:00",
    "games": [
@@ -73188,6 +72864,343 @@
      "stat": "PRA",
      "model": 33.5,
      "dk": 29.5,
+     "edge": 4.0
+    },
+    {
+     "player": "Naji Marshall",
+     "stat": "PA",
+     "model": 11.7,
+     "dk": 15.5,
+     "edge": -3.8
+    },
+    {
+     "player": "Caleb Martin",
+     "stat": "PA",
+     "model": 14.3,
+     "dk": 10.5,
+     "edge": 3.8
+    },
+    {
+     "player": "Naji Marshall",
+     "stat": "PR",
+     "model": 11.7,
+     "dk": 15.5,
+     "edge": -3.8
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-17T19:00",
+   "games": [
+    {
+     "id": "POR@IND",
+     "matchup": "POR @ IND",
+     "model_spread": -1.2,
+     "model_total": 226.0,
+     "dk_spread": "+1.5",
+     "dk_total": 227.5
+    },
+    {
+     "id": "DAL@PHI",
+     "matchup": "DAL @ PHI",
+     "model_spread": -1.3,
+     "model_total": 224.6,
+     "dk_spread": "-7.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "ATL@DEN",
+     "matchup": "ATL @ DEN",
+     "model_spread": -1.4,
+     "model_total": 228.0,
+     "dk_spread": "-4.5",
+     "dk_total": 234.5
+    },
+    {
+     "id": "OKC@CHA",
+     "matchup": "OKC @ CHA",
+     "model_spread": 0.9,
+     "model_total": 219.4,
+     "dk_spread": "+2.5",
+     "dk_total": 213.5
+    },
+    {
+     "id": "NYK@WAS",
+     "matchup": "NYK @ WAS",
+     "model_spread": 1.5,
+     "model_total": 221.6,
+     "dk_spread": "+7.5",
+     "dk_total": 219.5
+    },
+    {
+     "id": "GSW@TOR",
+     "matchup": "GSW @ TOR",
+     "model_spread": -2.6,
+     "model_total": 225.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "UTA@BOS",
+     "matchup": "UTA @ BOS",
+     "model_spread": -8.4,
+     "model_total": 221.5,
+     "dk_spread": "-13.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "ORL@BKN",
+     "matchup": "ORL @ BKN",
+     "model_spread": -0.3,
+     "model_total": 223.9,
+     "dk_spread": "+2.5",
+     "dk_total": 215.5
+    },
+    {
+     "id": "CLE@DET",
+     "matchup": "CLE @ DET",
+     "model_spread": -4.6,
+     "model_total": 225.3,
+     "dk_spread": "-1.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "LAC@MIA",
+     "matchup": "LAC @ MIA",
+     "model_spread": -5.6,
+     "model_total": 228.2,
+     "dk_spread": "-10.5",
+     "dk_total": 228.5
+    },
+    {
+     "id": "HOU@MEM",
+     "matchup": "HOU @ MEM",
+     "model_spread": -1.9,
+     "model_total": 226.2,
+     "dk_spread": "+3.5",
+     "dk_total": 222.5
+    },
+    {
+     "id": "PHX@MIL",
+     "matchup": "PHX @ MIL",
+     "model_spread": 1.3,
+     "model_total": 228.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "LAL@MIN",
+     "matchup": "LAL @ MIN",
+     "model_spread": -3.5,
+     "model_total": 226.2,
+     "dk_spread": "-1.5",
+     "dk_total": 225.5
+    },
+    {
+     "id": "SAC@NOP",
+     "matchup": "SAC @ NOP",
+     "model_spread": -4.8,
+     "model_total": 228.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "CHI@SAS",
+     "matchup": "CHI @ SAS",
+     "model_spread": -7.5,
+     "model_total": 227.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PTS",
+     "model": 18.9,
+     "dk": 12.5,
+     "edge": 6.4
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PA",
+     "model": 28.6,
+     "dk": 22.5,
+     "edge": 6.1
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PR",
+     "model": 28.5,
+     "dk": 22.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PRA",
+     "model": 25.4,
+     "dk": 19.5,
+     "edge": 5.9
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PTS",
+     "model": 22.4,
+     "dk": 16.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PR",
+     "model": 22.3,
+     "dk": 16.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Andrew Nembhard",
+     "stat": "PA",
+     "model": 15.8,
+     "dk": 21.5,
+     "edge": -5.7
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PR",
+     "model": 23.2,
+     "dk": 17.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Pascal Siakam",
+     "stat": "PRA",
+     "model": 24.9,
+     "dk": 30.5,
+     "edge": -5.6
+    },
+    {
+     "player": "Andrew Nembhard",
+     "stat": "PTS",
+     "model": 9.1,
+     "dk": 14.5,
+     "edge": -5.4
+    },
+    {
+     "player": "Pascal Siakam",
+     "stat": "PR",
+     "model": 22.1,
+     "dk": 27.5,
+     "edge": -5.4
+    },
+    {
+     "player": "LeBron James",
+     "stat": "PRA",
+     "model": 34.9,
+     "dk": 29.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Andrew Nembhard",
+     "stat": "PRA",
+     "model": 18.2,
+     "dk": 23.5,
+     "edge": -5.3
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PRA",
+     "model": 23.7,
+     "dk": 18.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PR",
+     "model": 24.7,
+     "dk": 19.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Corey Kispert",
+     "stat": "PR",
+     "model": 17.7,
+     "dk": 12.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Andrew Nembhard",
+     "stat": "PR",
+     "model": 11.4,
+     "dk": 16.5,
+     "edge": -5.1
+    },
+    {
+     "player": "Pascal Siakam",
+     "stat": "PA",
+     "model": 20.7,
+     "dk": 25.5,
+     "edge": -4.8
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PA",
+     "model": 21.3,
+     "dk": 16.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Kelly Oubre Jr.",
+     "stat": "PA",
+     "model": 19.2,
+     "dk": 14.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Scoot Henderson",
+     "stat": "PTS",
+     "model": 18.1,
+     "dk": 13.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Naji Marshall",
+     "stat": "PRA",
+     "model": 13.9,
+     "dk": 18.5,
+     "edge": -4.6
+    },
+    {
+     "player": "Pascal Siakam",
+     "stat": "PTS",
+     "model": 18.0,
+     "dk": 22.5,
+     "edge": -4.5
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PRA",
+     "model": 27.0,
+     "dk": 22.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PA",
+     "model": 39.8,
+     "dk": 35.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PA",
+     "model": 18.6,
+     "dk": 14.5,
+     "edge": 4.1
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PRA",
+     "model": 46.5,
+     "dk": 42.5,
      "edge": 4.0
     },
     {
@@ -96454,13 +96467,13 @@
     "Cleared 8+ in 12 of his last 15 games",
     "We project 10.2 PTS (DraftKings main line 10.5)"
    ],
-   "picked_at": "2026-12-17 05:00 PM ET",
+   "picked_at": "2026-12-17 07:00 PM ET",
    "open_line": 7.5,
    "open_price": -247,
    "first_picked_at": "2026-12-17 02:00 PM ET",
    "close_line": 9.5,
    "close_price": -127,
-   "close_at": "2026-12-17 05:00 PM ET",
+   "close_at": "2026-12-17 07:00 PM ET",
    "clv": {
     "line": 2.0,
     "price": -15.2,
@@ -100540,7 +100553,7 @@
     "Best price: -140 at BetMGM (DraftKings -161; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 191,
+   "candidates_considered": 188,
    "p_model": 69.9,
    "p_win_raw": 63.3,
    "p_honest": 51.6,
@@ -100674,7 +100687,7 @@
     "Best price: -134 at betPARX (DraftKings -139; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 191,
+   "candidates_considered": 188,
    "p_model": 75.3,
    "p_win_raw": 69.2,
    "p_honest": 51.9,
@@ -100811,7 +100824,7 @@
     "Best price: -125 at BetMGM (DraftKings -131; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 191,
+   "candidates_considered": 188,
    "p_model": 79.8,
    "p_win_raw": 74.6,
    "p_honest": 52.0,
@@ -100941,7 +100954,7 @@
     "Best price: -130 at ESPN BET (DraftKings -135; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 191,
+   "candidates_considered": 188,
    "p_model": 52.6,
    "p_win_raw": 55.5,
    "p_honest": 50.0,
@@ -100957,7 +100970,7 @@
  ],
  "board": {
   "date": "2026-12-17",
-  "qualified": 199,
+  "qualified": 195,
   "positive": 46,
   "top_win": 87.4,
   "trust": {
@@ -100968,7 +100981,7 @@
   },
   "brain": {
    "n": 10856,
-   "updated": "2026-12-17 05:01 PM ET",
+   "updated": "2026-12-17 07:00 PM ET",
    "active": true,
    "recent": {
     "n": 3094,
@@ -102264,10 +102277,9 @@
        "under": -119,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 21.5,
+       "model": 22.4,
        "best_over": [
         -104,
         "FanDuel"
@@ -102295,10 +102307,9 @@
        "under": -129,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 5.9,
+       "model": 6.3,
        "best_over": [
         110,
         "Hard Rock"
@@ -102326,10 +102337,9 @@
        "under": 119,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 6.0,
+       "model": 6.2,
        "best_over": [
         -143,
         "BetRivers"
@@ -102355,10 +102365,9 @@
        "under": -124,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 2.7,
+       "model": 2.9,
        "best_over": [
         -106,
         "DraftKings"
@@ -102386,10 +102395,9 @@
        "under": -107,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 27.4,
+       "model": 28.5,
        "best_over": [
         -105,
         "BetMGM"
@@ -102417,10 +102425,9 @@
        "under": -114,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 27.5,
+       "model": 28.6,
        "best_over": [
         -110,
         "BetRivers"
@@ -102449,10 +102456,9 @@
        "under": -118,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 11.9,
+       "model": 12.5,
        "best_over": [
         -103,
         "BetRivers"
@@ -102481,10 +102487,9 @@
        "under": -123,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 33.5,
+       "model": 34.9,
        "best_over": [
         -105,
         "ESPN BET"
@@ -102530,8 +102535,10 @@
        "over": -104,
        "under": -123,
        "tier": "tough",
-       "inj_out": [],
-       "model": 19.0,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 19.9,
        "best_over": [
         -104,
         "DraftKings"
@@ -102558,8 +102565,10 @@
        "over": -116,
        "under": -113,
        "tier": "mid",
-       "inj_out": [],
-       "model": 9.2,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 9.7,
        "best_over": [
         -111,
         "FanDuel"
@@ -102586,8 +102595,10 @@
        "over": 119,
        "under": -157,
        "tier": "mid",
-       "inj_out": [],
-       "model": 4.6,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 4.8,
        "best_over": [
         134,
         "FanDuel"
@@ -102614,8 +102625,10 @@
        "over": -104,
        "under": -126,
        "tier": "tough",
-       "inj_out": [],
-       "model": 28.1,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 29.6,
        "best_over": [
         -104,
         "DraftKings"
@@ -102642,8 +102655,10 @@
        "over": -118,
        "under": -112,
        "tier": "tough",
-       "inj_out": [],
-       "model": 23.6,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 24.7,
        "best_over": [
         -105,
         "BetMGM"
@@ -102671,8 +102686,10 @@
        "over": -130,
        "under": -101,
        "tier": "mid",
-       "inj_out": [],
-       "model": 13.7,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 14.5,
        "best_over": [
         -120,
         "BetMGM"
@@ -102700,8 +102717,10 @@
        "over": -113,
        "under": -117,
        "tier": "tough",
-       "inj_out": [],
-       "model": 32.7,
+       "inj_out": [
+        "Jabari Walker"
+       ],
+       "model": 34.3,
        "best_over": [
         -106,
         "FanDuel"
@@ -102861,10 +102880,9 @@
        "under": -105,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 22.0,
+       "model": 22.1,
        "best_over": [
         -122,
         "DraftKings"
@@ -102892,10 +102910,9 @@
        "under": -164,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 3.5,
+       "model": 3.6,
        "best_over": [
         126,
         "FanDuel"
@@ -102923,10 +102940,9 @@
        "under": 110,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 4.8,
+       "model": 4.9,
        "best_over": [
         -145,
         "DraftKings"
@@ -102954,8 +102970,7 @@
        "under": -181,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
        "model": 1.1,
        "best_over": [
@@ -102986,10 +103001,9 @@
        "under": -121,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 25.5,
+       "model": 25.7,
        "best_over": [
         -109,
         "DraftKings"
@@ -103018,10 +103032,9 @@
        "under": -126,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 26.8,
+       "model": 27.0,
        "best_over": [
         -105,
         "DraftKings"
@@ -103050,10 +103063,9 @@
        "under": -135,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 8.4,
+       "model": 8.5,
        "best_over": [
         108,
         "FanDuel"
@@ -103083,10 +103095,9 @@
        "under": -116,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 30.3,
+       "model": 30.6,
        "best_over": [
         -113,
         "DraftKings"
@@ -103135,10 +103146,9 @@
        "under": -121,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 12.6,
+       "model": 12.7,
        "best_over": [
         102,
         "FanDuel"
@@ -103166,10 +103176,9 @@
        "under": -138,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 5.4,
+       "model": 5.5,
        "best_over": [
         123,
         "BetRivers"
@@ -103197,10 +103206,9 @@
        "under": -152,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 5.7,
+       "model": 5.8,
        "best_over": [
         120,
         "ESPN BET"
@@ -103228,10 +103236,9 @@
        "under": -114,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 1.5,
+       "model": 1.6,
        "best_over": [
         -110,
         "BetRivers"
@@ -103260,10 +103267,9 @@
        "under": -110,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 18.0,
+       "model": 18.2,
        "best_over": [
         -105,
         "BetMGM"
@@ -103292,10 +103298,9 @@
        "under": -113,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 18.3,
+       "model": 18.5,
        "best_over": [
         -108,
         "FanDuel"
@@ -103324,10 +103329,9 @@
        "under": -116,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 11.1,
+       "model": 11.3,
        "best_over": [
         104,
         "BetRivers"
@@ -103357,10 +103361,9 @@
        "under": -127,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 23.7,
+       "model": 24.0,
        "best_over": [
         -103,
         "DraftKings"
@@ -103521,10 +103524,9 @@
        "under": -139,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 7.8,
+       "model": 7.9,
        "best_over": [
         109,
         "DraftKings"
@@ -103553,8 +103555,7 @@
        "under": -234,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
        "model": 1.5,
        "best_over": [
@@ -103586,10 +103587,9 @@
        "under": -127,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 10.4,
+       "model": 10.5,
        "best_over": [
         -104,
         "DraftKings"
@@ -103619,8 +103619,7 @@
        "under": -114,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
        "model": 9.4,
        "best_over": [
@@ -103673,10 +103672,9 @@
        "under": -113,
        "tier": "mid",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
-       "model": 7.9,
+       "model": 8.0,
        "best_over": [
         -103,
         "BetRivers"
@@ -103704,8 +103702,7 @@
        "under": -124,
        "tier": "soft",
        "inj_out": [
-        "Dean Wade",
-        "Jaylen Brown"
+        "Jabari Walker"
        ],
        "model": 2.0,
        "best_over": [
@@ -115567,7 +115564,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/17 05:00 PM ET",
+  "updated": "12/17 07:00 PM ET",
   "games": 396,
   "learn": {
    "tip_first": 0.629,
@@ -121845,7 +121842,9 @@
       "Kyrie Irving",
       "P.J. Washington"
      ],
-     "PHI": []
+     "PHI": [
+      "Jabari Walker"
+     ]
     },
     "players": [
      {
@@ -122218,17 +122217,21 @@
      }
     },
     "missing": {
-     "OKC": [],
-     "CHA": []
+     "OKC": [
+      "Alex Caruso"
+     ],
+     "CHA": [
+      "Coby White"
+     ]
     },
     "players": [
      {
       "player": "Shai Gilgeous-Alexander",
       "team": "OKC",
-      "p": 12.0,
-      "share": 25.9,
+      "p": 11.6,
+      "share": 25.0,
       "ppg": 32.0,
-      "fair": 734,
+      "fair": 763,
       "fb": 3,
       "starts": 25,
       "fb_won": 2,
@@ -122238,27 +122241,12 @@
       "jumper": false
      },
      {
-      "player": "Coby White",
-      "team": "CHA",
-      "p": 11.6,
-      "share": 21.6,
-      "ppg": 20.5,
-      "fair": 764,
-      "fb": 2,
-      "starts": 18,
-      "fb_won": 1,
-      "start_won": 9,
-      "fb_lost": 1,
-      "start_lost": 9,
-      "jumper": false
-     },
-     {
       "player": "Brandon Miller",
       "team": "CHA",
-      "p": 10.9,
-      "share": 20.4,
+      "p": 11.4,
+      "share": 21.3,
       "ppg": 17.7,
-      "fair": 813,
+      "fair": 776,
       "fb": 1,
       "starts": 23,
       "fb_won": 0,
@@ -122270,10 +122258,10 @@
      {
       "player": "Naz Reid",
       "team": "CHA",
-      "p": 10.7,
-      "share": 20.0,
+      "p": 11.2,
+      "share": 20.9,
       "ppg": 16.8,
-      "fair": 831,
+      "fair": 793,
       "fb": 1,
       "starts": 25,
       "fb_won": 0,
@@ -122285,10 +122273,10 @@
      {
       "player": "Grayson Allen",
       "team": "CHA",
-      "p": 9.6,
-      "share": 17.8,
+      "p": 10.0,
+      "share": 18.6,
       "ppg": 12.3,
-      "fair": 946,
+      "fair": 904,
       "fb": 3,
       "starts": 10,
       "fb_won": 2,
@@ -122298,12 +122286,42 @@
       "jumper": false
      },
      {
+      "player": "Grant Williams",
+      "team": "CHA",
+      "p": 9.9,
+      "share": 18.4,
+      "ppg": 12.0,
+      "fair": 913,
+      "fb": 0,
+      "starts": 1,
+      "fb_won": 0,
+      "start_won": 0,
+      "fb_lost": 0,
+      "start_lost": 1,
+      "jumper": false
+     },
+     {
+      "player": "Moussa Diabate",
+      "team": "CHA",
+      "p": 9.6,
+      "share": 17.8,
+      "ppg": 11.0,
+      "fair": 946,
+      "fb": 3,
+      "starts": 22,
+      "fb_won": 1,
+      "start_won": 9,
+      "fb_lost": 2,
+      "start_lost": 13,
+      "jumper": true
+     },
+     {
       "player": "Jared McCain",
       "team": "OKC",
-      "p": 9.3,
-      "share": 20.1,
+      "p": 9.0,
+      "share": 19.4,
       "ppg": 16.7,
-      "fair": 970,
+      "fair": 1008,
       "fb": 1,
       "starts": 16,
       "fb_won": 0,
@@ -122315,10 +122333,10 @@
      {
       "player": "Ajay Mitchell",
       "team": "OKC",
-      "p": 9.2,
-      "share": 19.8,
+      "p": 8.9,
+      "share": 19.2,
       "ppg": 16.0,
-      "fair": 987,
+      "fair": 1026,
       "fb": 1,
       "starts": 21,
       "fb_won": 1,
@@ -122328,42 +122346,27 @@
       "jumper": false
      },
      {
-      "player": "Moussa Diabate",
-      "team": "CHA",
-      "p": 9.2,
-      "share": 17.1,
-      "ppg": 11.0,
-      "fair": 990,
-      "fb": 3,
-      "starts": 22,
-      "fb_won": 1,
-      "start_won": 9,
-      "fb_lost": 2,
-      "start_lost": 13,
-      "jumper": true
-     },
-     {
-      "player": "Alex Caruso",
+      "player": "Aday Mara",
       "team": "OKC",
-      "p": 7.3,
-      "share": 15.8,
-      "ppg": 8.6,
-      "fair": 1266,
-      "fb": 0,
-      "starts": 5,
-      "fb_won": 0,
-      "start_won": 2,
-      "fb_lost": 0,
-      "start_lost": 3,
+      "p": 8.6,
+      "share": 18.6,
+      "ppg": 14.8,
+      "fair": 1060,
+      "fb": 4,
+      "starts": 8,
+      "fb_won": 3,
+      "start_won": 4,
+      "fb_lost": 1,
+      "start_lost": 4,
       "jumper": false
      },
      {
       "player": "Isaiah Hartenstein",
       "team": "OKC",
-      "p": 7.1,
-      "share": 15.4,
+      "p": 6.9,
+      "share": 14.9,
       "ppg": 8.0,
-      "fair": 1302,
+      "fair": 1352,
       "fb": 1,
       "starts": 24,
       "fb_won": 1,
@@ -123714,8 +123717,11 @@
      }
     },
     "missing": {
-     "PHX": [],
+     "PHX": [
+      "Collin Gillespie"
+     ],
      "MIL": [
+      "Jaime Jaquez Jr.",
       "Kyle Kuzma"
      ]
     },
@@ -123723,10 +123729,10 @@
      {
       "player": "Tyler Herro",
       "team": "MIL",
-      "p": 12.2,
-      "share": 22.9,
+      "p": 13.2,
+      "share": 24.7,
       "ppg": 20.2,
-      "fair": 717,
+      "fair": 657,
       "fb": 4,
       "starts": 26,
       "fb_won": 1,
@@ -123739,9 +123745,9 @@
       "player": "Devin Booker",
       "team": "PHX",
       "p": 10.9,
-      "share": 23.4,
+      "share": 23.3,
       "ppg": 25.3,
-      "fair": 821,
+      "fair": 822,
       "fb": 2,
       "starts": 26,
       "fb_won": 1,
@@ -123751,27 +123757,12 @@
       "jumper": false
      },
      {
-      "player": "Jaime Jaquez Jr.",
-      "team": "MIL",
-      "p": 10.7,
-      "share": 20.0,
-      "ppg": 14.1,
-      "fair": 835,
-      "fb": 4,
-      "starts": 19,
-      "fb_won": 2,
-      "start_won": 9,
-      "fb_lost": 2,
-      "start_lost": 10,
-      "jumper": false
-     },
-     {
       "player": "Kel'el Ware",
       "team": "MIL",
-      "p": 10.0,
-      "share": 18.7,
+      "p": 10.8,
+      "share": 20.2,
       "ppg": 11.8,
-      "fair": 901,
+      "fair": 827,
       "fb": 0,
       "starts": 9,
       "fb_won": 0,
@@ -123783,10 +123774,10 @@
      {
       "player": "Ryan Rollins",
       "team": "MIL",
-      "p": 10.0,
-      "share": 18.7,
+      "p": 10.8,
+      "share": 20.2,
       "ppg": 11.9,
-      "fair": 898,
+      "fair": 824,
       "fb": 2,
       "starts": 19,
       "fb_won": 2,
@@ -123801,7 +123792,7 @@
       "p": 9.9,
       "share": 21.3,
       "ppg": 19.9,
-      "fair": 909,
+      "fair": 910,
       "fb": 2,
       "starts": 26,
       "fb_won": 2,
@@ -123813,10 +123804,10 @@
      {
       "player": "Pete Nance",
       "team": "MIL",
-      "p": 8.9,
-      "share": 16.7,
+      "p": 9.7,
+      "share": 18.0,
       "ppg": 8.7,
-      "fair": 1019,
+      "fair": 936,
       "fb": 0,
       "starts": 3,
       "fb_won": 0,
@@ -123829,9 +123820,9 @@
       "player": "Miles Bridges",
       "team": "PHX",
       "p": 8.8,
-      "share": 18.9,
+      "share": 18.8,
       "ppg": 14.4,
-      "fair": 1040,
+      "fair": 1041,
       "fb": 3,
       "starts": 26,
       "fb_won": 3,
@@ -123841,18 +123832,33 @@
       "jumper": false
      },
      {
-      "player": "Collin Gillespie",
+      "player": "Dejounte Murray",
       "team": "PHX",
-      "p": 8.3,
+      "p": 8.4,
       "share": 18.0,
-      "ppg": 12.6,
-      "fair": 1098,
-      "fb": 1,
-      "starts": 5,
-      "fb_won": 1,
-      "start_won": 3,
+      "ppg": 12.8,
+      "fair": 1092,
+      "fb": 0,
+      "starts": 10,
+      "fb_won": 0,
+      "start_won": 2,
       "fb_lost": 0,
-      "start_lost": 2,
+      "start_lost": 8,
+      "jumper": false
+     },
+     {
+      "player": "Caris LeVert",
+      "team": "MIL",
+      "p": 7.4,
+      "share": 13.9,
+      "ppg": 4.0,
+      "fair": 1249,
+      "fb": 0,
+      "starts": 2,
+      "fb_won": 0,
+      "start_won": 2,
+      "fb_lost": 0,
+      "start_lost": 0,
       "jumper": false
      },
      {
@@ -123861,7 +123867,7 @@
       "p": 7.2,
       "share": 15.5,
       "ppg": 8.5,
-      "fair": 1285,
+      "fair": 1287,
       "fb": 1,
       "starts": 12,
       "fb_won": 1,
@@ -124090,7 +124096,9 @@
      }
     },
     "missing": {
-     "SAC": [],
+     "SAC": [
+      "Keegan Murray"
+     ],
      "NOP": []
     },
     "players": [
@@ -124112,10 +124120,10 @@
      {
       "player": "Darius Acuff Jr.",
       "team": "SAC",
-      "p": 11.3,
-      "share": 22.7,
+      "p": 11.8,
+      "share": 23.7,
       "ppg": 24.3,
-      "fair": 786,
+      "fair": 750,
       "fb": 3,
       "starts": 25,
       "fb_won": 3,
@@ -124142,16 +124150,31 @@
      {
       "player": "Zach LaVine",
       "team": "SAC",
-      "p": 10.1,
-      "share": 20.3,
+      "p": 10.5,
+      "share": 21.2,
       "ppg": 18.1,
-      "fair": 891,
+      "fair": 850,
       "fb": 1,
       "starts": 18,
       "fb_won": 1,
       "start_won": 7,
       "fb_lost": 0,
       "start_lost": 10,
+      "jumper": false
+     },
+     {
+      "player": "De'Andre Hunter",
+      "team": "SAC",
+      "p": 10.0,
+      "share": 20.2,
+      "ppg": 15.9,
+      "fair": 898,
+      "fb": 4,
+      "starts": 23,
+      "fb_won": 2,
+      "start_won": 8,
+      "fb_lost": 1,
+      "start_lost": 14,
       "jumper": false
      },
      {
@@ -124167,21 +124190,6 @@
       "start_won": 8,
       "fb_lost": 3,
       "start_lost": 20,
-      "jumper": false
-     },
-     {
-      "player": "De'Andre Hunter",
-      "team": "SAC",
-      "p": 9.6,
-      "share": 19.4,
-      "ppg": 15.9,
-      "fair": 940,
-      "fb": 4,
-      "starts": 23,
-      "fb_won": 2,
-      "start_won": 8,
-      "fb_lost": 1,
-      "start_lost": 14,
       "jumper": false
      },
      {
@@ -124202,10 +124210,10 @@
      {
       "player": "Domantas Sabonis",
       "team": "SAC",
-      "p": 8.9,
-      "share": 17.9,
+      "p": 9.3,
+      "share": 18.6,
       "ppg": 12.9,
-      "fair": 1027,
+      "fair": 981,
       "fb": 1,
       "starts": 24,
       "fb_won": 0,
@@ -124215,18 +124223,18 @@
       "jumper": true
      },
      {
-      "player": "Keegan Murray",
+      "player": "Leaky Black",
       "team": "SAC",
-      "p": 8.3,
-      "share": 16.7,
-      "ppg": 10.8,
-      "fair": 1102,
+      "p": 6.6,
+      "share": 13.3,
+      "ppg": 5.0,
+      "fair": 1411,
       "fb": 0,
-      "starts": 15,
+      "starts": 3,
       "fb_won": 0,
-      "start_won": 2,
+      "start_won": 1,
       "fb_lost": 0,
-      "start_lost": 12,
+      "start_lost": 2,
       "jumper": false
      },
      {
@@ -125927,9 +125935,9 @@
   ],
   "found": 49,
   "kinds": {
-   "News": 0,
+   "News": 4,
    "Stale line": 0,
-   "Market value": 48,
+   "Market value": 44,
    "Alt value": 1
   },
   "tracked": {
@@ -131858,14 +131866,14 @@
     "day": 6,
     "stake": 127.85,
     "to_win": 91.32,
-    "picked_at": "2026-12-17 05:00 PM ET",
+    "picked_at": "2026-12-17 07:00 PM ET",
     "why_ladder": "Highest win chance on the board at a ladder-friendly price: 59.3% to win, +1.7% expected value (best price: BetMGM -140, DraftKings -161)",
     "open_line": 1.5,
     "open_price": -135,
     "first_picked_at": "2026-12-17 10:00 AM ET",
     "close_line": 1.5,
     "close_price": -161,
-    "close_at": "2026-12-17 05:00 PM ET",
+    "close_at": "2026-12-17 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 4.2,
@@ -135995,7 +136003,7 @@
     "day": 1,
     "stake": 10.0,
     "to_win": 5.29,
-    "picked_at": "2026-12-17 05:00 PM ET",
+    "picked_at": "2026-12-17 07:00 PM ET",
     "why_ladder": "Single alt line: 74% to hit by our numbers (74% trusting only half our edge) at -189, +13.2% expected value. The most likely winner on today's alt lines at a ladder price",
     "first_picked_at": "2026-12-17 10:00 AM ET"
    },
@@ -144279,7 +144287,7 @@
   "remaining": 11925,
   "allowed_now": 107,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "10:01 AM",
@@ -144385,7 +144393,7 @@
   "history": [
    {
     "date": "2026-12-17",
-    "used": 79,
+    "used": 106,
     "limit": 250
    },
    {
@@ -144997,7 +145005,7 @@
     "actual": null,
     "units": null,
     "why": "Alt line 8+ PTS at -247: 70.1% to hit (the market's main line across 5 books implies 70.2%, half trusted) | Confidence 70.1%: the market's fair chance is 70.2% (every book's price, cut removed, sharper books counted more), -0.1 points from what 10,856 graded bets have taught it. At -247 that's -1.5% expected value | No bet on today's board has value at its best price, so this is the highest win chance anyway | Cleared 8+ in 12 of his last 15 games | We project 10.2 PTS (DraftKings main line 10.5)",
-    "picked_at": "2026-12-17 05:00 PM ET",
+    "picked_at": "2026-12-17 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 2.0,
@@ -145045,7 +145053,7 @@
     "actual": null,
     "units": null,
     "why": "Highest win chance on the board at a ladder-friendly price: 59.3% to win, +1.7% expected value (best price: BetMGM -140, DraftKings -161) | Model projects 1.1 3PM vs a line of 1.5 (-0.4, 27% edge) | Went under the line in 6 of his last 10 games (3/5 in the last 5) | Averaging 1.2 over the last 5 and 1.5 over the last 15 | Minutes steady: 34 per game over the last 5 (36 over the last 15) | Matchup vs ATL: -5.9% to his 3PM projection from their defense and pace (helps the under) | ATL ranks among the top-10 defenses for 3PM; he went under 1.5 in 5 of 9 games against that tier | Teammate injury boost: Spencer Jones out, +2.2% to his 3PM projection (extra minutes and usage) | Best price: -140 at BetMGM (DraftKings -161; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-17 05:00 PM ET",
+    "picked_at": "2026-12-17 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -145093,7 +145101,7 @@
     "actual": null,
     "units": null,
     "why": "Single alt line: 74% to hit by our numbers (74% trusting only half our edge) at -189, +13.2% expected value. The most likely winner on today's alt lines at a ladder price | Alt line 4+ AST at -189: our chance 74% vs the book's 65.4% (+13.2% expected value) | Cleared 4+ in 14 of his last 15 games | We project 5.2 AST (DraftKings main line 4.5)",
-    "picked_at": "2026-12-17 05:00 PM ET",
+    "picked_at": "2026-12-17 07:00 PM ET",
     "graded_at": null,
     "clv": null,
     "open": [
@@ -146703,8 +146711,8 @@
     "dir": "Over",
     "line": 4.5,
     "price": 115,
-    "model": 5.7,
-    "edge": 1.2,
+    "model": 5.8,
+    "edge": 1.3,
     "confidence": 79.8,
     "win_chance": 51.9,
     "price_book": "draftkings",
@@ -146719,7 +146727,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 5.7 vs DraftKings 4.5 (edge 1.2)"
+    "why": "Model 5.8 vs DraftKings 4.5 (edge 1.3)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|Cooper Flagg|PTS",
@@ -146753,39 +146761,6 @@
     "actual": null,
     "units": null,
     "why": "Model 30.6 vs DraftKings 27.5 (edge 3.1)"
-   },
-   {
-    "id": "model|2026-12-17|DAL @ PHI|LeBron James|PTS",
-    "source": "Model bet",
-    "date": "2026-12-17",
-    "game": "DAL @ PHI",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "LeBron James Over 16.5 PTS",
-    "player": "LeBron James",
-    "team": "PHI",
-    "opp": "DAL",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 16.5,
-    "price": -107,
-    "model": 21.5,
-    "edge": 5.0,
-    "confidence": 77.1,
-    "win_chance": 51.9,
-    "price_book": "draftkings",
-    "fair": 0.4852,
-    "sig": {
-     "usg_tr": -0.019,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.12
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 21.5 vs DraftKings 16.5 (edge 5.0)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|Daniel Gafford|PTS",
@@ -146901,9 +146876,9 @@
     "dir": "Over",
     "line": 22.5,
     "price": -115,
-    "model": 27.5,
-    "edge": 5.0,
-    "confidence": 73.0,
+    "model": 28.6,
+    "edge": 6.1,
+    "confidence": 78.0,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.4955,
@@ -146917,7 +146892,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 27.5 vs DraftKings 22.5 (edge 5.0)"
+    "why": "Model 28.6 vs DraftKings 22.5 (edge 6.1)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|VJ Edgecombe|PA",
@@ -146934,9 +146909,9 @@
     "dir": "Over",
     "line": 16.5,
     "price": -116,
-    "model": 18.3,
-    "edge": 1.8,
-    "confidence": 51.7,
+    "model": 18.5,
+    "edge": 2.0,
+    "confidence": 53.9,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.4929,
@@ -146950,7 +146925,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 18.3 vs DraftKings 16.5 (edge 1.8)"
+    "why": "Model 18.5 vs DraftKings 16.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|Naji Marshall|PA",
@@ -147033,9 +147008,9 @@
     "dir": "Over",
     "line": 22.5,
     "price": -123,
-    "model": 27.4,
-    "edge": 4.9,
-    "confidence": 72.2,
+    "model": 28.5,
+    "edge": 6.0,
+    "confidence": 78.0,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.5039,
@@ -147049,7 +147024,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 27.4 vs DraftKings 22.5 (edge 4.9)"
+    "why": "Model 28.5 vs DraftKings 22.5 (edge 6.0)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|Daniel Gafford|PR",
@@ -147165,9 +147140,9 @@
     "dir": "Over",
     "line": 29.5,
     "price": -107,
-    "model": 33.5,
-    "edge": 4.0,
-    "confidence": 58.3,
+    "model": 34.9,
+    "edge": 5.4,
+    "confidence": 66.9,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.4766,
@@ -147181,7 +147156,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 33.5 vs DraftKings 29.5 (edge 4.0)"
+    "why": "Model 34.9 vs DraftKings 29.5 (edge 5.4)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|Daniel Gafford|PRA",
@@ -147297,9 +147272,9 @@
     "dir": "Over",
     "line": 12.5,
     "price": -130,
-    "model": 13.7,
-    "edge": 1.2,
-    "confidence": 55.8,
+    "model": 14.5,
+    "edge": 2.0,
+    "confidence": 67.3,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "fair": 0.5212,
@@ -147313,7 +147288,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.7 vs DraftKings 12.5 (edge 1.2)"
+    "why": "Model 14.5 vs DraftKings 12.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-17|DAL @ PHI|Daniel Gafford|RA",
@@ -147363,9 +147338,9 @@
     "dir": "Over",
     "line": 9.5,
     "price": -114,
-    "model": 11.1,
-    "edge": 1.6,
-    "confidence": 65.1,
+    "model": 11.3,
+    "edge": 1.8,
+    "confidence": 68.9,
     "win_chance": 52.0,
     "price_book": "draftkings",
     "fair": 0.4869,
@@ -147379,7 +147354,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 11.1 vs DraftKings 9.5 (edge 1.6)"
+    "why": "Model 11.3 vs DraftKings 9.5 (edge 1.8)"
    },
    {
     "id": "model|2026-12-17|ATL @ DEN|Jamal Murray|AST",
@@ -148761,6 +148736,39 @@
     "actual": null,
     "units": null,
     "why": "Model 4.6 vs DraftKings 6.5 (edge -1.9)"
+   },
+   {
+    "id": "model|2026-12-17|DAL @ PHI|Joel Embiid|REB",
+    "source": "Model bet",
+    "date": "2026-12-17",
+    "game": "DAL @ PHI",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Joel Embiid Over 8.5 REB",
+    "player": "Joel Embiid",
+    "team": "PHI",
+    "opp": "DAL",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 8.5,
+    "price": -116,
+    "model": 9.7,
+    "edge": 1.2,
+    "confidence": 53.8,
+    "win_chance": 48.5,
+    "price_book": "draftkings",
+    "fair": 0.5017,
+    "sig": {
+     "usg_tr": -0.231,
+     "role": 0,
+     "ch_tr": -0.042,
+     "mt": 0.14
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 9.7 vs DraftKings 8.5 (edge 1.2)"
    },
    {
     "id": "potd|2026-12-16",
