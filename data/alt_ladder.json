@@ -14,15 +14,15 @@
    "away": "HOU",
    "side": null,
    "line": null,
-   "price": -150,
+   "price": -147,
    "reasons": [
-    "Leg 1: Isaiah Stewart 6+ PTS (-448): 90.8% to win. Alt line 6+ PTS at -448: our chance 90.8% vs the book's 81.8% (+11% expected value)",
-    "Leg 2: Tre Jones 8+ PTS (-275): 88.1% to win. Alt line 8+ PTS at -275: our chance 88.1% vs the book's 73.3% (+20.1% expected value)"
+    "Leg 1: Isaiah Stewart 6+ PTS (-471): 90.8% to win. Alt line 6+ PTS at -471: our chance 90.8% vs the book's 82.5% (+10.1% expected value)",
+    "Leg 2: Tre Jones 8+ PTS (-258): 88.6% to win. Alt line 8+ PTS at -258: our chance 88.6% vs the book's 72.1% (+22.9% expected value)"
    ],
-   "p_win": 80.0,
-   "p_model": 80.0,
-   "ev": 33.4,
-   "score": 88.1,
+   "p_win": 80.4,
+   "p_model": 80.4,
+   "ev": 35.3,
+   "score": 88.6,
    "legs": [
     {
      "type": "Prop",
@@ -34,7 +34,7 @@
      "away": "HOU",
      "side": "Over",
      "line": 5.5,
-     "price": -448,
+     "price": -471,
      "model": 10.3,
      "chart": {
       "vals": [
@@ -66,13 +66,13 @@
       ]
      },
      "reasons": [
-      "Alt line 6+ PTS at -448: our chance 90.8% vs the book's 81.8% (+11% expected value)",
+      "Alt line 6+ PTS at -471: our chance 90.8% vs the book's 82.5% (+10.1% expected value)",
       "Cleared 6+ in 14 of his last 15 games",
       "We project 10.3 PTS (DraftKings main line 9.5)"
      ],
      "p_win": 90.8,
      "p_model": 90.8,
-     "ev": 11.0,
+     "ev": 10.1,
      "score": 90.8,
      "player": "Isaiah Stewart",
      "team": "MEM",
@@ -88,8 +88,8 @@
      "away": "CHI",
      "side": "Over",
      "line": 7.5,
-     "price": -275,
-     "model": 11.5,
+     "price": -258,
+     "model": 11.6,
      "chart": {
       "vals": [
        16.0,
@@ -120,14 +120,14 @@
       ]
      },
      "reasons": [
-      "Alt line 8+ PTS at -275: our chance 88.1% vs the book's 73.3% (+20.1% expected value)",
+      "Alt line 8+ PTS at -258: our chance 88.6% vs the book's 72.1% (+22.9% expected value)",
       "Cleared 8+ in 15 of his last 15 games",
-      "We project 11.5 PTS (DraftKings main line 10.5)"
+      "We project 11.6 PTS (DraftKings main line 10.5)"
      ],
-     "p_win": 88.1,
-     "p_model": 88.1,
-     "ev": 20.1,
-     "score": 88.1,
+     "p_win": 88.6,
+     "p_model": 88.6,
+     "ev": 22.9,
+     "score": 88.6,
      "player": "Tre Jones",
      "team": "CHI",
      "stat": "PTS"
@@ -137,9 +137,10 @@
    "attempt": 8,
    "day": 2,
    "stake": 15.29,
-   "to_win": 10.19,
-   "picked_at": "2026-12-18 10:00 AM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 80% to hit by our numbers (80% trusting only half our edge) at -150. The most likely winner on today's alt lines at a ladder price"
+   "to_win": 10.4,
+   "picked_at": "2026-12-18 02:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 80% to hit by our numbers (80% trusting only half our edge) at -147. The most likely winner on today's alt lines at a ladder price",
+   "first_picked_at": "2026-12-18 10:00 AM ET"
   },
   {
    "type": "Prop",
