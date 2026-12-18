@@ -1,9 +1,107 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 18,
- "bankroll": 127.85,
+ "attempt": 19,
+ "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Egor Demin Under 2.5 REB",
+   "game": "ORL@BKN",
+   "eid": "401910137",
+   "time": "7:30 PM ET",
+   "home": "BKN",
+   "away": "ORL",
+   "side": "Under",
+   "line": 2.5,
+   "price": -175,
+   "model": 1.6,
+   "edge": -0.9,
+   "edge_pct": 36.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     3.0,
+     1.0,
+     2.0,
+     2.0,
+     1.0,
+     3.0,
+     0.0,
+     0.0,
+     4.0,
+     0.0
+    ],
+    "line": 2.5,
+    "side": "Under",
+    "label": "REB",
+    "opps": [
+     "MIL",
+     "TOR",
+     "CHA",
+     "OKC",
+     "OKC",
+     "CHI",
+     "NOP",
+     "BOS",
+     "DET",
+     "DAL"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.6 REB vs a line of 2.5 (-0.9, 36% edge)",
+    "Went under the line in 7 of his last 10 games (3/5 in the last 5)",
+    "Averaging 1.4 over the last 5 and 2.0 over the last 15",
+    "Minutes steady: 20 per game over the last 5 (22 over the last 15)",
+    "38.5 rebound chances a game over his last 10 (season 42.1); turns 5% into rebounds",
+    "Matchup vs ORL: neutral for REB (defense and pace about league average)",
+    "ORL ranks among the middle-10 defenses for REB; he went under 2.5 in 1 of 4 games against that tier",
+    "Best price: -175 at Hard Rock (DraftKings -185; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 63.7,
+   "p_model": 78.3,
+   "ev": 0.1,
+   "score": 63.7,
+   "best": null,
+   "book": "hardrockbet",
+   "dk_price": -185,
+   "p_fair": 60.9,
+   "player": "Egor Demin",
+   "team": "BKN",
+   "stat": "REB",
+   "date": "2026-12-18",
+   "attempt": 19,
+   "day": 1,
+   "stake": 10,
+   "to_win": 5.71,
+   "picked_at": "2026-12-18 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 63.7% to win, +0.1% expected value (best price: Hard Rock -175, DraftKings -185)",
+   "open_line": 2.5,
+   "open_price": -175,
+   "close_line": 2.5,
+   "close_price": -185,
+   "close_at": "2026-12-18 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 1.3,
+    "beat": true,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Nikola Jokic Under 1.5 3PM",
@@ -102,7 +200,13 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-17 09:30 PM ET"
+   "locked_at": "2026-12-17 09:30 PM ET",
+   "result": "L",
+   "actual": "2 3PM",
+   "units": -1.0,
+   "graded_at": "2026-12-18 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -4104,6 +4208,14 @@
  ],
  "attempts": [
   {
+   "attempt": 18,
+   "start": "2026-12-12",
+   "end": "2026-12-17",
+   "days": 6,
+   "peak": 127.85,
+   "result": "Busted"
+  },
+  {
    "attempt": 17,
    "start": "2026-12-11",
    "end": "2026-12-11",
@@ -4240,5 +4352,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-12"
+ "attempt_started": "2026-12-18"
 }
