@@ -2,8 +2,109 @@
  "start": 10,
  "goal": 1000,
  "attempt": 19,
- "bankroll": 10,
+ "bankroll": 16.49,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Caleb Martin Over 6.5 RA",
+   "game": "CHI@DAL",
+   "eid": "401910147",
+   "time": "8:00 PM ET",
+   "home": "DAL",
+   "away": "CHI",
+   "side": "Over",
+   "line": 6.5,
+   "price": -138,
+   "model": 9.0,
+   "edge": 2.5,
+   "edge_pct": 38.5,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     10.0,
+     8.0,
+     7.0,
+     10.0,
+     8.0,
+     7.0,
+     5.0,
+     6.0,
+     6.0,
+     6.0
+    ],
+    "line": 6.5,
+    "side": "Over",
+    "label": "RA",
+    "opps": [
+     "BOS",
+     "GSW",
+     "LAC",
+     "UTA",
+     "DEN",
+     "PHX",
+     "POR",
+     "MIL",
+     "BKN",
+     "PHI"
+    ]
+   },
+   "reasons": [
+    "Model projects 9 RA vs a line of 6.5 (+2.5, 38% edge)",
+    "Went over the line in 6 of his last 10 games (1/5 in the last 5)",
+    "Averaging 6.0 over the last 5 and 6.9 over the last 15",
+    "Minutes steady: 24 per game over the last 5 (24 over the last 15)",
+    "49.5 rebound chances a game over his last 10 (season 45.6); turns 8% into rebounds",
+    "20.0 assist chances a game over his last 10 (season 18.0); turns 17% into assists",
+    "Matchup vs CHI: +4% to his RA projection from their defense and pace (helps the over)",
+    "CHI ranks among the bottom-10 defenses for RA; he went over 6.5 in 3 of 5 games against that tier",
+    "Teammate injury boost: Kyrie Irving, P.J. Washington out, +18.4% to his RA projection (extra minutes and usage)",
+    "Game script / rest: opponent on a back-to-back +1.5% (net +1.5%)",
+    "Best price: -138 at FanDuel (DraftKings -139; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 58.0,
+   "p_model": 86.7,
+   "ev": 0.0,
+   "score": 58.0,
+   "best": null,
+   "book": "fanduel",
+   "dk_price": -139,
+   "p_fair": 54.8,
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "stat": "RA",
+   "date": "2026-12-19",
+   "attempt": 19,
+   "day": 2,
+   "stake": 16.49,
+   "to_win": 11.95,
+   "picked_at": "2026-12-19 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 58% to win, +0% expected value (best price: FanDuel -138, DraftKings -139)",
+   "open_line": 6.5,
+   "open_price": -138,
+   "close_line": 6.5,
+   "close_price": -139,
+   "close_at": "2026-12-19 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.2,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "OG Anunoby Over 1.5 AST",
@@ -99,7 +200,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-18 08:30 PM ET"
+   "locked_at": "2026-12-18 08:30 PM ET",
+   "result": "W",
+   "actual": "2 AST",
+   "units": 0.65,
+   "graded_at": "2026-12-19 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 16.49
   },
   {
    "type": "Prop",

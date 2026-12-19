@@ -1,9 +1,70 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 8,
- "bankroll": 15.29,
+ "attempt": 9,
+ "bankroll": 10.0,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Scoot Henderson 2+ REB",
+   "game": "POR@CHA",
+   "eid": "401910145",
+   "time": "6:00 PM ET",
+   "home": "CHA",
+   "away": "POR",
+   "side": "Over",
+   "line": 1.5,
+   "price": -183,
+   "model": 3.6,
+   "chart": {
+    "vals": [
+     5.0,
+     6.0,
+     5.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     3.0,
+     4.0,
+     1.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "SAS",
+     "GSW",
+     "NOP",
+     "MIN",
+     "UTA",
+     "MEM",
+     "DAL",
+     "ATL",
+     "DEN",
+     "IND"
+    ]
+   },
+   "reasons": [
+    "Alt line 2+ REB at -183: our chance 76.2% vs the book's 64.7% (+17.9% expected value)",
+    "Cleared 2+ in 11 of his last 15 games",
+    "We project 3.6 REB"
+   ],
+   "p_win": 76.2,
+   "p_model": 76.2,
+   "ev": 17.9,
+   "score": 76.2,
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "stat": "REB",
+   "date": "2026-12-19",
+   "attempt": 9,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.46,
+   "picked_at": "2026-12-19 10:00 AM ET",
+   "why_ladder": "Single alt line: 76.2% to hit by our numbers (76% trusting only half our edge) at -183, +17.9% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Isaiah Stewart 6+ PTS + Tre Jones 8+ PTS",
@@ -76,7 +137,11 @@
      "score": 90.8,
      "player": "Isaiah Stewart",
      "team": "MEM",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "L",
+     "actual": "3 PTS",
+     "units": -1.0,
+     "graded_at": "2026-12-19 10:01 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +195,11 @@
      "score": 88.6,
      "player": "Tre Jones",
      "team": "CHI",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "15 PTS",
+     "units": 0.39,
+     "graded_at": "2026-12-19 10:01 AM ET"
     }
    ],
    "date": "2026-12-18",
@@ -141,7 +210,12 @@
    "picked_at": "2026-12-18 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 80% to hit by our numbers (80% trusting only half our edge) at -147. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-18 10:00 AM ET",
-   "locked_at": "2026-12-18 08:30 PM ET"
+   "locked_at": "2026-12-18 08:30 PM ET",
+   "result": "L",
+   "actual": "Isaiah Stewart 6+ PTS: 3 PTS \u2717 \u00b7 Tre Jones 8+ PTS: 15 PTS \u2713",
+   "graded_at": "2026-12-19 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -3994,6 +4068,14 @@
  ],
  "attempts": [
   {
+   "attempt": 8,
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "days": 2,
+   "peak": 15.29,
+   "result": "Busted"
+  },
+  {
    "attempt": 7,
    "start": "2026-12-10",
    "end": "2026-12-16",
@@ -4050,5 +4132,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-17"
+ "attempt_started": "2026-12-19"
 }
