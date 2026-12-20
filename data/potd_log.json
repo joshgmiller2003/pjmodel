@@ -10,7 +10,7 @@
    "stat": "REB",
    "side": "Over",
    "line": 4.5,
-   "price": -171,
+   "price": -176,
    "p_model": 62.1,
    "alt_hit": [
     9,
@@ -62,28 +62,29 @@
      "MEM"
     ]
    },
-   "p_fair": 63.8,
-   "p_adj": 0.0,
+   "p_fair": 64.0,
+   "p_adj": -0.2,
    "learned": true,
-   "p_win": 63.9,
-   "ev": 1.3,
-   "score": 63.9,
+   "p_win": 63.8,
+   "ev": 0.1,
+   "score": 63.8,
    "reasons": [
-    "Alt line 5+ REB at -171: 63.9% to hit (the market's main line across 8 books implies 63.8%, half trusted)",
-    "Confidence 63.9%: the market's fair chance is 63.8% (every book's price, cut removed, sharper books counted more). At -171 that's +1.3% expected value",
+    "Alt line 5+ REB at -176: 63.8% to hit (the market's main line across 9 books implies 64%, half trusted)",
+    "Confidence 63.8%: the market's fair chance is 64% (every book's price, cut removed, sharper books counted more), -0.2 points from what 11,578 graded bets have taught it. At -176 that's +0.1% expected value",
     "Highest win chance on today's board among bets that aren't losing bets at their best price",
     "Cleared 5+ in 9 of his last 15 games",
     "We project 5.9 REB (DraftKings main line 5.5)"
    ],
-   "picked_at": "2026-12-20 10:00 AM ET",
+   "picked_at": "2026-12-20 02:00 PM ET",
    "open_line": 4.5,
    "open_price": -171,
+   "first_picked_at": "2026-12-20 10:00 AM ET",
    "close_line": 5.5,
-   "close_price": 109,
-   "close_at": "2026-12-20 10:00 AM ET",
+   "close_price": 104,
+   "close_at": "2026-12-20 02:00 PM ET",
    "clv": {
     "line": 1.0,
-    "price": -15.3,
+    "price": -14.1,
     "beat": true,
     "final": false
    }
