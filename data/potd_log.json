@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-20",
+   "player": "Tari Eason",
+   "team": "HOU",
+   "stat": "REB",
+   "side": "Over",
+   "line": 4.5,
+   "price": -171,
+   "p_model": 62.1,
+   "alt_hit": [
+    9,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.085,
+   "role": 0,
+   "eid": "401910150",
+   "game": "HOU@TOR",
+   "time": "3:30 PM ET",
+   "home": "TOR",
+   "away": "HOU",
+   "model": 5.9,
+   "edge": 1.4,
+   "label": "Tari Eason 5+ REB",
+   "hits": {
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     4.0,
+     4.0,
+     11.0,
+     6.0,
+     6.0,
+     4.0,
+     7.0,
+     5.0,
+     7.0
+    ],
+    "line": 4.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "PHX",
+     "PHI",
+     "LAL",
+     "TOR",
+     "PHX",
+     "LAC",
+     "CHI",
+     "NYK",
+     "MIL",
+     "MEM"
+    ]
+   },
+   "p_fair": 63.8,
+   "p_adj": 0.0,
+   "learned": true,
+   "p_win": 63.9,
+   "ev": 1.3,
+   "score": 63.9,
+   "reasons": [
+    "Alt line 5+ REB at -171: 63.9% to hit (the market's main line across 8 books implies 63.8%, half trusted)",
+    "Confidence 63.9%: the market's fair chance is 63.8% (every book's price, cut removed, sharper books counted more). At -171 that's +1.3% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 5+ in 9 of his last 15 games",
+    "We project 5.9 REB (DraftKings main line 5.5)"
+   ],
+   "picked_at": "2026-12-20 10:00 AM ET",
+   "open_line": 4.5,
+   "open_price": -171,
+   "close_line": 5.5,
+   "close_price": 109,
+   "close_at": "2026-12-20 10:00 AM ET",
+   "clv": {
+    "line": 1.0,
+    "price": -15.3,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-19",
    "player": "Nickeil Alexander-Walker",
    "team": "ATL",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-19 08:30 PM ET"
+   "locked_at": "2026-12-19 08:30 PM ET",
+   "result": "W",
+   "actual": "24 PTS",
+   "units": 0.42,
+   "graded_at": "2026-12-20 10:01 AM ET"
   },
   {
    "type": "Prop",

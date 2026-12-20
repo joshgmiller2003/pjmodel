@@ -2,8 +2,104 @@
  "start": 10,
  "goal": 1000,
  "attempt": 19,
- "bankroll": 16.49,
+ "bankroll": 30.01,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Jeremiah Fears Over 3.5 REB",
+   "game": "SAS@NOP",
+   "eid": "401910155",
+   "time": "7:00 PM ET",
+   "home": "NOP",
+   "away": "SAS",
+   "side": "Over",
+   "line": 3.5,
+   "price": -155,
+   "model": 4.2,
+   "edge": 0.7,
+   "edge_pct": 20.0,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     1.0,
+     2.0,
+     3.0,
+     7.0,
+     4.0,
+     2.0,
+     5.0,
+     1.0,
+     5.0,
+     7.0
+    ],
+    "line": 3.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "LAC",
+     "POR",
+     "SAC",
+     "LAL",
+     "GSW",
+     "BKN",
+     "SAC",
+     "LAL",
+     "NYK",
+     "SAC"
+    ]
+   },
+   "reasons": [
+    "Model projects 4.2 REB vs a line of 3.5 (+0.7, 20% edge)",
+    "Went over the line in 5 of his last 10 games (3/5 in the last 5)",
+    "Averaging 4.0 over the last 5 and 4.7 over the last 15",
+    "Minutes steady: 28 per game over the last 5 (32 over the last 15)",
+    "62.5 rebound chances a game over his last 10 (season 61.1); turns 7% into rebounds",
+    "Matchup vs SAS: +8.3% to his REB projection from their defense and pace (helps the over)",
+    "SAS ranks among the bottom-10 defenses for REB; he went over 3.5 in 9 of 11 games against that tier",
+    "Game script / rest: blowout risk (10.5-pt spread) -1.25% (net -1.2%)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 62.0,
+   "p_model": 60.5,
+   "ev": 2.0,
+   "score": 62.0,
+   "best": null,
+   "p_fair": 57.4,
+   "player": "Jeremiah Fears",
+   "team": "NOP",
+   "stat": "REB",
+   "date": "2026-12-20",
+   "attempt": 19,
+   "day": 3,
+   "stake": 30.01,
+   "to_win": 19.36,
+   "picked_at": "2026-12-20 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 62% to win, +2% expected value",
+   "open_line": 3.5,
+   "open_price": -155,
+   "close_line": 3.5,
+   "close_price": -155,
+   "close_at": "2026-12-20 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Caleb Martin Over 6.5 RA",
@@ -105,7 +201,13 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-19 08:30 PM ET"
+   "locked_at": "2026-12-19 08:30 PM ET",
+   "result": "W",
+   "actual": "8 RA",
+   "units": 0.82,
+   "graded_at": "2026-12-20 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 30.01
   },
   {
    "type": "Prop",
