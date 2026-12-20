@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "updated": "2026-12-19 07:00 PM ET",
- "count": 3875,
+ "updated": "2026-12-19 08:30 PM ET",
+ "count": 3873,
  "bets": [
   {
    "id": "potd|2026-12-19",
@@ -35,7 +35,7 @@
     "line": 4.0,
     "price": -19.2,
     "beat": true,
-    "final": false
+    "final": true
    },
    "open": [
     19.5,
@@ -83,7 +83,7 @@
     "line": 0.0,
     "price": 1.7,
     "beat": true,
-    "final": false
+    "final": true
    },
    "open": [
     6.5,
@@ -3332,39 +3332,6 @@
    "why": "Model 9.1 vs DraftKings 13.5 (edge -4.4)"
   },
   {
-   "id": "model|2026-12-19|LAL @ DEN|Matisse Thybulle|PTS",
-   "source": "Model bet",
-   "date": "2026-12-19",
-   "game": "LAL @ DEN",
-   "market": "Player Prop",
-   "type": "Prop",
-   "pick": "Matisse Thybulle Under 6.5 PTS",
-   "player": "Matisse Thybulle",
-   "team": "LAL",
-   "opp": "DEN",
-   "stat": "PTS",
-   "dir": "Under",
-   "line": 6.5,
-   "price": -125,
-   "model": 5.0,
-   "edge": -1.5,
-   "confidence": 72.7,
-   "win_chance": 49.8,
-   "price_book": "draftkings",
-   "fair": 0.5024,
-   "sig": {
-    "usg_tr": -0.132,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": -0.093
-   },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
-   "why": "Model 5.0 vs DraftKings 6.5 (edge -1.5)"
-  },
-  {
    "id": "model|2026-12-19|LAL @ DEN|Quentin Grimes|PA",
    "source": "Model bet",
    "date": "2026-12-19",
@@ -3478,9 +3445,9 @@
    "dir": "Over",
    "line": 12.5,
    "price": -125,
-   "model": 15.1,
-   "edge": 2.6,
-   "confidence": 64.9,
+   "model": 15.6,
+   "edge": 3.1,
+   "confidence": 72.1,
    "win_chance": 50.8,
    "price_book": "draftkings",
    "fair": 0.5188,
@@ -3494,40 +3461,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 15.1 vs DraftKings 12.5 (edge 2.6)"
-  },
-  {
-   "id": "model|2026-12-19|LAL @ DEN|Matisse Thybulle|PR",
-   "source": "Model bet",
-   "date": "2026-12-19",
-   "game": "LAL @ DEN",
-   "market": "Player Prop",
-   "type": "Prop",
-   "pick": "Matisse Thybulle Under 9.5 PR",
-   "player": "Matisse Thybulle",
-   "team": "LAL",
-   "opp": "DEN",
-   "stat": "PR",
-   "dir": "Under",
-   "line": 9.5,
-   "price": -123,
-   "model": 8.0,
-   "edge": -1.5,
-   "confidence": 59.6,
-   "win_chance": 49.2,
-   "price_book": "draftkings",
-   "fair": 0.5137,
-   "sig": {
-    "usg_tr": -0.132,
-    "role": 0,
-    "ch_tr": -0.077,
-    "mt": -0.093
-   },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
-   "why": "Model 8.0 vs DraftKings 9.5 (edge -1.5)"
+   "why": "Model 15.6 vs DraftKings 12.5 (edge 3.1)"
   },
   {
    "id": "model|2026-12-19|LAL @ DEN|Quentin Grimes|PRA",
@@ -3544,9 +3478,9 @@
    "dir": "Under",
    "line": 25.5,
    "price": -108,
-   "model": 21.9,
-   "edge": -3.6,
-   "confidence": 64.8,
+   "model": 22.0,
+   "edge": -3.5,
+   "confidence": 64.1,
    "win_chance": 51.7,
    "price_book": "draftkings",
    "fair": 0.5059,
@@ -3560,7 +3494,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 21.9 vs DraftKings 25.5 (edge -3.6)"
+   "why": "Model 22.0 vs DraftKings 25.5 (edge -3.5)"
   },
   {
    "id": "model|2026-12-19|LAL @ DEN|Collin Sexton|PRA",
@@ -3610,9 +3544,9 @@
    "dir": "Over",
    "line": 11.5,
    "price": -119,
-   "model": 12.9,
-   "edge": 1.4,
-   "confidence": 50.3,
+   "model": 13.7,
+   "edge": 2.2,
+   "confidence": 62.9,
    "win_chance": 50.7,
    "price_book": "draftkings",
    "fair": 0.5117,
@@ -3626,7 +3560,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 12.9 vs DraftKings 11.5 (edge 1.4)"
+   "why": "Model 13.7 vs DraftKings 11.5 (edge 2.2)"
   },
   {
    "id": "model|2026-12-19|LAL @ DEN|Walker Kessler|RA",
@@ -3643,9 +3577,9 @@
    "dir": "Over",
    "line": 13.5,
    "price": -134,
-   "model": 16.3,
-   "edge": 2.8,
-   "confidence": 66.7,
+   "model": 17.1,
+   "edge": 3.6,
+   "confidence": 74.3,
    "win_chance": 52.0,
    "price_book": "draftkings",
    "fair": 0.5357,
@@ -3659,7 +3593,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 16.3 vs DraftKings 13.5 (edge 2.8)"
+   "why": "Model 17.1 vs DraftKings 13.5 (edge 3.6)"
   },
   {
    "id": "model|2026-12-19|LAL @ DEN|Collin Sexton|RA",
