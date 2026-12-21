@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-21",
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 11.5,
+   "price": -222,
+   "p_model": 70.2,
+   "alt_hit": [
+    11,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.257,
+   "role": 1,
+   "eid": "401910161",
+   "game": "SAC@ORL",
+   "time": "7:00 PM ET",
+   "home": "ORL",
+   "away": "SAC",
+   "model": 15.7,
+   "edge": 4.2,
+   "label": "Tristan da Silva 12+ PTS",
+   "hits": {
+    "l15": [
+     11,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     22.0,
+     9.0,
+     23.0,
+     14.0,
+     5.0,
+     15.0,
+     17.0,
+     7.0,
+     12.0,
+     17.0
+    ],
+    "line": 11.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "WAS",
+     "DET",
+     "DAL",
+     "CLE",
+     "CHI",
+     "PHI",
+     "PHI",
+     "CLE",
+     "BKN",
+     "ATL"
+    ]
+   },
+   "p_fair": 69.0,
+   "p_adj": 0.4,
+   "learned": true,
+   "p_win": 69.3,
+   "ev": 0.5,
+   "score": 69.3,
+   "reasons": [
+    "Alt line 12+ PTS at -222: 69.3% to hit (the market's main line across 6 books implies 69%, half trusted)",
+    "Confidence 69.3%: the market's fair chance is 69% (every book's price, cut removed, sharper books counted more), +0.4 points from what 11,828 graded bets have taught it. At -222 that's +0.5% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 12+ in 11 of his last 15 games",
+    "We project 15.7 PTS (DraftKings main line 14.5)"
+   ],
+   "picked_at": "2026-12-21 10:00 AM ET",
+   "open_line": 11.5,
+   "open_price": -222,
+   "close_line": 14.5,
+   "close_price": -106,
+   "close_at": "2026-12-21 10:00 AM ET",
+   "clv": {
+    "line": 3.0,
+    "price": -17.5,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-20",
    "player": "Tari Eason",
    "team": "HOU",

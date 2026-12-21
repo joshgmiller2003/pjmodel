@@ -6,6 +6,101 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Moussa Diabate Under 2.5 AST",
+   "game": "PHI@CHA",
+   "eid": "401910159",
+   "time": "7:00 PM ET",
+   "home": "CHA",
+   "away": "PHI",
+   "side": "Under",
+   "line": 2.5,
+   "price": -180,
+   "model": 2.0,
+   "edge": -0.5,
+   "edge_pct": 20.0,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     6.0,
+     3.0,
+     2.0,
+     3.0,
+     1.0,
+     2.0,
+     0.0,
+     0.0,
+     4.0
+    ],
+    "line": 2.5,
+    "side": "Under",
+    "label": "AST",
+    "opps": [
+     "CHI",
+     "WAS",
+     "BOS",
+     "TOR",
+     "NYK",
+     "WAS",
+     "TOR",
+     "LAC",
+     "OKC",
+     "POR"
+    ]
+   },
+   "reasons": [
+    "Model projects 2 AST vs a line of 2.5 (-0.5, 20% edge)",
+    "Went under the line in 6 of his last 10 games (4/5 in the last 5)",
+    "Averaging 1.4 over the last 5 and 2.3 over the last 15",
+    "Minutes steady: 27 per game over the last 5 (31 over the last 15)",
+    "20.2 assist chances a game over his last 10 (season 19.8); turns 11% into assists",
+    "Matchup vs PHI: neutral for AST (defense and pace about league average)",
+    "PHI ranks among the middle-10 defenses for AST; he went under 2.5 in 5 of 9 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 64.6,
+   "p_model": 67.7,
+   "ev": 0.5,
+   "score": 64.6,
+   "best": null,
+   "p_fair": 60.7,
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "stat": "AST",
+   "date": "2026-12-21",
+   "attempt": 20,
+   "day": 1,
+   "stake": 10,
+   "to_win": 5.56,
+   "picked_at": "2026-12-21 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 64.6% to win, +0.5% expected value",
+   "open_line": 2.5,
+   "open_price": -180,
+   "close_line": 2.5,
+   "close_price": -180,
+   "close_at": "2026-12-21 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Jeremiah Fears Over 3.5 REB",
    "game": "SAS@NOP",
    "eid": "401910155",
@@ -4581,5 +4676,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": null
+ "attempt_started": "2026-12-21"
 }
