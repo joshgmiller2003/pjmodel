@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-22",
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 14.5,
+   "price": -219,
+   "p_model": 68.5,
+   "alt_hit": [
+    13,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.139,
+   "role": 0,
+   "eid": "401910169",
+   "game": "TOR@WAS",
+   "time": "7:00 PM ET",
+   "home": "WAS",
+   "away": "TOR",
+   "model": 16.9,
+   "edge": 2.4,
+   "label": "AJ Dybantsa 15+ PTS",
+   "hits": {
+    "l15": [
+     13,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     16.0,
+     17.0,
+     25.0,
+     22.0,
+     16.0,
+     12.0,
+     15.0,
+     19.0,
+     18.0,
+     10.0
+    ],
+    "line": 14.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "ORL",
+     "CHA",
+     "MIA",
+     "NYK",
+     "IND",
+     "CHA",
+     "BOS",
+     "BOS",
+     "NYK",
+     "BKN"
+    ]
+   },
+   "p_fair": 71.2,
+   "p_adj": -0.1,
+   "learned": true,
+   "p_win": 71.1,
+   "ev": 3.6,
+   "score": 71.1,
+   "reasons": [
+    "Alt line 15+ PTS at -219: 71.1% to hit (the market's main line across 7 books implies 71.2%, half trusted)",
+    "Confidence 71.1%: the market's fair chance is 71.2% (every book's price, cut removed, sharper books counted more), -0.1 points from what 12,006 graded bets have taught it. At -219 that's +3.6% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 15+ in 13 of his last 15 games",
+    "We project 16.9 PTS (DraftKings main line 17.5)"
+   ],
+   "picked_at": "2026-12-22 10:01 AM ET",
+   "open_line": 14.5,
+   "open_price": -219,
+   "close_line": 17.5,
+   "close_price": -104,
+   "close_at": "2026-12-22 10:01 AM ET",
+   "clv": {
+    "line": 3.0,
+    "price": -17.7,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-21",
    "player": "Tristan da Silva",
    "team": "ORL",

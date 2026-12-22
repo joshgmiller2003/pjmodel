@@ -1,9 +1,146 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 10,
+ "attempt": 11,
  "bankroll": 10.0,
  "steps": [
+  {
+   "type": "Parlay",
+   "label": "Trae Young 12+ PTS + Jared McCain 12+ PTS",
+   "game": "TOR@WAS / DET@OKC",
+   "eid": "401910169",
+   "time": "7:00 PM ET",
+   "home": "WAS",
+   "away": "TOR",
+   "side": null,
+   "line": null,
+   "price": -185,
+   "reasons": [
+    "Leg 1: Trae Young 12+ PTS (-501): 85.4% to win. Alt line 12+ PTS at -501: our chance 85.4% vs the book's 83.4% (+2.5% expected value)",
+    "Leg 2: Jared McCain 12+ PTS (-353): 81.7% to win. Alt line 12+ PTS at -353: our chance 81.7% vs the book's 77.9% (+4.9% expected value)"
+   ],
+   "p_win": 69.8,
+   "p_model": 69.8,
+   "ev": 7.4,
+   "score": 81.7,
+   "legs": [
+    {
+     "type": "Prop",
+     "label": "Trae Young 12+ PTS",
+     "game": "TOR@WAS",
+     "eid": "401910169",
+     "time": "7:00 PM ET",
+     "home": "WAS",
+     "away": "TOR",
+     "side": "Over",
+     "line": 11.5,
+     "price": -501,
+     "model": 18.4,
+     "chart": {
+      "vals": [
+       19.0,
+       26.0,
+       12.0,
+       15.0,
+       26.0,
+       16.0,
+       17.0,
+       17.0,
+       13.0,
+       21.0
+      ],
+      "line": 11.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "ORL",
+       "CHA",
+       "MIA",
+       "NYK",
+       "IND",
+       "CHA",
+       "BOS",
+       "BOS",
+       "NYK",
+       "BKN"
+      ]
+     },
+     "reasons": [
+      "Alt line 12+ PTS at -501: our chance 85.4% vs the book's 83.4% (+2.5% expected value)",
+      "Cleared 12+ in 13 of his last 15 games",
+      "We project 18.4 PTS (DraftKings main line 17.5)"
+     ],
+     "p_win": 85.4,
+     "p_model": 85.4,
+     "ev": 2.5,
+     "score": 85.4,
+     "player": "Trae Young",
+     "team": "WAS",
+     "stat": "PTS"
+    },
+    {
+     "type": "Prop",
+     "label": "Jared McCain 12+ PTS",
+     "game": "DET@OKC",
+     "eid": "401910170",
+     "time": "8:00 PM ET",
+     "home": "OKC",
+     "away": "DET",
+     "side": "Over",
+     "line": 11.5,
+     "price": -353,
+     "model": 17.9,
+     "chart": {
+      "vals": [
+       9.0,
+       9.0,
+       20.0,
+       12.0,
+       21.0,
+       20.0,
+       17.0,
+       16.0,
+       23.0,
+       25.0
+      ],
+      "line": 11.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "MIN",
+       "MIL",
+       "BKN",
+       "BKN",
+       "LAL",
+       "PHX",
+       "TOR",
+       "SAC",
+       "CHA",
+       "ATL"
+      ]
+     },
+     "reasons": [
+      "Alt line 12+ PTS at -353: our chance 81.7% vs the book's 77.9% (+4.9% expected value)",
+      "Cleared 12+ in 13 of his last 15 games",
+      "We project 17.9 PTS (DraftKings main line 15.5)"
+     ],
+     "p_win": 81.7,
+     "p_model": 81.7,
+     "ev": 4.9,
+     "score": 81.7,
+     "player": "Jared McCain",
+     "team": "OKC",
+     "stat": "PTS"
+    }
+   ],
+   "date": "2026-12-22",
+   "attempt": 11,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.41,
+   "picked_at": "2026-12-22 10:01 AM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 70% to hit by our numbers (70% trusting only half our edge) at -185. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Desmond Bane 15+ PTS + Austin Reaves 18+ PTS",
@@ -134,7 +271,11 @@
      "score": 81.9,
      "player": "Austin Reaves",
      "team": "LAL",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "L",
+     "actual": "16 PTS",
+     "units": -1.0,
+     "graded_at": "2026-12-22 10:01 AM ET"
     }
    ],
    "date": "2026-12-21",
@@ -145,7 +286,12 @@
    "picked_at": "2026-12-21 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 66% to hit by our numbers (66% trusting only half our edge) at -185. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-21 02:00 PM ET",
-   "locked_at": "2026-12-21 08:30 PM ET"
+   "locked_at": "2026-12-21 08:30 PM ET",
+   "result": "L",
+   "actual": "Desmond Bane 15+ PTS: 30 PTS \u2713 \u00b7 Austin Reaves 18+ PTS: 16 PTS \u2717",
+   "graded_at": "2026-12-22 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -4288,6 +4434,14 @@
  ],
  "attempts": [
   {
+   "attempt": 10,
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "days": 1,
+   "peak": 10.0,
+   "result": "Busted"
+  },
+  {
    "attempt": 9,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -4360,5 +4514,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-21"
+ "attempt_started": "2026-12-22"
 }

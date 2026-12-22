@@ -1,9 +1,104 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 20,
+ "attempt": 21,
  "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Kevin Huerter Over 2.5 REB",
+   "game": "DET@OKC",
+   "eid": "401910170",
+   "time": "8:00 PM ET",
+   "home": "OKC",
+   "away": "DET",
+   "side": "Over",
+   "line": 2.5,
+   "price": -150,
+   "model": 2.9,
+   "edge": 0.4,
+   "edge_pct": 16.0,
+   "hits": {
+    "l5": [
+     1,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     2.0,
+     8.0,
+     4.0,
+     7.0,
+     1.0,
+     1.0,
+     3.0,
+     2.0,
+     2.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "MIL",
+     "ORL",
+     "MEM",
+     "BOS",
+     "PHI",
+     "IND",
+     "BKN",
+     "PHX",
+     "CLE",
+     "BOS"
+    ]
+   },
+   "reasons": [
+    "Model projects 2.9 REB vs a line of 2.5 (+0.4, 16% edge)",
+    "Went over the line in 4 of his last 10 games (1/5 in the last 5)",
+    "Averaging 1.8 over the last 5 and 3.5 over the last 15",
+    "Minutes steady: 26 per game over the last 5 (29 over the last 15)",
+    "51.8 rebound chances a game over his last 10 (season 53.4); turns 6% into rebounds",
+    "Matchup vs OKC: -3% to his REB projection from their defense and pace (works against the over)",
+    "OKC ranks among the top-10 defenses for REB; he went over 2.5 in 2 of 3 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 60.5,
+   "p_model": 55.4,
+   "ev": 0.8,
+   "score": 60.5,
+   "best": null,
+   "p_fair": 56.4,
+   "player": "Kevin Huerter",
+   "team": "DET",
+   "stat": "REB",
+   "date": "2026-12-22",
+   "attempt": 21,
+   "day": 1,
+   "stake": 10,
+   "to_win": 6.67,
+   "picked_at": "2026-12-22 10:01 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 60.5% to win, +0.8% expected value",
+   "open_line": 2.5,
+   "open_price": -150,
+   "close_line": 2.5,
+   "close_price": -150,
+   "close_at": "2026-12-22 10:01 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Moussa Diabate Under 2.5 AST",
@@ -102,7 +197,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-21 08:30 PM ET"
+   "locked_at": "2026-12-21 08:30 PM ET",
+   "result": "L",
+   "actual": "4 AST",
+   "units": -1.0,
+   "graded_at": "2026-12-22 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -4529,6 +4630,14 @@
  ],
  "attempts": [
   {
+   "attempt": 20,
+   "start": "2026-12-21",
+   "end": "2026-12-21",
+   "days": 1,
+   "peak": 10,
+   "result": "Busted"
+  },
+  {
    "attempt": 19,
    "start": "2026-12-18",
    "end": "2026-12-20",
@@ -4681,5 +4790,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-21"
+ "attempt_started": "2026-12-22"
 }
