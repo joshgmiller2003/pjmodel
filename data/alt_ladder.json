@@ -14,14 +14,14 @@
    "away": "TOR",
    "side": null,
    "line": null,
-   "price": -185,
+   "price": -168,
    "reasons": [
     "Leg 1: Trae Young 12+ PTS (-501): 85.4% to win. Alt line 12+ PTS at -501: our chance 85.4% vs the book's 83.4% (+2.5% expected value)",
     "Leg 2: Jared McCain 12+ PTS (-353): 81.7% to win. Alt line 12+ PTS at -353: our chance 81.7% vs the book's 77.9% (+4.9% expected value)"
    ],
-   "p_win": 69.8,
-   "p_model": 69.8,
-   "ev": 7.4,
+   "p_win": 68.0,
+   "p_model": 68.0,
+   "ev": 8.5,
    "score": 81.7,
    "legs": [
     {
@@ -34,8 +34,8 @@
      "away": "TOR",
      "side": "Over",
      "line": 11.5,
-     "price": -501,
-     "model": 18.4,
+     "price": -438,
+     "model": 17.9,
      "chart": {
       "vals": [
        19.0,
@@ -66,14 +66,14 @@
       ]
      },
      "reasons": [
-      "Alt line 12+ PTS at -501: our chance 85.4% vs the book's 83.4% (+2.5% expected value)",
+      "Alt line 12+ PTS at -438: our chance 83.2% vs the book's 81.4% (+2.2% expected value)",
       "Cleared 12+ in 13 of his last 15 games",
-      "We project 18.4 PTS (DraftKings main line 17.5)"
+      "We project 17.9 PTS (DraftKings main line 16.5)"
      ],
-     "p_win": 85.4,
-     "p_model": 85.4,
-     "ev": 2.5,
-     "score": 85.4,
+     "p_win": 83.2,
+     "p_model": 83.2,
+     "ev": 2.2,
+     "score": 83.2,
      "player": "Trae Young",
      "team": "WAS",
      "stat": "PTS"
@@ -88,7 +88,7 @@
      "away": "DET",
      "side": "Over",
      "line": 11.5,
-     "price": -353,
+     "price": -334,
      "model": 17.9,
      "chart": {
       "vals": [
@@ -120,13 +120,13 @@
       ]
      },
      "reasons": [
-      "Alt line 12+ PTS at -353: our chance 81.7% vs the book's 77.9% (+4.9% expected value)",
+      "Alt line 12+ PTS at -334: our chance 81.7% vs the book's 77% (+6.2% expected value)",
       "Cleared 12+ in 13 of his last 15 games",
       "We project 17.9 PTS (DraftKings main line 15.5)"
      ],
      "p_win": 81.7,
      "p_model": 81.7,
-     "ev": 4.9,
+     "ev": 6.2,
      "score": 81.7,
      "player": "Jared McCain",
      "team": "OKC",
@@ -137,9 +137,10 @@
    "attempt": 11,
    "day": 1,
    "stake": 10.0,
-   "to_win": 5.41,
-   "picked_at": "2026-12-22 10:01 AM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 70% to hit by our numbers (70% trusting only half our edge) at -185. The most likely winner on today's alt lines at a ladder price"
+   "to_win": 5.95,
+   "picked_at": "2026-12-22 02:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 70% to hit by our numbers (70% trusting only half our edge) at -185. The most likely winner on today's alt lines at a ladder price",
+   "first_picked_at": "2026-12-22 10:01 AM ET"
   },
   {
    "type": "Parlay",
