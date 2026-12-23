@@ -2,8 +2,104 @@
  "start": 10,
  "goal": 1000,
  "attempt": 21,
- "bankroll": 10,
+ "bankroll": 15.88,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Sidy Cissoko Under 3.5 REB",
+   "game": "POR@BOS",
+   "eid": "401910175",
+   "time": "7:30 PM ET",
+   "home": "BOS",
+   "away": "POR",
+   "side": "Under",
+   "line": 3.5,
+   "price": -144,
+   "model": 3.2,
+   "edge": -0.3,
+   "edge_pct": 8.6,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     4,
+     10
+    ],
+    "l15": [
+     6,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     6.0,
+     3.0,
+     4.0,
+     4.0,
+     2.0,
+     7.0,
+     5.0,
+     4.0,
+     2.0,
+     1.0
+    ],
+    "line": 3.5,
+    "side": "Under",
+    "label": "REB",
+    "opps": [
+     "NOP",
+     "MIN",
+     "UTA",
+     "MEM",
+     "DAL",
+     "ATL",
+     "DEN",
+     "IND",
+     "CHA",
+     "BKN"
+    ]
+   },
+   "reasons": [
+    "Model projects 3.2 REB vs a line of 3.5 (-0.3, 9% edge)",
+    "Went under the line in 4 of his last 10 games (2/5 in the last 5)",
+    "Averaging 3.8 over the last 5 and 3.7 over the last 15",
+    "Minutes steady: 24 per game over the last 5 (26 over the last 15)",
+    "Moved to the bench last game: projected 23 minutes (was averaging 24)",
+    "54.9 rebound chances a game over his last 10 (season 53.0); turns 7% into rebounds",
+    "Matchup vs BOS: neutral for REB (defense and pace about league average)",
+    "BOS ranks among the middle-10 defenses for REB; he went under 3.5 in 5 of 9 games against that tier",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 61.3,
+   "p_model": 60.3,
+   "ev": 3.9,
+   "score": 61.3,
+   "best": null,
+   "p_fair": 56.4,
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "REB",
+   "date": "2026-12-23",
+   "attempt": 21,
+   "day": 2,
+   "stake": 15.88,
+   "to_win": 11.03,
+   "picked_at": "2026-12-23 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 61.3% to win, +3.9% expected value",
+   "open_line": 3.5,
+   "open_price": -144,
+   "close_line": 3.5,
+   "close_price": -144,
+   "close_at": "2026-12-23 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Kevin Huerter Over 2.5 REB",
@@ -102,7 +198,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-22 08:30 PM ET"
+   "locked_at": "2026-12-22 08:30 PM ET",
+   "result": "W",
+   "actual": "3 REB",
+   "units": 0.59,
+   "graded_at": "2026-12-23 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 15.88
   },
   {
    "type": "Prop",

@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-23",
+   "player": "Walker Kessler",
+   "team": "LAL",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 9.5,
+   "price": -235,
+   "p_model": 69.1,
+   "alt_hit": [
+    13,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.003,
+   "role": 0,
+   "eid": "401910184",
+   "game": "DEN@LAL",
+   "time": "10:00 PM ET",
+   "home": "LAL",
+   "away": "DEN",
+   "model": 11.2,
+   "edge": 1.7,
+   "label": "Walker Kessler 10+ PTS",
+   "hits": {
+    "l15": [
+     13,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     11.0,
+     10.0,
+     11.0,
+     6.0,
+     12.0,
+     10.0,
+     7.0,
+     12.0,
+     12.0,
+     17.0
+    ],
+    "line": 9.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "MEM",
+     "HOU",
+     "NOP",
+     "OKC",
+     "UTA",
+     "NOP",
+     "MIN",
+     "MIN",
+     "DEN",
+     "IND"
+    ]
+   },
+   "p_fair": 73.7,
+   "p_adj": -0.3,
+   "learned": true,
+   "p_win": 73.3,
+   "ev": 4.5,
+   "score": 73.3,
+   "reasons": [
+    "Alt line 10+ PTS at -235: 73.3% to hit (the market's main line across 7 books implies 73.7%, half trusted)",
+    "Confidence 73.3%: the market's fair chance is 73.7% (every book's price, cut removed, sharper books counted more), -0.3 points from what 12,216 graded bets have taught it. At -235 that's +4.5% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 10+ in 13 of his last 15 games",
+    "We project 11.2 PTS (DraftKings main line 11.5)"
+   ],
+   "picked_at": "2026-12-23 10:00 AM ET",
+   "open_line": 9.5,
+   "open_price": -235,
+   "close_line": 11.5,
+   "close_price": -123,
+   "close_at": "2026-12-23 10:00 AM ET",
+   "clv": {
+    "line": 2.0,
+    "price": -15.0,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-22",
    "player": "AJ Dybantsa",
    "team": "WAS",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-22 08:30 PM ET"
+   "locked_at": "2026-12-22 08:30 PM ET",
+   "result": "W",
+   "actual": "23 PTS",
+   "units": 0.46,
+   "graded_at": "2026-12-23 10:01 AM ET"
   },
   {
    "type": "Prop",
