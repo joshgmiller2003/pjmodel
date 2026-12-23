@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:01:07Z",
+ "generated_at": "2026-12-23T00:00:47Z",
  "season": "2026-27",
  "games": [
   {
@@ -135,19 +135,19 @@
     "ml_away": 0.36
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-2.5",
+    "total": 206.5,
+    "ml_away": "+121",
+    "ml_home": "-143"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 1.9,
+   "total_edge": 10.9,
+   "note": "Model ORL -4.4, total 217.4; leans ORL vs the market spread."
   },
   {
    "id": "CLE@WAS",
@@ -189,19 +189,19 @@
     "ml_away": 0.34
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-9.5",
+    "total": 217.5,
+    "ml_away": "+324",
+    "ml_home": "-413"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -4.6,
+   "total_edge": 3.8,
+   "note": "Model BOS -4.9, total 221.3; leans POR vs the market spread."
   },
   {
    "id": "SAS@BKN",
@@ -216,19 +216,19 @@
     "ml_away": 0.6
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+11.5",
+    "total": 216.5,
+    "ml_away": "-569",
+    "ml_home": "+426"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 8.3,
+   "total_edge": 7.1,
+   "note": "Model BKN +3.2, total 223.6; leans BKN vs the market spread."
   },
   {
    "id": "CHI@MIA",
@@ -409,19 +409,19 @@
     "ml_away": 0.43
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-2.5",
+    "total": 225.5,
+    "ml_away": "+119",
+    "ml_home": "-142"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -0.5,
+   "total_edge": 1.2,
+   "note": "Model PHX -2, total 226.7; leans IND vs the market spread."
   },
   {
    "id": "DEN@LAL",
@@ -436,19 +436,19 @@
     "ml_away": 0.36
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-4.5",
+    "total": 235.5,
+    "ml_away": "+142",
+    "ml_home": "-169"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -0.2,
+   "total_edge": -6.7,
+   "note": "Model and market are close; no strong spread lean."
   },
   {
    "id": "DAL@SAC",
@@ -682,11 +682,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "AST",
-   "model": 9.7,
-   "base": 10.0,
+   "model": 10.3,
+   "base": 10.6,
    "matchup": 7.7,
-   "injury": 12.6,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -751,7 +752,7 @@
      -138
     ]
    },
-   "model_classic": 10.3,
+   "model_classic": 11.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -862,7 +863,7 @@
    "conf": 70.7,
    "win_raw": 63.8,
    "win_chance": 51.7,
-   "edge": 2.2,
+   "edge": 2.8,
    "side": "Over",
    "sig": {
     "usg_tr": 0.113,
@@ -892,11 +893,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "AST",
-   "model": 7.5,
-   "base": 7.7,
+   "model": 8.2,
+   "base": 8.4,
    "matchup": 8.6,
-   "injury": 9.5,
+   "injury": 19.8,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -961,7 +963,7 @@
      -115
     ]
    },
-   "model_classic": 6.5,
+   "model_classic": 7.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -1089,10 +1091,10 @@
      15
     ]
    },
-   "conf": 48.8,
+   "conf": 66.1,
    "win_raw": 50.7,
    "win_chance": 49.1,
-   "edge": 1.0,
+   "edge": 1.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.234,
@@ -1122,11 +1124,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "AST",
-   "model": 5.0,
-   "base": 5.0,
+   "model": 5.1,
+   "base": 5.1,
    "matchup": 1.1,
-   "injury": 13.7,
+   "injury": 14.4,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -1319,10 +1322,10 @@
      15
     ]
    },
-   "conf": 50.3,
+   "conf": 54.2,
    "win_raw": 57.6,
    "win_chance": 51.4,
-   "edge": 0.5,
+   "edge": 0.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.035,
@@ -1796,11 +1799,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "AST",
-   "model": 2.6,
-   "base": 2.6,
+   "model": 2.7,
+   "base": 2.7,
    "matchup": -0.3,
-   "injury": 18.6,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -1927,10 +1931,10 @@
      15
     ]
    },
-   "conf": 25.5,
+   "conf": 32.7,
    "win_raw": 42.3,
    "win_chance": 48.5,
-   "edge": 0.1,
+   "edge": 0.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.053,
@@ -2488,11 +2492,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PTS",
-   "model": 21.9,
-   "base": 22.4,
+   "model": 22.2,
+   "base": 22.7,
    "matchup": 6.1,
-   "injury": 14.9,
+   "injury": 16.7,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -2553,7 +2558,7 @@
      -122
     ]
    },
-   "model_classic": 21.9,
+   "model_classic": 22.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -2681,10 +2686,10 @@
      15
     ]
    },
-   "conf": 54.3,
+   "conf": 51.9,
    "win_raw": 64.5,
    "win_chance": 51.7,
-   "edge": -0.6,
+   "edge": -0.3,
    "side": "Under",
    "sig": {
     "usg_tr": -0.035,
@@ -2714,11 +2719,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PTS",
-   "model": 18.5,
-   "base": 18.5,
+   "model": 19.5,
+   "base": 19.5,
    "matchup": -2.4,
-   "injury": 13.9,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -2763,7 +2769,7 @@
      -110
     ]
    },
-   "model_classic": 18.1,
+   "model_classic": 19.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -2831,23 +2837,23 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     8,
+     2,
      10
     ],
     "l15": [
-     12,
+     3,
      15
     ]
    },
-   "conf": 44.0,
-   "win_raw": 62.0,
-   "win_chance": 51.6,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 20.7,
+   "win_raw": 38.0,
+   "win_chance": 48.4,
+   "edge": 1.0,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.113,
     "role": 0,
@@ -2857,15 +2863,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     11,
+     2,
      13
     ],
     "mid": [
-     3,
+     4,
      7
     ],
     "soft": [
-     4,
+     1,
      5
     ]
    }
@@ -3409,8 +3415,9 @@
    "model": 15.3,
    "base": 15.3,
    "matchup": 3.5,
-   "injury": 19.8,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -3431,7 +3438,7 @@
      -125
     ]
    },
-   "model_classic": 15.4,
+   "model_classic": 15.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -3511,168 +3518,6 @@
     "soft": [
      5,
      13
-    ]
-   }
-  },
-  {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "opp": "WAS",
-   "game": "TOR@WAS",
-   "stat": "PTS",
-   "model": 16.1,
-   "base": 16.2,
-   "matchup": 9.2,
-   "injury": 14.4,
-   "inj_out": [
-    "Scottie Barnes"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 20% over the last 5 (19% over the last 10)",
-   "trk_notes": [
-    "53.9 rebound chances a game over his last 10 (season 49.8); turns 15% into rebounds",
-    "20.2 assist chances a game over his last 10 (season 19.1); turns 10% into assists"
-   ],
-   "p_over": 0.806,
-   "dk": 11.5,
-   "over": -107,
-   "under": -119,
-   "best_over": [
-    102,
-    "fanduel"
-   ],
-   "books": {
-    "fanduel": [
-     102,
-     -130
-    ],
-    "williamhill_us": [
-     -105,
-     -127
-    ],
-    "betrivers": [
-     -109,
-     -124
-    ],
-    "betparx": [
-     -109,
-     -124
-    ],
-    "ballybet": [
-     -109,
-     null
-    ],
-    "draftkings": [
-     -107,
-     -119
-    ]
-   },
-   "model_classic": 15.6,
-   "mkt_hist": [
-    {
-     "t": "10:01 AM",
-     "line": 10.5,
-     "over": -123,
-     "under": -103,
-     "fair": 0.5281,
-     "n": 2,
-     "books": {
-      "fanatics": [
-       -135,
-       100
-      ],
-      "draftkings": [
-       -123,
-       -103
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 11.5,
-     "over": -108,
-     "under": -118,
-     "fair": 0.4816,
-     "n": 7
-    },
-    {
-     "t": "5:00 PM",
-     "line": 11.5,
-     "over": -107,
-     "under": -119,
-     "fair": 0.4806,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       102,
-       -130
-      ],
-      "williamhill_us": [
-       -105,
-       -127
-      ],
-      "betrivers": [
-       -109,
-       -124
-      ],
-      "betparx": [
-       -109,
-       -124
-      ],
-      "ballybet": [
-       -109,
-       null
-      ],
-      "draftkings": [
-       -107,
-       -119
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "Scottie Barnes"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     5,
-     10
-    ],
-    "l15": [
-     6,
-     15
-    ]
-   },
-   "conf": 69.8,
-   "win_raw": 64.4,
-   "win_chance": 51.7,
-   "edge": 4.6,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.151,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": -0.12
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     2,
-     9
-    ],
-    "mid": [
-     4,
-     9
-    ],
-    "soft": [
-     3,
-     7
     ]
    }
   },
@@ -3888,11 +3733,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PTS",
-   "model": 10.1,
-   "base": 9.9,
+   "model": 10.9,
+   "base": 10.7,
    "matchup": -2.1,
-   "injury": 11.0,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -3953,7 +3799,7 @@
      -125
     ]
    },
-   "model_classic": 9.3,
+   "model_classic": 10.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -4077,10 +3923,10 @@
      15
     ]
    },
-   "conf": 30.6,
+   "conf": 45.8,
    "win_raw": 48.4,
    "win_chance": 52.0,
-   "edge": 0.6,
+   "edge": 1.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.234,
@@ -4113,8 +3959,9 @@
    "model": 8.9,
    "base": 8.9,
    "matchup": 6.9,
-   "injury": 19.9,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -4167,7 +4014,7 @@
      104
     ]
    },
-   "model_classic": 9.4,
+   "model_classic": 9.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -4321,6 +4168,7 @@
    "matchup": 5.2,
    "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -4950,11 +4798,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PA",
-   "model": 26.9,
-   "base": 27.4,
+   "model": 27.3,
+   "base": 27.8,
    "matchup": 5.1,
-   "injury": 14.7,
+   "injury": 16.2,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -5003,7 +4852,7 @@
      -110
     ]
    },
-   "model_classic": 27.1,
+   "model_classic": 27.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -5083,10 +4932,10 @@
      15
     ]
    },
-   "conf": 12.8,
+   "conf": 15.5,
    "win_raw": 44.8,
    "win_chance": 49.9,
-   "edge": 0.4,
+   "edge": 0.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.035,
@@ -5116,11 +4965,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PA",
-   "model": 28.2,
-   "base": 28.5,
+   "model": 29.8,
+   "base": 30.1,
    "matchup": 1.0,
-   "injury": 13.4,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -5161,7 +5011,7 @@
      -121
     ]
    },
-   "model_classic": 28.5,
+   "model_classic": 30.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -5249,10 +5099,10 @@
      15
     ]
    },
-   "conf": 30.8,
+   "conf": 41.7,
    "win_raw": 51.7,
    "win_chance": 48.1,
-   "edge": 1.7,
+   "edge": 3.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.113,
@@ -5974,11 +5824,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PA",
-   "model": 17.8,
-   "base": 17.9,
+   "model": 17.9,
+   "base": 18.0,
    "matchup": 2.9,
-   "injury": 19.6,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -6031,7 +5882,7 @@
      -103
     ]
    },
-   "model_classic": 18.1,
+   "model_classic": 18.2,
    "mkt_hist": [
     {
      "t": "5:00 PM",
@@ -6093,10 +5944,10 @@
      15
     ]
    },
-   "conf": 36.2,
+   "conf": 37.3,
    "win_raw": 50.4,
    "win_chance": 49.5,
-   "edge": 1.3,
+   "edge": 1.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.053,
@@ -6126,11 +5977,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PA",
-   "model": 17.2,
-   "base": 17.6,
+   "model": 18.7,
+   "base": 19.1,
    "matchup": 2.4,
-   "injury": 10.3,
+   "injury": 19.9,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -6151,7 +6003,7 @@
      -101
     ]
    },
-   "model_classic": 15.5,
+   "model_classic": 16.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -6219,10 +6071,10 @@
      15
     ]
    },
-   "conf": 31.7,
+   "conf": 49.1,
    "win_raw": 46.5,
    "win_chance": 50.9,
-   "edge": 1.7,
+   "edge": 3.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.234,
@@ -6534,11 +6386,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PR",
-   "model": 28.8,
-   "base": 29.3,
+   "model": 29.4,
+   "base": 29.9,
    "matchup": 4.6,
-   "injury": 14.0,
+   "injury": 16.3,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -6567,7 +6420,7 @@
      -106
     ]
    },
-   "model_classic": 28.8,
+   "model_classic": 29.4,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -6627,10 +6480,10 @@
      15
     ]
    },
-   "conf": 8.3,
+   "conf": 12.1,
    "win_raw": 41.6,
    "win_chance": 48.5,
-   "edge": 0.3,
+   "edge": 0.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.035,
@@ -6858,11 +6711,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PR",
-   "model": 22.9,
-   "base": 23.1,
+   "model": 24.4,
+   "base": 24.6,
    "matchup": -0.6,
-   "injury": 12.8,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -6899,7 +6753,7 @@
      -104
     ]
    },
-   "model_classic": 22.7,
+   "model_classic": 24.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -6975,10 +6829,10 @@
      15
     ]
    },
-   "conf": 18.8,
+   "conf": 30.8,
    "win_raw": 44.9,
    "win_chance": 49.9,
-   "edge": 0.4,
+   "edge": 1.9,
    "side": "Over",
    "sig": {
     "usg_tr": 0.113,
@@ -7008,11 +6862,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PR",
-   "model": 21.4,
-   "base": 21.5,
+   "model": 21.8,
+   "base": 21.9,
    "matchup": 3.0,
-   "injury": 18.3,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -7065,7 +6920,7 @@
      -109
     ]
    },
-   "model_classic": 22.0,
+   "model_classic": 22.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -7173,10 +7028,10 @@
      15
     ]
    },
-   "conf": 29.0,
+   "conf": 32.5,
    "win_raw": 46.2,
    "win_chance": 50.7,
-   "edge": 0.9,
+   "edge": 1.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.053,
@@ -7509,172 +7364,6 @@
    }
   },
   {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "opp": "WAS",
-   "game": "TOR@WAS",
-   "stat": "PR",
-   "model": 24.5,
-   "base": 25.0,
-   "matchup": 9.6,
-   "injury": 12.5,
-   "inj_out": [
-    "Scottie Barnes"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 20% over the last 5 (19% over the last 10)",
-   "trk_notes": [
-    "53.9 rebound chances a game over his last 10 (season 49.8); turns 15% into rebounds",
-    "20.2 assist chances a game over his last 10 (season 19.1); turns 10% into assists"
-   ],
-   "p_over": 0.82,
-   "dk": 18.5,
-   "over": -126,
-   "under": -104,
-   "best_over": [
-    -115,
-    "betmgm"
-   ],
-   "best_under": [
-    -102,
-    "fanduel"
-   ],
-   "books": {
-    "fanduel": [
-     -125,
-     -102
-    ],
-    "betmgm": [
-     -115,
-     -115
-    ],
-    "espnbet": [
-     -125,
-     -105
-    ],
-    "hardrockbet": [
-     -120,
-     -110
-    ],
-    "draftkings": [
-     -126,
-     -104
-    ]
-   },
-   "model_classic": 23.8,
-   "mkt_hist": [
-    {
-     "t": "10:01 AM",
-     "line": 18.5,
-     "over": -122,
-     "under": -107,
-     "fair": 0.5089,
-     "n": 4,
-     "books": {
-      "fanduel": [
-       -114,
-       -114
-      ],
-      "espnbet": [
-       -120,
-       -110
-      ],
-      "hardrockbet": [
-       -120,
-       -110
-      ],
-      "draftkings": [
-       -122,
-       -107
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 18.5,
-     "over": -123,
-     "under": -107,
-     "fair": 0.5036,
-     "n": 6
-    },
-    {
-     "t": "5:00 PM",
-     "line": 18.5,
-     "over": -126,
-     "under": -104,
-     "fair": 0.5152,
-     "n": 5,
-     "books": {
-      "fanduel": [
-       -125,
-       -102
-      ],
-      "betmgm": [
-       -115,
-       -115
-      ],
-      "espnbet": [
-       -125,
-       -105
-      ],
-      "hardrockbet": [
-       -120,
-       -110
-      ],
-      "draftkings": [
-       -126,
-       -104
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "Scottie Barnes"
-   ],
-   "hits": {
-    "l5": [
-     3,
-     5
-    ],
-    "l10": [
-     7,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "conf": 80.8,
-   "win_raw": 73.2,
-   "win_chance": 52.0,
-   "edge": 6.0,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.151,
-    "role": 0,
-    "ch_tr": 0.082,
-    "mt": -0.12
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     5,
-     10
-    ],
-    "mid": [
-     4,
-     9
-    ],
-    "soft": [
-     3,
-     6
-    ]
-   }
-  },
-  {
    "player": "Alex Sarr",
    "team": "WAS",
    "opp": "TOR",
@@ -7870,11 +7559,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PR",
-   "model": 15.1,
-   "base": 15.0,
+   "model": 15.4,
+   "base": 15.3,
    "matchup": 5.1,
-   "injury": 17.8,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -7911,7 +7601,7 @@
      -129
     ]
    },
-   "model_classic": 15.7,
+   "model_classic": 16.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -7983,10 +7673,10 @@
      15
     ]
    },
-   "conf": 44.1,
+   "conf": 40.6,
    "win_raw": 57.7,
    "win_chance": 51.5,
-   "edge": -0.4,
+   "edge": -0.1,
    "side": "Under",
    "sig": {
     "usg_tr": -0.095,
@@ -8016,11 +7706,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PR",
-   "model": 20.6,
-   "base": 20.6,
+   "model": 20.8,
+   "base": 20.8,
    "matchup": 4.4,
-   "injury": 18.9,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -8069,7 +7760,7 @@
      -116
     ]
    },
-   "model_classic": 20.4,
+   "model_classic": 20.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -8176,7 +7867,7 @@
    "conf": 80.8,
    "win_raw": 75.6,
    "win_chance": 52.1,
-   "edge": 8.1,
+   "edge": 8.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.187,
@@ -8538,11 +8229,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PRA",
-   "model": 33.9,
-   "base": 34.4,
+   "model": 34.5,
+   "base": 35.0,
    "matchup": 4.1,
-   "injury": 14.0,
+   "injury": 16.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -8595,7 +8287,7 @@
      -116
     ]
    },
-   "model_classic": 34.0,
+   "model_classic": 34.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -8711,10 +8403,10 @@
      15
     ]
    },
-   "conf": 8.6,
+   "conf": 11.8,
    "win_raw": 41.8,
    "win_chance": 48.5,
-   "edge": 0.4,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.035,
@@ -8744,11 +8436,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PRA",
-   "model": 32.6,
-   "base": 33.1,
+   "model": 34.7,
+   "base": 35.2,
    "matchup": 1.8,
-   "injury": 12.7,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -8797,7 +8490,7 @@
      -117
     ]
    },
-   "model_classic": 33.0,
+   "model_classic": 35.2,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -8893,10 +8586,10 @@
      15
     ]
    },
-   "conf": 31.6,
+   "conf": 44.0,
    "win_raw": 52.1,
    "win_chance": 48.3,
-   "edge": 2.1,
+   "edge": 4.2,
    "side": "Over",
    "sig": {
     "usg_tr": 0.113,
@@ -9500,11 +9193,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PRA",
-   "model": 23.8,
-   "base": 24.2,
+   "model": 24.1,
+   "base": 24.5,
    "matchup": 2.6,
-   "injury": 18.3,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -9541,7 +9235,7 @@
      -108
     ]
    },
-   "model_classic": 24.5,
+   "model_classic": 25.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -9609,10 +9303,10 @@
      15
     ]
    },
-   "conf": 19.7,
+   "conf": 22.0,
    "win_raw": 41.6,
    "win_chance": 48.5,
-   "edge": 0.3,
+   "edge": 0.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.053,
@@ -9637,206 +9331,17 @@
    }
   },
   {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "opp": "WAS",
-   "game": "TOR@WAS",
-   "stat": "PRA",
-   "model": 26.9,
-   "base": 27.1,
-   "matchup": 9.7,
-   "injury": 12.5,
-   "inj_out": [
-    "Scottie Barnes"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 20% over the last 5 (19% over the last 10)",
-   "trk_notes": [
-    "53.9 rebound chances a game over his last 10 (season 49.8); turns 15% into rebounds",
-    "20.2 assist chances a game over his last 10 (season 19.1); turns 10% into assists"
-   ],
-   "p_over": 0.814,
-   "dk": 20.5,
-   "over": -127,
-   "under": -104,
-   "best_over": [
-    -110,
-    "fanatics"
-   ],
-   "books": {
-    "fanduel": [
-     -115,
-     -111
-    ],
-    "betrivers": [
-     -120,
-     -113
-    ],
-    "betparx": [
-     -120,
-     -113
-    ],
-    "ballybet": [
-     -120,
-     null
-    ],
-    "espnbet": [
-     -115,
-     -115
-    ],
-    "fanatics": [
-     -110,
-     -120
-    ],
-    "draftkings": [
-     -127,
-     -104
-    ]
-   },
-   "model_classic": 26.0,
-   "mkt_hist": [
-    {
-     "t": "10:01 AM",
-     "line": 20.5,
-     "over": -111,
-     "under": -118,
-     "fair": 0.4865,
-     "n": 6,
-     "books": {
-      "fanduel": [
-       -106,
-       -125
-      ],
-      "betrivers": [
-       -110,
-       -122
-      ],
-      "betparx": [
-       -110,
-       -122
-      ],
-      "ballybet": [
-       -110,
-       null
-      ],
-      "espnbet": [
-       -110,
-       -120
-      ],
-      "fanatics": [
-       -105,
-       -125
-      ],
-      "draftkings": [
-       -111,
-       -118
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 20.5,
-     "over": -111,
-     "under": -118,
-     "fair": 0.4813,
-     "n": 6
-    },
-    {
-     "t": "5:00 PM",
-     "line": 20.5,
-     "over": -127,
-     "under": -104,
-     "fair": 0.505,
-     "n": 6,
-     "books": {
-      "fanduel": [
-       -115,
-       -111
-      ],
-      "betrivers": [
-       -120,
-       -113
-      ],
-      "betparx": [
-       -120,
-       -113
-      ],
-      "ballybet": [
-       -120,
-       null
-      ],
-      "espnbet": [
-       -115,
-       -115
-      ],
-      "fanatics": [
-       -110,
-       -120
-      ],
-      "draftkings": [
-       -127,
-       -104
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "Scottie Barnes"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "conf": 75.2,
-   "win_raw": 72.8,
-   "win_chance": 52.0,
-   "edge": 6.4,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.151,
-    "role": 0,
-    "ch_tr": 0.142,
-    "mt": -0.12
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     6,
-     11
-    ],
-    "mid": [
-     2,
-     4
-    ],
-    "soft": [
-     4,
-     10
-    ]
-   }
-  },
-  {
    "player": "Jamal Shead",
    "team": "TOR",
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "PRA",
-   "model": 18.9,
-   "base": 19.5,
+   "model": 20.6,
+   "base": 21.2,
    "matchup": 2.7,
-   "injury": 9.9,
+   "injury": 19.9,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -9885,7 +9390,7 @@
      -112
     ]
    },
-   "model_classic": 16.9,
+   "model_classic": 18.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -9985,10 +9490,10 @@
      15
     ]
    },
-   "conf": 9.4,
+   "conf": 25.9,
    "win_raw": 39.4,
    "win_chance": 48.4,
-   "edge": 0.4,
+   "edge": 2.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.234,
@@ -10287,236 +9792,6 @@
    }
   },
   {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "opp": "WAS",
-   "game": "TOR@WAS",
-   "stat": "REB",
-   "model": 8.5,
-   "base": 8.9,
-   "matchup": 10.4,
-   "injury": 9.1,
-   "inj_out": [
-    "Scottie Barnes"
-   ],
-   "sched": 0.0,
-   "sched_notes": [],
-   "role_note": null,
-   "usage_note": "Usage 20% over the last 5 (19% over the last 10)",
-   "trk_notes": [
-    "53.9 rebound chances a game over his last 10 (season 49.8); turns 15% into rebounds",
-    "20.2 assist chances a game over his last 10 (season 19.1); turns 10% into assists"
-   ],
-   "p_over": 0.614,
-   "dk": 7.5,
-   "over": -114,
-   "under": -115,
-   "best_over": [
-    100,
-    "betmgm"
-   ],
-   "best_under": [
-    -111,
-    "fanduel"
-   ],
-   "books": {
-    "fanduel": [
-     -115,
-     -111
-    ],
-    "williamhill_us": [
-     -117,
-     -115
-    ],
-    "betrivers": [
-     -115,
-     -117
-    ],
-    "betparx": [
-     -115,
-     -117
-    ],
-    "ballybet": [
-     -115,
-     null
-    ],
-    "betmgm": [
-     100,
-     -135
-    ],
-    "espnbet": [
-     -115,
-     -115
-    ],
-    "hardrockbet": [
-     -115,
-     -115
-    ],
-    "fanatics": [
-     -105,
-     -125
-    ],
-    "draftkings": [
-     -114,
-     -115
-    ]
-   },
-   "model_classic": 8.2,
-   "mkt_hist": [
-    {
-     "t": "10:01 AM",
-     "line": 7.5,
-     "over": -112,
-     "under": -117,
-     "fair": 0.4834,
-     "n": 9,
-     "books": {
-      "fanduel": [
-       104,
-       -138
-      ],
-      "williamhill_us": [
-       -114,
-       -117
-      ],
-      "betrivers": [
-       102,
-       -137
-      ],
-      "betparx": [
-       102,
-       -137
-      ],
-      "ballybet": [
-       102,
-       null
-      ],
-      "betmgm": [
-       -120,
-       -110
-      ],
-      "espnbet": [
-       -115,
-       -115
-      ],
-      "hardrockbet": [
-       -110,
-       -120
-      ],
-      "fanatics": [
-       -105,
-       -125
-      ],
-      "draftkings": [
-       -112,
-       -117
-      ]
-     }
-    },
-    {
-     "t": "2:00 PM",
-     "line": 7.5,
-     "over": -112,
-     "under": -117,
-     "fair": 0.4663,
-     "n": 9
-    },
-    {
-     "t": "5:00 PM",
-     "line": 7.5,
-     "over": -114,
-     "under": -115,
-     "fair": 0.494,
-     "n": 9,
-     "books": {
-      "fanduel": [
-       -115,
-       -111
-      ],
-      "williamhill_us": [
-       -117,
-       -115
-      ],
-      "betrivers": [
-       -115,
-       -117
-      ],
-      "betparx": [
-       -115,
-       -117
-      ],
-      "ballybet": [
-       -115,
-       null
-      ],
-      "betmgm": [
-       100,
-       -135
-      ],
-      "espnbet": [
-       -115,
-       -115
-      ],
-      "hardrockbet": [
-       -115,
-       -115
-      ],
-      "fanatics": [
-       -105,
-       -125
-      ],
-      "draftkings": [
-       -114,
-       -115
-      ]
-     }
-    }
-   ],
-   "inj_at_line": [
-    "Scottie Barnes"
-   ],
-   "hits": {
-    "l5": [
-     2,
-     5
-    ],
-    "l10": [
-     6,
-     10
-    ],
-    "l15": [
-     9,
-     15
-    ]
-   },
-   "conf": 54.2,
-   "win_raw": 60.8,
-   "win_chance": 51.6,
-   "edge": 1.0,
-   "side": "Over",
-   "sig": {
-    "usg_tr": 0.151,
-    "role": 0,
-    "ch_tr": 0.082,
-    "mt": -0.12
-   },
-   "tiers": {
-    "tonight": "soft",
-    "tough": [
-     6,
-     12
-    ],
-    "mid": [
-     2,
-     4
-    ],
-    "soft": [
-     6,
-     9
-    ]
-   }
-  },
-  {
    "player": "AJ Dybantsa",
    "team": "WAS",
    "opp": "TOR",
@@ -10708,11 +9983,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "REB",
-   "model": 7.0,
-   "base": 7.0,
+   "model": 7.2,
+   "base": 7.2,
    "matchup": 0.4,
-   "injury": 11.1,
+   "injury": 15.1,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -10777,7 +10053,7 @@
      -110
     ]
    },
-   "model_classic": 6.8,
+   "model_classic": 7.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -10905,10 +10181,10 @@
      15
     ]
    },
-   "conf": 35.8,
+   "conf": 41.4,
    "win_raw": 49.0,
    "win_chance": 51.4,
-   "edge": 0.5,
+   "edge": 0.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.035,
@@ -10938,11 +10214,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "REB",
-   "model": 6.2,
-   "base": 6.3,
+   "model": 6.4,
+   "base": 6.5,
    "matchup": 1.6,
-   "injury": 14.8,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -11003,7 +10280,7 @@
      -119
     ]
    },
-   "model_classic": 6.6,
+   "model_classic": 7.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -11123,10 +10400,10 @@
      15
     ]
    },
-   "conf": 41.3,
+   "conf": 35.8,
    "win_raw": 58.4,
    "win_chance": 51.5,
-   "edge": -0.3,
+   "edge": -0.1,
    "side": "Under",
    "sig": {
     "usg_tr": -0.053,
@@ -11278,11 +10555,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "REB",
-   "model": 6.3,
-   "base": 6.2,
+   "model": 6.6,
+   "base": 6.5,
    "matchup": 2.7,
-   "injury": 14.9,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -11343,7 +10621,7 @@
      105
     ]
    },
-   "model_classic": 6.3,
+   "model_classic": 6.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -11467,10 +10745,10 @@
      15
     ]
    },
-   "conf": 54.6,
+   "conf": 64.4,
    "win_raw": 54.7,
    "win_chance": 49.9,
-   "edge": 0.8,
+   "edge": 1.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.095,
@@ -11722,11 +11000,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "REB",
-   "model": 4.4,
-   "base": 4.6,
+   "model": 4.9,
+   "base": 5.1,
    "matchup": 6.7,
-   "injury": 8.8,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -11783,7 +11062,7 @@
      122
     ]
    },
-   "model_classic": 4.6,
+   "model_classic": 5.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -11906,7 +11185,7 @@
    "conf": 76.2,
    "win_raw": 57.1,
    "win_chance": 51.2,
-   "edge": 0.9,
+   "edge": 1.4,
    "side": "Over",
    "sig": {
     "usg_tr": 0.113,
@@ -11936,11 +11215,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "REB",
-   "model": 5.9,
-   "base": 5.8,
+   "model": 6.1,
+   "base": 6.0,
    "matchup": 2.5,
-   "injury": 16.2,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -11997,7 +11277,7 @@
      -120
     ]
    },
-   "model_classic": 6.1,
+   "model_classic": 6.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -12112,7 +11392,7 @@
    "conf": 83.5,
    "win_raw": 74.4,
    "win_chance": 52.0,
-   "edge": 2.4,
+   "edge": 2.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.187,
@@ -12768,11 +12048,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "RA",
-   "model": 14.1,
-   "base": 14.6,
+   "model": 15.2,
+   "base": 15.7,
    "matchup": 7.4,
-   "injury": 11.4,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -12821,7 +12102,7 @@
      -124
     ]
    },
-   "model_classic": 14.9,
+   "model_classic": 16.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -12929,10 +12210,10 @@
      15
     ]
    },
-   "conf": 67.3,
+   "conf": 71.6,
    "win_raw": 63.8,
    "win_chance": 51.7,
-   "edge": 2.6,
+   "edge": 3.7,
    "side": "Over",
    "sig": {
     "usg_tr": 0.113,
@@ -12962,11 +12243,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "RA",
-   "model": 12.0,
-   "base": 12.0,
+   "model": 12.3,
+   "base": 12.3,
    "matchup": 0.7,
-   "injury": 12.2,
+   "injury": 14.8,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -13023,7 +12305,7 @@
      -137
     ]
    },
-   "model_classic": 12.0,
+   "model_classic": 12.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -13135,10 +12417,10 @@
      15
     ]
    },
-   "conf": 29.8,
+   "conf": 34.5,
    "win_raw": 48.9,
    "win_chance": 51.5,
-   "edge": 0.5,
+   "edge": 0.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.035,
@@ -13540,11 +12822,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "RA",
-   "model": 8.7,
-   "base": 8.9,
+   "model": 9.0,
+   "base": 9.2,
    "matchup": 1.1,
-   "injury": 15.9,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -13601,7 +12884,7 @@
      -126
     ]
    },
-   "model_classic": 9.3,
+   "model_classic": 9.7,
    "mkt_hist": [
     {
      "t": "5:00 PM",
@@ -13663,10 +12946,10 @@
      15
     ]
    },
-   "conf": 52.7,
+   "conf": 47.1,
    "win_raw": 64.3,
    "win_chance": 51.7,
-   "edge": -0.8,
+   "edge": -0.5,
    "side": "Under",
    "sig": {
     "usg_tr": -0.053,
@@ -14038,11 +13321,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "3PM",
-   "model": 2.4,
-   "base": 2.4,
+   "model": 2.6,
+   "base": 2.6,
    "matchup": -5.4,
-   "injury": 8.0,
+   "injury": 17.7,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -14107,7 +13391,7 @@
      -108
     ]
    },
-   "model_classic": 2.4,
+   "model_classic": 2.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -14223,23 +13507,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     6,
+     9,
      15
     ]
    },
-   "conf": 32.0,
-   "win_raw": 50.2,
-   "win_chance": 49.7,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 37.5,
+   "win_raw": 49.8,
+   "win_chance": 50.3,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.113,
     "role": 0,
@@ -14249,11 +13533,11 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     3,
+     6,
      9
     ],
     "mid": [
-     2,
+     4,
      6
     ],
     "soft": [
@@ -14700,11 +13984,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "3PM",
-   "model": 2.9,
-   "base": 2.9,
+   "model": 3.0,
+   "base": 3.0,
    "matchup": 9.3,
-   "injury": 15.3,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -14757,7 +14042,7 @@
      112
     ]
    },
-   "model_classic": 2.9,
+   "model_classic": 3.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -14872,7 +14157,7 @@
    "conf": 80.8,
    "win_raw": 71.1,
    "win_chance": 51.9,
-   "edge": 1.4,
+   "edge": 1.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.187,
@@ -14905,8 +14190,9 @@
    "model": 1.5,
    "base": 1.6,
    "matchup": 9.9,
-   "injury": 10.5,
+   "injury": 11.1,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -15354,11 +14640,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "3PM",
-   "model": 0.9,
-   "base": 0.9,
+   "model": 1.0,
+   "base": 1.0,
    "matchup": -4.8,
-   "injury": 6.1,
+   "injury": 16.2,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -15411,7 +14698,7 @@
      -220
     ]
    },
-   "model_classic": 0.8,
+   "model_classic": 0.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -15518,7 +14805,7 @@
    "conf": 91.8,
    "win_raw": 78.3,
    "win_chance": 52.1,
-   "edge": -0.6,
+   "edge": -0.5,
    "side": "Under",
    "sig": {
     "usg_tr": -0.234,
@@ -15734,11 +15021,12 @@
    "opp": "WAS",
    "game": "TOR@WAS",
    "stat": "3PM",
-   "model": 0.9,
-   "base": 1.0,
+   "model": 1.0,
+   "base": 1.1,
    "matchup": 12.0,
-   "injury": 14.1,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -15771,7 +15059,7 @@
      170
     ]
    },
-   "model_classic": 0.9,
+   "model_classic": 1.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -15854,7 +15142,7 @@
    "conf": 73.4,
    "win_raw": 62.2,
    "win_chance": 51.6,
-   "edge": 0.4,
+   "edge": 0.5,
    "side": "Over",
    "sig": {
     "usg_tr": -0.095,
@@ -15887,8 +15175,9 @@
    "model": 0.5,
    "base": 0.5,
    "matchup": 7.5,
-   "injury": 14.0,
+   "injury": 20.0,
    "inj_out": [
+    "Jakob Poeltl",
     "Scottie Barnes"
    ],
    "sched": 0.0,
@@ -15933,7 +15222,7 @@
      -156
     ]
    },
-   "model_classic": 0.5,
+   "model_classic": 0.6,
    "mkt_hist": [
     {
      "t": "5:00 PM",
@@ -16423,10 +15712,11 @@
    "model": 6.5,
    "base": 6.6,
    "matchup": -4.0,
-   "injury": 16.1,
+   "injury": 16.9,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -16490,7 +15780,7 @@
      -155
     ]
    },
-   "model_classic": 6.6,
+   "model_classic": 6.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -16878,13 +16168,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "AST",
-   "model": 3.4,
-   "base": 3.6,
+   "model": 3.5,
+   "base": 3.7,
    "matchup": -10.1,
-   "injury": 19.0,
+   "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -17077,10 +16368,10 @@
      15
     ]
    },
-   "conf": 39.1,
+   "conf": 33.9,
    "win_raw": 52.1,
    "win_chance": 48.4,
-   "edge": -0.1,
+   "edge": 0.0,
    "side": "Under",
    "sig": {
     "usg_tr": -0.138,
@@ -17282,7 +16573,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -17685,7 +16977,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -18243,7 +17536,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -18460,10 +17754,11 @@
    "model": 29.3,
    "base": 29.7,
    "matchup": -5.8,
-   "injury": 11.1,
+   "injury": 10.9,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -18527,7 +17822,7 @@
      -108
     ]
    },
-   "model_classic": 29.6,
+   "model_classic": 29.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -18691,7 +17986,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -19503,13 +18799,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PTS",
-   "model": 15.3,
-   "base": 15.5,
+   "model": 15.9,
+   "base": 16.1,
    "matchup": -4.2,
-   "injury": 14.6,
+   "injury": 18.8,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -19561,7 +18858,7 @@
      101
     ]
    },
-   "model_classic": 15.3,
+   "model_classic": 15.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -19657,7 +18954,7 @@
    "conf": 79.8,
    "win_raw": 68.9,
    "win_chance": 51.9,
-   "edge": 3.8,
+   "edge": 4.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.04,
@@ -20215,7 +19512,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -20617,7 +19915,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -20843,13 +20142,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PTS",
-   "model": 8.5,
-   "base": 8.4,
+   "model": 8.6,
+   "base": 8.5,
    "matchup": -3.1,
-   "injury": 15.4,
+   "injury": 17.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -20913,7 +20213,7 @@
      -112
     ]
    },
-   "model_classic": 8.9,
+   "model_classic": 9.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -21030,23 +20330,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 30.3,
-   "win_raw": 54.0,
-   "win_chance": 49.4,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 26.9,
+   "win_raw": 46.0,
+   "win_chance": 50.6,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.138,
     "role": 0,
@@ -21060,11 +20360,11 @@
      6
     ],
     "mid": [
-     4,
+     3,
      7
     ],
     "soft": [
-     9,
+     4,
      13
     ]
    }
@@ -21081,7 +20381,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -21294,7 +20595,8 @@
    "injury": 11.9,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -21826,7 +21128,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -22404,13 +21707,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PA",
-   "model": 17.7,
-   "base": 18.1,
+   "model": 18.3,
+   "base": 18.7,
    "matchup": -5.3,
-   "injury": 15.1,
+   "injury": 19.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -22442,7 +21746,7 @@
      -109
     ]
    },
-   "model_classic": 17.9,
+   "model_classic": 18.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -22514,7 +21818,7 @@
    "conf": 83.5,
    "win_raw": 71.3,
    "win_chance": 51.9,
-   "edge": 4.2,
+   "edge": 4.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.04,
@@ -22826,7 +22130,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -22996,13 +22301,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PA",
-   "model": 12.0,
-   "base": 12.1,
+   "model": 12.1,
+   "base": 12.2,
    "matchup": -5.3,
-   "injury": 16.5,
+   "injury": 17.9,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23042,7 +22348,7 @@
      -109
     ]
    },
-   "model_classic": 11.9,
+   "model_classic": 12.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -23131,10 +22437,10 @@
      15
     ]
    },
-   "conf": 40.2,
+   "conf": 38.8,
    "win_raw": 55.7,
    "win_chance": 50.4,
-   "edge": -0.5,
+   "edge": -0.4,
    "side": "Under",
    "sig": {
     "usg_tr": -0.138,
@@ -23170,7 +22476,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23350,7 +22657,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23531,7 +22839,8 @@
    "injury": 10.6,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23709,13 +23018,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PR",
-   "model": 22.3,
-   "base": 22.3,
+   "model": 22.7,
+   "base": 22.7,
    "matchup": 0.5,
-   "injury": 13.6,
+   "injury": 15.6,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23759,7 +23069,7 @@
      -115
     ]
    },
-   "model_classic": 22.4,
+   "model_classic": 22.8,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -23848,10 +23158,10 @@
      15
     ]
    },
-   "conf": 45.1,
+   "conf": 48.7,
    "win_raw": 57.0,
    "win_chance": 51.2,
-   "edge": 1.8,
+   "edge": 2.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.138,
@@ -24055,13 +23365,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PR",
-   "model": 26.0,
-   "base": 26.4,
+   "model": 27.1,
+   "base": 27.5,
    "matchup": -1.8,
-   "injury": 13.5,
+   "injury": 18.3,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -24081,7 +23392,7 @@
      -105
     ]
    },
-   "model_classic": 26.6,
+   "model_classic": 27.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -24153,7 +23464,7 @@
    "conf": 80.8,
    "win_raw": 72.4,
    "win_chance": 52.0,
-   "edge": 6.5,
+   "edge": 7.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.04,
@@ -24189,7 +23500,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -25255,7 +24567,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -25609,7 +24922,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -25777,7 +25091,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -25920,13 +25235,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PRA",
-   "model": 40.2,
-   "base": 40.7,
+   "model": 40.3,
+   "base": 40.8,
    "matchup": -5.3,
-   "injury": 11.5,
+   "injury": 11.6,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -26099,10 +25415,10 @@
      15
     ]
    },
-   "conf": 43.2,
+   "conf": 42.8,
    "win_raw": 54.4,
    "win_chance": 49.7,
-   "edge": -1.3,
+   "edge": -1.2,
    "side": "Under",
    "sig": {
     "usg_tr": -0.146,
@@ -26322,13 +25638,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PRA",
-   "model": 25.8,
-   "base": 26.0,
+   "model": 26.2,
+   "base": 26.4,
    "matchup": -1.1,
-   "injury": 14.4,
+   "injury": 16.2,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -26368,7 +25685,7 @@
      -118
     ]
    },
-   "model_classic": 25.5,
+   "model_classic": 25.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -26453,10 +25770,10 @@
      15
     ]
    },
-   "conf": 26.1,
+   "conf": 29.0,
    "win_raw": 49.7,
    "win_chance": 50.5,
-   "edge": 1.3,
+   "edge": 1.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.138,
@@ -26656,13 +25973,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "PRA",
-   "model": 28.6,
-   "base": 29.0,
+   "model": 29.8,
+   "base": 30.2,
    "matchup": -2.7,
-   "injury": 13.9,
+   "injury": 18.5,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -26682,7 +26000,7 @@
      -107
     ]
    },
-   "model_classic": 29.4,
+   "model_classic": 30.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -26754,7 +26072,7 @@
    "conf": 84.4,
    "win_raw": 75.4,
    "win_chance": 52.0,
-   "edge": 7.1,
+   "edge": 8.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.04,
@@ -27100,7 +26418,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27648,7 +26967,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27998,7 +27318,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -28170,7 +27491,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -28297,13 +27619,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "REB",
-   "model": 13.8,
-   "base": 13.9,
+   "model": 14.1,
+   "base": 14.2,
    "matchup": 2.8,
-   "injury": 12.6,
+   "injury": 14.8,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -28351,7 +27674,7 @@
      -121
     ]
    },
-   "model_classic": 13.6,
+   "model_classic": 13.8,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -28468,10 +27791,10 @@
      15
     ]
    },
-   "conf": 68.1,
+   "conf": 72.8,
    "win_raw": 64.7,
    "win_chance": 51.7,
-   "edge": 2.3,
+   "edge": 2.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.138,
@@ -28723,13 +28046,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "REB",
-   "model": 10.7,
-   "base": 10.9,
+   "model": 11.2,
+   "base": 11.4,
    "matchup": 1.9,
-   "injury": 11.9,
+   "injury": 17.6,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -28757,7 +28081,7 @@
      104
     ]
    },
-   "model_classic": 11.3,
+   "model_classic": 11.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -28849,7 +28173,7 @@
    "conf": 80.8,
    "win_raw": 74.2,
    "win_chance": 52.0,
-   "edge": 3.2,
+   "edge": 3.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.04,
@@ -29297,7 +28621,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -29518,10 +28843,11 @@
    "model": 4.5,
    "base": 4.5,
    "matchup": -3.7,
-   "injury": 7.9,
+   "injury": 9.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -30219,7 +29545,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -30439,7 +29766,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -30877,7 +30205,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -31076,13 +30405,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "RA",
-   "model": 17.2,
-   "base": 17.5,
+   "model": 17.5,
+   "base": 17.8,
    "matchup": -0.1,
-   "injury": 13.9,
+   "injury": 15.8,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -31122,7 +30452,7 @@
      -127
     ]
    },
-   "model_classic": 16.6,
+   "model_classic": 16.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -31223,10 +30553,10 @@
      15
     ]
    },
-   "conf": 36.2,
+   "conf": 39.7,
    "win_raw": 55.2,
    "win_chance": 50.2,
-   "edge": 1.7,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.138,
@@ -31438,13 +30768,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "RA",
-   "model": 13.3,
-   "base": 13.5,
+   "model": 13.9,
+   "base": 14.1,
    "matchup": -0.9,
-   "injury": 13.0,
+   "injury": 18.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -31476,7 +30807,7 @@
      -103
     ]
    },
-   "model_classic": 14.1,
+   "model_classic": 14.8,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -31564,7 +30895,7 @@
    "conf": 84.4,
    "win_raw": 75.2,
    "win_chance": 52.0,
-   "edge": 3.8,
+   "edge": 4.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.04,
@@ -31594,13 +30925,14 @@
    "opp": "DET",
    "game": "DET@OKC",
    "stat": "RA",
-   "model": 10.9,
-   "base": 11.0,
+   "model": 11.0,
+   "base": 11.1,
    "matchup": -3.9,
-   "injury": 12.7,
+   "injury": 13.5,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -31656,7 +30988,7 @@
      -127
     ]
    },
-   "model_classic": 11.3,
+   "model_classic": 11.4,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -31769,10 +31101,10 @@
      15
     ]
    },
-   "conf": 58.6,
+   "conf": 60.5,
    "win_raw": 60.2,
    "win_chance": 51.6,
-   "edge": 1.4,
+   "edge": 1.5,
    "side": "Over",
    "sig": {
     "usg_tr": -0.146,
@@ -32224,7 +31556,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -32768,7 +32101,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -32945,7 +32279,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -33101,7 +32436,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -33879,7 +33215,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -34333,7 +33670,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -34502,10 +33840,11 @@
    "model": 1.6,
    "base": 1.7,
    "matchup": -6.9,
-   "injury": 10.5,
+   "injury": 10.4,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -34955,7 +34294,8 @@
    "injury": 20.0,
    "inj_out": [
     "Ajay Mitchell",
-    "Alex Caruso"
+    "Alex Caruso",
+    "Jaylin Williams"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -52308,25 +51648,18 @@
    "game": "SAS@BKN"
   },
   {
-   "player": "Trey Murphy III",
-   "team": "BKN",
-   "status": "Day-To-Day",
-   "reason": "Rest",
-   "game": "SAS@BKN"
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "team": "BKN",
-   "status": "Day-To-Day",
-   "reason": "Rest",
-   "game": "SAS@BKN"
-  },
-  {
    "player": "Nolan Traore",
    "team": "BKN",
    "status": "Out",
    "reason": "Right Hamstring",
    "game": "SAS@BKN"
+  },
+  {
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "status": "Out",
+   "reason": "Concussion",
+   "game": "CHA@ORL"
   },
   {
    "player": "Kon Knueppel",
@@ -52361,6 +51694,13 @@
    "team": "CLE",
    "status": "Day-To-Day",
    "reason": "Back",
+   "game": "CLE@WAS"
+  },
+  {
+   "player": "Jaylon Tyson",
+   "team": "CLE",
+   "status": "Day-To-Day",
+   "reason": "Left Ankle",
    "game": "CLE@WAS"
   },
   {
@@ -52616,17 +51956,24 @@
    "game": "TOR@MEM"
   },
   {
-   "player": "Karim Lopez",
-   "team": "MEM",
-   "status": "Out",
-   "reason": "Right Hamstring",
-   "game": "TOR@MEM"
-  },
-  {
    "player": "Quinten Post",
    "team": "MEM",
    "status": "Out",
    "reason": "Left Ankle",
+   "game": "TOR@MEM"
+  },
+  {
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "status": "Day-To-Day",
+   "reason": "Neck",
+   "game": "TOR@MEM"
+  },
+  {
+   "player": "Karim Lopez",
+   "team": "MEM",
+   "status": "Out",
+   "reason": "Right Hamstring",
    "game": "TOR@MEM"
   },
   {
@@ -52658,17 +52005,17 @@
    "game": "TOR@MEM"
   },
   {
-   "player": "Caris LeVert",
+   "player": "Tyler Herro",
    "team": "MIL",
    "status": "Out",
-   "reason": "Not Specified Knee",
+   "reason": "Back",
    "game": "MIN@MIL"
   },
   {
-   "player": "Kyle Kuzma",
+   "player": "Caris LeVert",
    "team": "MIL",
    "status": "Out",
-   "reason": "Right Groin",
+   "reason": "Left Knee",
    "game": "MIN@MIL"
   },
   {
@@ -52679,9 +52026,9 @@
    "game": "MIN@MIL"
   },
   {
-   "player": "Tyler Herro",
+   "player": "Nate Ament",
    "team": "MIL",
-   "status": "Out",
+   "status": "Day-To-Day",
    "reason": "Back",
    "game": "MIN@MIL"
   },
@@ -52690,6 +52037,13 @@
    "team": "MIL",
    "status": "Out",
    "reason": "Right Knee",
+   "game": "MIN@MIL"
+  },
+  {
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Left Wrist",
    "game": "MIN@MIL"
   },
   {
@@ -52721,13 +52075,6 @@
    "game": "MIN@MIL"
   },
   {
-   "player": "Bennedict Mathurin",
-   "team": "NOP",
-   "status": "Out",
-   "reason": "Left Foot",
-   "game": "OKC@NOP"
-  },
-  {
    "player": "Karlo Matkovic",
    "team": "NOP",
    "status": "Out",
@@ -52735,9 +52082,23 @@
    "game": "OKC@NOP"
   },
   {
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Out",
+   "reason": "Left Foot",
+   "game": "OKC@NOP"
+  },
+  {
+   "player": "Miles McBride",
+   "team": "NYK",
+   "status": "Out",
+   "reason": "Left Groin",
+   "game": "UTA@NYK"
+  },
+  {
    "player": "Landry Shamet",
    "team": "NYK",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Right Calf",
    "game": "UTA@NYK"
   },
@@ -52746,13 +52107,6 @@
    "team": "NYK",
    "status": "Day-To-Day",
    "reason": "Left Wrist",
-   "game": "UTA@NYK"
-  },
-  {
-   "player": "Miles McBride",
-   "team": "NYK",
-   "status": "Out",
-   "reason": "Left Groin",
    "game": "UTA@NYK"
   },
   {
@@ -52770,17 +52124,17 @@
    "game": "UTA@NYK"
   },
   {
+   "player": "Jaylin Williams",
+   "team": "OKC",
+   "status": "Out",
+   "reason": "Back",
+   "game": "OKC@NOP"
+  },
+  {
    "player": "Alex Caruso",
    "team": "OKC",
    "status": "Out",
    "reason": "Left Ankle",
-   "game": "OKC@NOP"
-  },
-  {
-   "player": "Jaylin Williams",
-   "team": "OKC",
-   "status": "Day-To-Day",
-   "reason": "Back",
    "game": "OKC@NOP"
   },
   {
@@ -52861,6 +52215,13 @@
    "game": "CHA@ORL"
   },
   {
+   "player": "LeBron James",
+   "team": "PHI",
+   "status": "Out",
+   "reason": "Back",
+   "game": "HOU@PHI"
+  },
+  {
    "player": "Rayan Rupert",
    "team": "PHI",
    "status": "Day-To-Day",
@@ -52910,17 +52271,17 @@
    "game": "IND@PHX"
   },
   {
-   "player": "Ja Morant",
-   "team": "POR",
-   "status": "Day-To-Day",
-   "reason": "Nose",
-   "game": "POR@BOS"
-  },
-  {
    "player": "Robert Williams III",
    "team": "POR",
    "status": "Day-To-Day",
    "reason": "Left Knee",
+   "game": "POR@BOS"
+  },
+  {
+   "player": "Ja Morant",
+   "team": "POR",
+   "status": "Day-To-Day",
+   "reason": "Nose",
    "game": "POR@BOS"
   },
   {
@@ -52987,17 +52348,17 @@
    "game": "SAS@BKN"
   },
   {
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "status": "Out",
+   "reason": "Right Oblique",
+   "game": "TOR@MEM"
+  },
+  {
    "player": "Trayce Jackson-Davis",
    "team": "TOR",
    "status": "Out",
    "reason": "Left Ankle",
-   "game": "TOR@MEM"
-  },
-  {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "status": "Day-To-Day",
-   "reason": "Right Oblique",
    "game": "TOR@MEM"
   },
   {
@@ -53029,13 +52390,6 @@
    "game": "UTA@NYK"
   },
   {
-   "player": "Tre Johnson",
-   "team": "WAS",
-   "status": "Day-To-Day",
-   "reason": "Right Knee",
-   "game": "CLE@WAS"
-  },
-  {
    "player": "Tristan Vukcevic",
    "team": "WAS",
    "status": "Out",
@@ -53057,7 +52411,7 @@
    "game": "CLE@WAS"
   }
  ],
- "injuries_updated": "12/22 05:00 PM ET",
+ "injuries_updated": "12/22 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -55394,335 +54748,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-12T19:00",
-   "games": [
-    {
-     "id": "MIL@MEM",
-     "matchup": "MIL @ MEM",
-     "model_spread": -8.3,
-     "model_total": 226.5,
-     "dk_spread": "-8.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "CHA@WAS",
-     "matchup": "CHA @ WAS",
-     "model_spread": -3.0,
-     "model_total": 221.1,
-     "dk_spread": "+1.5",
-     "dk_total": 215.5
-    },
-    {
-     "id": "ORL@PHI",
-     "matchup": "ORL @ PHI",
-     "model_spread": -3.2,
-     "model_total": 221.6,
-     "dk_spread": "-1.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "GSW@CLE",
-     "matchup": "GSW @ CLE",
-     "model_spread": -1.2,
-     "model_total": 228.1,
-     "dk_spread": "-2.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "NYK@MIA",
-     "matchup": "NYK @ MIA",
-     "model_spread": -1.9,
-     "model_total": 225.9,
-     "dk_spread": "-2.5",
-     "dk_total": 221.5
-    },
-    {
-     "id": "MIN@PHX",
-     "matchup": "MIN @ PHX",
-     "model_spread": 2.0,
-     "model_total": 224.2,
-     "dk_spread": "+1.5",
-     "dk_total": 215.5
-    },
-    {
-     "id": "DEN@UTA",
-     "matchup": "DEN @ UTA",
-     "model_spread": -0.9,
-     "model_total": 226.8,
-     "dk_spread": "+5.5",
-     "dk_total": 236.5
-    },
-    {
-     "id": "ATL@POR",
-     "matchup": "ATL @ POR",
-     "model_spread": -2.8,
-     "model_total": 225.0,
-     "dk_spread": "-1.5",
-     "dk_total": 227.5
-    },
-    {
-     "id": "BOS@BKN",
-     "matchup": "BOS @ BKN",
-     "model_spread": 3.0,
-     "model_total": 221.5,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "TOR@OKC",
-     "matchup": "TOR @ OKC",
-     "model_spread": -2.6,
-     "model_total": 224.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DET@IND",
-     "matchup": "DET @ IND",
-     "model_spread": 0.3,
-     "model_total": 222.8,
-     "dk_spread": "+1.5",
-     "dk_total": 217.5
-    },
-    {
-     "id": "HOU@CHI",
-     "matchup": "HOU @ CHI",
-     "model_spread": 3.5,
-     "model_total": 229.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "LAC@SAS",
-     "matchup": "LAC @ SAS",
-     "model_spread": -8.3,
-     "model_total": 224.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "NOP@SAC",
-     "matchup": "NOP @ SAC",
-     "model_spread": -0.1,
-     "model_total": 228.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Bones Hyland",
-     "stat": "PRA",
-     "model": 30.0,
-     "dk": 22.5,
-     "edge": 7.5
-    },
-    {
-     "player": "Bones Hyland",
-     "stat": "PR",
-     "model": 25.5,
-     "dk": 18.5,
-     "edge": 7.0
-    },
-    {
-     "player": "Bones Hyland",
-     "stat": "PA",
-     "model": 26.2,
-     "dk": 19.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Bones Hyland",
-     "stat": "PTS",
-     "model": 21.8,
-     "dk": 15.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PA",
-     "model": 32.7,
-     "dk": 26.5,
-     "edge": 6.2
-    },
-    {
-     "player": "Gui Santos",
-     "stat": "PRA",
-     "model": 21.6,
-     "dk": 15.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PRA",
-     "model": 37.5,
-     "dk": 31.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Gui Santos",
-     "stat": "PA",
-     "model": 17.1,
-     "dk": 11.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PA",
-     "model": 25.0,
-     "dk": 19.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PTS",
-     "model": 26.8,
-     "dk": 21.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PTS",
-     "model": 22.8,
-     "dk": 17.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PR",
-     "model": 31.6,
-     "dk": 26.5,
-     "edge": 5.1
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PRA",
-     "model": 35.6,
-     "dk": 30.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Kris Murray",
-     "stat": "PRA",
-     "model": 16.5,
-     "dk": 11.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PRA",
-     "model": 27.5,
-     "dk": 22.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Gui Santos",
-     "stat": "PR",
-     "model": 18.5,
-     "dk": 13.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PRA",
-     "model": 28.4,
-     "dk": 23.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Ace Bailey",
-     "stat": "PRA",
-     "model": 27.4,
-     "dk": 22.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Dominick Barlow",
-     "stat": "PR",
-     "model": 18.3,
-     "dk": 13.5,
-     "edge": 4.8
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PTS",
-     "model": 22.2,
-     "dk": 17.5,
-     "edge": 4.7
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PA",
-     "model": 29.2,
-     "dk": 24.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Yaxel Lendeborg",
-     "stat": "PRA",
-     "model": 34.2,
-     "dk": 29.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Landry Shamet",
-     "stat": "PR",
-     "model": 17.2,
-     "dk": 12.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PR",
-     "model": 26.2,
-     "dk": 21.5,
-     "edge": 4.7
-    },
-    {
-     "player": "Kris Murray",
-     "stat": "PR",
-     "model": 14.1,
-     "dk": 9.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Mikal Bridges",
-     "stat": "PRA",
-     "model": 24.1,
-     "dk": 19.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Deni Avdija",
-     "stat": "PR",
-     "model": 38.1,
-     "dk": 33.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Moussa Diabate",
-     "stat": "PR",
-     "model": 25.0,
-     "dk": 20.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Gui Santos",
-     "stat": "PTS",
-     "model": 14.0,
-     "dk": 9.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Scoot Henderson",
-     "stat": "PRA",
-     "model": 25.0,
-     "dk": 20.5,
-     "edge": 4.5
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-12T20:30",
    "games": [
@@ -75527,6 +74552,367 @@
      "model": 14.8,
      "dk": 18.5,
      "edge": -3.7
+    },
+    {
+     "player": "Brandin Podziemski",
+     "stat": "PTS",
+     "model": 20.2,
+     "dk": 16.5,
+     "edge": 3.7
+    },
+    {
+     "player": "Trae Young",
+     "stat": "PR",
+     "model": 22.0,
+     "dk": 18.5,
+     "edge": 3.5
+    },
+    {
+     "player": "John Collins",
+     "stat": "PRA",
+     "model": 23.0,
+     "dk": 19.5,
+     "edge": 3.5
+    },
+    {
+     "player": "Trae Young",
+     "stat": "PRA",
+     "model": 30.9,
+     "dk": 27.5,
+     "edge": 3.4
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-22T19:00",
+   "games": [
+    {
+     "id": "TOR@WAS",
+     "matchup": "TOR @ WAS",
+     "model_spread": 0.4,
+     "model_total": 224.0,
+     "dk_spread": "-1.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "DET@OKC",
+     "matchup": "DET @ OKC",
+     "model_spread": -1.8,
+     "model_total": 222.0,
+     "dk_spread": "-1.5",
+     "dk_total": 218.5
+    },
+    {
+     "id": "DAL@GSW",
+     "matchup": "DAL @ GSW",
+     "model_spread": -1.5,
+     "model_total": 225.7,
+     "dk_spread": "+2.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "DET@ATL",
+     "matchup": "DET @ ATL",
+     "model_spread": -1.6,
+     "model_total": 222.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "CHA@ORL",
+     "matchup": "CHA @ ORL",
+     "model_spread": -4.4,
+     "model_total": 217.4,
+     "dk_spread": "-2.5",
+     "dk_total": 206.5
+    },
+    {
+     "id": "CLE@WAS",
+     "matchup": "CLE @ WAS",
+     "model_spread": -0.6,
+     "model_total": 227.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "POR@BOS",
+     "matchup": "POR @ BOS",
+     "model_spread": -4.9,
+     "model_total": 221.3,
+     "dk_spread": "-9.5",
+     "dk_total": 217.5
+    },
+    {
+     "id": "SAS@BKN",
+     "matchup": "SAS @ BKN",
+     "model_spread": 3.2,
+     "model_total": 223.6,
+     "dk_spread": "+11.5",
+     "dk_total": 216.5
+    },
+    {
+     "id": "CHI@MIA",
+     "matchup": "CHI @ MIA",
+     "model_spread": -5.1,
+     "model_total": 232.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "UTA@NYK",
+     "matchup": "UTA @ NYK",
+     "model_spread": -5.9,
+     "model_total": 222.6,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "HOU@PHI",
+     "matchup": "HOU @ PHI",
+     "model_spread": 1.6,
+     "model_total": 225.1,
+     "dk_spread": "+4.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "TOR@MEM",
+     "matchup": "TOR @ MEM",
+     "model_spread": -4.4,
+     "model_total": 223.8,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIN@MIL",
+     "matchup": "MIN @ MIL",
+     "model_spread": 4.8,
+     "model_total": 226.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "OKC@NOP",
+     "matchup": "OKC @ NOP",
+     "model_spread": 1.1,
+     "model_total": 227.3,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "IND@PHX",
+     "matchup": "IND @ PHX",
+     "model_spread": -2.0,
+     "model_total": 226.7,
+     "dk_spread": "-2.5",
+     "dk_total": 225.5
+    },
+    {
+     "id": "DEN@LAL",
+     "matchup": "DEN @ LAL",
+     "model_spread": -4.3,
+     "model_total": 228.8,
+     "dk_spread": "-4.5",
+     "dk_total": 235.5
+    },
+    {
+     "id": "DAL@SAC",
+     "matchup": "DAL @ SAC",
+     "model_spread": 3.2,
+     "model_total": 225.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "GSW@LAC",
+     "matchup": "GSW @ LAC",
+     "model_spread": 0.8,
+     "model_total": 225.3,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Jamison Battle",
+     "stat": "PR",
+     "model": 20.8,
+     "dk": 12.5,
+     "edge": 8.3
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PRA",
+     "model": 29.8,
+     "dk": 21.5,
+     "edge": 8.3
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PR",
+     "model": 27.1,
+     "dk": 19.5,
+     "edge": 7.6
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PRA",
+     "model": 51.6,
+     "dk": 44.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PA",
+     "model": 44.0,
+     "dk": 37.5,
+     "edge": 6.5
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PRA",
+     "model": 26.9,
+     "dk": 20.5,
+     "edge": 6.4
+    },
+    {
+     "player": "Jamison Battle",
+     "stat": "PTS",
+     "model": 14.8,
+     "dk": 8.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PR",
+     "model": 24.3,
+     "dk": 18.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PR",
+     "model": 41.0,
+     "dk": 35.5,
+     "edge": 5.5
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PA",
+     "model": 18.3,
+     "dk": 13.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PTS",
+     "model": 33.3,
+     "dk": 28.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PA",
+     "model": 18.3,
+     "dk": 13.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PTS",
+     "model": 20.2,
+     "dk": 15.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PA",
+     "model": 22.1,
+     "dk": 17.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PTS",
+     "model": 15.9,
+     "dk": 11.5,
+     "edge": 4.4
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "RA",
+     "model": 13.9,
+     "dk": 9.5,
+     "edge": 4.4
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PTS",
+     "model": 15.9,
+     "dk": 11.5,
+     "edge": 4.4
+    },
+    {
+     "player": "Immanuel Quickley",
+     "stat": "PRA",
+     "model": 34.7,
+     "dk": 30.5,
+     "edge": 4.2
+    },
+    {
+     "player": "Trae Young",
+     "stat": "PA",
+     "model": 28.5,
+     "dk": 24.5,
+     "edge": 4.0
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PR",
+     "model": 22.4,
+     "dk": 18.5,
+     "edge": 3.9
+    },
+    {
+     "player": "Paul Reed",
+     "stat": "PRA",
+     "model": 16.7,
+     "dk": 20.5,
+     "edge": -3.8
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PRA",
+     "model": 24.3,
+     "dk": 20.5,
+     "edge": 3.8
+    },
+    {
+     "player": "Immanuel Quickley",
+     "stat": "RA",
+     "model": 15.2,
+     "dk": 11.5,
+     "edge": 3.7
+    },
+    {
+     "player": "John Collins",
+     "stat": "PTS",
+     "model": 15.2,
+     "dk": 11.5,
+     "edge": 3.7
+    },
+    {
+     "player": "Paul Reed",
+     "stat": "PR",
+     "model": 14.8,
+     "dk": 18.5,
+     "edge": -3.7
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "REB",
+     "model": 11.2,
+     "dk": 7.5,
+     "edge": 3.7
     },
     {
      "player": "Brandin Podziemski",
@@ -98643,13 +98029,13 @@
     "Cleared 15+ in 13 of his last 15 games",
     "We project 16.9 PTS (DraftKings main line 17.5)"
    ],
-   "picked_at": "2026-12-22 05:00 PM ET",
+   "picked_at": "2026-12-22 07:00 PM ET",
    "open_line": 14.5,
    "open_price": -219,
    "first_picked_at": "2026-12-22 10:01 AM ET",
    "close_line": 17.5,
    "close_price": -104,
-   "close_at": "2026-12-22 05:00 PM ET",
+   "close_at": "2026-12-22 07:00 PM ET",
    "clv": {
     "line": 3.0,
     "price": -17.7,
@@ -103174,7 +102560,7 @@
     "Best price: -170 at FanDuel (DraftKings -172; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 155,
+   "candidates_considered": 153,
    "p_model": 55.4,
    "p_win_raw": 54.6,
    "p_honest": 49.8,
@@ -103387,7 +102773,7 @@
     "Best price: -135 at BetMGM (DraftKings -170; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 155,
+   "candidates_considered": 153,
    "p_model": 77.9,
    "p_win_raw": 68.1,
    "p_honest": 51.9,
@@ -103403,7 +102789,7 @@
  ],
  "board": {
   "date": "2026-12-22",
-  "qualified": 152,
+  "qualified": 150,
   "positive": 41,
   "top_win": 87.2,
   "trust": {
@@ -103414,7 +102800,7 @@
   },
   "brain": {
    "n": 12216,
-   "updated": "2026-12-22 05:01 PM ET",
+   "updated": "2026-12-22 07:00 PM ET",
    "active": true,
    "recent": {
     "n": 3512,
@@ -106253,9 +105639,10 @@
        "tier": "mid",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 8.5,
+       "model": 8.6,
        "best_over": [
         -105,
         "Fanatics"
@@ -106284,9 +105671,10 @@
        "tier": "soft",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 13.8,
+       "model": 14.1,
        "best_over": [
         -108,
         "DraftKings"
@@ -106315,9 +105703,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 3.4,
+       "model": 3.5,
        "best_over": [
         -125,
         "BetMGM"
@@ -106347,9 +105736,10 @@
        "tier": "mid",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 22.3,
+       "model": 22.7,
        "best_over": [
         100,
         "FanDuel"
@@ -106379,9 +105769,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 12.0,
+       "model": 12.1,
        "best_over": [
         -106,
         "FanDuel"
@@ -106411,9 +105802,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 17.2,
+       "model": 17.5,
        "best_over": [
         -104,
         "FanDuel"
@@ -106444,9 +105836,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 25.8,
+       "model": 26.2,
        "best_over": [
         -105,
         "Hard Rock"
@@ -106494,7 +105887,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 29.3,
        "best_over": [
@@ -106525,7 +105919,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 4.5,
        "best_over": [
@@ -106556,7 +105951,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 6.5,
        "best_over": [
@@ -106585,7 +105981,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 1.6,
        "best_over": [
@@ -106616,7 +106013,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 33.8,
        "best_over": [
@@ -106647,7 +106045,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 35.8,
        "best_over": [
@@ -106679,9 +106078,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 10.9,
+       "model": 11.0,
        "best_over": [
         100,
         "FanDuel"
@@ -106711,9 +106111,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 40.2,
+       "model": 40.3,
        "best_over": [
         -108,
         "betPARX"
@@ -106805,9 +106206,10 @@
        "tier": "mid",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 15.3,
+       "model": 15.9,
        "best_over": [
         -120,
         "ESPN BET"
@@ -106837,9 +106239,10 @@
        "tier": "soft",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 10.7,
+       "model": 11.2,
        "best_over": [
         -137,
         "DraftKings"
@@ -106880,9 +106283,10 @@
        "tier": "mid",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 26.0,
+       "model": 27.1,
        "best_over": [
         -125,
         "DraftKings"
@@ -106912,9 +106316,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 17.7,
+       "model": 18.3,
        "best_over": [
         -121,
         "DraftKings"
@@ -106945,9 +106350,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 13.3,
+       "model": 13.9,
        "best_over": [
         -128,
         "DraftKings"
@@ -106978,9 +106384,10 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
-       "model": 28.6,
+       "model": 29.8,
        "best_over": [
         -123,
         "DraftKings"
@@ -107144,7 +106551,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 11.2,
        "best_over": [
@@ -107176,7 +106584,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 5.0,
        "best_over": [
@@ -107208,7 +106617,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 2.0,
        "best_over": [
@@ -107241,7 +106651,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 16.3,
        "best_over": [
@@ -107274,7 +106685,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 13.2,
        "best_over": [
@@ -107307,7 +106719,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 7.0,
        "best_over": [
@@ -107341,7 +106754,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 18.3,
        "best_over": [
@@ -107395,7 +106809,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 20.2,
        "best_over": [
@@ -107426,7 +106841,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 3.1,
        "best_over": [
@@ -107458,7 +106874,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 22.4,
        "best_over": [
@@ -107490,7 +106907,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 22.1,
        "best_over": [
@@ -107523,7 +106941,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 24.3,
        "best_over": [
@@ -107674,7 +107093,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 12.2,
        "best_over": [
@@ -107706,7 +107126,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 2.1,
        "best_over": [
@@ -107737,7 +107158,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 2.6,
        "best_over": [
@@ -107769,7 +107191,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 14.9,
        "best_over": [
@@ -107801,7 +107224,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 14.3,
        "best_over": [
@@ -107834,7 +107258,8 @@
        "tier": "tough",
        "inj_out": [
         "Ajay Mitchell",
-        "Alex Caruso"
+        "Alex Caruso",
+        "Jaylin Williams"
        ],
        "model": 16.9,
        "best_over": [
@@ -109019,9 +108444,10 @@
        "under": -122,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 21.9,
+       "model": 22.2,
        "best_over": [
         -104,
         "DraftKings"
@@ -109049,9 +108475,10 @@
        "under": -110,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 7.0,
+       "model": 7.2,
        "best_over": [
         -117,
         "BetRivers"
@@ -109079,9 +108506,10 @@
        "under": -131,
        "tier": "mid",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 5.0,
+       "model": 5.1,
        "best_over": [
         100,
         "BetRivers"
@@ -109107,6 +108535,7 @@
        "under": 105,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
        "model": 1.5,
@@ -109137,9 +108566,10 @@
        "under": -106,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 28.8,
+       "model": 29.4,
        "best_over": [
         -120,
         "BetMGM"
@@ -109167,9 +108597,10 @@
        "under": -110,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 26.9,
+       "model": 27.3,
        "best_over": [
         -117,
         "BetRivers"
@@ -109198,9 +108629,10 @@
        "under": -137,
        "tier": "mid",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 12.0,
+       "model": 12.3,
        "best_over": [
         105,
         "BetRivers"
@@ -109229,9 +108661,10 @@
        "under": -116,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 33.9,
+       "model": 34.5,
        "best_over": [
         -113,
         "BetRivers"
@@ -109370,27 +108803,7 @@
       "l15": 12.1,
       "pct": 9.4,
       "tag": "No clear cause",
-      "why": [],
-      "tonight": {
-       "line": 11.5,
-       "over": -107,
-       "under": -119,
-       "tier": "soft",
-       "inj_out": [
-        "Scottie Barnes"
-       ],
-       "model": 16.1,
-       "best_over": [
-        102,
-        "FanDuel"
-       ],
-       "win_over": 52.8,
-       "best_under": [
-        -119,
-        "DraftKings"
-       ],
-       "win_under": 49.2
-      }
+      "why": []
      },
      "REB": {
       "l5": 6.4,
@@ -109400,27 +108813,7 @@
       "tag": "Buy low",
       "why": [
        "Rebound chances steady: 53.9 a game last 10 vs 49.8 season"
-      ],
-      "tonight": {
-       "line": 7.5,
-       "over": -114,
-       "under": -115,
-       "tier": "soft",
-       "inj_out": [
-        "Scottie Barnes"
-       ],
-       "model": 8.5,
-       "best_over": [
-        100,
-        "BetMGM"
-       ],
-       "win_over": 50.5,
-       "best_under": [
-        -111,
-        "FanDuel"
-       ],
-       "win_under": 51.5
-      }
+      ]
      },
      "PR": {
       "l5": 19.6,
@@ -109430,27 +108823,7 @@
       "tag": "No clear cause",
       "why": [
        "Rebound chances steady: 53.9 a game last 10 vs 49.8 season"
-      ],
-      "tonight": {
-       "line": 18.5,
-       "over": -126,
-       "under": -104,
-       "tier": "soft",
-       "inj_out": [
-        "Scottie Barnes"
-       ],
-       "model": 24.5,
-       "best_over": [
-        -115,
-        "BetMGM"
-       ],
-       "win_over": 54.4,
-       "best_under": [
-        -102,
-        "FanDuel"
-       ],
-       "win_under": 47.6
-      }
+      ]
      },
      "PA": {
       "l5": 13.6,
@@ -109482,27 +108855,7 @@
       "why": [
        "Rebound chances steady: 53.9 a game last 10 vs 49.8 season",
        "Assist chances steady: 20.2 a game last 10 vs 19.1 season"
-      ],
-      "tonight": {
-       "line": 20.5,
-       "over": -127,
-       "under": -104,
-       "tier": "soft",
-       "inj_out": [
-        "Scottie Barnes"
-       ],
-       "model": 26.9,
-       "best_over": [
-        -110,
-        "Fanatics"
-       ],
-       "win_over": 54.3,
-       "best_under": [
-        -104,
-        "DraftKings"
-       ],
-       "win_under": 47.8
-      }
+      ]
      },
      "MIN": {
       "l5": 26.0,
@@ -109538,9 +108891,10 @@
        "under": -110,
        "tier": "tough",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 18.5,
+       "model": 19.5,
        "best_over": [
         -115,
         "DraftKings"
@@ -109568,9 +108922,10 @@
        "under": 122,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 4.4,
+       "model": 4.9,
        "best_over": [
         -140,
         "FanDuel"
@@ -109598,9 +108953,10 @@
        "under": -138,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 9.7,
+       "model": 10.3,
        "best_over": [
         116,
         "FanDuel"
@@ -109626,9 +108982,10 @@
        "under": -108,
        "tier": "tough",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 2.4,
+       "model": 2.6,
        "best_over": [
         -120,
         "ESPN BET"
@@ -109656,9 +109013,10 @@
        "under": -104,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 22.9,
+       "model": 24.4,
        "best_over": [
         -122,
         "FanDuel"
@@ -109686,9 +109044,10 @@
        "under": -121,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 28.2,
+       "model": 29.8,
        "best_over": [
         -108,
         "DraftKings"
@@ -109717,9 +109076,10 @@
        "under": -124,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 14.1,
+       "model": 15.2,
        "best_over": [
         106,
         "FanDuel"
@@ -109748,9 +109108,10 @@
        "under": -117,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 32.6,
+       "model": 34.7,
        "best_over": [
         -110,
         "ESPN BET"
@@ -109797,6 +109158,7 @@
        "under": -108,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
        "model": 14.8,
@@ -109827,9 +109189,10 @@
        "under": -120,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 5.9,
+       "model": 6.1,
        "best_over": [
         100,
         "Fanatics"
@@ -109855,9 +109218,10 @@
        "under": 112,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 2.9,
+       "model": 3.0,
        "best_over": [
         -148,
         "DraftKings"
@@ -109885,9 +109249,10 @@
        "under": -116,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 20.6,
+       "model": 20.8,
        "best_over": [
         -114,
         "DraftKings"
@@ -109957,6 +109322,7 @@
        "under": -125,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
        "model": 15.3,
@@ -109988,9 +109354,10 @@
        "under": -119,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 6.2,
+       "model": 6.4,
        "best_over": [
         -105,
         "BetMGM"
@@ -110019,9 +109386,10 @@
        "under": -105,
        "tier": "mid",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 2.6,
+       "model": 2.7,
        "best_over": [
         -112,
         "BetRivers"
@@ -110050,9 +109418,10 @@
        "under": -109,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 21.4,
+       "model": 21.8,
        "best_over": [
         -105,
         "BetMGM"
@@ -110081,9 +109450,10 @@
        "under": -103,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 17.8,
+       "model": 17.9,
        "best_over": [
         -105,
         "BetRivers"
@@ -110113,9 +109483,10 @@
        "under": -126,
        "tier": "mid",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 8.7,
+       "model": 9.0,
        "best_over": [
         105,
         "BetMGM"
@@ -110145,9 +109516,10 @@
        "under": -108,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 23.8,
+       "model": 24.1,
        "best_over": [
         -113,
         "FanDuel"
@@ -110198,6 +109570,7 @@
        "under": 104,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
        "model": 8.9,
@@ -110228,9 +109601,10 @@
        "under": 105,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 6.3,
+       "model": 6.6,
        "best_over": [
         -125,
         "BetMGM"
@@ -110258,9 +109632,10 @@
        "under": 170,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 0.9,
+       "model": 1.0,
        "best_over": [
         -227,
         "DraftKings"
@@ -110289,9 +109664,10 @@
        "under": -129,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 15.1,
+       "model": 15.4,
        "best_over": [
         100,
         "ESPN BET"
@@ -110375,9 +109751,10 @@
        "under": -125,
        "tier": "tough",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 10.1,
+       "model": 10.9,
        "best_over": [
         -102,
         "DraftKings"
@@ -110406,9 +109783,10 @@
        "under": -115,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 7.5,
+       "model": 8.2,
        "best_over": [
         -106,
         "FanDuel"
@@ -110437,9 +109815,10 @@
        "under": -220,
        "tier": "tough",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 0.9,
+       "model": 1.0,
        "best_over": [
         200,
         "FanDuel"
@@ -110481,9 +109860,10 @@
        "under": -101,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 17.2,
+       "model": 18.7,
        "best_over": [
         -131,
         "DraftKings"
@@ -110526,9 +109906,10 @@
        "under": -112,
        "tier": "soft",
        "inj_out": [
+        "Jakob Poeltl",
         "Scottie Barnes"
        ],
-       "model": 18.9,
+       "model": 20.6,
        "best_over": [
         -105,
         "Fanatics"
@@ -117052,7 +116433,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/22 05:00 PM ET",
+  "updated": "12/22 07:00 PM ET",
   "games": 435,
   "learn": {
    "tip_first": 0.625,
@@ -123242,20 +122623,15 @@
     "away": "TOR",
     "home": "WAS",
     "tip": {
-     "TOR": 48.5,
-     "WAS": 51.5
+     "TOR": 45.2,
+     "WAS": 54.8
     },
     "first": {
-     "TOR": 46.6,
-     "WAS": 53.4
+     "TOR": 45.8,
+     "WAS": 54.2
     },
     "jumpers": {
-     "TOR": {
-      "player": "Jakob Poeltl",
-      "won": 12,
-      "jumps": 22,
-      "rate": 53.3
-     },
+     "TOR": null,
      "WAS": {
       "player": "Anthony Davis",
       "won": 13,
@@ -123265,6 +122641,7 @@
     },
     "missing": {
      "TOR": [
+      "Jakob Poeltl",
       "Scottie Barnes"
      ],
      "WAS": []
@@ -123273,10 +122650,10 @@
      {
       "player": "Anthony Davis",
       "team": "WAS",
-      "p": 12.0,
+      "p": 12.2,
       "share": 22.5,
       "ppg": 24.3,
-      "fair": 732,
+      "fair": 719,
       "fb": 3,
       "starts": 25,
       "fb_won": 2,
@@ -123288,10 +122665,10 @@
      {
       "player": "AJ Dybantsa",
       "team": "WAS",
-      "p": 10.7,
+      "p": 10.9,
       "share": 20.1,
       "ppg": 18.0,
-      "fair": 833,
+      "fair": 819,
       "fb": 3,
       "starts": 25,
       "fb_won": 2,
@@ -123301,27 +122678,12 @@
       "jumper": false
      },
      {
-      "player": "Kyshawn George",
-      "team": "WAS",
-      "p": 10.4,
-      "share": 19.5,
-      "ppg": 16.6,
-      "fair": 862,
-      "fb": 1,
-      "starts": 29,
-      "fb_won": 1,
-      "start_won": 17,
-      "fb_lost": 0,
-      "start_lost": 12,
-      "jumper": false
-     },
-     {
       "player": "Trae Young",
       "team": "WAS",
-      "p": 10.4,
+      "p": 10.6,
       "share": 19.5,
       "ppg": 16.7,
-      "fair": 861,
+      "fair": 847,
       "fb": 2,
       "starts": 29,
       "fb_won": 2,
@@ -123331,12 +122693,27 @@
       "jumper": false
      },
      {
+      "player": "Kyshawn George",
+      "team": "WAS",
+      "p": 10.5,
+      "share": 19.5,
+      "ppg": 16.6,
+      "fair": 848,
+      "fb": 1,
+      "starts": 29,
+      "fb_won": 1,
+      "start_won": 17,
+      "fb_lost": 0,
+      "start_lost": 12,
+      "jumper": false
+     },
+     {
       "player": "RJ Barrett",
       "team": "TOR",
-      "p": 10.2,
-      "share": 21.9,
+      "p": 10.1,
+      "share": 22.0,
       "ppg": 19.3,
-      "fair": 880,
+      "fair": 894,
       "fb": 2,
       "starts": 19,
       "fb_won": 1,
@@ -123348,10 +122725,10 @@
      {
       "player": "Immanuel Quickley",
       "team": "TOR",
-      "p": 9.7,
-      "share": 20.8,
+      "p": 9.6,
+      "share": 20.9,
       "ppg": 16.9,
-      "fair": 930,
+      "fair": 945,
       "fb": 0,
       "starts": 25,
       "fb_won": 0,
@@ -123363,10 +122740,10 @@
      {
       "player": "Jamal Shead",
       "team": "TOR",
-      "p": 9.0,
-      "share": 19.2,
+      "p": 8.8,
+      "share": 19.3,
       "ppg": 13.6,
-      "fair": 1017,
+      "fair": 1033,
       "fb": 0,
       "starts": 5,
       "fb_won": 0,
@@ -123376,27 +122753,12 @@
       "jumper": false
      },
      {
-      "player": "Jakob Poeltl",
-      "team": "TOR",
-      "p": 8.6,
-      "share": 18.4,
-      "ppg": 12.1,
-      "fair": 1065,
-      "fb": 3,
-      "starts": 22,
-      "fb_won": 1,
-      "start_won": 12,
-      "fb_lost": 2,
-      "start_lost": 10,
-      "jumper": true
-     },
-     {
       "player": "Alex Sarr",
       "team": "WAS",
-      "p": 8.2,
+      "p": 8.4,
       "share": 15.4,
       "ppg": 8.9,
-      "fair": 1113,
+      "fair": 1095,
       "fb": 0,
       "starts": 28,
       "fb_won": 0,
@@ -123406,12 +122768,27 @@
       "jumper": false
      },
      {
+      "player": "Ja'Kobe Walter",
+      "team": "TOR",
+      "p": 8.3,
+      "share": 18.2,
+      "ppg": 11.6,
+      "fair": 1102,
+      "fb": 3,
+      "starts": 22,
+      "fb_won": 3,
+      "start_won": 14,
+      "fb_lost": 0,
+      "start_lost": 8,
+      "jumper": false
+     },
+     {
       "player": "Allen Graves",
       "team": "TOR",
-      "p": 7.8,
+      "p": 7.7,
       "share": 16.7,
       "ppg": 9.3,
-      "fair": 1186,
+      "fair": 1204,
       "fb": 1,
       "starts": 11,
       "fb_won": 0,
@@ -124003,20 +123380,15 @@
     "away": "CHA",
     "home": "ORL",
     "tip": {
-     "CHA": 38.6,
-     "ORL": 61.4
+     "CHA": 40.0,
+     "ORL": 60.0
     },
     "first": {
-     "CHA": 44.2,
-     "ORL": 55.8
+     "CHA": 44.5,
+     "ORL": 55.5
     },
     "jumpers": {
-     "CHA": {
-      "player": "Moussa Diabate",
-      "won": 12,
-      "jumps": 25,
-      "rate": 48.5
-     },
+     "CHA": null,
      "ORL": {
       "player": "Wendell Carter Jr.",
       "won": 17,
@@ -124025,7 +123397,9 @@
      }
     },
     "missing": {
-     "CHA": [],
+     "CHA": [
+      "Moussa Diabate"
+     ],
      "ORL": [
       "Goga Bitadze"
      ]
@@ -124037,7 +123411,7 @@
       "p": 12.2,
       "share": 21.9,
       "ppg": 19.5,
-      "fair": 717,
+      "fair": 722,
       "fb": 5,
       "starts": 27,
       "fb_won": 3,
@@ -124052,7 +123426,7 @@
       "p": 11.1,
       "share": 19.9,
       "ppg": 15.2,
-      "fair": 798,
+      "fair": 804,
       "fb": 1,
       "starts": 19,
       "fb_won": 1,
@@ -124064,10 +123438,10 @@
      {
       "player": "Tristan da Silva",
       "team": "ORL",
-      "p": 10.8,
+      "p": 10.7,
       "share": 19.3,
       "ppg": 13.9,
-      "fair": 830,
+      "fair": 836,
       "fb": 0,
       "starts": 7,
       "fb_won": 0,
@@ -124079,10 +123453,10 @@
      {
       "player": "Nikola Vucevic",
       "team": "ORL",
-      "p": 10.2,
+      "p": 10.1,
       "share": 18.3,
       "ppg": 12.0,
-      "fair": 881,
+      "fair": 887,
       "fb": 0,
       "starts": 2,
       "fb_won": 0,
@@ -124097,7 +123471,7 @@
       "p": 9.8,
       "share": 17.6,
       "ppg": 10.9,
-      "fair": 917,
+      "fair": 924,
       "fb": 2,
       "starts": 27,
       "fb_won": 2,
@@ -124110,9 +123484,9 @@
       "player": "Coby White",
       "team": "CHA",
       "p": 9.6,
-      "share": 21.7,
+      "share": 21.6,
       "ppg": 21.6,
-      "fair": 943,
+      "fair": 938,
       "fb": 2,
       "starts": 20,
       "fb_won": 1,
@@ -124125,9 +123499,9 @@
       "player": "Brandon Miller",
       "team": "CHA",
       "p": 9.1,
-      "share": 20.6,
+      "share": 20.5,
       "ppg": 18.7,
-      "fair": 1002,
+      "fair": 995,
       "fb": 2,
       "starts": 26,
       "fb_won": 1,
@@ -124139,10 +123513,10 @@
      {
       "player": "Naz Reid",
       "team": "CHA",
-      "p": 8.7,
-      "share": 19.8,
+      "p": 8.8,
+      "share": 19.7,
       "ppg": 16.9,
-      "fair": 1046,
+      "fair": 1040,
       "fb": 1,
       "starts": 28,
       "fb_won": 0,
@@ -124154,10 +123528,10 @@
      {
       "player": "Grayson Allen",
       "team": "CHA",
-      "p": 8.1,
-      "share": 18.4,
+      "p": 8.2,
+      "share": 18.3,
       "ppg": 13.9,
-      "fair": 1132,
+      "fair": 1125,
       "fb": 3,
       "starts": 13,
       "fb_won": 2,
@@ -124167,19 +123541,19 @@
       "jumper": false
      },
      {
-      "player": "Moussa Diabate",
+      "player": "Dennis Schroder",
       "team": "CHA",
-      "p": 7.3,
-      "share": 16.6,
-      "ppg": 10.6,
-      "fair": 1263,
-      "fb": 3,
-      "starts": 25,
+      "p": 7.5,
+      "share": 16.8,
+      "ppg": 11.0,
+      "fair": 1237,
+      "fb": 1,
+      "starts": 8,
       "fb_won": 1,
-      "start_won": 12,
-      "fb_lost": 2,
-      "start_lost": 13,
-      "jumper": true
+      "start_won": 2,
+      "fb_lost": 0,
+      "start_lost": 6,
+      "jumper": false
      }
     ]
    },
@@ -125125,12 +124499,12 @@
     "away": "HOU",
     "home": "PHI",
     "tip": {
-     "HOU": 58.8,
-     "PHI": 41.2
+     "HOU": 66.6,
+     "PHI": 33.4
     },
     "first": {
-     "HOU": 49.2,
-     "PHI": 50.8
+     "HOU": 51.2,
+     "PHI": 48.8
     },
     "jumpers": {
      "HOU": {
@@ -125140,10 +124514,10 @@
       "rate": 58.8
      },
      "PHI": {
-      "player": "Dominick Barlow",
+      "player": "Adem Bona",
       "won": 1,
-      "jumps": 2,
-      "rate": 50.0
+      "jumps": 4,
+      "rate": 41.7
      }
     },
     "missing": {
@@ -125151,6 +124525,7 @@
       "Jabari Smith Jr."
      ],
      "PHI": [
+      "LeBron James",
       "Joel Embiid"
      ]
     },
@@ -125158,10 +124533,10 @@
      {
       "player": "Tyrese Maxey",
       "team": "PHI",
-      "p": 10.9,
-      "share": 21.5,
+      "p": 11.2,
+      "share": 23.0,
       "ppg": 22.2,
-      "fair": 816,
+      "fair": 790,
       "fb": 5,
       "starts": 28,
       "fb_won": 3,
@@ -125173,10 +124548,10 @@
      {
       "player": "Kevin Durant",
       "team": "HOU",
-      "p": 10.7,
+      "p": 11.1,
       "share": 21.7,
       "ppg": 21.6,
-      "fair": 839,
+      "fair": 803,
       "fb": 5,
       "starts": 29,
       "fb_won": 4,
@@ -125188,10 +124563,10 @@
      {
       "player": "Alperen Sengun",
       "team": "HOU",
-      "p": 10.7,
+      "p": 11.1,
       "share": 21.7,
       "ppg": 21.8,
-      "fair": 835,
+      "fair": 800,
       "fb": 3,
       "starts": 26,
       "fb_won": 2,
@@ -125203,10 +124578,10 @@
      {
       "player": "Jaylen Brown",
       "team": "PHI",
-      "p": 10.6,
-      "share": 20.8,
+      "p": 10.9,
+      "share": 22.3,
       "ppg": 20.4,
-      "fair": 846,
+      "fair": 819,
       "fb": 1,
       "starts": 18,
       "fb_won": 0,
@@ -125216,27 +124591,12 @@
       "jumper": false
      },
      {
-      "player": "LeBron James",
-      "team": "PHI",
-      "p": 10.4,
-      "share": 20.4,
-      "ppg": 19.5,
-      "fair": 863,
-      "fb": 3,
-      "starts": 23,
-      "fb_won": 3,
-      "start_won": 13,
-      "fb_lost": 0,
-      "start_lost": 10,
-      "jumper": false
-     },
-     {
       "player": "Amen Thompson",
       "team": "HOU",
-      "p": 10.0,
+      "p": 10.3,
       "share": 20.2,
       "ppg": 18.1,
-      "fair": 905,
+      "fair": 866,
       "fb": 3,
       "starts": 28,
       "fb_won": 1,
@@ -125248,10 +124608,10 @@
      {
       "player": "VJ Edgecombe",
       "team": "PHI",
-      "p": 9.1,
-      "share": 17.9,
+      "p": 9.4,
+      "share": 19.1,
       "ppg": 13.7,
-      "fair": 1001,
+      "fair": 969,
       "fb": 2,
       "starts": 28,
       "fb_won": 1,
@@ -125263,10 +124623,10 @@
      {
       "player": "Fred VanVleet",
       "team": "HOU",
-      "p": 8.6,
+      "p": 9.0,
       "share": 17.6,
       "ppg": 12.4,
-      "fair": 1057,
+      "fair": 1013,
       "fb": 1,
       "starts": 24,
       "fb_won": 0,
@@ -125278,25 +124638,25 @@
      {
       "player": "Dominick Barlow",
       "team": "PHI",
-      "p": 8.3,
-      "share": 16.4,
+      "p": 8.6,
+      "share": 17.6,
       "ppg": 10.8,
-      "fair": 1101,
+      "fair": 1067,
       "fb": 2,
       "starts": 5,
       "fb_won": 2,
       "start_won": 3,
       "fb_lost": 0,
       "start_lost": 2,
-      "jumper": true
+      "jumper": false
      },
      {
       "player": "Tari Eason",
       "team": "HOU",
-      "p": 7.8,
+      "p": 8.1,
       "share": 15.8,
       "ppg": 9.3,
-      "fair": 1184,
+      "fair": 1135,
       "fb": 0,
       "starts": 3,
       "fb_won": 0,
@@ -125304,6 +124664,21 @@
       "fb_lost": 0,
       "start_lost": 1,
       "jumper": false
+     },
+     {
+      "player": "Adem Bona",
+      "team": "PHI",
+      "p": 7.3,
+      "share": 15.0,
+      "ppg": 7.0,
+      "fair": 1263,
+      "fb": 0,
+      "starts": 4,
+      "fb_won": 0,
+      "start_won": 1,
+      "fb_lost": 0,
+      "start_lost": 3,
+      "jumper": true
      }
     ]
    },
@@ -125315,20 +124690,15 @@
     "away": "TOR",
     "home": "MEM",
     "tip": {
-     "TOR": 60.8,
-     "MEM": 39.2
+     "TOR": 57.6,
+     "MEM": 42.4
     },
     "first": {
-     "TOR": 49.7,
-     "MEM": 50.3
+     "TOR": 48.9,
+     "MEM": 51.1
     },
     "jumpers": {
-     "TOR": {
-      "player": "Jakob Poeltl",
-      "won": 12,
-      "jumps": 22,
-      "rate": 53.3
-     },
+     "TOR": null,
      "MEM": {
       "player": "Zach Edey",
       "won": 10,
@@ -125338,6 +124708,7 @@
     },
     "missing": {
      "TOR": [
+      "Jakob Poeltl",
       "Scottie Barnes"
      ],
      "MEM": []
@@ -125346,10 +124717,10 @@
      {
       "player": "Cedric Coward",
       "team": "MEM",
-      "p": 12.0,
+      "p": 12.2,
       "share": 23.8,
       "ppg": 20.6,
-      "fair": 734,
+      "fair": 721,
       "fb": 4,
       "starts": 30,
       "fb_won": 3,
@@ -125361,10 +124732,10 @@
      {
       "player": "Cam Spencer",
       "team": "MEM",
-      "p": 11.1,
+      "p": 11.3,
       "share": 22.1,
       "ppg": 16.9,
-      "fair": 799,
+      "fair": 785,
       "fb": 0,
       "starts": 12,
       "fb_won": 0,
@@ -125376,10 +124747,10 @@
      {
       "player": "RJ Barrett",
       "team": "TOR",
-      "p": 10.9,
-      "share": 21.9,
+      "p": 10.7,
+      "share": 22.0,
       "ppg": 19.3,
-      "fair": 819,
+      "fair": 831,
       "fb": 2,
       "starts": 19,
       "fb_won": 1,
@@ -125391,10 +124762,10 @@
      {
       "player": "Immanuel Quickley",
       "team": "TOR",
-      "p": 10.3,
-      "share": 20.8,
+      "p": 10.2,
+      "share": 20.9,
       "ppg": 16.9,
-      "fair": 867,
+      "fair": 879,
       "fb": 0,
       "starts": 25,
       "fb_won": 0,
@@ -125406,10 +124777,10 @@
      {
       "player": "Jamal Shead",
       "team": "TOR",
-      "p": 9.5,
-      "share": 19.2,
+      "p": 9.4,
+      "share": 19.3,
       "ppg": 13.6,
-      "fair": 948,
+      "fair": 962,
       "fb": 0,
       "starts": 5,
       "fb_won": 0,
@@ -125419,27 +124790,12 @@
       "jumper": false
      },
      {
-      "player": "Jakob Poeltl",
-      "team": "TOR",
-      "p": 9.1,
-      "share": 18.4,
-      "ppg": 12.1,
-      "fair": 993,
-      "fb": 3,
-      "starts": 22,
-      "fb_won": 1,
-      "start_won": 12,
-      "fb_lost": 2,
-      "start_lost": 10,
-      "jumper": true
-     },
-     {
       "player": "Zach Edey",
       "team": "MEM",
-      "p": 9.0,
+      "p": 9.2,
       "share": 18.0,
       "ppg": 9.7,
-      "fair": 1006,
+      "fair": 988,
       "fb": 5,
       "starts": 25,
       "fb_won": 3,
@@ -125449,12 +124805,27 @@
       "jumper": true
      },
      {
+      "player": "Ja'Kobe Walter",
+      "team": "TOR",
+      "p": 8.9,
+      "share": 18.2,
+      "ppg": 11.6,
+      "fair": 1026,
+      "fb": 3,
+      "starts": 22,
+      "fb_won": 3,
+      "start_won": 14,
+      "fb_lost": 0,
+      "start_lost": 8,
+      "jumper": false
+     },
+     {
       "player": "Jaylen Wells",
       "team": "MEM",
-      "p": 8.6,
+      "p": 8.8,
       "share": 17.1,
       "ppg": 8.5,
-      "fair": 1060,
+      "fair": 1042,
       "fb": 4,
       "starts": 31,
       "fb_won": 1,
@@ -125466,10 +124837,10 @@
      {
       "player": "Allen Graves",
       "team": "TOR",
-      "p": 8.3,
+      "p": 8.2,
       "share": 16.7,
       "ppg": 9.3,
-      "fair": 1106,
+      "fair": 1122,
       "fb": 1,
       "starts": 11,
       "fb_won": 0,
@@ -125481,10 +124852,10 @@
      {
       "player": "Kris Murray",
       "team": "MEM",
-      "p": 8.0,
+      "p": 8.1,
       "share": 15.9,
       "ppg": 6.9,
-      "fair": 1150,
+      "fair": 1130,
       "fb": 0,
       "starts": 14,
       "fb_won": 0,
@@ -125527,7 +124898,6 @@
     "missing": {
      "MIN": [],
      "MIL": [
-      "Kyle Kuzma",
       "Caris LeVert",
       "Tyler Herro"
      ]
@@ -127656,7 +127026,7 @@
   "date": "2026-12-22",
   "bets": [
    {
-    "kind": "Market value",
+    "kind": "News",
     "player": "Jamal Shead",
     "team": "TOR",
     "opp": "WAS",
@@ -127676,7 +127046,7 @@
     "stake": 0.95,
     "books_n": 5,
     "check": false,
-    "model": 0.9,
+    "model": 1.0,
     "label": "Jamal Shead Over 1.5 3PM",
     "move": [
      [
@@ -127693,6 +127063,7 @@
      ]
     ],
     "reasons": [
+     "Jakob Poeltl ruled out after these lines were posted: +16.2% to his projection. Prices shown are from the last update, so check they're still there",
      "Fair price from the other 5 books (sharper books count more): Over 35.1% (+185)",
      "Best price: FanDuel +200 -> +7.6% expected value",
      "Learned from past results: +0.7 points on top of the market",
@@ -127725,7 +127096,7 @@
     "stake": 1.7,
     "books_n": 8,
     "check": false,
-    "model": 2.4,
+    "model": 2.6,
     "label": "Immanuel Quickley Under 2.5 3PM",
     "move": [
      [
@@ -127748,53 +127119,6 @@
      "Usage 24% over the last 5 (22% over the last 10)",
      "63.6 rebound chances a game over his last 10 (season 62.8); turns 6% into rebounds",
      "23.9 assist chances a game over his last 10 (season 23.6); turns 34% into assists"
-    ],
-    "tag": "No clear cause"
-   },
-   {
-    "kind": "Market value",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "opp": "WAS",
-    "game": "TOR@WAS",
-    "eid": "401910169",
-    "time": "7:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 11.5,
-    "book": "fanduel",
-    "book_name": "FanDuel",
-    "price": 102,
-    "dk_price": -107,
-    "fair": 48.4,
-    "p_est": 53.1,
-    "ev": 7.3,
-    "stake": 1.79,
-    "books_n": 4,
-    "check": false,
-    "model": 16.1,
-    "label": "Jakob Poeltl Over 11.5 PTS",
-    "move": [
-     [
-      "10:01 AM",
-      0.5281
-     ],
-     [
-      "2:00 PM",
-      0.4816
-     ],
-     [
-      "5:00 PM",
-      0.4806
-     ]
-    ],
-    "reasons": [
-     "Fair price from the other 4 books (sharper books count more): Over 48.4% (+107)",
-     "Best price: FanDuel +102 -> +7.3% expected value",
-     "Learned from past results: +4.7 points on top of the market",
-     "Usage 20% over the last 5 (19% over the last 10)",
-     "53.9 rebound chances a game over his last 10 (season 49.8); turns 15% into rebounds",
-     "20.2 assist chances a game over his last 10 (season 19.1); turns 10% into assists"
     ],
     "tag": "No clear cause"
    },
@@ -127923,7 +127247,7 @@
     ]
    },
    {
-    "kind": "Market value",
+    "kind": "News",
     "player": "Collin Murray-Boyles",
     "team": "TOR",
     "opp": "WAS",
@@ -127943,7 +127267,7 @@
     "stake": 1.55,
     "books_n": 6,
     "check": false,
-    "model": 17.8,
+    "model": 17.9,
     "label": "Collin Murray-Boyles Over 16.5 PA",
     "move": [
      [
@@ -127952,6 +127276,7 @@
      ]
     ],
     "reasons": [
+     "Jakob Poeltl ruled out after these lines were posted: +20% to his projection. Prices shown are from the last update, so check they're still there",
      "Fair price from the other 6 books (sharper books count more): Over 50.3% (-101)",
      "Best price: BetRivers -105 -> +5.9% expected value",
      "Learned from past results: +3.9 points on top of the market",
@@ -127964,7 +127289,7 @@
     "tag": "Real role change"
    },
    {
-    "kind": "Market value",
+    "kind": "News",
     "player": "RJ Barrett",
     "team": "TOR",
     "opp": "WAS",
@@ -127984,7 +127309,7 @@
     "stake": 1.43,
     "books_n": 8,
     "check": false,
-    "model": 21.9,
+    "model": 22.2,
     "label": "RJ Barrett Over 22.5 PTS",
     "move": [
      [
@@ -128001,6 +127326,7 @@
      ]
     ],
     "reasons": [
+     "Jakob Poeltl ruled out after these lines were posted: +16.7% to his projection. Prices shown are from the last update, so check they're still there",
      "Fair price from the other 8 books (sharper books count more): Over 48.8% (+105)",
      "Best price: DraftKings -104 -> +5.5% expected value",
      "Learned from past results: +5.0 points on top of the market",
@@ -128039,6 +127365,55 @@
      "DraftKings alt price +251 -> +5.4% expected value",
      "Cleared 12+ in 3 of his last 15 games"
     ]
+   },
+   {
+    "kind": "News",
+    "player": "Kenrich Williams",
+    "team": "OKC",
+    "opp": "DET",
+    "game": "DET@OKC",
+    "eid": "401910170",
+    "time": "8:00 PM ET",
+    "stat": "PA",
+    "side": "Over",
+    "line": 11.5,
+    "book": "betrivers",
+    "book_name": "BetRivers",
+    "price": -104,
+    "dk_price": -122,
+    "fair": 50.2,
+    "p_est": 53.4,
+    "ev": 4.8,
+    "stake": 1.24,
+    "books_n": 4,
+    "check": false,
+    "model": 13.2,
+    "label": "Kenrich Williams Over 11.5 PA",
+    "move": [
+     [
+      "10:01 AM",
+      0.505
+     ],
+     [
+      "2:00 PM",
+      0.5038
+     ],
+     [
+      "5:00 PM",
+      0.5017
+     ]
+    ],
+    "reasons": [
+     "Jaylin Williams ruled out after these lines were posted: +20% to his projection. Prices shown are from the last update, so check they're still there",
+     "Fair price from the other 4 books (sharper books count more): Over 50.2% (-101)",
+     "Best price: BetRivers -104 -> +4.8% expected value",
+     "Learned from past results: +3.2 points on top of the market",
+     "Moved into the starting lineup last game: projected 27 minutes (was averaging 27)",
+     "Usage 16% over the last 5 (17% over the last 10)",
+     "52.0 rebound chances a game over his last 10 (season 47.9); turns 8% into rebounds",
+     "20.5 assist chances a game over his last 10 (season 18.6); turns 8% into assists"
+    ],
+    "tag": "No clear cause"
    },
    {
     "kind": "Market value",
@@ -128089,11 +127464,11 @@
     "tag": "Real drop"
    }
   ],
-  "found": 55,
+  "found": 52,
   "kinds": {
-   "News": 0,
+   "News": 23,
    "Stale line": 2,
-   "Market value": 46,
+   "Market value": 20,
    "Alt value": 7
   },
   "tracked": {
@@ -129453,32 +128828,6 @@
     "edge": true
    },
    {
-    "id": "jakob poeltl|PTS|Over|11.5",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "game": "TOR@WAS",
-    "eid": "401910169",
-    "time": "7:00 PM ET",
-    "stat": "PTS",
-    "side": "Over",
-    "line": 11.5,
-    "alt": false,
-    "label": "Jakob Poeltl Over 11.5 PTS",
-    "p": 52.9,
-    "src": "market fair from 5 books, +4.8 learned",
-    "books": {
-     "fanduel": 102,
-     "williamhill_us": -105,
-     "betrivers": -109,
-     "betparx": -109,
-     "ballybet": -109,
-     "draftkings": -107
-    },
-    "best": "fanduel",
-    "ev": 6.8,
-    "edge": true
-   },
-   {
     "id": "brandin podziemski|PTS|Over|15.5",
     "player": "Brandin Podziemski",
     "team": "GSW",
@@ -129520,33 +128869,6 @@
     },
     "best": "draftkings",
     "ev": 5.8,
-    "edge": true
-   },
-   {
-    "id": "jakob poeltl|PRA|Over|20.5",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "game": "TOR@WAS",
-    "eid": "401910169",
-    "time": "7:00 PM ET",
-    "stat": "PRA",
-    "side": "Over",
-    "line": 20.5,
-    "alt": false,
-    "label": "Jakob Poeltl Over 20.5 PRA",
-    "p": 55.0,
-    "src": "market fair from 6 books, +4.5 learned",
-    "books": {
-     "fanduel": -115,
-     "betrivers": -120,
-     "betparx": -120,
-     "ballybet": -120,
-     "espnbet": -115,
-     "fanatics": -110,
-     "draftkings": -127
-    },
-    "best": "fanatics",
-    "ev": 5.1,
     "edge": true
    },
    {
@@ -129601,31 +128923,6 @@
     },
     "best": "betmgm",
     "ev": 5.0,
-    "edge": true
-   },
-   {
-    "id": "jakob poeltl|PR|Over|18.5",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "game": "TOR@WAS",
-    "eid": "401910169",
-    "time": "7:00 PM ET",
-    "stat": "PR",
-    "side": "Over",
-    "line": 18.5,
-    "alt": false,
-    "label": "Jakob Poeltl Over 18.5 PR",
-    "p": 56.1,
-    "src": "market fair from 5 books, +4.6 learned",
-    "books": {
-     "fanduel": -125,
-     "betmgm": -115,
-     "espnbet": -125,
-     "hardrockbet": -120,
-     "draftkings": -126
-    },
-    "best": "betmgm",
-    "ev": 4.9,
     "edge": true
    },
    {
@@ -130083,36 +129380,6 @@
      "draftkings": -120
     },
     "best": "betrivers",
-    "ev": 3.0,
-    "edge": true
-   },
-   {
-    "id": "jakob poeltl|REB|Over|7.5",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "game": "TOR@WAS",
-    "eid": "401910169",
-    "time": "7:00 PM ET",
-    "stat": "REB",
-    "side": "Over",
-    "line": 7.5,
-    "alt": false,
-    "label": "Jakob Poeltl Over 7.5 REB",
-    "p": 51.5,
-    "src": "market fair from 9 books, +2.1 learned",
-    "books": {
-     "fanduel": -115,
-     "williamhill_us": -117,
-     "betrivers": -115,
-     "betparx": -115,
-     "ballybet": -115,
-     "betmgm": 100,
-     "espnbet": -115,
-     "hardrockbet": -115,
-     "fanatics": -105,
-     "draftkings": -114
-    },
-    "best": "betmgm",
     "ev": 3.0,
     "edge": true
    },
@@ -131139,12 +130406,8 @@
    }
   ],
   "corr": {
-   "immanuel quickley|AST|Over|7.5~jakob poeltl|PTS|Over|11.5": 0.22,
-   "immanuel quickley|AST|Over|7.5~jakob poeltl|PRA|Over|20.5": 0.33,
-   "immanuel quickley|AST|Over|7.5~jakob poeltl|PR|Over|18.5": 0.33,
    "immanuel quickley|AST|Over|7.5~bilal coulibaly|REB|Under|2.5": -0.05,
    "immanuel quickley|AST|Over|7.5~collin murrayboyles|PA|Over|16.5": 0.21,
-   "immanuel quickley|AST|Over|7.5~jakob poeltl|REB|Over|7.5": 0.38,
    "immanuel quickley|AST|Over|7.5~jamal shead|3PM|Over|1.5": -0.07,
    "immanuel quickley|AST|Over|7.5~rj barrett|RA|Over|11.5": -0.07,
    "immanuel quickley|AST|Over|7.5~bilal coulibaly|REB|Over|2.5": 0.05,
@@ -131158,45 +130421,6 @@
    "immanuel quickley|AST|Over|7.5~allen graves|3PM|Under|0.5": -0.12,
    "immanuel quickley|AST|Over|7.5~alex sarr|3PM|Over|0.5": -0.28,
    "immanuel quickley|AST|Over|7.5~trae young|AST|Over|6.5": 0.1,
-   "jakob poeltl|PTS|Over|11.5~immanuel quickley|3PM|Under|2.5": 0.18,
-   "jakob poeltl|PTS|Over|11.5~collin murrayboyles|PA|Over|16.5": 0.2,
-   "jakob poeltl|PTS|Over|11.5~immanuel quickley|RA|Over|11.5": 0.34,
-   "jakob poeltl|PTS|Over|11.5~kyshawn george|REB|Over|4.5": -0.12,
-   "jakob poeltl|PTS|Over|11.5~aj dybantsa|PTS|Over|14.5": 0.06,
-   "jakob poeltl|PTS|Over|11.5~bilal coulibaly|PTS|Under|5.5": 0.19,
-   "jakob poeltl|PTS|Over|11.5~jamison battle|REB|Over|3.5": 0.15,
-   "jakob poeltl|PTS|Over|11.5~kyshawn george|AST|Under|3.5": 0.25,
-   "jakob poeltl|PTS|Over|11.5~jamal shead|3PM|Over|1.5": 0.2,
-   "jakob poeltl|PTS|Over|11.5~rj barrett|RA|Over|11.5": -0.14,
-   "jakob poeltl|PTS|Over|11.5~collin murrayboyles|PR|Over|20.5": 0.3,
-   "jakob poeltl|PTS|Over|11.5~rj barrett|AST|Over|4.5": -0.14,
-   "jakob poeltl|PTS|Over|11.5~rj barrett|AST|Over|3.5": -0.14,
-   "jakob poeltl|PTS|Over|11.5~jamal shead|AST|Over|6.5": 0.37,
-   "jakob poeltl|PTS|Over|11.5~anthony davis|REB|Over|8.5": 0.39,
-   "jakob poeltl|PTS|Over|11.5~alex sarr|3PM|Over|0.5": -0.16,
-   "jakob poeltl|PTS|Over|11.5~trae young|AST|Over|6.5": 0.05,
-   "jakob poeltl|PTS|Over|11.5~anthony davis|REB|Over|9.5": 0.39,
-   "jakob poeltl|PRA|Over|20.5~immanuel quickley|3PM|Under|2.5": 0.12,
-   "jakob poeltl|PRA|Over|20.5~bilal coulibaly|REB|Under|2.5": -0.26,
-   "jakob poeltl|PRA|Over|20.5~collin murrayboyles|PA|Over|16.5": 0.13,
-   "jakob poeltl|PRA|Over|20.5~immanuel quickley|RA|Over|11.5": 0.39,
-   "jakob poeltl|PRA|Over|20.5~kyshawn george|REB|Over|4.5": -0.13,
-   "jakob poeltl|PRA|Over|20.5~aj dybantsa|PTS|Over|14.5": 0.09,
-   "jakob poeltl|PRA|Over|20.5~bilal coulibaly|PTS|Under|5.5": 0.25,
-   "jakob poeltl|PRA|Over|20.5~jamison battle|REB|Over|3.5": 0.1,
-   "jakob poeltl|PRA|Over|20.5~kyshawn george|AST|Under|3.5": 0.29,
-   "jakob poeltl|PRA|Over|20.5~jamal shead|3PM|Over|1.5": 0.18,
-   "jakob poeltl|PRA|Over|20.5~rj barrett|RA|Over|11.5": -0.1,
-   "jakob poeltl|PRA|Over|20.5~bilal coulibaly|REB|Over|2.5": 0.26,
-   "jakob poeltl|PRA|Over|20.5~collin murrayboyles|PR|Over|20.5": 0.21,
-   "jakob poeltl|PRA|Over|20.5~trae young|PTS|Over|14.5": 0.1,
-   "jakob poeltl|PRA|Over|20.5~jamal shead|AST|Over|6.5": 0.39,
-   "jakob poeltl|PRA|Over|20.5~kyshawn george|3PM|Under|1.5": -0.25,
-   "jakob poeltl|PRA|Over|20.5~allen graves|3PM|Under|0.5": -0.13,
-   "jakob poeltl|PRA|Over|20.5~anthony davis|REB|Over|8.5": 0.37,
-   "jakob poeltl|PRA|Over|20.5~alex sarr|3PM|Over|0.5": -0.19,
-   "jakob poeltl|PRA|Over|20.5~anthony davis|REB|Over|9.5": 0.37,
-   "immanuel quickley|3PM|Under|2.5~jakob poeltl|PR|Over|18.5": 0.15,
    "immanuel quickley|3PM|Under|2.5~bilal coulibaly|REB|Under|2.5": 0.07,
    "immanuel quickley|3PM|Under|2.5~collin murrayboyles|PA|Over|16.5": -0.19,
    "immanuel quickley|3PM|Under|2.5~kyshawn george|REB|Over|4.5": 0.19,
@@ -131216,31 +130440,9 @@
    "immanuel quickley|3PM|Under|2.5~alex sarr|3PM|Over|0.5": -0.11,
    "immanuel quickley|3PM|Under|2.5~trae young|AST|Over|6.5": -0.1,
    "immanuel quickley|3PM|Under|2.5~anthony davis|REB|Over|9.5": 0.1,
-   "jakob poeltl|PR|Over|18.5~bilal coulibaly|REB|Under|2.5": -0.17,
-   "jakob poeltl|PR|Over|18.5~collin murrayboyles|PA|Over|16.5": 0.16,
-   "jakob poeltl|PR|Over|18.5~immanuel quickley|RA|Over|11.5": 0.4,
-   "jakob poeltl|PR|Over|18.5~kyshawn george|REB|Over|4.5": -0.09,
-   "jakob poeltl|PR|Over|18.5~aj dybantsa|PTS|Over|14.5": 0.07,
-   "jakob poeltl|PR|Over|18.5~bilal coulibaly|PTS|Under|5.5": 0.21,
-   "jakob poeltl|PR|Over|18.5~jamison battle|REB|Over|3.5": 0.09,
-   "jakob poeltl|PR|Over|18.5~kyshawn george|AST|Under|3.5": 0.29,
-   "jakob poeltl|PR|Over|18.5~jamal shead|3PM|Over|1.5": 0.17,
-   "jakob poeltl|PR|Over|18.5~rj barrett|RA|Over|11.5": -0.12,
-   "jakob poeltl|PR|Over|18.5~bilal coulibaly|REB|Over|2.5": 0.17,
-   "jakob poeltl|PR|Over|18.5~collin murrayboyles|PR|Over|20.5": 0.26,
-   "jakob poeltl|PR|Over|18.5~rj barrett|AST|Over|4.5": -0.06,
-   "jakob poeltl|PR|Over|18.5~trae young|PTS|Over|14.5": 0.09,
-   "jakob poeltl|PR|Over|18.5~rj barrett|AST|Over|3.5": -0.06,
-   "jakob poeltl|PR|Over|18.5~jamal shead|AST|Over|6.5": 0.4,
-   "jakob poeltl|PR|Over|18.5~kyshawn george|3PM|Under|1.5": -0.22,
-   "jakob poeltl|PR|Over|18.5~allen graves|3PM|Under|0.5": -0.09,
-   "jakob poeltl|PR|Over|18.5~anthony davis|REB|Over|8.5": 0.38,
-   "jakob poeltl|PR|Over|18.5~alex sarr|3PM|Over|0.5": -0.23,
-   "jakob poeltl|PR|Over|18.5~anthony davis|REB|Over|9.5": 0.38,
    "bilal coulibaly|REB|Under|2.5~collin murrayboyles|PA|Over|16.5": 0.19,
    "bilal coulibaly|REB|Under|2.5~kyshawn george|REB|Over|4.5": 0.12,
    "bilal coulibaly|REB|Under|2.5~aj dybantsa|PTS|Over|14.5": 0.07,
-   "bilal coulibaly|REB|Under|2.5~jakob poeltl|REB|Over|7.5": -0.36,
    "bilal coulibaly|REB|Under|2.5~jamison battle|REB|Over|3.5": 0.13,
    "bilal coulibaly|REB|Under|2.5~kyshawn george|AST|Under|3.5": -0.12,
    "bilal coulibaly|REB|Under|2.5~jamal shead|3PM|Over|1.5": 0.13,
@@ -131258,7 +130460,6 @@
    "collin murrayboyles|PA|Over|16.5~immanuel quickley|RA|Over|11.5": 0.14,
    "collin murrayboyles|PA|Over|16.5~aj dybantsa|PTS|Over|14.5": -0.24,
    "collin murrayboyles|PA|Over|16.5~bilal coulibaly|PTS|Under|5.5": 0.17,
-   "collin murrayboyles|PA|Over|16.5~jakob poeltl|REB|Over|7.5": 0.06,
    "collin murrayboyles|PA|Over|16.5~jamison battle|REB|Over|3.5": -0.06,
    "collin murrayboyles|PA|Over|16.5~jamal shead|3PM|Over|1.5": -0.21,
    "collin murrayboyles|PA|Over|16.5~rj barrett|RA|Over|11.5": 0.1,
@@ -131271,7 +130472,6 @@
    "collin murrayboyles|PA|Over|16.5~trae young|AST|Over|6.5": 0.12,
    "immanuel quickley|RA|Over|11.5~kyshawn george|REB|Over|4.5": 0.06,
    "immanuel quickley|RA|Over|11.5~bilal coulibaly|PTS|Under|5.5": 0.05,
-   "immanuel quickley|RA|Over|11.5~jakob poeltl|REB|Over|7.5": 0.35,
    "immanuel quickley|RA|Over|11.5~jamison battle|REB|Over|3.5": 0.06,
    "immanuel quickley|RA|Over|11.5~kyshawn george|AST|Under|3.5": 0.13,
    "immanuel quickley|RA|Over|11.5~rj barrett|RA|Over|11.5": -0.13,
@@ -131299,7 +130499,6 @@
    "kyshawn george|REB|Over|4.5~allen graves|3PM|Under|0.5": -0.37,
    "kyshawn george|REB|Over|4.5~alex sarr|3PM|Over|0.5": -0.18,
    "kyshawn george|REB|Over|4.5~trae young|AST|Over|6.5": -0.24,
-   "aj dybantsa|PTS|Over|14.5~jakob poeltl|REB|Over|7.5": 0.05,
    "aj dybantsa|PTS|Over|14.5~rj barrett|RA|Over|11.5": -0.31,
    "aj dybantsa|PTS|Over|14.5~bilal coulibaly|REB|Over|2.5": -0.07,
    "aj dybantsa|PTS|Over|14.5~collin murrayboyles|PR|Over|20.5": -0.11,
@@ -131309,7 +130508,6 @@
    "aj dybantsa|PTS|Over|14.5~rj barrett|AST|Over|3.5": -0.13,
    "aj dybantsa|PTS|Over|14.5~allen graves|3PM|Under|0.5": -0.08,
    "aj dybantsa|PTS|Over|14.5~alex sarr|3PM|Over|0.5": -0.19,
-   "bilal coulibaly|PTS|Under|5.5~jakob poeltl|REB|Over|7.5": 0.12,
    "bilal coulibaly|PTS|Under|5.5~jamison battle|REB|Over|3.5": 0.29,
    "bilal coulibaly|PTS|Under|5.5~kyshawn george|AST|Under|3.5": 0.11,
    "bilal coulibaly|PTS|Under|5.5~jamal shead|3PM|Over|1.5": -0.07,
@@ -131325,20 +130523,6 @@
    "bilal coulibaly|PTS|Under|5.5~alex sarr|3PM|Over|0.5": 0.05,
    "bilal coulibaly|PTS|Under|5.5~trae young|AST|Over|6.5": -0.22,
    "bilal coulibaly|PTS|Under|5.5~anthony davis|REB|Over|9.5": 0.34,
-   "jakob poeltl|REB|Over|7.5~kyshawn george|AST|Under|3.5": 0.19,
-   "jakob poeltl|REB|Over|7.5~jamal shead|3PM|Over|1.5": 0.06,
-   "jakob poeltl|REB|Over|7.5~bilal coulibaly|REB|Over|2.5": 0.36,
-   "jakob poeltl|REB|Over|7.5~collin murrayboyles|PR|Over|20.5": 0.12,
-   "jakob poeltl|REB|Over|7.5~rj barrett|3PM|Under|1.5": 0.09,
-   "jakob poeltl|REB|Over|7.5~rj barrett|AST|Over|4.5": 0.13,
-   "jakob poeltl|REB|Over|7.5~trae young|PTS|Over|14.5": 0.12,
-   "jakob poeltl|REB|Over|7.5~rj barrett|AST|Over|3.5": 0.13,
-   "jakob poeltl|REB|Over|7.5~jamal shead|AST|Over|6.5": 0.29,
-   "jakob poeltl|REB|Over|7.5~kyshawn george|3PM|Under|1.5": -0.44,
-   "jakob poeltl|REB|Over|7.5~allen graves|3PM|Under|0.5": -0.15,
-   "jakob poeltl|REB|Over|7.5~anthony davis|REB|Over|8.5": 0.09,
-   "jakob poeltl|REB|Over|7.5~alex sarr|3PM|Over|0.5": -0.22,
-   "jakob poeltl|REB|Over|7.5~anthony davis|REB|Over|9.5": 0.09,
    "jamison battle|REB|Over|3.5~kyshawn george|AST|Under|3.5": 0.17,
    "jamison battle|REB|Over|3.5~bilal coulibaly|REB|Over|2.5": -0.13,
    "jamison battle|REB|Over|3.5~rj barrett|3PM|Under|1.5": 0.11,
@@ -133944,13 +133128,14 @@
     "day": 1,
     "stake": 10,
     "to_win": 5.88,
-    "picked_at": "2026-12-22 05:00 PM ET",
-    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 63.5% to win, +0.9% expected value (best price: FanDuel -170, DraftKings -172) Replaced the earlier pick (Daniss Jenkins Under 3.5 REB) because this one is clearly better.",
+    "picked_at": "2026-12-22 07:00 PM ET",
+    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 63.5% to win, +0.9% expected value (best price: FanDuel -170, DraftKings -172)",
     "open_line": 2.5,
     "open_price": -170,
+    "first_picked_at": "2026-12-22 05:00 PM ET",
     "close_line": 2.5,
     "close_price": -172,
-    "close_at": "2026-12-22 05:00 PM ET",
+    "close_at": "2026-12-22 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 0.3,
@@ -138711,7 +137896,7 @@
     "day": 1,
     "stake": 10.0,
     "to_win": 5.95,
-    "picked_at": "2026-12-22 05:00 PM ET",
+    "picked_at": "2026-12-22 07:00 PM ET",
     "why_ladder": "2-leg alt-line parlay, every leg from a different game: 70% to hit by our numbers (70% trusting only half our edge) at -185. The most likely winner on today's alt lines at a ladder price",
     "first_picked_at": "2026-12-22 10:01 AM ET"
    },
@@ -147509,7 +146694,7 @@
   "remaining": 8160,
   "allowed_now": 120,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "10:01 AM",
@@ -147615,7 +146800,7 @@
   "history": [
    {
     "date": "2026-12-22",
-    "used": 79,
+    "used": 106,
     "limit": 250
    },
    {
@@ -147879,11 +147064,11 @@
   "summary": {
    "All": {
     "Model bet": {
-     "bets": 10234,
+     "bets": 10232,
      "won": 4915,
      "lost": 5120,
      "push": 99,
-     "pending": 100,
+     "pending": 98,
      "units": -895.45
     },
     "Pick of the Day": {
@@ -147921,11 +147106,11 @@
    },
    "2026-12": {
     "Model bet": {
-     "bets": 4209,
+     "bets": 4207,
      "won": 2016,
      "lost": 2076,
      "push": 17,
-     "pending": 100,
+     "pending": 98,
      "units": -336.47
     },
     "Pick of the Day": {
@@ -148087,7 +147272,7 @@
     "actual": null,
     "units": null,
     "why": "Alt line 15+ PTS at -219: 70.8% to hit (the market's main line across 7 books implies 71%, half trusted) | Confidence 70.8%: the market's fair chance is 71% (every book's price, cut removed, sharper books counted more), -0.2 points from what 12,216 graded bets have taught it. At -219 that's +3.1% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 15+ in 13 of his last 15 games | We project 16.9 PTS (DraftKings main line 17.5)",
-    "picked_at": "2026-12-22 05:00 PM ET",
+    "picked_at": "2026-12-22 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 3.0,
@@ -148134,8 +147319,8 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Highest win chance on the board at a ladder-friendly price: 63.5% to win, +0.9% expected value (best price: FanDuel -170, DraftKings -172) Replaced the earlier pick (Daniss Jenkins Under 3.5 REB) because this one is clearly better. | Model projects 2.9 REB vs a line of 2.5 (+0.4, 16% edge) | Went over the line in 4 of his last 10 games (1/5 in the last 5) | Averaging 1.8 over the last 5 and 3.5 over the last 15 | Minutes steady: 26 per game over the last 5 (29 over the last 15) | 51.8 rebound chances a game over his last 10 (season 53.4); turns 6% into rebounds | Matchup vs OKC: -3% to his REB projection from their defense and pace (works against the over) | OKC ranks among the top-10 defenses for REB; he went over 2.5 in 2 of 3 games against that tier | Best price: -170 at FanDuel (DraftKings -172; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-22 05:00 PM ET",
+    "why": "Highest win chance on the board at a ladder-friendly price: 63.5% to win, +0.9% expected value (best price: FanDuel -170, DraftKings -172) | Model projects 2.9 REB vs a line of 2.5 (+0.4, 16% edge) | Went over the line in 4 of his last 10 games (1/5 in the last 5) | Averaging 1.8 over the last 5 and 3.5 over the last 15 | Minutes steady: 26 per game over the last 5 (29 over the last 15) | 51.8 rebound chances a game over his last 10 (season 53.4); turns 6% into rebounds | Matchup vs OKC: -3% to his REB projection from their defense and pace (works against the over) | OKC ranks among the top-10 defenses for REB; he went over 2.5 in 2 of 3 games against that tier | Best price: -170 at FanDuel (DraftKings -172; the record is graded at DraftKings) | Not on the injury report at pick time",
+    "picked_at": "2026-12-22 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -148183,7 +147368,7 @@
     "actual": null,
     "units": null,
     "why": "2-leg alt-line parlay, every leg from a different game: 70% to hit by our numbers (70% trusting only half our edge) at -185. The most likely winner on today's alt lines at a ladder price | Leg 1: Trae Young 12+ PTS (-501): 85.4% to win. Alt line 12+ PTS at -501: our chance 85.4% vs the book's 83.4% (+2.5% expected value) | Leg 2: Jared McCain 12+ PTS (-353): 81.7% to win. Alt line 12+ PTS at -353: our chance 81.7% vs the book's 77.9% (+4.9% expected value)",
-    "picked_at": "2026-12-22 05:00 PM ET",
+    "picked_at": "2026-12-22 07:00 PM ET",
     "graded_at": null,
     "clv": null,
     "open": [
@@ -148636,9 +147821,9 @@
     "dir": "Over",
     "line": 6.5,
     "price": -114,
-    "model": 7.5,
-    "edge": 1.0,
-    "confidence": 48.8,
+    "model": 8.2,
+    "edge": 1.7,
+    "confidence": 66.1,
     "win_chance": 49.1,
     "price_book": "draftkings",
     "fair": 0.4998,
@@ -148652,7 +147837,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 7.5 vs DraftKings 6.5 (edge 1.0)"
+    "why": "Model 8.2 vs DraftKings 6.5 (edge 1.7)"
    },
    {
     "id": "model|2026-12-22|TOR @ WAS|Trae Young|PTS",
@@ -148768,9 +147953,9 @@
     "dir": "Over",
     "line": 15.5,
     "price": -131,
-    "model": 17.2,
-    "edge": 1.7,
-    "confidence": 31.7,
+    "model": 18.7,
+    "edge": 3.2,
+    "confidence": 49.1,
     "win_chance": 50.9,
     "price_book": "draftkings",
     "fair": 0.5073,
@@ -148784,7 +147969,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 17.2 vs DraftKings 15.5 (edge 1.7)"
+    "why": "Model 18.7 vs DraftKings 15.5 (edge 3.2)"
    },
    {
     "id": "model|2026-12-22|TOR @ WAS|Trae Young|PR",
@@ -148818,39 +148003,6 @@
     "actual": null,
     "units": null,
     "why": "Model 22.0 vs DraftKings 18.5 (edge 3.5)"
-   },
-   {
-    "id": "model|2026-12-22|TOR @ WAS|Jakob Poeltl|PR",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "TOR @ WAS",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Jakob Poeltl Over 18.5 PR",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "opp": "WAS",
-    "stat": "PR",
-    "dir": "Over",
-    "line": 18.5,
-    "price": -126,
-    "model": 24.5,
-    "edge": 6.0,
-    "confidence": 80.8,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "fair": 0.5152,
-    "sig": {
-     "usg_tr": 0.151,
-     "role": 0,
-     "ch_tr": 0.082,
-     "mt": -0.12
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 24.5 vs DraftKings 18.5 (edge 6.0)"
    },
    {
     "id": "model|2026-12-22|TOR @ WAS|Bilal Coulibaly|PR",
@@ -148919,105 +148071,6 @@
     "why": "Model 30.9 vs DraftKings 27.5 (edge 3.4)"
    },
    {
-    "id": "model|2026-12-22|TOR @ WAS|Jakob Poeltl|PRA",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "TOR @ WAS",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Jakob Poeltl Over 20.5 PRA",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "opp": "WAS",
-    "stat": "PRA",
-    "dir": "Over",
-    "line": 20.5,
-    "price": -127,
-    "model": 26.9,
-    "edge": 6.4,
-    "confidence": 75.2,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "fair": 0.505,
-    "sig": {
-     "usg_tr": 0.151,
-     "role": 0,
-     "ch_tr": 0.142,
-     "mt": -0.12
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 26.9 vs DraftKings 20.5 (edge 6.4)"
-   },
-   {
-    "id": "model|2026-12-22|TOR @ WAS|Jakob Poeltl|REB",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "TOR @ WAS",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Jakob Poeltl Over 7.5 REB",
-    "player": "Jakob Poeltl",
-    "team": "TOR",
-    "opp": "WAS",
-    "stat": "REB",
-    "dir": "Over",
-    "line": 7.5,
-    "price": -114,
-    "model": 8.5,
-    "edge": 1.0,
-    "confidence": 54.2,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "fair": 0.494,
-    "sig": {
-     "usg_tr": 0.151,
-     "role": 0,
-     "ch_tr": 0.082,
-     "mt": -0.12
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 8.5 vs DraftKings 7.5 (edge 1.0)"
-   },
-   {
-    "id": "model|2026-12-22|TOR @ WAS|Immanuel Quickley|REB",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "TOR @ WAS",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Immanuel Quickley Over 3.5 REB",
-    "player": "Immanuel Quickley",
-    "team": "TOR",
-    "opp": "WAS",
-    "stat": "REB",
-    "dir": "Over",
-    "line": 3.5,
-    "price": -161,
-    "model": 4.4,
-    "edge": 0.9,
-    "confidence": 76.2,
-    "win_chance": 51.2,
-    "price_book": "draftkings",
-    "fair": 0.5605,
-    "sig": {
-     "usg_tr": 0.113,
-     "role": 0,
-     "ch_tr": 0.012,
-     "mt": -0.147
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 4.4 vs DraftKings 3.5 (edge 0.9)"
-   },
-   {
     "id": "model|2026-12-22|TOR @ WAS|Anthony Davis|RA",
     "source": "Model bet",
     "date": "2026-12-22",
@@ -149065,9 +148118,9 @@
     "dir": "Over",
     "line": 11.5,
     "price": -106,
-    "model": 14.1,
-    "edge": 2.6,
-    "confidence": 67.3,
+    "model": 15.2,
+    "edge": 3.7,
+    "confidence": 71.6,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.4668,
@@ -149081,7 +148134,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 14.1 vs DraftKings 11.5 (edge 2.6)"
+    "why": "Model 15.2 vs DraftKings 11.5 (edge 3.7)"
    },
    {
     "id": "model|2026-12-22|TOR @ WAS|Trae Young|RA",
@@ -149181,39 +148234,6 @@
     "actual": null,
     "units": null,
     "why": "Model 15.2 vs DraftKings 11.5 (edge 3.7)"
-   },
-   {
-    "id": "model|2026-12-22|DET @ OKC|Aday Mara|PTS",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "DET @ OKC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Aday Mara Over 11.5 PTS",
-    "player": "Aday Mara",
-    "team": "OKC",
-    "opp": "DET",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 11.5,
-    "price": -129,
-    "model": 15.3,
-    "edge": 3.8,
-    "confidence": 79.8,
-    "win_chance": 51.9,
-    "price_book": "draftkings",
-    "fair": 0.5222,
-    "sig": {
-     "usg_tr": -0.04,
-     "role": -1,
-     "ch_tr": 0.0,
-     "mt": 0.18
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 15.3 vs DraftKings 11.5 (edge 3.8)"
    },
    {
     "id": "model|2026-12-22|DET @ OKC|Ausar Thompson|PTS",
@@ -149381,39 +148401,6 @@
     "why": "Model 22.1 vs DraftKings 17.5 (edge 4.6)"
    },
    {
-    "id": "model|2026-12-22|DET @ OKC|Aday Mara|PA",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "DET @ OKC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Aday Mara Over 13.5 PA",
-    "player": "Aday Mara",
-    "team": "OKC",
-    "opp": "DET",
-    "stat": "PA",
-    "dir": "Over",
-    "line": 13.5,
-    "price": -121,
-    "model": 17.7,
-    "edge": 4.2,
-    "confidence": 83.5,
-    "win_chance": 51.9,
-    "price_book": "draftkings",
-    "fair": 0.5176,
-    "sig": {
-     "usg_tr": -0.04,
-     "role": -1,
-     "ch_tr": 0.137,
-     "mt": 0.18
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 17.7 vs DraftKings 13.5 (edge 4.2)"
-   },
-   {
     "id": "model|2026-12-22|DET @ OKC|Bennett Stirtz|PA",
     "source": "Model bet",
     "date": "2026-12-22",
@@ -149513,39 +148500,6 @@
     "why": "Model 7.8 vs DraftKings 9.5 (edge -1.7)"
    },
    {
-    "id": "model|2026-12-22|DET @ OKC|Aday Mara|PR",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "DET @ OKC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Aday Mara Over 19.5 PR",
-    "player": "Aday Mara",
-    "team": "OKC",
-    "opp": "DET",
-    "stat": "PR",
-    "dir": "Over",
-    "line": 19.5,
-    "price": -125,
-    "model": 26.0,
-    "edge": 6.5,
-    "confidence": 80.8,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "fair": 0.488,
-    "sig": {
-     "usg_tr": -0.04,
-     "role": -1,
-     "ch_tr": 0.103,
-     "mt": 0.18
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 26.0 vs DraftKings 19.5 (edge 6.5)"
-   },
-   {
     "id": "model|2026-12-22|DET @ OKC|Isaiah Hartenstein|PR",
     "source": "Model bet",
     "date": "2026-12-22",
@@ -149560,9 +148514,9 @@
     "dir": "Over",
     "line": 20.5,
     "price": -115,
-    "model": 22.3,
-    "edge": 1.8,
-    "confidence": 45.1,
+    "model": 22.7,
+    "edge": 2.2,
+    "confidence": 48.7,
     "win_chance": 51.2,
     "price_book": "draftkings",
     "fair": 0.4944,
@@ -149576,7 +148530,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 22.3 vs DraftKings 20.5 (edge 1.8)"
+    "why": "Model 22.7 vs DraftKings 20.5 (edge 2.2)"
    },
    {
     "id": "model|2026-12-22|DET @ OKC|Jared McCain|PR",
@@ -149643,39 +148597,6 @@
     "actual": null,
     "units": null,
     "why": "Model 14.9 vs DraftKings 12.5 (edge 2.4)"
-   },
-   {
-    "id": "model|2026-12-22|DET @ OKC|Aday Mara|PRA",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "DET @ OKC",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Aday Mara Over 21.5 PRA",
-    "player": "Aday Mara",
-    "team": "OKC",
-    "opp": "DET",
-    "stat": "PRA",
-    "dir": "Over",
-    "line": 21.5,
-    "price": -123,
-    "model": 28.6,
-    "edge": 7.1,
-    "confidence": 84.4,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "fair": 0.4896,
-    "sig": {
-     "usg_tr": -0.04,
-     "role": -1,
-     "ch_tr": 0.24,
-     "mt": 0.18
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 28.6 vs DraftKings 21.5 (edge 7.1)"
    },
    {
     "id": "model|2026-12-22|DET @ OKC|Jared McCain|PRA",
@@ -149791,9 +148712,9 @@
     "dir": "Over",
     "line": 11.5,
     "price": -108,
-    "model": 13.8,
-    "edge": 2.3,
-    "confidence": 68.1,
+    "model": 14.1,
+    "edge": 2.6,
+    "confidence": 72.8,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.4999,
@@ -149807,7 +148728,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.8 vs DraftKings 11.5 (edge 2.3)"
+    "why": "Model 14.1 vs DraftKings 11.5 (edge 2.6)"
    },
    {
     "id": "model|2026-12-22|DET @ OKC|Isaiah Hartenstein|RA",
@@ -149824,9 +148745,9 @@
     "dir": "Over",
     "line": 15.5,
     "price": -104,
-    "model": 17.2,
-    "edge": 1.7,
-    "confidence": 36.2,
+    "model": 17.5,
+    "edge": 2.0,
+    "confidence": 39.7,
     "win_chance": 50.2,
     "price_book": "draftkings",
     "fair": 0.4841,
@@ -149840,7 +148761,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 17.2 vs DraftKings 15.5 (edge 1.7)"
+    "why": "Model 17.5 vs DraftKings 15.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-22|DET @ OKC|Shai Gilgeous-Alexander|RA",
@@ -149857,9 +148778,9 @@
     "dir": "Over",
     "line": 9.5,
     "price": -103,
-    "model": 10.9,
-    "edge": 1.4,
-    "confidence": 58.6,
+    "model": 11.0,
+    "edge": 1.5,
+    "confidence": 60.5,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "fair": 0.4767,
@@ -149873,7 +148794,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 10.9 vs DraftKings 9.5 (edge 1.4)"
+    "why": "Model 11.0 vs DraftKings 9.5 (edge 1.5)"
    },
    {
     "id": "model|2026-12-22|DET @ OKC|Nikola Topic|RA",
@@ -151130,39 +150051,6 @@
     "why": "Model 9.0 vs DraftKings 7.5 (edge 1.5)"
    },
    {
-    "id": "model|2026-12-22|TOR @ WAS|Immanuel Quickley|AST",
-    "source": "Model bet",
-    "date": "2026-12-22",
-    "game": "TOR @ WAS",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Immanuel Quickley Over 7.5 AST",
-    "player": "Immanuel Quickley",
-    "team": "TOR",
-    "opp": "WAS",
-    "stat": "AST",
-    "dir": "Over",
-    "line": 7.5,
-    "price": 105,
-    "model": 9.7,
-    "edge": 2.2,
-    "confidence": 70.7,
-    "win_chance": 51.7,
-    "price_book": "draftkings",
-    "fair": 0.4539,
-    "sig": {
-     "usg_tr": 0.113,
-     "role": 0,
-     "ch_tr": 0.011,
-     "mt": -0.147
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 9.7 vs DraftKings 7.5 (edge 2.2)"
-   },
-   {
     "id": "model|2026-12-22|TOR @ WAS|Alex Sarr|PA",
     "source": "Model bet",
     "date": "2026-12-22",
@@ -151689,6 +150577,237 @@
     "actual": null,
     "units": null,
     "why": "Model 20.0 vs DraftKings 18.5 (edge 1.5)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Jamal Shead|PTS",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jamal Shead Over 9.5 PTS",
+    "player": "Jamal Shead",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -102,
+    "model": 10.9,
+    "edge": 1.4,
+    "confidence": 45.8,
+    "win_chance": 52.0,
+    "price_book": "draftkings",
+    "fair": 0.4821,
+    "sig": {
+     "usg_tr": -0.234,
+     "role": 1,
+     "ch_tr": 0.0,
+     "mt": 0.04
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 10.9 vs DraftKings 9.5 (edge 1.4)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Immanuel Quickley|PA",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Immanuel Quickley Over 26.5 PA",
+    "player": "Immanuel Quickley",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 26.5,
+    "price": -108,
+    "model": 29.8,
+    "edge": 3.3,
+    "confidence": 41.7,
+    "win_chance": 48.1,
+    "price_book": "draftkings",
+    "fair": 0.4962,
+    "sig": {
+     "usg_tr": 0.113,
+     "role": 0,
+     "ch_tr": 0.011,
+     "mt": -0.147
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 29.8 vs DraftKings 26.5 (edge 3.3)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Collin Murray-Boyles|PA",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Collin Murray-Boyles Over 16.5 PA",
+    "player": "Collin Murray-Boyles",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 16.5,
+    "price": -128,
+    "model": 17.9,
+    "edge": 1.4,
+    "confidence": 37.3,
+    "win_chance": 49.5,
+    "price_book": "draftkings",
+    "fair": 0.5032,
+    "sig": {
+     "usg_tr": -0.053,
+     "role": 1,
+     "ch_tr": -0.011,
+     "mt": -0.113
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 17.9 vs DraftKings 16.5 (edge 1.4)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Immanuel Quickley|PR",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Immanuel Quickley Over 22.5 PR",
+    "player": "Immanuel Quickley",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 22.5,
+    "price": -126,
+    "model": 24.4,
+    "edge": 1.9,
+    "confidence": 30.8,
+    "win_chance": 49.9,
+    "price_book": "draftkings",
+    "fair": 0.5204,
+    "sig": {
+     "usg_tr": 0.113,
+     "role": 0,
+     "ch_tr": 0.012,
+     "mt": -0.147
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 24.4 vs DraftKings 22.5 (edge 1.9)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Immanuel Quickley|PRA",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Immanuel Quickley Over 30.5 PRA",
+    "player": "Immanuel Quickley",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 30.5,
+    "price": -112,
+    "model": 34.7,
+    "edge": 4.2,
+    "confidence": 44.0,
+    "win_chance": 48.3,
+    "price_book": "draftkings",
+    "fair": 0.5002,
+    "sig": {
+     "usg_tr": 0.113,
+     "role": 0,
+     "ch_tr": 0.023,
+     "mt": -0.147
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 34.7 vs DraftKings 30.5 (edge 4.2)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Jamal Shead|PRA",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jamal Shead Over 18.5 PRA",
+    "player": "Jamal Shead",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 18.5,
+    "price": -117,
+    "model": 20.6,
+    "edge": 2.1,
+    "confidence": 25.9,
+    "win_chance": 48.4,
+    "price_book": "draftkings",
+    "fair": 0.4897,
+    "sig": {
+     "usg_tr": -0.234,
+     "role": 1,
+     "ch_tr": 0.023,
+     "mt": 0.04
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 20.6 vs DraftKings 18.5 (edge 2.1)"
+   },
+   {
+    "id": "model|2026-12-22|TOR @ WAS|Allen Graves|REB",
+    "source": "Model bet",
+    "date": "2026-12-22",
+    "game": "TOR @ WAS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Allen Graves Over 5.5 REB",
+    "player": "Allen Graves",
+    "team": "TOR",
+    "opp": "WAS",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 5.5,
+    "price": -138,
+    "model": 6.6,
+    "edge": 1.1,
+    "confidence": 64.4,
+    "win_chance": 49.9,
+    "price_book": "draftkings",
+    "fair": 0.5363,
+    "sig": {
+     "usg_tr": -0.095,
+     "role": 0,
+     "ch_tr": 0.202,
+     "mt": -0.213
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 6.6 vs DraftKings 5.5 (edge 1.1)"
    },
    {
     "id": "potd|2026-12-21",
@@ -158718,6 +157837,72 @@
     "actual": "19 PA",
     "units": -1.0,
     "why": "Model 11.3 vs DraftKings 15.5 (edge -4.2)"
+   },
+   {
+    "id": "model|2026-12-21|POR @ BKN|Noah Clowney|PR",
+    "source": "Model bet",
+    "date": "2026-12-21",
+    "game": "POR @ BKN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Noah Clowney Under 15.5 PR",
+    "player": "Noah Clowney",
+    "team": "BKN",
+    "opp": "POR",
+    "stat": "PR",
+    "dir": "Under",
+    "line": 15.5,
+    "price": -104,
+    "model": 12.6,
+    "edge": -2.9,
+    "confidence": 74.0,
+    "win_chance": 51.9,
+    "price_book": "draftkings",
+    "fair": 0.4927,
+    "sig": {
+     "usg_tr": -0.287,
+     "role": 0,
+     "ch_tr": 0.086,
+     "mt": -0.02
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "11 PR",
+    "units": 0.96,
+    "why": "Model 12.6 vs DraftKings 15.5 (edge -2.9)"
+   },
+   {
+    "id": "model|2026-12-21|POR @ BKN|Keon Ellis|PR",
+    "source": "Model bet",
+    "date": "2026-12-21",
+    "game": "POR @ BKN",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Keon Ellis Under 9.5 PR",
+    "player": "Keon Ellis",
+    "team": "BKN",
+    "opp": "POR",
+    "stat": "PR",
+    "dir": "Under",
+    "line": 9.5,
+    "price": 101,
+    "model": 6.7,
+    "edge": -2.8,
+    "confidence": 91.8,
+    "win_chance": 52.2,
+    "price_book": "draftkings",
+    "fair": null,
+    "sig": {
+     "usg_tr": 0.016,
+     "role": 0,
+     "ch_tr": -0.004,
+     "mt": -0.007
+    },
+    "result": "L",
+    "status": "Lost",
+    "actual": "15 PR",
+    "units": -1.0,
+    "why": "Model 6.7 vs DraftKings 9.5 (edge -2.8)"
    },
    {
     "id": "potd|2026-12-20",
