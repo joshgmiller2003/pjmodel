@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:01:01Z",
+ "generated_at": "2026-12-24T22:01:05Z",
  "season": "2026-27",
  "games": [
   {
@@ -15,22 +15,22 @@
     "ml_away": 0.52
    },
    "dk": {
-    "ml_home": "+164",
-    "ml_away": "-196",
-    "spread": "+4.5",
-    "spread_px_home": -106,
-    "spread_px_away": -114,
-    "total": 214.5,
-    "over_px": -105,
-    "under_px": -115
+    "ml_home": "+180",
+    "ml_away": "-216",
+    "spread": "+5.5",
+    "spread_px_home": -113,
+    "spread_px_away": -107,
+    "total": 213.5,
+    "over_px": -110,
+    "under_px": -110
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 3.8,
-   "total_edge": 5.1,
+   "spread_edge": 4.8,
+   "total_edge": 6.1,
    "note": "Model NYK +0.7, total 219.6; leans NYK vs the market spread."
   },
   {
@@ -46,8 +46,8 @@
     "ml_away": 0.33
    },
    "dk": {
-    "ml_home": "-237",
-    "ml_away": "+196",
+    "ml_home": "-229",
+    "ml_away": "+190",
     "spread": "-6.5",
     "spread_px_home": -108,
     "spread_px_away": -112,
@@ -78,11 +78,11 @@
    },
    "dk": {
     "ml_home": "-149",
-    "ml_away": "+125",
+    "ml_away": "+126",
     "spread": "-3.5",
     "spread_px_home": -113,
     "spread_px_away": -107,
-    "total": 222.5,
+    "total": 223.5,
     "over_px": -109,
     "under_px": -111
    },
@@ -92,7 +92,7 @@
     "home": 1
    },
    "spread_edge": 1.5,
-   "total_edge": 3.4,
+   "total_edge": 2.4,
    "note": "Model LAL -5, total 225.9; leans LAL vs the market spread."
   },
   {
@@ -108,14 +108,14 @@
     "ml_away": 0.36
    },
    "dk": {
-    "ml_home": "-212",
-    "ml_away": "+176",
+    "ml_home": "-221",
+    "ml_away": "+184",
     "spread": "-5.5",
-    "spread_px_home": -107,
-    "spread_px_away": -113,
-    "total": 225.5,
-    "over_px": -108,
-    "under_px": -112
+    "spread_px_home": -113,
+    "spread_px_away": -107,
+    "total": 224.5,
+    "over_px": -111,
+    "under_px": -109
    },
    "status": "Upcoming",
    "rest": {
@@ -123,7 +123,7 @@
     "home": 1
    },
    "spread_edge": -1.3,
-   "total_edge": -1.2,
+   "total_edge": -0.2,
    "note": "Model MIN -4.2, total 224.3; leans OKC vs the market spread."
   },
   {
@@ -242,17 +242,17 @@
    "game": "PHI@LAL"
   },
   {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "status": "Day-To-Day",
-   "reason": "Left Wrist",
-   "game": "OKC@MIN"
-  },
-  {
    "player": "Anthony Edwards",
    "team": "MIN",
    "status": "Out",
    "reason": "Right Knee",
+   "game": "OKC@MIN"
+  },
+  {
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Left Wrist",
    "game": "OKC@MIN"
   },
   {
@@ -389,7 +389,7 @@
    "game": "SAS@NYK"
   }
  ],
- "injuries_updated": "12/24 02:00 PM ET",
+ "injuries_updated": "12/24 05:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -2749,327 +2749,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-14T17:00",
-   "games": [
-    {
-     "id": "TOR@CHA",
-     "matchup": "TOR @ CHA",
-     "model_spread": 1.0,
-     "model_total": 220.4,
-     "dk_spread": "+1.5",
-     "dk_total": 211.5
-    },
-    {
-     "id": "BKN@DET",
-     "matchup": "BKN @ DET",
-     "model_spread": -6.2,
-     "model_total": 223.2,
-     "dk_spread": "-9.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "PHI@ORL",
-     "matchup": "PHI @ ORL",
-     "model_spread": -2.0,
-     "model_total": 221.5,
-     "dk_spread": "+2.5",
-     "dk_total": 210.5
-    },
-    {
-     "id": "WAS@BOS",
-     "matchup": "WAS @ BOS",
-     "model_spread": -7.9,
-     "model_total": 220.1,
-     "dk_spread": "-8.5",
-     "dk_total": 212.5
-    },
-    {
-     "id": "MIA@CHI",
-     "matchup": "MIA @ CHI",
-     "model_spread": 0.6,
-     "model_total": 232.2,
-     "dk_spread": "+8.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "MIL@DAL",
-     "matchup": "MIL @ DAL",
-     "model_spread": -6.6,
-     "model_total": 227.2,
-     "dk_spread": "-6.5",
-     "dk_total": 232.5
-    },
-    {
-     "id": "GSW@MEM",
-     "matchup": "GSW @ MEM",
-     "model_spread": -4.8,
-     "model_total": 224.6,
-     "dk_spread": "-1.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "NYK@HOU",
-     "matchup": "NYK @ HOU",
-     "model_spread": -4.5,
-     "model_total": 222.5,
-     "dk_spread": "-3.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "ATL@PHX",
-     "matchup": "ATL @ PHX",
-     "model_spread": -0.2,
-     "model_total": 226.3,
-     "dk_spread": "-1.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "MIN@UTA",
-     "matchup": "MIN @ UTA",
-     "model_spread": 3.2,
-     "model_total": 224.6,
-     "dk_spread": "+5.5",
-     "dk_total": 228.5
-    },
-    {
-     "id": "NOP@LAL",
-     "matchup": "NOP @ LAL",
-     "model_spread": -6.5,
-     "model_total": 230.6,
-     "dk_spread": "-7.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "SAS@CLE",
-     "matchup": "SAS @ CLE",
-     "model_spread": 2.6,
-     "model_total": 226.9,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DEN@POR",
-     "matchup": "DEN @ POR",
-     "model_spread": -3.9,
-     "model_total": 227.2,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Naji Marshall",
-     "stat": "PRA",
-     "model": 10.9,
-     "dk": 19.5,
-     "edge": -8.6
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PA",
-     "model": 39.0,
-     "dk": 31.5,
-     "edge": 7.5
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PA",
-     "model": 9.0,
-     "dk": 16.5,
-     "edge": -7.5
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PR",
-     "model": 39.8,
-     "dk": 32.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PRA",
-     "model": 30.8,
-     "dk": 23.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PRA",
-     "model": 45.6,
-     "dk": 38.5,
-     "edge": 7.1
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PR",
-     "model": 28.6,
-     "dk": 21.5,
-     "edge": 7.1
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PTS",
-     "model": 33.3,
-     "dk": 26.5,
-     "edge": 6.8
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PA",
-     "model": 27.2,
-     "dk": 20.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PR",
-     "model": 9.0,
-     "dk": 15.5,
-     "edge": -6.5
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PTS",
-     "model": 24.8,
-     "dk": 18.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Marcus Smart",
-     "stat": "PRA",
-     "model": 10.4,
-     "dk": 16.5,
-     "edge": -6.1
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PA",
-     "model": 28.4,
-     "dk": 22.5,
-     "edge": 5.9
-    },
-    {
-     "player": "Marcus Smart",
-     "stat": "PA",
-     "model": 7.9,
-     "dk": 13.5,
-     "edge": -5.6
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PTS",
-     "model": 7.1,
-     "dk": 12.5,
-     "edge": -5.4
-    },
-    {
-     "player": "Marcus Smart",
-     "stat": "PR",
-     "model": 7.1,
-     "dk": 12.5,
-     "edge": -5.4
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PTS",
-     "model": 21.7,
-     "dk": 16.5,
-     "edge": 5.2
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PRA",
-     "model": 34.7,
-     "dk": 29.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Dejounte Murray",
-     "stat": "PRA",
-     "model": 14.3,
-     "dk": 19.5,
-     "edge": -5.2
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PR",
-     "model": 25.6,
-     "dk": 20.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Tristan da Silva",
-     "stat": "PTS",
-     "model": 17.4,
-     "dk": 12.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Marcus Smart",
-     "stat": "PTS",
-     "model": 4.6,
-     "dk": 9.5,
-     "edge": -4.9
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PRA",
-     "model": 33.2,
-     "dk": 28.5,
-     "edge": 4.7
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PR",
-     "model": 28.0,
-     "dk": 23.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Mikal Bridges",
-     "stat": "PRA",
-     "model": 24.0,
-     "dk": 19.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PRA",
-     "model": 37.9,
-     "dk": 33.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Dejounte Murray",
-     "stat": "PA",
-     "model": 11.1,
-     "dk": 15.5,
-     "edge": -4.4
-    },
-    {
-     "player": "Quentin Grimes",
-     "stat": "PRA",
-     "model": 28.9,
-     "dk": 24.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Tristan da Silva",
-     "stat": "PA",
-     "model": 18.8,
-     "dk": 14.5,
-     "edge": 4.3
-    },
-    {
-     "player": "Anthony Davis",
-     "stat": "PR",
-     "model": 34.8,
-     "dk": 30.5,
-     "edge": 4.3
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-14T19:00",
    "games": [
@@ -22431,6 +22110,52 @@
      "model_total": 224.3,
      "dk_spread": "-5.5",
      "dk_total": 225.5
+    },
+    {
+     "id": "DEN@GSW",
+     "matchup": "DEN @ GSW",
+     "model_spread": -1.6,
+     "model_total": 228.1,
+     "dk_spread": "+2.5",
+     "dk_total": 235.5
+    }
+   ],
+   "props": []
+  },
+  {
+   "timestamp": "2026-12-24T17:00",
+   "games": [
+    {
+     "id": "SAS@NYK",
+     "matchup": "SAS @ NYK",
+     "model_spread": 0.7,
+     "model_total": 219.6,
+     "dk_spread": "+5.5",
+     "dk_total": 213.5
+    },
+    {
+     "id": "MIA@BOS",
+     "matchup": "MIA @ BOS",
+     "model_spread": -5.2,
+     "model_total": 225.8,
+     "dk_spread": "-6.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "PHI@LAL",
+     "matchup": "PHI @ LAL",
+     "model_spread": -5.0,
+     "model_total": 225.9,
+     "dk_spread": "-3.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "OKC@MIN",
+     "matchup": "OKC @ MIN",
+     "model_spread": -4.2,
+     "model_total": 224.3,
+     "dk_spread": "-5.5",
+     "dk_total": 224.5
     },
     {
      "id": "DEN@GSW",
@@ -50730,7 +50455,7 @@
   },
   "brain": {
    "n": 12788,
-   "updated": "2026-12-24 02:01 PM ET",
+   "updated": "2026-12-24 05:01 PM ET",
    "active": true,
    "recent": {
     "n": 3933,
@@ -51913,7 +51638,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/24 02:00 PM ET",
+  "updated": "12/24 05:00 PM ET",
   "games": 453,
   "learn": {
    "tip_first": 0.627,
@@ -73651,11 +73376,11 @@
  },
  "credits": {
   "limit": 250,
-  "used_today": 7,
-  "remaining": 7356,
-  "allowed_now": 229,
+  "used_today": 10,
+  "remaining": 7309,
+  "allowed_now": 226,
   "skipped": [],
-  "slot": "morning",
+  "slot": "pretip",
   "calls": [
    {
     "time": "10:01 AM",
@@ -73681,12 +73406,22 @@
     "time": "02:01 PM",
     "call": "game lines",
     "cost": 3
+   },
+   {
+    "time": "05:01 PM",
+    "call": "balance check",
+    "cost": 0
+   },
+   {
+    "time": "05:01 PM",
+    "call": "game lines",
+    "cost": 3
    }
   ],
   "history": [
    {
     "date": "2026-12-24",
-    "used": 4,
+    "used": 7,
     "limit": 250
    },
    {
@@ -73756,7 +73491,7 @@
    }
   ],
   "days_to_reset": 11,
-  "month_used": 2906,
+  "month_used": 2909,
   "month_limit": 5500
  },
  "futures": {
@@ -73950,11 +73685,11 @@
   "summary": {
    "All": {
     "Model bet": {
-     "bets": 10654,
+     "bets": 10653,
      "won": 5135,
      "lost": 5411,
      "push": 99,
-     "pending": 9,
+     "pending": 8,
      "units": -997.71
     },
     "Pick of the Day": {
@@ -73992,11 +73727,11 @@
    },
    "2026-12": {
     "Model bet": {
-     "bets": 4629,
+     "bets": 4628,
      "won": 2236,
      "lost": 2367,
      "push": 17,
-     "pending": 9,
+     "pending": 8,
      "units": -438.73
     },
     "Pick of the Day": {
@@ -74083,16 +73818,16 @@
     "game": "SAS @ NYK",
     "market": "Spread",
     "type": "Spread",
-    "pick": "NYK +4.5",
+    "pick": "NYK +5.5",
     "player": null,
     "team": "NYK",
     "opp": "SAS",
     "stat": "Spread",
     "dir": "Cover",
-    "line": 4.5,
-    "price": -106,
+    "line": 5.5,
+    "price": -113,
     "model": -0.7,
-    "edge": 3.8,
+    "edge": 4.8,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -74102,7 +73837,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model -0.7 vs DraftKings 4.5 (edge 3.8)"
+    "why": "Model -0.7 vs DraftKings 5.5 (edge 4.8)"
    },
    {
     "id": "model|2026-12-25|SAS @ NYK|Total",
@@ -74111,16 +73846,16 @@
     "game": "SAS @ NYK",
     "market": "Total",
     "type": "Total",
-    "pick": "Over 214.5",
+    "pick": "Over 213.5",
     "player": null,
     "team": null,
     "opp": null,
     "stat": "Total",
     "dir": "Over",
-    "line": 214.5,
-    "price": -105,
+    "line": 213.5,
+    "price": -110,
     "model": 219.6,
-    "edge": 5.1,
+    "edge": 6.1,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -74130,7 +73865,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 219.6 vs DraftKings 214.5 (edge 5.1)"
+    "why": "Model 219.6 vs DraftKings 213.5 (edge 6.1)"
    },
    {
     "id": "model|2026-12-25|MIA @ BOS|Spread",
@@ -74195,16 +73930,16 @@
     "game": "PHI @ LAL",
     "market": "Total",
     "type": "Total",
-    "pick": "Over 222.5",
+    "pick": "Over 223.5",
     "player": null,
     "team": null,
     "opp": null,
     "stat": "Total",
     "dir": "Over",
-    "line": 222.5,
+    "line": 223.5,
     "price": -109,
     "model": 225.9,
-    "edge": 3.4,
+    "edge": 2.4,
     "confidence": null,
     "win_chance": null,
     "price_book": null,
@@ -74214,7 +73949,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 225.9 vs DraftKings 222.5 (edge 3.4)"
+    "why": "Model 225.9 vs DraftKings 223.5 (edge 2.4)"
    },
    {
     "id": "model|2026-12-25|OKC @ MIN|Spread",
@@ -74230,7 +73965,7 @@
     "stat": "Spread",
     "dir": "Cover",
     "line": 5.5,
-    "price": -113,
+    "price": -107,
     "model": -4.2,
     "edge": -1.3,
     "confidence": null,
@@ -74243,34 +73978,6 @@
     "actual": null,
     "units": null,
     "why": "Model -4.2 vs DraftKings 5.5 (edge -1.3)"
-   },
-   {
-    "id": "model|2026-12-25|OKC @ MIN|Total",
-    "source": "Model bet",
-    "date": "2026-12-25",
-    "game": "OKC @ MIN",
-    "market": "Total",
-    "type": "Total",
-    "pick": "Under 225.5",
-    "player": null,
-    "team": null,
-    "opp": null,
-    "stat": "Total",
-    "dir": "Under",
-    "line": 225.5,
-    "price": -112,
-    "model": 224.3,
-    "edge": -1.2,
-    "confidence": null,
-    "win_chance": null,
-    "price_book": null,
-    "fair": null,
-    "sig": null,
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 224.3 vs DraftKings 225.5 (edge -1.2)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Spread",
@@ -84151,6 +83858,39 @@
     "actual": "14 PR",
     "units": 0.9,
     "why": "Model 21.5 vs DraftKings 24.5 (edge -3.0)"
+   },
+   {
+    "id": "model|2026-12-23|GSW @ LAC|Brandin Podziemski|PR",
+    "source": "Model bet",
+    "date": "2026-12-23",
+    "game": "GSW @ LAC",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Brandin Podziemski Over 20.5 PR",
+    "player": "Brandin Podziemski",
+    "team": "GSW",
+    "opp": "LAC",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 20.5,
+    "price": -107,
+    "model": 25.3,
+    "edge": 4.8,
+    "confidence": 74.2,
+    "win_chance": 51.9,
+    "price_book": "draftkings",
+    "fair": 0.4806,
+    "sig": {
+     "usg_tr": 0.195,
+     "role": 0,
+     "ch_tr": -0.01,
+     "mt": -0.087
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "29 PR",
+    "units": 0.93,
+    "why": "Model 25.3 vs DraftKings 20.5 (edge 4.8)"
    },
    {
     "id": "potd|2026-12-22",
