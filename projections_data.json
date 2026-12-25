@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T22:01:05Z",
+ "generated_at": "2026-12-25T00:00:47Z",
  "season": "2026-27",
  "games": [
   {
@@ -200,6 +200,13 @@
    "game": "MIA@BOS"
   },
   {
+   "player": "DeMar DeRozan",
+   "team": "DEN",
+   "status": "Out",
+   "reason": "Personal",
+   "game": "DEN@GSW"
+  },
+  {
    "player": "Trevon Brazile",
    "team": "DEN",
    "status": "Out",
@@ -242,17 +249,24 @@
    "game": "PHI@LAL"
   },
   {
-   "player": "Anthony Edwards",
+   "player": "Donte DiVincenzo",
    "team": "MIN",
    "status": "Out",
-   "reason": "Right Knee",
+   "reason": "Right Achilles",
    "game": "OKC@MIN"
   },
   {
    "player": "Terrence Shannon Jr.",
    "team": "MIN",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Left Wrist",
+   "game": "OKC@MIN"
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "MIN",
+   "status": "Out",
+   "reason": "Right Ankle",
    "game": "OKC@MIN"
   },
   {
@@ -260,6 +274,20 @@
    "team": "MIN",
    "status": "Out",
    "reason": "Left Knee",
+   "game": "OKC@MIN"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "reason": "Foot",
+   "game": "OKC@MIN"
+  },
+  {
+   "player": "Anthony Edwards",
+   "team": "MIN",
+   "status": "Out",
+   "reason": "Right Knee",
    "game": "OKC@MIN"
   },
   {
@@ -277,13 +305,6 @@
    "game": "SAS@NYK"
   },
   {
-   "player": "Mohamed Diawara",
-   "team": "NYK",
-   "status": "Out",
-   "reason": "Left Calf",
-   "game": "SAS@NYK"
-  },
-  {
    "player": "Jordan Clarkson",
    "team": "NYK",
    "status": "Out",
@@ -291,17 +312,17 @@
    "game": "SAS@NYK"
   },
   {
+   "player": "Mohamed Diawara",
+   "team": "NYK",
+   "status": "Out",
+   "reason": "Left Calf",
+   "game": "SAS@NYK"
+  },
+  {
    "player": "Jaylin Williams",
    "team": "OKC",
    "status": "Out",
    "reason": "Illness",
-   "game": "OKC@MIN"
-  },
-  {
-   "player": "Alex Caruso",
-   "team": "OKC",
-   "status": "Out",
-   "reason": "Left Ankle",
    "game": "OKC@MIN"
   },
   {
@@ -389,7 +410,7 @@
    "game": "SAS@NYK"
   }
  ],
- "injuries_updated": "12/24 05:00 PM ET",
+ "injuries_updated": "12/24 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -2749,327 +2770,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-14T19:00",
-   "games": [
-    {
-     "id": "TOR@CHA",
-     "matchup": "TOR @ CHA",
-     "model_spread": 1.0,
-     "model_total": 220.4,
-     "dk_spread": "+1.5",
-     "dk_total": 211.5
-    },
-    {
-     "id": "BKN@DET",
-     "matchup": "BKN @ DET",
-     "model_spread": -6.2,
-     "model_total": 223.2,
-     "dk_spread": "-9.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "PHI@ORL",
-     "matchup": "PHI @ ORL",
-     "model_spread": -2.0,
-     "model_total": 221.5,
-     "dk_spread": "+2.5",
-     "dk_total": 210.5
-    },
-    {
-     "id": "WAS@BOS",
-     "matchup": "WAS @ BOS",
-     "model_spread": -7.9,
-     "model_total": 220.1,
-     "dk_spread": "-8.5",
-     "dk_total": 212.5
-    },
-    {
-     "id": "MIA@CHI",
-     "matchup": "MIA @ CHI",
-     "model_spread": 0.6,
-     "model_total": 232.2,
-     "dk_spread": "+8.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "MIL@DAL",
-     "matchup": "MIL @ DAL",
-     "model_spread": -6.6,
-     "model_total": 227.2,
-     "dk_spread": "-6.5",
-     "dk_total": 232.5
-    },
-    {
-     "id": "GSW@MEM",
-     "matchup": "GSW @ MEM",
-     "model_spread": -4.8,
-     "model_total": 224.6,
-     "dk_spread": "-1.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "NYK@HOU",
-     "matchup": "NYK @ HOU",
-     "model_spread": -4.5,
-     "model_total": 222.5,
-     "dk_spread": "-3.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "ATL@PHX",
-     "matchup": "ATL @ PHX",
-     "model_spread": -0.2,
-     "model_total": 226.3,
-     "dk_spread": "-1.5",
-     "dk_total": 222.5
-    },
-    {
-     "id": "MIN@UTA",
-     "matchup": "MIN @ UTA",
-     "model_spread": 3.2,
-     "model_total": 224.6,
-     "dk_spread": "+5.5",
-     "dk_total": 228.5
-    },
-    {
-     "id": "NOP@LAL",
-     "matchup": "NOP @ LAL",
-     "model_spread": -6.5,
-     "model_total": 230.6,
-     "dk_spread": "-7.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "SAS@CLE",
-     "matchup": "SAS @ CLE",
-     "model_spread": 2.6,
-     "model_total": 226.9,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DEN@POR",
-     "matchup": "DEN @ POR",
-     "model_spread": -3.9,
-     "model_total": 227.2,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Scottie Barnes",
-     "stat": "PA",
-     "model": 39.9,
-     "dk": 31.5,
-     "edge": 8.4
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PR",
-     "model": 40.8,
-     "dk": 32.5,
-     "edge": 8.3
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PRA",
-     "model": 46.7,
-     "dk": 38.5,
-     "edge": 8.2
-    },
-    {
-     "player": "Scottie Barnes",
-     "stat": "PTS",
-     "model": 34.1,
-     "dk": 26.5,
-     "edge": 7.6
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PRA",
-     "model": 30.8,
-     "dk": 23.5,
-     "edge": 7.3
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PRA",
-     "model": 12.3,
-     "dk": 19.5,
-     "edge": -7.2
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PR",
-     "model": 28.6,
-     "dk": 21.5,
-     "edge": 7.1
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PA",
-     "model": 27.2,
-     "dk": 20.5,
-     "edge": 6.7
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PA",
-     "model": 32.8,
-     "dk": 26.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PA",
-     "model": 10.2,
-     "dk": 16.5,
-     "edge": -6.3
-    },
-    {
-     "player": "Dillon Brooks",
-     "stat": "PTS",
-     "model": 24.8,
-     "dk": 18.5,
-     "edge": 6.3
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PR",
-     "model": 31.5,
-     "dk": 25.5,
-     "edge": 6.0
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PRA",
-     "model": 25.5,
-     "dk": 19.5,
-     "edge": 6.0
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PA",
-     "model": 28.4,
-     "dk": 22.5,
-     "edge": 5.9
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PRA",
-     "model": 37.4,
-     "dk": 31.5,
-     "edge": 5.9
-    },
-    {
-     "player": "Kel'el Ware",
-     "stat": "PRA",
-     "model": 30.3,
-     "dk": 24.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Kevin Durant",
-     "stat": "PA",
-     "model": 29.2,
-     "dk": 23.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Kevin Durant",
-     "stat": "PRA",
-     "model": 33.9,
-     "dk": 28.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Tyler Herro",
-     "stat": "PTS",
-     "model": 26.8,
-     "dk": 21.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PR",
-     "model": 21.8,
-     "dk": 16.5,
-     "edge": 5.3
-    },
-    {
-     "player": "Naji Marshall",
-     "stat": "PR",
-     "model": 10.2,
-     "dk": 15.5,
-     "edge": -5.3
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PTS",
-     "model": 21.7,
-     "dk": 16.5,
-     "edge": 5.2
-    },
-    {
-     "player": "LeBron James",
-     "stat": "PRA",
-     "model": 34.7,
-     "dk": 29.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Amen Thompson",
-     "stat": "PR",
-     "model": 27.7,
-     "dk": 22.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Amen Thompson",
-     "stat": "PRA",
-     "model": 30.7,
-     "dk": 25.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Dejounte Murray",
-     "stat": "PRA",
-     "model": 14.3,
-     "dk": 19.5,
-     "edge": -5.2
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PRA",
-     "model": 48.6,
-     "dk": 43.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Cam Spencer",
-     "stat": "PR",
-     "model": 25.6,
-     "dk": 20.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Amen Thompson",
-     "stat": "PTS",
-     "model": 20.6,
-     "dk": 15.5,
-     "edge": 5.1
-    },
-    {
-     "player": "Amen Thompson",
-     "stat": "PA",
-     "model": 23.6,
-     "dk": 18.5,
-     "edge": 5.1
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-14T20:30",
    "games": [
@@ -22124,6 +21824,52 @@
   },
   {
    "timestamp": "2026-12-24T17:00",
+   "games": [
+    {
+     "id": "SAS@NYK",
+     "matchup": "SAS @ NYK",
+     "model_spread": 0.7,
+     "model_total": 219.6,
+     "dk_spread": "+5.5",
+     "dk_total": 213.5
+    },
+    {
+     "id": "MIA@BOS",
+     "matchup": "MIA @ BOS",
+     "model_spread": -5.2,
+     "model_total": 225.8,
+     "dk_spread": "-6.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "PHI@LAL",
+     "matchup": "PHI @ LAL",
+     "model_spread": -5.0,
+     "model_total": 225.9,
+     "dk_spread": "-3.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "OKC@MIN",
+     "matchup": "OKC @ MIN",
+     "model_spread": -4.2,
+     "model_total": 224.3,
+     "dk_spread": "-5.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "DEN@GSW",
+     "matchup": "DEN @ GSW",
+     "model_spread": -1.6,
+     "model_total": 228.1,
+     "dk_spread": "+2.5",
+     "dk_total": 235.5
+    }
+   ],
+   "props": []
+  },
+  {
+   "timestamp": "2026-12-24T19:00",
    "games": [
     {
      "id": "SAS@NYK",
@@ -50455,7 +50201,7 @@
   },
   "brain": {
    "n": 12788,
-   "updated": "2026-12-24 05:01 PM ET",
+   "updated": "2026-12-24 07:00 PM ET",
    "active": true,
    "recent": {
     "n": 3933,
@@ -51638,7 +51384,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/24 05:00 PM ET",
+  "updated": "12/24 07:00 PM ET",
   "games": 453,
   "learn": {
    "tip_first": 0.627,
@@ -58460,8 +58206,7 @@
     },
     "missing": {
      "OKC": [
-      "Ajay Mitchell",
-      "Alex Caruso"
+      "Ajay Mitchell"
      ],
      "MIN": []
     },
@@ -73380,7 +73125,7 @@
   "remaining": 7309,
   "allowed_now": 226,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "10:01 AM",
@@ -73421,7 +73166,7 @@
   "history": [
    {
     "date": "2026-12-24",
-    "used": 7,
+    "used": 10,
     "limit": 250
    },
    {
