@@ -6,6 +6,105 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Jaylen Brown Under 3.5 AST",
+   "game": "PHI@LAL",
+   "eid": "401909099",
+   "time": "5:00 PM ET",
+   "home": "LAL",
+   "away": "PHI",
+   "side": "Under",
+   "line": 3.5,
+   "price": -135,
+   "model": 3.3,
+   "edge": -0.2,
+   "edge_pct": 5.7,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     4.0,
+     2.0,
+     2.0,
+     2.0,
+     4.0,
+     4.0,
+     1.0,
+     2.0,
+     2.0,
+     6.0
+    ],
+    "line": 3.5,
+    "side": "Under",
+    "label": "AST",
+    "opps": [
+     "CHI",
+     "BOS",
+     "TOR",
+     "IND",
+     "BKN",
+     "POR",
+     "MIA",
+     "DAL",
+     "CHA",
+     "HOU"
+    ]
+   },
+   "reasons": [
+    "Model projects 3.3 AST vs a line of 3.5 (-0.2, 6% edge)",
+    "Went under the line in 6 of his last 10 games (3/5 in the last 5)",
+    "Averaging 3.0 over the last 5 and 3.1 over the last 15",
+    "Minutes steady: 27 per game over the last 5 (31 over the last 15)",
+    "20.6 assist chances a game over his last 10 (season 21.9); turns 15% into assists",
+    "Matchup vs LAL: +10.1% to his AST projection from their defense and pace (works against the under)",
+    "LAL ranks among the bottom-10 defenses for AST; he went under 3.5 in 1 of 5 games against that tier",
+    "Teammate injury boost: Joel Embiid out, +4.8% to his AST projection (extra minutes and usage)",
+    "Best price: -135 at BetMGM (DraftKings -157; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 59.7,
+   "p_model": 58.0,
+   "ev": 3.9,
+   "score": 59.7,
+   "best": null,
+   "book": "betmgm",
+   "dk_price": -157,
+   "p_fair": 56.2,
+   "player": "Jaylen Brown",
+   "team": "PHI",
+   "stat": "AST",
+   "date": "2026-12-25",
+   "attempt": 21,
+   "day": 3,
+   "stake": 27.22,
+   "to_win": 20.16,
+   "picked_at": "2026-12-25 10:01 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 59.7% to win, +3.9% expected value (best price: BetMGM -135, DraftKings -157)",
+   "open_line": 3.5,
+   "open_price": -135,
+   "close_line": 3.5,
+   "close_price": -157,
+   "close_at": "2026-12-25 10:01 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 3.6,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Michael Porter Jr. Over 6.5 REB",
    "game": "OKC@NOP",
    "eid": "401910182",

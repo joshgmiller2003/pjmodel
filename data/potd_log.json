@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-25",
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "stat": "REB",
+   "side": "Over",
+   "line": 9.5,
+   "price": -240,
+   "p_model": 68.2,
+   "alt_hit": [
+    11,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.222,
+   "role": 0,
+   "eid": "401909100",
+   "game": "OKC@MIN",
+   "time": "8:00 PM ET",
+   "home": "MIN",
+   "away": "OKC",
+   "model": 12.0,
+   "edge": 2.5,
+   "label": "Isaiah Hartenstein 10+ REB",
+   "hits": {
+    "l15": [
+     11,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     16.0,
+     12.0,
+     13.0,
+     11.0,
+     14.0,
+     12.0,
+     5.0,
+     16.0,
+     12.0,
+     11.0
+    ],
+    "line": 9.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "MIN",
+     "MIL",
+     "BKN",
+     "BKN",
+     "LAL",
+     "PHX",
+     "CHA",
+     "ATL",
+     "DET",
+     "NOP"
+    ]
+   },
+   "p_fair": 71.4,
+   "p_adj": -0.4,
+   "learned": true,
+   "p_win": 70.9,
+   "ev": 0.4,
+   "score": 70.9,
+   "reasons": [
+    "Alt line 10+ REB at -240: 70.9% to hit (the market's main line across 9 books implies 71.4%, half trusted)",
+    "Confidence 70.9%: the market's fair chance is 71.4% (every book's price, cut removed, sharper books counted more), -0.4 points from what 12,788 graded bets have taught it. At -240 that's +0.4% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 10+ in 11 of his last 15 games",
+    "We project 12.0 REB (DraftKings main line 11.5)"
+   ],
+   "picked_at": "2026-12-25 10:01 AM ET",
+   "open_line": 9.5,
+   "open_price": -240,
+   "close_line": 11.5,
+   "close_price": -110,
+   "close_at": "2026-12-25 10:01 AM ET",
+   "clv": {
+    "line": 2.0,
+    "price": -18.2,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-23",
    "player": "Walker Kessler",
    "team": "LAL",

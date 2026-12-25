@@ -6,6 +6,143 @@
  "steps": [
   {
    "type": "Parlay",
+   "label": "Karl-Anthony Towns 15+ PTS + Kenrich Williams 6+ PTS",
+   "game": "SAS@NYK / OKC@MIN",
+   "eid": "401909097",
+   "time": "12:00 PM ET",
+   "home": "NYK",
+   "away": "SAS",
+   "side": null,
+   "line": null,
+   "price": -169,
+   "reasons": [
+    "Leg 1: Karl-Anthony Towns 15+ PTS (-337): 83.4% to win. Alt line 15+ PTS at -337: our chance 83.4% vs the book's 77.1% (+8.2% expected value)",
+    "Leg 2: Kenrich Williams 6+ PTS (-438): 88.8% to win. Alt line 6+ PTS at -438: our chance 88.8% vs the book's 81.4% (+9.1% expected value)"
+   ],
+   "p_win": 74.1,
+   "p_model": 74.1,
+   "ev": 18.0,
+   "score": 83.4,
+   "legs": [
+    {
+     "type": "Prop",
+     "label": "Karl-Anthony Towns 15+ PTS",
+     "game": "SAS@NYK",
+     "eid": "401909097",
+     "time": "12:00 PM ET",
+     "home": "NYK",
+     "away": "SAS",
+     "side": "Over",
+     "line": 14.5,
+     "price": -337,
+     "model": 21.6,
+     "chart": {
+      "vals": [
+       27.0,
+       23.0,
+       20.0,
+       33.0,
+       15.0,
+       17.0,
+       16.0,
+       23.0,
+       22.0,
+       22.0
+      ],
+      "line": 14.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "ATL",
+       "CHI",
+       "WAS",
+       "CHA",
+       "MIA",
+       "HOU",
+       "NOP",
+       "WAS",
+       "CLE",
+       "UTA"
+      ]
+     },
+     "reasons": [
+      "Alt line 15+ PTS at -337: our chance 83.4% vs the book's 77.1% (+8.2% expected value)",
+      "Cleared 15+ in 14 of his last 15 games",
+      "We project 21.6 PTS (DraftKings main line 19.5)"
+     ],
+     "p_win": 83.4,
+     "p_model": 83.4,
+     "ev": 8.2,
+     "score": 83.4,
+     "player": "Karl-Anthony Towns",
+     "team": "NYK",
+     "stat": "PTS"
+    },
+    {
+     "type": "Prop",
+     "label": "Kenrich Williams 6+ PTS",
+     "game": "OKC@MIN",
+     "eid": "401909100",
+     "time": "8:00 PM ET",
+     "home": "MIN",
+     "away": "OKC",
+     "side": "Over",
+     "line": 5.5,
+     "price": -438,
+     "model": 10.6,
+     "chart": {
+      "vals": [
+       9.0,
+       10.0,
+       9.0,
+       8.0,
+       6.0,
+       6.0,
+       12.0,
+       14.0,
+       14.0,
+       10.0
+      ],
+      "line": 5.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "BKN",
+       "BKN",
+       "LAL",
+       "PHX",
+       "TOR",
+       "SAC",
+       "CHA",
+       "ATL",
+       "DET",
+       "NOP"
+      ]
+     },
+     "reasons": [
+      "Alt line 6+ PTS at -438: our chance 88.8% vs the book's 81.4% (+9.1% expected value)",
+      "Cleared 6+ in 15 of his last 15 games",
+      "We project 10.6 PTS (DraftKings main line 9.5)"
+     ],
+     "p_win": 88.8,
+     "p_model": 88.8,
+     "ev": 9.1,
+     "score": 88.8,
+     "player": "Kenrich Williams",
+     "team": "OKC",
+     "stat": "PTS"
+    }
+   ],
+   "date": "2026-12-25",
+   "attempt": 11,
+   "day": 2,
+   "stake": 15.95,
+   "to_win": 9.44,
+   "picked_at": "2026-12-25 10:01 AM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 74% to hit by our numbers (74% trusting only half our edge) at -169. The most likely winner on today's alt lines at a ladder price"
+  },
+  {
+   "type": "Parlay",
    "label": "Trae Young 12+ PTS + Jared McCain 12+ PTS",
    "game": "TOR@WAS / DET@OKC",
    "eid": "401910169",
