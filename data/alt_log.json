@@ -2,6 +2,575 @@
  "note": "Every suggested alt-line ladder: 1 unit split across its rungs (50/30/20, or 60/40), graded after the game. Never trimmed.",
  "ladders": [
   {
+   "id": "2026-12-26|Lauri Markkanen|3PM",
+   "date": "2026-12-26",
+   "player": "Lauri Markkanen",
+   "team": "UTA",
+   "stat": "3PM",
+   "game": "IND@UTA",
+   "eid": "401910189",
+   "time": "5:00 PM ET",
+   "main_line": 3.5,
+   "model": 3.9,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": -195,
+     "p": 66.4,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     1.5,
+     -589,
+     87.4
+    ],
+    [
+     2.5,
+     -195,
+     73.8
+    ],
+    [
+     3.5,
+     125,
+     52.0
+    ],
+    [
+     4.5,
+     285,
+     32.4
+    ],
+    [
+     5.5,
+     583,
+     17.8
+    ],
+    [
+     6.5,
+     1160,
+     10.5
+    ],
+    [
+     7.5,
+     2200,
+     4.8
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Jamison Battle|PTS",
+   "date": "2026-12-26",
+   "player": "Jamison Battle",
+   "team": "TOR",
+   "stat": "PTS",
+   "game": "TOR@ORL",
+   "eid": "401910191",
+   "time": "7:00 PM ET",
+   "main_line": null,
+   "model": 10.7,
+   "rungs": [
+    {
+     "line": 7.5,
+     "price": -157,
+     "p": 61.3,
+     "stake": 0.6
+    },
+    {
+     "line": 9.5,
+     "price": 117,
+     "p": 48.4,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -290,
+     79.1
+    ],
+    [
+     7.5,
+     -157,
+     68.4
+    ],
+    [
+     8.5,
+     -113,
+     64.1
+    ],
+    [
+     9.5,
+     117,
+     58.0
+    ],
+    [
+     11.5,
+     196,
+     42.3
+    ],
+    [
+     14.5,
+     412,
+     26.0
+    ],
+    [
+     17.5,
+     820,
+     14.4
+    ],
+    [
+     19.5,
+     1260,
+     8.3
+    ],
+    [
+     24.5,
+     2700,
+     1.3
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Jalen Suggs|REB",
+   "date": "2026-12-26",
+   "player": "Jalen Suggs",
+   "team": "ORL",
+   "stat": "REB",
+   "game": "TOR@ORL",
+   "eid": "401910191",
+   "time": "7:00 PM ET",
+   "main_line": 5.5,
+   "model": 6.0,
+   "rungs": [
+    {
+     "line": 4.5,
+     "price": -164,
+     "p": 63.5,
+     "stake": 0.6
+    },
+    {
+     "line": 5.5,
+     "price": 121,
+     "p": 46.4,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -900,
+     93.9
+    ],
+    [
+     3.5,
+     -344,
+     82.4
+    ],
+    [
+     4.5,
+     -164,
+     70.8
+    ],
+    [
+     5.5,
+     121,
+     55.5
+    ],
+    [
+     6.5,
+     224,
+     40.1
+    ],
+    [
+     7.5,
+     401,
+     26.4
+    ],
+    [
+     8.5,
+     710,
+     15.2
+    ],
+    [
+     9.5,
+     1200,
+     8.2
+    ],
+    [
+     10.5,
+     1940,
+     3.4
+    ],
+    [
+     11.5,
+     2700,
+     1.6
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Desmond Bane|PTS",
+   "date": "2026-12-26",
+   "player": "Desmond Bane",
+   "team": "ORL",
+   "stat": "PTS",
+   "game": "TOR@ORL",
+   "eid": "401910191",
+   "time": "7:00 PM ET",
+   "main_line": 20.5,
+   "model": 22.6,
+   "rungs": [
+    {
+     "line": 17.5,
+     "price": -222,
+     "p": 73.5,
+     "stake": 0.6
+    },
+    {
+     "line": 19.5,
+     "price": -143,
+     "p": 62.3,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     14.5,
+     -470,
+     90.6
+    ],
+    [
+     17.5,
+     -222,
+     80.8
+    ],
+    [
+     19.5,
+     -143,
+     69.5
+    ],
+    [
+     20.5,
+     -117,
+     61.5
+    ],
+    [
+     24.5,
+     199,
+     33.0
+    ],
+    [
+     29.5,
+     530,
+     10.5
+    ],
+    [
+     34.5,
+     1340,
+     1.5
+    ],
+    [
+     39.5,
+     2800,
+     0.1
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Cameron Boozer|AST",
+   "date": "2026-12-26",
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "stat": "AST",
+   "game": "MEM@LAC",
+   "eid": "401910194",
+   "time": "10:30 PM ET",
+   "main_line": 3.5,
+   "model": 4.1,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": -192,
+     "p": 74.1,
+     "stake": 0.5
+    },
+    {
+     "line": 3.5,
+     "price": 126,
+     "p": 52.0,
+     "stake": 0.3
+    },
+    {
+     "line": 4.5,
+     "price": 272,
+     "p": 34.3,
+     "stake": 0.2
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -192,
+     81.4
+    ],
+    [
+     3.5,
+     126,
+     63.7
+    ],
+    [
+     4.5,
+     272,
+     44.1
+    ],
+    [
+     5.5,
+     558,
+     23.9
+    ],
+    [
+     6.5,
+     1140,
+     14.0
+    ],
+    [
+     7.5,
+     2000,
+     7.6
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Cameron Boozer|REB",
+   "date": "2026-12-26",
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "stat": "REB",
+   "game": "MEM@LAC",
+   "eid": "401910194",
+   "time": "10:30 PM ET",
+   "main_line": 6.5,
+   "model": 7.0,
+   "rungs": [
+    {
+     "line": 5.5,
+     "price": -164,
+     "p": 68.3,
+     "stake": 0.6
+    },
+    {
+     "line": 6.5,
+     "price": 110,
+     "p": 48.6,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     3.5,
+     -690,
+     93.8
+    ],
+    [
+     4.5,
+     -311,
+     86.9
+    ],
+    [
+     5.5,
+     -164,
+     75.5
+    ],
+    [
+     6.5,
+     110,
+     59.4
+    ],
+    [
+     7.5,
+     187,
+     43.3
+    ],
+    [
+     8.5,
+     315,
+     30.2
+    ],
+    [
+     9.5,
+     523,
+     19.3
+    ],
+    [
+     10.5,
+     830,
+     12.3
+    ],
+    [
+     11.5,
+     1280,
+     7.3
+    ],
+    [
+     12.5,
+     1980,
+     2.1
+    ],
+    [
+     13.5,
+     2700,
+     1.0
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Brook Lopez|PTS",
+   "date": "2026-12-26",
+   "player": "Brook Lopez",
+   "team": "LAC",
+   "stat": "PTS",
+   "game": "MEM@LAC",
+   "eid": "401910194",
+   "time": "10:30 PM ET",
+   "main_line": 9.5,
+   "model": 10.6,
+   "rungs": [
+    {
+     "line": 14.5,
+     "price": 332,
+     "p": 24.7,
+     "stake": 0.6
+    },
+    {
+     "line": 17.5,
+     "price": 700,
+     "p": 13.4,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     5.5,
+     -450,
+     75.3
+    ],
+    [
+     7.5,
+     -214,
+     62.3
+    ],
+    [
+     9.5,
+     -116,
+     53.4
+    ],
+    [
+     11.5,
+     154,
+     45.8
+    ],
+    [
+     14.5,
+     332,
+     31.7
+    ],
+    [
+     17.5,
+     700,
+     21.1
+    ],
+    [
+     19.5,
+     1120,
+     14.8
+    ],
+    [
+     24.5,
+     2600,
+     4.7
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
+   "id": "2026-12-26|Aaron Nesmith|PTS",
+   "date": "2026-12-26",
+   "player": "Aaron Nesmith",
+   "team": "IND",
+   "stat": "PTS",
+   "game": "IND@UTA",
+   "eid": "401910189",
+   "time": "5:00 PM ET",
+   "main_line": 15.5,
+   "model": 18.0,
+   "rungs": [
+    {
+     "line": 24.5,
+     "price": 720,
+     "p": 13.1,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     9.5,
+     -512,
+     79.5
+    ],
+    [
+     11.5,
+     -273,
+     73.1
+    ],
+    [
+     14.5,
+     -130,
+     62.6
+    ],
+    [
+     15.5,
+     -103,
+     59.4
+    ],
+    [
+     17.5,
+     154,
+     47.7
+    ],
+    [
+     19.5,
+     242,
+     39.2
+    ],
+    [
+     24.5,
+     720,
+     18.9
+    ],
+    [
+     29.5,
+     1900,
+     8.7
+    ]
+   ],
+   "saved_at": "2026-12-26 10:00 AM ET",
+   "updated_at": "2026-12-26 10:00 AM ET"
+  },
+  {
    "id": "2026-12-25|Stephon Castle|PTS",
    "date": "2026-12-25",
    "player": "Stephon Castle",
@@ -139,7 +708,13 @@
     ]
    ],
    "saved_at": "2026-12-25 02:00 PM ET",
-   "updated_at": "2026-12-25 09:30 PM ET"
+   "updated_at": "2026-12-25 09:30 PM ET",
+   "value": 4.0,
+   "hit": 1,
+   "units": -0.07,
+   "result": "L",
+   "actual": "4 3PM \u00b7 1 of 2 rungs hit",
+   "graded_at": "2026-12-26 10:00 AM ET"
   },
   {
    "id": "2026-12-25|Stephen Curry|PTS",
@@ -208,7 +783,13 @@
     ]
    ],
    "saved_at": "2026-12-25 02:00 PM ET",
-   "updated_at": "2026-12-25 09:30 PM ET"
+   "updated_at": "2026-12-25 09:30 PM ET",
+   "value": 23.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "23 PTS \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-26 10:00 AM ET"
   },
   {
    "id": "2026-12-25|Klay Thompson|REB",
@@ -328,7 +909,13 @@
     ]
    ],
    "saved_at": "2026-12-25 10:01 AM ET",
-   "updated_at": "2026-12-25 07:00 PM ET"
+   "updated_at": "2026-12-25 07:00 PM ET",
+   "value": 2.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "2 PTS \u00b7 0 of 1 rungs hit",
+   "graded_at": "2026-12-26 10:00 AM ET"
   },
   {
    "id": "2026-12-25|Karl-Anthony Towns|PTS",
@@ -523,7 +1110,12 @@
     ]
    ],
    "saved_at": "2026-12-25 10:01 AM ET",
-   "updated_at": "2026-12-25 07:00 PM ET"
+   "updated_at": "2026-12-25 07:00 PM ET",
+   "result": "P",
+   "actual": "Did not play (void)",
+   "units": 0.0,
+   "hit": 0,
+   "graded_at": "2026-12-26 10:00 AM ET"
   },
   {
    "id": "2026-12-25|Jamal Murray|PTS",
@@ -593,7 +1185,13 @@
     ]
    ],
    "saved_at": "2026-12-25 02:00 PM ET",
-   "updated_at": "2026-12-25 09:30 PM ET"
+   "updated_at": "2026-12-25 09:30 PM ET",
+   "value": 27.0,
+   "hit": 0,
+   "units": -1.0,
+   "result": "L",
+   "actual": "27 PTS \u00b7 0 of 2 rungs hit",
+   "graded_at": "2026-12-26 10:00 AM ET"
   },
   {
    "id": "2026-12-25|Dylan Harper|PTS",
@@ -943,7 +1541,13 @@
     ]
    ],
    "saved_at": "2026-12-25 02:00 PM ET",
-   "updated_at": "2026-12-25 09:30 PM ET"
+   "updated_at": "2026-12-25 09:30 PM ET",
+   "value": 16.0,
+   "hit": 1,
+   "units": 0.65,
+   "result": "W",
+   "actual": "16 PTS \u00b7 1 of 1 rungs hit",
+   "graded_at": "2026-12-26 10:00 AM ET"
   },
   {
    "id": "2026-12-23|Walker Kessler|REB",

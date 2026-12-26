@@ -2,6 +2,137 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "date": "2026-12-26",
+   "eid": "401910187",
+   "game": "POR@WAS",
+   "time": "1:00 PM ET",
+   "home": "WAS",
+   "away": "POR",
+   "type": "Prop",
+   "player": "Sidy Cissoko",
+   "team": "POR",
+   "stat": "REB",
+   "side": "Under",
+   "line": 3.5,
+   "price": -165,
+   "model": 3.2,
+   "edge": -0.3,
+   "edge_pct": 8.6,
+   "label": "Sidy Cissoko Under 3.5 REB",
+   "mt": -0.273,
+   "role": -1,
+   "usg_tr": -0.209,
+   "books": {
+    "williamhill_us": [
+     127,
+     -170
+    ],
+    "betmgm": [
+     125,
+     -165
+    ],
+    "espnbet": [
+     125,
+     -165
+    ],
+    "draftkings": [
+     127,
+     -168
+    ]
+   },
+   "sig": {
+    "usg_tr": -0.209,
+    "role": -1,
+    "ch_tr": -0.007,
+    "mt": -0.273
+   },
+   "opp_price": 127,
+   "old_ok": false,
+   "best": null,
+   "hits": {
+    "l5": [
+     3,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     7,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     3.0,
+     4.0,
+     4.0,
+     2.0,
+     7.0,
+     5.0,
+     4.0,
+     2.0,
+     1.0,
+     1.0
+    ],
+    "line": 3.5,
+    "side": "Under",
+    "label": "REB",
+    "opps": [
+     "MIN",
+     "UTA",
+     "MEM",
+     "DAL",
+     "ATL",
+     "DEN",
+     "IND",
+     "CHA",
+     "BKN",
+     "BOS"
+    ]
+   },
+   "score": 62.9,
+   "reasons": [
+    "Model projects 3.2 REB vs a line of 3.5 (-0.3, 9% edge)",
+    "Confidence 62.9%: the market's fair chance is 58.6% (every book's price, cut removed, sharper books counted more), +4.3 points from what 12,901 graded bets have taught it. At -165 that's +1% expected value",
+    "Best price: BetMGM -165 (DraftKings -168)",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Went under the line in 5 of his last 10 games (3/5 in the last 5)",
+    "Averaging 2.6 over the last 5 and 3.5 over the last 15",
+    "Minutes steady: 23 per game over the last 5 (26 over the last 15)",
+    "53.0 rebound chances a game over his last 10 (season 53.4); turns 6% into rebounds",
+    "Matchup vs WAS: +5.4% to his REB projection from their defense and pace (works against the under)",
+    "WAS ranks among the bottom-10 defenses for REB; he went under 3.5 in 5 of 13 games against that tier",
+    "Best price: -165 at BetMGM (DraftKings -168; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "candidates_considered": 394,
+   "p_model": 60.3,
+   "p_win_raw": 54.8,
+   "p_honest": 49.8,
+   "dk_price": -168,
+   "book": "betmgm",
+   "p_fair": 58.6,
+   "p_adj": 4.3,
+   "p_win": 62.9,
+   "learned": true,
+   "ev": 1.0,
+   "rank_score": 43.8,
+   "picked_at": "2026-12-26 10:00 AM ET",
+   "open_line": 3.5,
+   "open_price": -165,
+   "close_line": 3.5,
+   "close_price": -168,
+   "close_at": "2026-12-26 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.4,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
    "type": "Prop",
    "kind": "alt",
    "date": "2026-12-25",
@@ -86,8 +217,12 @@
     "line": 4.0,
     "price": -17.3,
     "beat": true,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "W",
+   "actual": "15 PTS",
+   "units": 0.43,
+   "graded_at": "2026-12-26 10:01 AM ET"
   },
   {
    "type": "Prop",

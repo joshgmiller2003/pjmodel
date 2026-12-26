@@ -1,9 +1,70 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 11,
- "bankroll": 15.95,
+ "attempt": 12,
+ "bankroll": 10.0,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Cameron Boozer 3+ AST",
+   "game": "MEM@LAC",
+   "eid": "401910194",
+   "time": "10:30 PM ET",
+   "home": "LAC",
+   "away": "MEM",
+   "side": "Over",
+   "line": 2.5,
+   "price": -192,
+   "model": 4.1,
+   "chart": {
+    "vals": [
+     4.0,
+     8.0,
+     5.0,
+     3.0,
+     5.0,
+     7.0,
+     5.0,
+     5.0,
+     2.0,
+     6.0
+    ],
+    "line": 2.5,
+    "side": "Over",
+    "label": "AST",
+    "opps": [
+     "OKC",
+     "TOR",
+     "DEN",
+     "NOP",
+     "BKN",
+     "WAS",
+     "CLE",
+     "GSW",
+     "NOP",
+     "TOR"
+    ]
+   },
+   "reasons": [
+    "Alt line 3+ AST at -192: our chance 74.1% vs the book's 65.8% (+12.7% expected value)",
+    "Cleared 3+ in 14 of his last 15 games",
+    "We project 4.1 AST (DraftKings main line 3.5)"
+   ],
+   "p_win": 74.1,
+   "p_model": 74.1,
+   "ev": 12.7,
+   "score": 74.1,
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "stat": "AST",
+   "date": "2026-12-26",
+   "attempt": 12,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.21,
+   "picked_at": "2026-12-26 10:00 AM ET",
+   "why_ladder": "Single alt line: 74.1% to hit by our numbers (74% trusting only half our edge) at -192, +12.7% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Karl-Anthony Towns 15+ PTS + Kenrich Williams 6+ PTS",
@@ -134,7 +195,11 @@
      "score": 88.8,
      "player": "Kenrich Williams",
      "team": "OKC",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "L",
+     "actual": "2 PTS",
+     "units": -1.0,
+     "graded_at": "2026-12-26 10:01 AM ET"
     }
    ],
    "date": "2026-12-25",
@@ -144,7 +209,12 @@
    "to_win": 9.44,
    "picked_at": "2026-12-25 10:01 AM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 74% to hit by our numbers (74% trusting only half our edge) at -169. The most likely winner on today's alt lines at a ladder price",
-   "locked_at": "2026-12-25 02:00 PM ET"
+   "locked_at": "2026-12-25 02:00 PM ET",
+   "result": "L",
+   "actual": "Karl-Anthony Towns 15+ PTS: 15 PTS \u2713 \u00b7 Kenrich Williams 6+ PTS: 2 PTS \u2717",
+   "graded_at": "2026-12-26 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Parlay",
@@ -4591,6 +4661,14 @@
  ],
  "attempts": [
   {
+   "attempt": 11,
+   "start": "2026-12-22",
+   "end": "2026-12-25",
+   "days": 2,
+   "peak": 15.95,
+   "result": "Busted"
+  },
+  {
    "attempt": 10,
    "start": "2026-12-21",
    "end": "2026-12-21",
@@ -4671,5 +4749,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-22"
+ "attempt_started": "2026-12-26"
 }

@@ -6,6 +6,106 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Brice Sensabaugh Under 2.5 AST",
+   "game": "IND@UTA",
+   "eid": "401910189",
+   "time": "5:00 PM ET",
+   "home": "UTA",
+   "away": "IND",
+   "side": "Under",
+   "line": 2.5,
+   "price": -155,
+   "model": 1.6,
+   "edge": -0.9,
+   "edge_pct": 36.0,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     6.0,
+     3.0,
+     0.0,
+     3.0,
+     0.0,
+     0.0,
+     0.0,
+     3.0,
+     0.0,
+     0.0
+    ],
+    "line": 2.5,
+    "side": "Under",
+    "label": "AST",
+    "opps": [
+     "GSW",
+     "POR",
+     "MIL",
+     "LAL",
+     "DEN",
+     "MIN",
+     "CHI",
+     "BOS",
+     "CLE",
+     "NYK"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.6 AST vs a line of 2.5 (-0.9, 36% edge)",
+    "Went under the line in 6 of his last 10 games (4/5 in the last 5)",
+    "Averaging 0.6 over the last 5 and 1.7 over the last 15",
+    "Minutes steady: 22 per game over the last 5 (24 over the last 15)",
+    "Moved into the starting lineup last game: projected 26 minutes (was averaging 24)",
+    "19.5 assist chances a game over his last 10 (season 15.2); turns 9% into assists",
+    "Matchup vs IND: neutral for AST (defense and pace about league average)",
+    "IND ranks among the middle-10 defenses for AST; he went under 2.5 in 7 of 8 games against that tier",
+    "Teammate injury boost: Darryn Peterson out, +5.3% to his AST projection (extra minutes and usage)",
+    "Best price: -155 at BetMGM (DraftKings -178; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 62.7,
+   "p_model": 78.3,
+   "ev": 3.2,
+   "score": 62.7,
+   "best": null,
+   "book": "betmgm",
+   "dk_price": -178,
+   "p_fair": 60.1,
+   "player": "Brice Sensabaugh",
+   "team": "UTA",
+   "stat": "AST",
+   "date": "2026-12-26",
+   "attempt": 21,
+   "day": 4,
+   "stake": 45.99,
+   "to_win": 29.67,
+   "picked_at": "2026-12-26 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 62.7% to win, +3.2% expected value (best price: BetMGM -155, DraftKings -178)",
+   "open_line": 2.5,
+   "open_price": -155,
+   "close_line": 2.5,
+   "close_price": -178,
+   "close_at": "2026-12-26 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 3.2,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Jaylen Brown Under 3.5 AST",
    "game": "PHI@LAL",
    "eid": "401909099",
