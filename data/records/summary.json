@@ -1,15 +1,23 @@
 {
- "updated": "2026-12-26 02:01 PM ET",
+ "updated": "2026-12-26 05:00 PM ET",
  "note": "Units are 1 unit per bet for Model bets and Pick of the Day. Ladder steps are tracked in dollars on the ladder itself.",
  "by_month": {
   "All": {
+   "Model bet": {
+    "bets": 11026,
+    "won": 5205,
+    "lost": 5502,
+    "push": 104,
+    "pending": 215,
+    "units": -1028.74
+   },
    "Pick of the Day": {
     "bets": 48,
-    "won": 24,
+    "won": 25,
     "lost": 23,
     "push": 0,
-    "pending": 1,
-    "units": -5.45
+    "pending": 0,
+    "units": -4.84
    },
    "Ladder Challenge": {
     "bets": 48,
@@ -27,14 +35,6 @@
     "pending": 1,
     "units": 0.0
    },
-   "Model bet": {
-    "bets": 11008,
-    "won": 5195,
-    "lost": 5489,
-    "push": 99,
-    "pending": 225,
-    "units": -1024.65
-   },
    "Alt Ladder": {
     "bets": 725,
     "won": 282,
@@ -45,13 +45,21 @@
    }
   },
   "2026-12": {
+   "Model bet": {
+    "bets": 5001,
+    "won": 2306,
+    "lost": 2458,
+    "push": 22,
+    "pending": 215,
+    "units": -469.76
+   },
    "Pick of the Day": {
     "bets": 24,
-    "won": 12,
+    "won": 13,
     "lost": 11,
     "push": 0,
-    "pending": 1,
-    "units": -4.52
+    "pending": 0,
+    "units": -3.91
    },
    "Ladder Challenge": {
     "bets": 24,
@@ -68,14 +76,6 @@
     "push": 0,
     "pending": 1,
     "units": 0.0
-   },
-   "Model bet": {
-    "bets": 4983,
-    "won": 2296,
-    "lost": 2445,
-    "push": 17,
-    "pending": 225,
-    "units": -465.67
    },
    "Alt Ladder": {
     "bets": 323,
