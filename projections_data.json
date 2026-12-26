@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:30:45Z",
+ "generated_at": "2026-12-26T02:30:43Z",
  "season": "2026-27",
  "games": [
   {
@@ -144,8 +144,8 @@
    "total_edge": 0.7,
    "note": "Model and market are close; no strong spread lean.",
    "score": {
-    "away": 22,
-    "home": 20
+    "away": 60,
+    "home": 62
    }
   },
   {
@@ -192,19 +192,19 @@
     "ml_away": 0.54
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+5.5",
+    "total": 223.5,
+    "ml_away": "-210",
+    "ml_home": "+175"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 4.4,
+   "total_edge": 0.4,
+   "note": "Model WAS +1.1, total 223.9; leans WAS vs the market spread."
   },
   {
    "id": "CHA@ATL",
@@ -219,19 +219,19 @@
     "ml_away": 0.34
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-4.5",
+    "total": 214.5,
+    "ml_away": "+149",
+    "ml_home": "-178"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 0.4,
+   "total_edge": 6.3,
+   "note": "Model and market are close; no strong spread lean."
   },
   {
    "id": "IND@UTA",
@@ -246,19 +246,19 @@
     "ml_away": 0.52
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+2.5",
+    "total": 233.5,
+    "ml_away": "-148",
+    "ml_home": "+125"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 2.0,
+   "total_edge": -6.4,
+   "note": "Model UTA +0.5, total 227.1; leans UTA vs the market spread."
   },
   {
    "id": "NOP@BKN",
@@ -273,19 +273,19 @@
     "ml_away": 0.4
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-2.5",
+    "total": 225.5,
+    "ml_away": "+119",
+    "ml_home": "-141"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 0.6,
+   "total_edge": 1.5,
+   "note": "Model BKN -3.1, total 227; leans BKN vs the market spread."
   },
   {
    "id": "TOR@ORL",
@@ -300,19 +300,19 @@
     "ml_away": 0.41
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-3.5",
+    "total": 216.5,
+    "ml_away": "+125",
+    "ml_home": "-148"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -0.6,
+   "total_edge": 5.6,
+   "note": "Model ORL -2.9, total 222.1; leans TOR vs the market spread."
   },
   {
    "id": "DET@CHI",
@@ -354,19 +354,19 @@
     "ml_away": 0.37
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-3.5",
+    "total": 222.5,
+    "ml_away": "+134",
+    "ml_home": "-160"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 0.4,
+   "total_edge": 3.2,
+   "note": "Model and market are close; no strong spread lean."
   },
   {
    "id": "MEM@LAC",
@@ -381,19 +381,19 @@
     "ml_away": 0.61
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+8.5",
+    "total": 220.5,
+    "ml_away": "-344",
+    "ml_home": "+276"
    },
    "status": "Upcoming",
    "rest": {
     "away": 2,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 5.2,
+   "total_edge": 3.9,
+   "note": "Model LAC +3.3, total 224.4; leans LAC vs the market spread."
   }
  ],
  "props": [
@@ -63071,7 +63071,7 @@
     "68.2 rebound chances a game over his last 10 (season 70.5); turns 14% into rebounds",
     "24.1 assist chances a game over his last 10 (season 24.4); turns 36% into assists"
    ],
-   "p_over": 0.62,
+   "p_over": 0.632,
    "dk": 8.5,
    "over": -144,
    "under": 110,
@@ -63204,7 +63204,7 @@
     ]
    },
    "conf": 58.4,
-   "win_raw": 61.2,
+   "win_raw": 61.9,
    "win_chance": 51.7,
    "edge": 1.2,
    "side": "Over",
@@ -63466,13 +63466,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "AST",
-   "model": 4.9,
-   "base": 4.9,
+   "model": 4.6,
+   "base": 4.6,
    "matchup": 3.3,
-   "injury": 10.8,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -63536,7 +63535,7 @@
      -133
     ]
    },
-   "model_classic": 4.6,
+   "model_classic": 4.4,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -63665,10 +63664,10 @@
      15
     ]
    },
-   "conf": 38.9,
+   "conf": 26.9,
    "win_raw": 51.2,
    "win_chance": 48.1,
-   "edge": 0.4,
+   "edge": 0.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -63698,13 +63697,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "AST",
-   "model": 6.3,
-   "base": 6.2,
+   "model": 5.7,
+   "base": 5.6,
    "matchup": 2.9,
-   "injury": 12.2,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -63752,7 +63750,7 @@
      -161
     ]
    },
-   "model_classic": 6.6,
+   "model_classic": 6.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -63852,7 +63850,7 @@
    "conf": 73.4,
    "win_raw": 63.8,
    "win_chance": 51.8,
-   "edge": 1.8,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": 0.031,
@@ -63882,13 +63880,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "AST",
-   "model": 5.0,
-   "base": 5.0,
+   "model": 4.8,
+   "base": 4.8,
    "matchup": 2.7,
-   "injury": 10.2,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -63908,7 +63905,7 @@
      -165
     ]
    },
-   "model_classic": 5.3,
+   "model_classic": 5.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -64001,10 +63998,10 @@
      15
     ]
    },
-   "conf": 42.0,
+   "conf": 34.0,
    "win_raw": 49.6,
    "win_chance": 50.6,
-   "edge": 0.5,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -64034,13 +64031,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "AST",
-   "model": 3.2,
-   "base": 3.2,
+   "model": 2.9,
+   "base": 2.9,
    "matchup": 3.0,
-   "injury": 12.3,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -64096,7 +64092,7 @@
      -132
     ]
    },
-   "model_classic": 3.4,
+   "model_classic": 3.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -64217,10 +64213,10 @@
      15
     ]
    },
-   "conf": 73.4,
+   "conf": 57.2,
    "win_raw": 55.9,
    "win_chance": 50.5,
-   "edge": 0.7,
+   "edge": 0.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.176,
@@ -64690,13 +64686,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PTS",
-   "model": 31.4,
-   "base": 31.9,
+   "model": 30.3,
+   "base": 30.8,
    "matchup": -2.9,
-   "injury": 8.9,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -64732,7 +64727,7 @@
      -116
     ]
    },
-   "model_classic": 31.3,
+   "model_classic": 30.2,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -64833,10 +64828,10 @@
      15
     ]
    },
-   "conf": 55.8,
+   "conf": 48.6,
    "win_raw": 62.2,
    "win_chance": 51.7,
-   "edge": 3.9,
+   "edge": 2.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -64883,7 +64878,7 @@
     "68.2 rebound chances a game over his last 10 (season 70.5); turns 14% into rebounds",
     "24.1 assist chances a game over his last 10 (season 24.4); turns 36% into assists"
    ],
-   "p_over": 0.449,
+   "p_over": 0.455,
    "dk": 23.5,
    "over": -115,
    "under": -111,
@@ -64988,8 +64983,8 @@
     ]
    },
    "conf": 38.2,
-   "win_raw": 54.4,
-   "win_chance": 49.6,
+   "win_raw": 54.0,
+   "win_chance": 49.3,
    "edge": -0.8,
    "side": "Under",
    "sig": {
@@ -65206,13 +65201,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PTS",
-   "model": 17.9,
-   "base": 18.6,
+   "model": 16.6,
+   "base": 17.3,
    "matchup": 4.9,
-   "injury": 10.0,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -65260,7 +65254,7 @@
      -109
     ]
    },
-   "model_classic": 18.4,
+   "model_classic": 17.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -65373,10 +65367,10 @@
      15
     ]
    },
-   "conf": 42.5,
+   "conf": 55.2,
    "win_raw": 58.6,
    "win_chance": 51.6,
-   "edge": -0.6,
+   "edge": -1.9,
    "side": "Under",
    "sig": {
     "usg_tr": 0.031,
@@ -65406,13 +65400,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PTS",
-   "model": 20.6,
-   "base": 20.4,
+   "model": 19.8,
+   "base": 19.6,
    "matchup": -3.8,
-   "injury": 8.0,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -65472,7 +65465,7 @@
      -106
     ]
    },
-   "model_classic": 20.0,
+   "model_classic": 19.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -65604,7 +65597,7 @@
    "conf": 78.0,
    "win_raw": 70.7,
    "win_chance": 52.0,
-   "edge": 5.1,
+   "edge": 4.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -65869,7 +65862,9 @@
    "matchup": 5.8,
    "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -66250,13 +66245,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PTS",
-   "model": 10.9,
-   "base": 11.1,
+   "model": 10.1,
+   "base": 10.3,
    "matchup": 5.0,
-   "injury": 10.0,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -66304,7 +66298,7 @@
      -117
     ]
    },
-   "model_classic": 11.5,
+   "model_classic": 10.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -66417,10 +66411,10 @@
      15
     ]
    },
-   "conf": 54.9,
+   "conf": 39.8,
    "win_raw": 54.1,
    "win_chance": 49.4,
-   "edge": 1.4,
+   "edge": 0.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.176,
@@ -66455,7 +66449,9 @@
    "matchup": -1.9,
    "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -66800,13 +66796,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PA",
-   "model": 36.3,
-   "base": 36.8,
+   "model": 34.9,
+   "base": 35.4,
    "matchup": -2.2,
-   "injury": 9.2,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -66858,7 +66853,7 @@
      -108
     ]
    },
-   "model_classic": 35.9,
+   "model_classic": 34.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -66943,10 +66938,10 @@
      15
     ]
    },
-   "conf": 57.7,
+   "conf": 49.7,
    "win_raw": 63.2,
    "win_chance": 51.8,
-   "edge": 4.8,
+   "edge": 3.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -67158,13 +67153,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PA",
-   "model": 24.1,
-   "base": 24.8,
+   "model": 22.2,
+   "base": 22.9,
    "matchup": 4.4,
-   "injury": 10.5,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -67216,7 +67210,7 @@
      -126
     ]
    },
-   "model_classic": 24.9,
+   "model_classic": 23.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -67317,23 +67311,23 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     5,
+     10,
      15
     ]
    },
-   "conf": 22.9,
-   "win_raw": 45.1,
-   "win_chance": 50.1,
-   "edge": 0.6,
-   "side": "Over",
+   "conf": 46.6,
+   "win_raw": 54.9,
+   "win_chance": 49.9,
+   "edge": -1.3,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.031,
     "role": 0,
@@ -67343,15 +67337,15 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     7,
+     9,
      16
     ],
     "mid": [
-     2,
+     5,
      7
     ],
     "soft": [
-     5,
+     2,
      7
     ]
    }
@@ -67362,13 +67356,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PA",
-   "model": 25.6,
-   "base": 25.4,
+   "model": 24.6,
+   "base": 24.4,
    "matchup": -2.6,
-   "injury": 8.4,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -67392,7 +67385,7 @@
      -125
     ]
    },
-   "model_classic": 25.3,
+   "model_classic": 24.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -67481,10 +67474,10 @@
      15
     ]
    },
-   "conf": 75.9,
+   "conf": 67.2,
    "win_raw": 63.1,
    "win_chance": 51.7,
-   "edge": 5.1,
+   "edge": 4.1,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -67882,13 +67875,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PA",
-   "model": 14.1,
-   "base": 14.3,
+   "model": 13.0,
+   "base": 13.2,
    "matchup": 4.5,
-   "injury": 10.5,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -67908,7 +67900,7 @@
      -131
     ]
    },
-   "model_classic": 14.9,
+   "model_classic": 13.8,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -67993,10 +67985,10 @@
      15
     ]
    },
-   "conf": 51.5,
+   "conf": 35.6,
    "win_raw": 54.5,
    "win_chance": 49.7,
-   "edge": 1.6,
+   "edge": 0.5,
    "side": "Over",
    "sig": {
     "usg_tr": -0.176,
@@ -68156,13 +68148,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PR",
-   "model": 36.3,
-   "base": 36.8,
+   "model": 35.1,
+   "base": 35.6,
    "matchup": -2.0,
-   "injury": 8.9,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -68182,7 +68173,7 @@
      -119
     ]
    },
-   "model_classic": 36.3,
+   "model_classic": 35.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -68263,10 +68254,10 @@
      15
     ]
    },
-   "conf": 56.8,
+   "conf": 49.9,
    "win_raw": 60.3,
    "win_chance": 51.6,
-   "edge": 4.8,
+   "edge": 3.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -68313,7 +68304,7 @@
     "66.5 rebound chances a game over his last 10 (season 70.0); turns 6% into rebounds",
     "23.5 assist chances a game over his last 10 (season 24.4); turns 21% into assists"
    ],
-   "p_over": 0.698,
+   "p_over": 0.695,
    "dk": 27.5,
    "over": -125,
    "under": -105,
@@ -68430,8 +68421,8 @@
     ]
    },
    "conf": 68.0,
-   "win_raw": 63.2,
-   "win_chance": 51.8,
+   "win_raw": 63.0,
+   "win_chance": 51.7,
    "edge": 5.9,
    "side": "Over",
    "sig": {
@@ -68462,13 +68453,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PR",
-   "model": 25.2,
-   "base": 26.1,
+   "model": 23.3,
+   "base": 24.2,
    "matchup": 2.3,
-   "injury": 10.0,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -68488,7 +68478,7 @@
      -105
     ]
    },
-   "model_classic": 25.6,
+   "model_classic": 23.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -68561,10 +68551,10 @@
      15
     ]
    },
-   "conf": 38.8,
+   "conf": 52.2,
    "win_raw": 57.6,
    "win_chance": 51.5,
-   "edge": -0.3,
+   "edge": -2.2,
    "side": "Under",
    "sig": {
     "usg_tr": 0.031,
@@ -68594,13 +68584,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PR",
-   "model": 26.3,
-   "base": 26.1,
+   "model": 25.4,
+   "base": 25.2,
    "matchup": -2.4,
-   "injury": 8.0,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -68648,7 +68637,7 @@
      -125
     ]
    },
-   "model_classic": 26.1,
+   "model_classic": 25.2,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -68741,10 +68730,10 @@
      15
     ]
    },
-   "conf": 72.3,
+   "conf": 64.7,
    "win_raw": 67.4,
    "win_chance": 51.9,
-   "edge": 4.8,
+   "edge": 3.9,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -68953,7 +68942,9 @@
    "matchup": 4.2,
    "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -69314,13 +69305,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PR",
-   "model": 14.1,
-   "base": 14.6,
+   "model": 13.1,
+   "base": 13.6,
    "matchup": 2.7,
-   "injury": 10.0,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -69372,7 +69362,7 @@
      -119
     ]
    },
-   "model_classic": 14.6,
+   "model_classic": 13.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -69453,23 +69443,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 40.1,
-   "win_raw": 53.4,
-   "win_chance": 49.0,
-   "edge": 0.6,
-   "side": "Over",
+   "conf": 28.3,
+   "win_raw": 46.6,
+   "win_chance": 51.0,
+   "edge": -0.4,
+   "side": "Under",
    "sig": {
     "usg_tr": -0.176,
     "role": 0,
@@ -69479,15 +69469,15 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     3,
+     9,
      12
     ],
     "mid": [
-     5,
+     2,
      7
     ],
     "soft": [
-     3,
+     5,
      8
     ]
    }
@@ -69696,13 +69686,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PRA",
-   "model": 41.2,
-   "base": 41.7,
+   "model": 39.7,
+   "base": 40.2,
    "matchup": -1.4,
-   "injury": 9.2,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -69758,7 +69747,7 @@
      -109
     ]
    },
-   "model_classic": 40.9,
+   "model_classic": 39.3,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -69847,10 +69836,10 @@
      15
     ]
    },
-   "conf": 58.2,
+   "conf": 50.6,
    "win_raw": 61.2,
    "win_chance": 51.7,
-   "edge": 5.7,
+   "edge": 4.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -70074,13 +70063,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PRA",
-   "model": 31.5,
-   "base": 32.3,
+   "model": 29.1,
+   "base": 29.9,
    "matchup": 2.4,
-   "injury": 10.4,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -70140,7 +70128,7 @@
      -119
     ]
    },
-   "model_classic": 32.1,
+   "model_classic": 29.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -70233,23 +70221,23 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     5,
+     10,
      15
     ]
    },
-   "conf": 24.2,
-   "win_raw": 46.2,
-   "win_chance": 50.8,
-   "edge": 1.0,
-   "side": "Over",
+   "conf": 44.9,
+   "win_raw": 53.8,
+   "win_chance": 49.2,
+   "edge": -1.4,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.031,
     "role": 0,
@@ -70259,15 +70247,15 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     5,
+     8,
      13
     ],
     "mid": [
-     5,
+     6,
      11
     ],
     "soft": [
-     5,
+     1,
      6
     ]
    }
@@ -70278,13 +70266,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PRA",
-   "model": 31.3,
-   "base": 31.2,
+   "model": 30.0,
+   "base": 29.9,
    "matchup": -1.6,
-   "injury": 8.3,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -70344,7 +70331,7 @@
      -117
     ]
    },
-   "model_classic": 31.3,
+   "model_classic": 30.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -70457,10 +70444,10 @@
      15
     ]
    },
-   "conf": 73.0,
+   "conf": 63.8,
    "win_raw": 67.6,
    "win_chance": 51.9,
-   "edge": 5.8,
+   "edge": 4.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -70859,7 +70846,9 @@
    "matchup": 4.6,
    "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -70982,13 +70971,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "PRA",
-   "model": 17.3,
-   "base": 17.8,
+   "model": 16.0,
+   "base": 16.5,
    "matchup": 2.8,
-   "injury": 10.4,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -71008,7 +70996,7 @@
      -129
     ]
    },
-   "model_classic": 18.0,
+   "model_classic": 16.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -71081,23 +71069,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 40.8,
-   "win_raw": 54.0,
-   "win_chance": 49.3,
-   "edge": 0.8,
-   "side": "Over",
+   "conf": 28.4,
+   "win_raw": 46.0,
+   "win_chance": 50.7,
+   "edge": -0.5,
+   "side": "Under",
    "sig": {
     "usg_tr": -0.176,
     "role": 0,
@@ -71107,15 +71095,15 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     3,
+     8,
      11
     ],
     "mid": [
-     9,
+     2,
      11
     ],
     "soft": [
-     0,
+     5,
      5
     ]
    }
@@ -71129,9 +71117,11 @@
    "model": 12.3,
    "base": 12.4,
    "matchup": -0.2,
-   "injury": 19.8,
+   "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -71160,7 +71150,7 @@
      -128
     ]
    },
-   "model_classic": 11.7,
+   "model_classic": 11.8,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -71476,13 +71466,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "REB",
-   "model": 7.3,
-   "base": 7.5,
+   "model": 6.8,
+   "base": 7.0,
    "matchup": -3.6,
-   "injury": 10.0,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -71522,7 +71511,7 @@
      108
     ]
    },
-   "model_classic": 7.1,
+   "model_classic": 6.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -71627,10 +71616,10 @@
      15
     ]
    },
-   "conf": 51.5,
+   "conf": 37.6,
    "win_raw": 65.0,
    "win_chance": 51.8,
-   "edge": 0.8,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.031,
@@ -71660,13 +71649,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "REB",
-   "model": 5.7,
-   "base": 5.7,
+   "model": 5.5,
+   "base": 5.5,
    "matchup": 3.0,
-   "injury": 8.0,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -71726,7 +71714,7 @@
      -153
     ]
    },
-   "model_classic": 6.1,
+   "model_classic": 5.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -71843,7 +71831,7 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
@@ -71851,15 +71839,15 @@
      10
     ],
     "l15": [
-     6,
+     9,
      15
     ]
    },
-   "conf": 28.5,
-   "win_raw": 46.3,
-   "win_chance": 50.9,
-   "edge": 0.2,
-   "side": "Over",
+   "conf": 33.0,
+   "win_raw": 53.7,
+   "win_chance": 49.1,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.231,
     "role": 0,
@@ -71869,15 +71857,15 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     5,
+     4,
      9
     ],
     "mid": [
-     4,
+     6,
      10
     ],
     "soft": [
-     3,
+     6,
      9
     ]
    }
@@ -71893,7 +71881,9 @@
    "matchup": 0.3,
    "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -72584,13 +72574,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "REB",
-   "model": 3.2,
-   "base": 3.5,
+   "model": 3.0,
+   "base": 3.3,
    "matchup": -3.7,
-   "injury": 10.0,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -72654,7 +72643,7 @@
      112
     ]
    },
-   "model_classic": 3.1,
+   "model_classic": 2.9,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -72783,10 +72772,10 @@
      15
     ]
    },
-   "conf": 49.3,
+   "conf": 59.6,
    "win_raw": 62.8,
    "win_chance": 51.7,
-   "edge": -0.3,
+   "edge": -0.5,
    "side": "Under",
    "sig": {
     "usg_tr": -0.176,
@@ -72816,13 +72805,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "REB",
-   "model": 4.9,
-   "base": 4.9,
+   "model": 4.7,
+   "base": 4.7,
    "matchup": 4.3,
-   "injury": 8.9,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -72886,7 +72874,7 @@
      100
     ]
    },
-   "model_classic": 4.9,
+   "model_classic": 4.7,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -73018,7 +73006,7 @@
    "conf": 80.8,
    "win_raw": 67.3,
    "win_chance": 51.9,
-   "edge": 1.4,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -73275,7 +73263,7 @@
     "68.2 rebound chances a game over his last 10 (season 70.5); turns 14% into rebounds",
     "24.1 assist chances a game over his last 10 (season 24.4); turns 36% into assists"
    ],
-   "p_over": 0.451,
+   "p_over": 0.458,
    "dk": 19.5,
    "over": -132,
    "under": 100,
@@ -73372,8 +73360,8 @@
     ]
    },
    "conf": 34.9,
-   "win_raw": 54.3,
-   "win_chance": 49.5,
+   "win_raw": 53.9,
+   "win_chance": 49.2,
    "edge": -0.6,
    "side": "Under",
    "sig": {
@@ -73404,13 +73392,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "RA",
-   "model": 13.6,
-   "base": 13.7,
+   "model": 12.5,
+   "base": 12.6,
    "matchup": -0.8,
-   "injury": 11.0,
+   "injury": 2.2,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -73462,7 +73449,7 @@
      -132
     ]
    },
-   "model_classic": 13.7,
+   "model_classic": 12.6,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -73575,10 +73562,10 @@
      15
     ]
    },
-   "conf": 52.1,
+   "conf": 34.9,
    "win_raw": 59.9,
    "win_chance": 51.6,
-   "edge": 2.1,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.031,
@@ -73774,13 +73761,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "RA",
-   "model": 10.7,
-   "base": 10.8,
+   "model": 10.2,
+   "base": 10.3,
    "matchup": 2.9,
-   "injury": 9.0,
+   "injury": 4.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -73832,7 +73818,7 @@
      -125
     ]
    },
-   "model_classic": 11.3,
+   "model_classic": 10.8,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -73945,10 +73931,10 @@
      15
     ]
    },
-   "conf": 50.2,
+   "conf": 40.8,
    "win_raw": 55.2,
    "win_chance": 50.1,
-   "edge": 1.2,
+   "edge": 0.7,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -73978,13 +73964,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "RA",
-   "model": 9.8,
-   "base": 9.8,
+   "model": 9.4,
+   "base": 9.4,
    "matchup": 3.8,
-   "injury": 9.9,
+   "injury": 5.1,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -74036,7 +74021,7 @@
      -135
     ]
    },
-   "model_classic": 9.5,
+   "model_classic": 9.1,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -74141,10 +74126,10 @@
      15
     ]
    },
-   "conf": 46.8,
+   "conf": 38.3,
    "win_raw": 53.5,
    "win_chance": 49.0,
-   "edge": 1.3,
+   "edge": 0.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -74380,13 +74365,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "RA",
-   "model": 6.4,
-   "base": 6.7,
+   "model": 5.9,
+   "base": 6.2,
    "matchup": -0.6,
-   "injury": 11.1,
+   "injury": 2.3,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -74434,7 +74418,7 @@
      -122
     ]
    },
-   "model_classic": 6.5,
+   "model_classic": 6.0,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -74539,10 +74523,10 @@
      15
     ]
    },
-   "conf": 39.4,
+   "conf": 53.3,
    "win_raw": 57.7,
    "win_chance": 51.5,
-   "edge": -0.1,
+   "edge": -0.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.176,
@@ -74774,13 +74758,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "3PM",
-   "model": 5.4,
-   "base": 5.5,
+   "model": 5.2,
+   "base": 5.3,
    "matchup": -3.1,
-   "injury": 9.3,
+   "injury": 5.6,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -74840,7 +74823,7 @@
      -113
     ]
    },
-   "model_classic": 5.4,
+   "model_classic": 5.2,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -74969,10 +74952,10 @@
      15
     ]
    },
-   "conf": 69.9,
+   "conf": 61.9,
    "win_raw": 64.3,
    "win_chance": 51.8,
-   "edge": 0.9,
+   "edge": 0.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.145,
@@ -75232,13 +75215,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "3PM",
-   "model": 3.5,
-   "base": 3.4,
+   "model": 3.4,
+   "base": 3.3,
    "matchup": -3.4,
-   "injury": 8.3,
+   "injury": 4.5,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -75298,7 +75280,7 @@
      -111
     ]
    },
-   "model_classic": 3.5,
+   "model_classic": 3.4,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -75430,7 +75412,7 @@
    "conf": 82.6,
    "win_raw": 70.1,
    "win_chance": 52.0,
-   "edge": 1.0,
+   "edge": 0.9,
    "side": "Over",
    "sig": {
     "usg_tr": 0.231,
@@ -75678,13 +75660,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "3PM",
-   "model": 1.6,
-   "base": 1.7,
+   "model": 1.5,
+   "base": 1.6,
    "matchup": 10.0,
-   "injury": 10.3,
+   "injury": 2.6,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -75744,7 +75725,7 @@
      -103
     ]
    },
-   "model_classic": 1.6,
+   "model_classic": 1.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -75861,23 +75842,23 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     5,
+     10,
      15
     ]
    },
-   "conf": 30.3,
-   "win_raw": 41.8,
-   "win_chance": 48.5,
-   "edge": 0.1,
-   "side": "Over",
+   "conf": 36.7,
+   "win_raw": 58.2,
+   "win_chance": 51.5,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.031,
     "role": 0,
@@ -75887,11 +75868,11 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     9,
+     7,
      16
     ],
     "mid": [
-     1,
+     7,
      8
     ],
     "soft": [
@@ -75911,7 +75892,9 @@
    "matchup": 9.7,
    "injury": 20.0,
    "inj_out": [
+    "Darius Garland",
     "DeMar DeRozan",
+    "Isaiah Jackson",
     "Rui Hachimura"
    ],
    "sched": 0.0,
@@ -76602,13 +76585,12 @@
    "opp": "DEN",
    "game": "DEN@GSW",
    "stat": "3PM",
-   "model": 1.6,
-   "base": 1.6,
+   "model": 1.5,
+   "base": 1.5,
    "matchup": 10.3,
-   "injury": 10.3,
+   "injury": 2.6,
    "inj_out": [
-    "De'Anthony Melton",
-    "Draymond Green"
+    "De'Anthony Melton"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -76636,7 +76618,7 @@
      -223
     ]
    },
-   "model_classic": 1.6,
+   "model_classic": 1.5,
    "mkt_hist": [
     {
      "t": "10:01 AM",
@@ -76717,23 +76699,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     6,
+     9,
      15
     ]
    },
-   "conf": 34.0,
-   "win_raw": 44.5,
-   "win_chance": 49.7,
-   "edge": 0.1,
-   "side": "Over",
+   "conf": 33.0,
+   "win_raw": 55.5,
+   "win_chance": 50.3,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": -0.176,
     "role": 0,
@@ -76743,15 +76725,15 @@
    "tiers": {
     "tonight": "soft",
     "tough": [
-     1,
+     13,
      14
     ],
     "mid": [
-     3,
+     4,
      7
     ],
     "soft": [
-     2,
+     4,
      6
     ]
    }
@@ -77001,20 +76983,6 @@
    "game": "DEN@GSW"
   },
   {
-   "player": "Draymond Green",
-   "team": "GSW",
-   "status": "Out",
-   "reason": "Left Abdomen",
-   "game": "DEN@GSW"
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "status": "Day-To-Day",
-   "reason": "Right Elbow",
-   "game": "DEN@GSW"
-  },
-  {
    "player": "Moses Moody",
    "team": "GSW",
    "status": "Out",
@@ -77064,24 +77032,17 @@
    "game": "IND@UTA"
   },
   {
-   "player": "Isaiah Jackson",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "MEM@LAC"
-  },
-  {
-   "player": "Keaton Wagler",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Left Groin",
-   "game": "MEM@LAC"
-  },
-  {
    "player": "Darius Garland",
    "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Ankle",
+   "status": "Out",
+   "reason": "Left Ankle",
+   "game": "MEM@LAC"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "team": "LAC",
+   "status": "Out",
+   "reason": "Illness",
    "game": "MEM@LAC"
   },
   {
@@ -77428,7 +77389,7 @@
    "game": "POR@WAS"
   }
  ],
- "injuries_updated": "12/25 08:30 PM ET",
+ "injuries_updated": "12/25 09:30 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -79789,343 +79750,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-15T21:30",
-   "games": [
-    {
-     "id": "SAS@CLE",
-     "matchup": "SAS @ CLE",
-     "model_spread": 2.6,
-     "model_total": 227.0,
-     "dk_spread": "+5.5",
-     "dk_total": 223.5
-    },
-    {
-     "id": "DEN@POR",
-     "matchup": "DEN @ POR",
-     "model_spread": -3.9,
-     "model_total": 227.3,
-     "dk_spread": "+2.5",
-     "dk_total": 234.5
-    },
-    {
-     "id": "WAS@BOS",
-     "matchup": "WAS @ BOS",
-     "model_spread": -8.6,
-     "model_total": 220.6,
-     "dk_spread": "-11.5",
-     "dk_total": 217.5
-    },
-    {
-     "id": "LAC@CHA",
-     "matchup": "LAC @ CHA",
-     "model_spread": -2.0,
-     "model_total": 220.1,
-     "dk_spread": "-2.5",
-     "dk_total": 212.5
-    },
-    {
-     "id": "PHX@DET",
-     "matchup": "PHX @ DET",
-     "model_spread": -4.8,
-     "model_total": 222.9,
-     "dk_spread": "-4.5",
-     "dk_total": 215.5
-    },
-    {
-     "id": "GSW@IND",
-     "matchup": "GSW @ IND",
-     "model_spread": -1.8,
-     "model_total": 226.5,
-     "dk_spread": "-1.5",
-     "dk_total": 233.5
-    },
-    {
-     "id": "CLE@ORL",
-     "matchup": "CLE @ ORL",
-     "model_spread": -3.7,
-     "model_total": 225.4,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DAL@BKN",
-     "matchup": "DAL @ BKN",
-     "model_spread": 0.3,
-     "model_total": 225.8,
-     "dk_spread": "+3.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "SAS@TOR",
-     "matchup": "SAS @ TOR",
-     "model_spread": 1.2,
-     "model_total": 223.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "UTA@CHI",
-     "matchup": "UTA @ CHI",
-     "model_spread": -2.3,
-     "model_total": 229.2,
-     "dk_spread": "-2.5",
-     "dk_total": 236.5
-    },
-    {
-     "id": "MIA@MEM",
-     "matchup": "MIA @ MEM",
-     "model_spread": -4.1,
-     "model_total": 229.2,
-     "dk_spread": "+2.5",
-     "dk_total": 230.5
-    },
-    {
-     "id": "NYK@NOP",
-     "matchup": "NYK @ NOP",
-     "model_spread": 1.1,
-     "model_total": 225.1,
-     "dk_spread": "+6.5",
-     "dk_total": 220.5
-    },
-    {
-     "id": "SAC@OKC",
-     "matchup": "SAC @ OKC",
-     "model_spread": -7.9,
-     "model_total": 224.6,
-     "dk_spread": "-14.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "MIL@HOU",
-     "matchup": "MIL @ HOU",
-     "model_spread": -9.5,
-     "model_total": 228.2,
-     "dk_spread": "-15.5",
-     "dk_total": 229.5
-    },
-    {
-     "id": "LAL@MIN",
-     "matchup": "LAL @ MIN",
-     "model_spread": -3.6,
-     "model_total": 225.8,
-     "dk_spread": "-2.5",
-     "dk_total": 223.5
-    }
-   ],
-   "props": [
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PRA",
-     "model": 61.1,
-     "dk": 49.5,
-     "edge": 11.6
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PTS",
-     "model": 44.0,
-     "dk": 32.5,
-     "edge": 11.5
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PA",
-     "model": 47.6,
-     "dk": 36.5,
-     "edge": 11.1
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PR",
-     "model": 57.5,
-     "dk": 46.5,
-     "edge": 11.0
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PRA",
-     "model": 37.1,
-     "dk": 31.5,
-     "edge": 5.6
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PR",
-     "model": 28.7,
-     "dk": 23.5,
-     "edge": 5.2
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PA",
-     "model": 30.5,
-     "dk": 25.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PTS",
-     "model": 22.1,
-     "dk": 17.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Julian Strawther",
-     "stat": "PR",
-     "model": 15.1,
-     "dk": 10.5,
-     "edge": 4.6
-    },
-    {
-     "player": "Deni Avdija",
-     "stat": "PRA",
-     "model": 45.0,
-     "dk": 40.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Julian Strawther",
-     "stat": "PRA",
-     "model": 17.0,
-     "dk": 12.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Julian Strawther",
-     "stat": "PA",
-     "model": 13.5,
-     "dk": 9.5,
-     "edge": 4.0
-    },
-    {
-     "player": "Toumani Camara",
-     "stat": "PRA",
-     "model": 24.4,
-     "dk": 20.5,
-     "edge": 3.9
-    },
-    {
-     "player": "Deni Avdija",
-     "stat": "PR",
-     "model": 37.3,
-     "dk": 33.5,
-     "edge": 3.8
-    },
-    {
-     "player": "Toumani Camara",
-     "stat": "PR",
-     "model": 22.3,
-     "dk": 18.5,
-     "edge": 3.8
-    },
-    {
-     "player": "Julian Strawther",
-     "stat": "PTS",
-     "model": 12.0,
-     "dk": 8.5,
-     "edge": 3.5
-    },
-    {
-     "player": "Toumani Camara",
-     "stat": "PA",
-     "model": 19.0,
-     "dk": 15.5,
-     "edge": 3.5
-    },
-    {
-     "player": "Toumani Camara",
-     "stat": "PTS",
-     "model": 16.9,
-     "dk": 13.5,
-     "edge": 3.4
-    },
-    {
-     "player": "Nikola Jokic",
-     "stat": "PR",
-     "model": 34.2,
-     "dk": 37.5,
-     "edge": -3.3
-    },
-    {
-     "player": "Nikola Jokic",
-     "stat": "PRA",
-     "model": 43.2,
-     "dk": 46.5,
-     "edge": -3.3
-    },
-    {
-     "player": "Jarrett Allen",
-     "stat": "PRA",
-     "model": 19.4,
-     "dk": 22.5,
-     "edge": -3.1
-    },
-    {
-     "player": "Deni Avdija",
-     "stat": "PTS",
-     "model": 28.5,
-     "dk": 25.5,
-     "edge": 3.0
-    },
-    {
-     "player": "Scoot Henderson",
-     "stat": "PRA",
-     "model": 24.5,
-     "dk": 21.5,
-     "edge": 3.0
-    },
-    {
-     "player": "Devin Vassell",
-     "stat": "PR",
-     "model": 19.4,
-     "dk": 16.5,
-     "edge": 2.9
-    },
-    {
-     "player": "Donovan Clingan",
-     "stat": "PRA",
-     "model": 30.4,
-     "dk": 27.5,
-     "edge": 2.9
-    },
-    {
-     "player": "Jarrett Allen",
-     "stat": "PR",
-     "model": 17.7,
-     "dk": 20.5,
-     "edge": -2.8
-    },
-    {
-     "player": "James Harden",
-     "stat": "PA",
-     "model": 26.2,
-     "dk": 23.5,
-     "edge": 2.7
-    },
-    {
-     "player": "Deni Avdija",
-     "stat": "PA",
-     "model": 36.2,
-     "dk": 33.5,
-     "edge": 2.7
-    },
-    {
-     "player": "Scoot Henderson",
-     "stat": "PR",
-     "model": 21.2,
-     "dk": 18.5,
-     "edge": 2.7
-    },
-    {
-     "player": "Donovan Clingan",
-     "stat": "RA",
-     "model": 17.2,
-     "dk": 14.5,
-     "edge": 2.7
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-16T10:00",
    "games": [
@@ -98260,6 +97884,303 @@
      "model": 17.1,
      "dk": 12.5,
      "edge": 4.6
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-25T21:30",
+   "games": [
+    {
+     "id": "OKC@MIN",
+     "matchup": "OKC @ MIN",
+     "model_spread": -4.2,
+     "model_total": 224.2,
+     "dk_spread": "-4.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "DEN@GSW",
+     "matchup": "DEN @ GSW",
+     "model_spread": -1.6,
+     "model_total": 228.1,
+     "dk_spread": "+4.5",
+     "dk_total": 235.5
+    },
+    {
+     "id": "POR@WAS",
+     "matchup": "POR @ WAS",
+     "model_spread": 1.1,
+     "model_total": 223.9,
+     "dk_spread": "+5.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "CHA@ATL",
+     "matchup": "CHA @ ATL",
+     "model_spread": -4.9,
+     "model_total": 220.8,
+     "dk_spread": "-4.5",
+     "dk_total": 214.5
+    },
+    {
+     "id": "IND@UTA",
+     "matchup": "IND @ UTA",
+     "model_spread": 0.5,
+     "model_total": 227.1,
+     "dk_spread": "+2.5",
+     "dk_total": 233.5
+    },
+    {
+     "id": "NOP@BKN",
+     "matchup": "NOP @ BKN",
+     "model_spread": -3.1,
+     "model_total": 227.0,
+     "dk_spread": "-2.5",
+     "dk_total": 225.5
+    },
+    {
+     "id": "TOR@ORL",
+     "matchup": "TOR @ ORL",
+     "model_spread": -2.9,
+     "model_total": 222.1,
+     "dk_spread": "-3.5",
+     "dk_total": 216.5
+    },
+    {
+     "id": "DET@CHI",
+     "matchup": "DET @ CHI",
+     "model_spread": 0.0,
+     "model_total": 226.7,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "PHX@DAL",
+     "matchup": "PHX @ DAL",
+     "model_spread": -3.9,
+     "model_total": 225.7,
+     "dk_spread": "-3.5",
+     "dk_total": 222.5
+    },
+    {
+     "id": "MEM@LAC",
+     "matchup": "MEM @ LAC",
+     "model_spread": 3.3,
+     "model_total": 224.4,
+     "dk_spread": "+8.5",
+     "dk_total": 220.5
+    }
+   ],
+   "props": [
+    {
+     "player": "Jared McCain",
+     "stat": "PA",
+     "model": 25.1,
+     "dk": 17.5,
+     "edge": 7.6
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PTS",
+     "model": 22.9,
+     "dk": 15.5,
+     "edge": 7.4
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PRA",
+     "model": 27.8,
+     "dk": 20.5,
+     "edge": 7.3
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PR",
+     "model": 17.6,
+     "dk": 10.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PR",
+     "model": 25.6,
+     "dk": 18.5,
+     "edge": 7.1
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PR",
+     "model": 22.4,
+     "dk": 16.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Jamal Murray",
+     "stat": "PR",
+     "model": 33.4,
+     "dk": 27.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PTS",
+     "model": 18.2,
+     "dk": 12.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PRA",
+     "model": 26.2,
+     "dk": 20.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PA",
+     "model": 22.1,
+     "dk": 16.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Derrick White",
+     "stat": "PRA",
+     "model": 29.1,
+     "dk": 23.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Rudy Gobert",
+     "stat": "PRA",
+     "model": 29.9,
+     "dk": 24.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Jamal Murray",
+     "stat": "PRA",
+     "model": 39.9,
+     "dk": 34.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Jamal Murray",
+     "stat": "PTS",
+     "model": 28.8,
+     "dk": 23.5,
+     "edge": 5.3
+    },
+    {
+     "player": "Derrick White",
+     "stat": "PA",
+     "model": 24.7,
+     "dk": 19.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Derrick White",
+     "stat": "PR",
+     "model": 22.7,
+     "dk": 17.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Rudy Gobert",
+     "stat": "PA",
+     "model": 17.7,
+     "dk": 12.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Alex Caruso",
+     "stat": "PA",
+     "model": 15.4,
+     "dk": 10.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Alex Caruso",
+     "stat": "PR",
+     "model": 16.4,
+     "dk": 11.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PRA",
+     "model": 28.4,
+     "dk": 23.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Jamal Murray",
+     "stat": "PA",
+     "model": 35.4,
+     "dk": 30.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Alex Caruso",
+     "stat": "PRA",
+     "model": 19.3,
+     "dk": 14.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Bennett Stirtz",
+     "stat": "PRA",
+     "model": 17.1,
+     "dk": 12.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Brandin Podziemski",
+     "stat": "PRA",
+     "model": 30.0,
+     "dk": 25.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Victor Wembanyama",
+     "stat": "PRA",
+     "model": 48.9,
+     "dk": 44.5,
+     "edge": 4.4
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PTS",
+     "model": 10.8,
+     "dk": 6.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Bennett Stirtz",
+     "stat": "PR",
+     "model": 14.8,
+     "dk": 10.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Brandin Podziemski",
+     "stat": "PTS",
+     "model": 19.8,
+     "dk": 15.5,
+     "edge": 4.3
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "stat": "PR",
+     "model": 36.7,
+     "dk": 32.5,
+     "edge": 4.2
+    },
+    {
+     "player": "Karl-Anthony Towns",
+     "stat": "PRA",
+     "model": 40.7,
+     "dk": 36.5,
+     "edge": 4.2
     }
    ]
   }
@@ -122134,25 +122055,25 @@
     ]
    },
    "p_fair": 76.4,
-   "p_adj": -0.0,
+   "p_adj": -0.1,
    "learned": true,
-   "p_win": 76.4,
-   "ev": 8.9,
-   "score": 76.4,
+   "p_win": 76.3,
+   "ev": 8.8,
+   "score": 76.3,
    "reasons": [
-    "Alt line 10+ PTS at -235: 76.4% to hit (the market's main line across 9 books implies 76.4%, half trusted)",
-    "Confidence 76.4%: the market's fair chance is 76.4% (every book's price, cut removed, sharper books counted more). At -235 that's +8.9% expected value",
+    "Alt line 10+ PTS at -235: 76.3% to hit (the market's main line across 9 books implies 76.4%, half trusted)",
+    "Confidence 76.3%: the market's fair chance is 76.4% (every book's price, cut removed, sharper books counted more), -0.1 points from what 12,901 graded bets have taught it. At -235 that's +8.8% expected value",
     "Highest win chance on today's board among bets that aren't losing bets at their best price",
     "Cleared 10+ in 12 of his last 15 games",
     "We project 12.2 PTS (DraftKings main line 12.5)"
    ],
-   "picked_at": "2026-12-25 08:30 PM ET",
+   "picked_at": "2026-12-25 09:30 PM ET",
    "open_line": 9.5,
    "open_price": -235,
    "first_picked_at": "2026-12-25 05:00 PM ET",
    "close_line": 13.5,
    "close_price": -112,
-   "close_at": "2026-12-25 08:30 PM ET",
+   "close_at": "2026-12-25 09:30 PM ET",
    "clv": {
     "line": 4.0,
     "price": -17.3,
@@ -126813,7 +126734,7 @@
     "Best price: -158 at FanDuel (DraftKings -162; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 50,
+   "candidates_considered": 56,
    "p_model": 73.6,
    "p_win_raw": 68.1,
    "p_honest": 51.9,
@@ -126953,7 +126874,7 @@
     "Best price: -117 at betPARX (DraftKings -146; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 50,
+   "candidates_considered": 56,
    "p_model": 74.7,
    "p_win_raw": 63.5,
    "p_honest": 51.8,
@@ -126974,138 +126895,109 @@
    "home": "GSW",
    "away": "DEN",
    "type": "Prop",
-   "player": "Brandin Podziemski",
-   "team": "GSW",
-   "stat": "PTS",
+   "player": "Derrick Jones Jr.",
+   "team": "DEN",
+   "stat": "PRA",
    "side": "Over",
-   "line": 15.5,
-   "price": -110,
-   "model": 20.6,
-   "edge": 5.1,
-   "edge_pct": 32.9,
-   "label": "Brandin Podziemski Over 15.5 PTS",
-   "mt": 0.0,
-   "role": 0,
-   "usg_tr": 0.231,
+   "line": 17.5,
+   "price": -120,
+   "model": 20.5,
+   "edge": 3.0,
+   "edge_pct": 17.1,
+   "label": "Derrick Jones Jr. Over 17.5 PRA",
+   "mt": -0.28,
+   "role": -1,
+   "usg_tr": 0.011,
    "books": {
-    "fanduel": [
-     -114,
-     -114
-    ],
-    "betparx": [
-     -124,
-     -109
-    ],
-    "ballybet": [
-     -124,
-     null
-    ],
-    "betrivers": [
-     -124,
-     -109
-    ],
-    "betmgm": [
-     -110,
-     -120
-    ],
-    "williamhill_us": [
-     -122,
-     -109
-    ],
-    "espnbet": [
-     -115,
-     -115
-    ],
-    "hardrockbet": [
+    "fanatics": [
      -120,
      -110
     ],
-    "fanatics": [
-     -115,
-     -115
-    ],
     "draftkings": [
-     -120,
-     -106
+     -122,
+     -108
     ]
    },
    "sig": {
-    "usg_tr": 0.231,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": 0.0
+    "usg_tr": 0.011,
+    "role": -1,
+    "ch_tr": -0.094,
+    "mt": -0.28
    },
-   "opp_price": -106,
-   "old_ok": true,
+   "opp_price": -108,
+   "old_ok": false,
    "best": null,
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     9,
+     4,
      15
     ]
    },
    "chart": {
     "vals": [
-     21.0,
-     12.0,
-     23.0,
-     24.0,
-     4.0,
-     26.0,
+     25.0,
      14.0,
+     34.0,
      15.0,
-     29.0,
-     24.0
+     15.0,
+     19.0,
+     11.0,
+     16.0,
+     20.0,
+     17.0
     ],
-    "line": 15.5,
+    "line": 17.5,
     "side": "Over",
-    "label": "PTS",
+    "label": "PRA",
     "opps": [
-     "UTA",
-     "NOP",
-     "DEN",
-     "CLE",
-     "MEM",
-     "IND",
-     "TOR",
-     "MIL",
-     "DAL",
-     "LAC"
+     "GSW",
+     "PHX",
+     "MIN",
+     "MIN",
+     "HOU",
+     "SAS",
+     "CHA",
+     "LAL",
+     "LAC",
+     "LAL"
     ]
    },
-   "score": 52.5,
+   "score": 54.6,
    "reasons": [
-    "Model projects 20.6 PTS vs a line of 15.5 (+5.1, 33% edge)",
-    "Went over the line in 6 of his last 10 games (3/5 in the last 5)",
-    "Averaging 21.6 over the last 5 and 18.5 over the last 15",
-    "Minutes steady: 34 per game over the last 5 (34 over the last 15)",
-    "Usage 22% over the last 5 (19% over the last 10)",
-    "Matchup vs DEN: -3.8% to his PTS projection from their defense and pace (works against the over)",
-    "DEN ranks among the top-10 defenses for PTS; he went over 15.5 in 3 of 5 games against that tier",
-    "Teammate injury boost: De'Anthony Melton, Draymond Green out, +8% to his PTS projection (extra minutes and usage)",
-    "Best price: -110 at BetMGM (DraftKings -120; the record is graded at DraftKings)",
+    "Model projects 20.5 PRA vs a line of 17.5 (+3, 17% edge)",
+    "Went over the line in 4 of his last 10 games (2/5 in the last 5)",
+    "Averaging 16.6 over the last 5 and 16.3 over the last 15",
+    "Minutes steady: 23 per game over the last 5 (26 over the last 15)",
+    "Moved to the bench last game: projected 22 minutes (was averaging 24)",
+    "Usage 16% over the last 5 (17% over the last 10)",
+    "50.6 rebound chances a game over his last 10 (season 52.9); turns 9% into rebounds",
+    "18.4 assist chances a game over his last 10 (season 19.4); turns 5% into assists",
+    "Matchup vs GSW: +4.6% to his PRA projection from their defense and pace (helps the over)",
+    "GSW ranks among the bottom-10 defenses for PRA; he went over 17.5 in 5 of 6 games against that tier",
+    "Teammate injury boost: Darius Garland, DeMar DeRozan, Isaiah Jackson, Rui Hachimura out, +20% to his PRA projection (extra minutes and usage)",
+    "Best price: -120 at Fanatics (DraftKings -122; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 50,
-   "p_model": 74.6,
-   "p_win_raw": 68.8,
-   "p_honest": 51.9,
-   "dk_price": -120,
-   "book": "betmgm",
-   "p_fair": 50.6,
-   "p_adj": 1.9,
-   "p_win": 52.5,
+   "candidates_considered": 56,
+   "p_model": 67.5,
+   "p_win_raw": 51.2,
+   "p_honest": 48.2,
+   "dk_price": -122,
+   "book": "fanatics",
+   "p_fair": 51.4,
+   "p_adj": 3.2,
+   "p_win": 54.6,
    "learned": true,
-   "ev": 0.2,
-   "rank_score": 78.0
+   "ev": 0.1,
+   "rank_score": 51.0
   },
   {
    "date": "2026-12-25",
@@ -127121,9 +127013,9 @@
    "side": "Over",
    "line": 11.5,
    "price": 101,
-   "model": 13.6,
-   "edge": 2.1,
-   "edge_pct": 18.3,
+   "model": 12.5,
+   "edge": 1.0,
+   "edge_pct": 8.7,
    "label": "Yaxel Lendeborg Over 11.5 RA",
    "mt": -0.067,
    "role": 0,
@@ -127214,9 +127106,9 @@
      "LAC"
     ]
    },
-   "score": 52.3,
+   "score": 50.9,
    "reasons": [
-    "Model projects 13.6 RA vs a line of 11.5 (+2.1, 18% edge)",
+    "Model projects 12.5 RA vs a line of 11.5 (+1, 9% edge)",
     "Went over the line in 4 of his last 10 games (1/5 in the last 5)",
     "Averaging 11.0 over the last 5 and 12.1 over the last 15",
     "Minutes steady: 32 per game over the last 5 (32 over the last 15)",
@@ -127224,19 +127116,19 @@
     "23.5 assist chances a game over his last 10 (season 21.8); turns 21% into assists",
     "Matchup vs DEN: neutral for RA (defense and pace about league average)",
     "DEN ranks among the top-10 defenses for RA; he went over 11.5 in 6 of 14 games against that tier",
-    "Teammate injury boost: De'Anthony Melton, Draymond Green out, +11% to his RA projection (extra minutes and usage)",
+    "Teammate injury boost: De'Anthony Melton out, +2.2% to his RA projection (extra minutes and usage)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 50,
-   "p_model": 72.4,
-   "p_win_raw": 59.4,
-   "p_honest": 51.6,
+   "candidates_considered": 56,
+   "p_model": 61.2,
+   "p_win_raw": 52.7,
+   "p_honest": 48.5,
    "p_fair": 48.4,
-   "p_adj": 3.9,
-   "p_win": 52.3,
+   "p_adj": 2.4,
+   "p_win": 50.9,
    "learned": true,
-   "ev": 5.1,
-   "rank_score": 52.1
+   "ev": 2.3,
+   "rank_score": 34.9
   },
   {
    "date": "2026-12-25",
@@ -127246,117 +127138,139 @@
    "home": "GSW",
    "away": "DEN",
    "type": "Prop",
-   "player": "Derrick Jones Jr.",
+   "player": "Nikola Jokic",
    "team": "DEN",
-   "stat": "PR",
-   "side": "Over",
-   "line": 16.5,
-   "price": -102,
-   "model": 19.0,
-   "edge": 2.5,
-   "edge_pct": 15.2,
-   "label": "Derrick Jones Jr. Over 16.5 PR",
-   "mt": -0.28,
-   "role": -1,
-   "usg_tr": 0.011,
+   "stat": "REB",
+   "side": "Under",
+   "line": 10.5,
+   "price": 110,
+   "model": 9.2,
+   "edge": -1.3,
+   "edge_pct": 12.4,
+   "label": "Nikola Jokic Under 10.5 REB",
+   "mt": -0.147,
+   "role": 0,
+   "usg_tr": -0.086,
    "books": {
-    "fanduel": [
-     -102,
-     -130
+    "betparx": [
+     -150,
+     110
+    ],
+    "ballybet": [
+     -150,
+     null
+    ],
+    "betrivers": [
+     -150,
+     110
+    ],
+    "betmgm": [
+     -135,
+     100
+    ],
+    "williamhill_us": [
+     -138,
+     105
+    ],
+    "espnbet": [
+     -130,
+     100
     ],
     "hardrockbet": [
-     -110,
-     -120
+     -140,
+     110
+    ],
+    "fanatics": [
+     -140,
+     105
     ],
     "draftkings": [
-     -104,
-     -126
+     -133,
+     101
     ]
    },
    "sig": {
-    "usg_tr": 0.011,
-    "role": -1,
-    "ch_tr": -0.043,
-    "mt": -0.28
+    "usg_tr": -0.086,
+    "role": 0,
+    "ch_tr": -0.034,
+    "mt": -0.147
    },
-   "opp_price": -126,
-   "old_ok": false,
+   "opp_price": -133,
+   "old_ok": true,
    "best": null,
    "hits": {
     "l5": [
-     2,
+     4,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     4,
+     9,
      15
     ]
    },
    "chart": {
     "vals": [
-     23.0,
-     14.0,
-     34.0,
-     14.0,
-     12.0,
-     19.0,
+     18.0,
+     13.0,
+     13.0,
+     4.0,
+     5.0,
+     5.0,
      11.0,
-     15.0,
-     20.0,
-     16.0
+     4.0,
+     8.0,
+     6.0
     ],
-    "line": 16.5,
-    "side": "Over",
-    "label": "PR",
+    "line": 10.5,
+    "side": "Under",
+    "label": "REB",
     "opps": [
+     "DET",
+     "PHI",
+     "SAC",
      "GSW",
-     "PHX",
-     "MIN",
-     "MIN",
-     "HOU",
-     "SAS",
-     "CHA",
+     "UTA",
+     "POR",
+     "ATL",
      "LAL",
      "LAC",
      "LAL"
     ]
    },
-   "score": 50.7,
+   "score": 48.0,
    "reasons": [
-    "Model projects 19 PR vs a line of 16.5 (+2.5, 15% edge)",
-    "Went over the line in 4 of his last 10 games (2/5 in the last 5)",
-    "Averaging 16.2 over the last 5 and 15.4 over the last 15",
-    "Minutes steady: 23 per game over the last 5 (26 over the last 15)",
-    "Moved to the bench last game: projected 22 minutes (was averaging 24)",
-    "Usage 16% over the last 5 (17% over the last 10)",
-    "50.6 rebound chances a game over his last 10 (season 52.9); turns 9% into rebounds",
-    "Matchup vs GSW: +4.2% to his PR projection from their defense and pace (helps the over)",
-    "GSW ranks among the middle-10 defenses for PR; he went over 16.5 in 3 of 7 games against that tier",
-    "Teammate injury boost: DeMar DeRozan, Rui Hachimura out, +20% to his PR projection (extra minutes and usage)",
-    "Best price: -102 at FanDuel (DraftKings -104; the record is graded at DraftKings)",
+    "Model projects 9.2 REB vs a line of 10.5 (-1.3, 12% edge)",
+    "Went under the line in 6 of his last 10 games (4/5 in the last 5)",
+    "Averaging 6.8 over the last 5 and 9.3 over the last 15",
+    "Minutes steady: 34 per game over the last 5 (35 over the last 15)",
+    "68.2 rebound chances a game over his last 10 (season 70.5); turns 14% into rebounds",
+    "Matchup vs GSW: -2.7% to his REB projection from their defense and pace (helps the under)",
+    "GSW ranks among the top-10 defenses for REB; he went under 10.5 in 4 of 7 games against that tier",
+    "Teammate injury boost: DeMar DeRozan, Rui Hachimura, Trevon Brazile out, +13.3% to his REB projection (extra minutes and usage)",
+    "Best price: +110 at betPARX (DraftKings +101; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 50,
-   "p_model": 64.4,
-   "p_win_raw": 49.3,
-   "p_honest": 51.2,
-   "dk_price": -104,
-   "book": "fanduel",
-   "p_fair": 48.0,
-   "p_adj": 2.7,
-   "p_win": 50.7,
+   "candidates_considered": 56,
+   "p_model": 68.2,
+   "p_win_raw": 64.9,
+   "p_honest": 51.8,
+   "dk_price": 101,
+   "book": "betparx",
+   "p_fair": 45.6,
+   "p_adj": 2.4,
+   "p_win": 48.0,
    "learned": true,
-   "ev": 0.4,
-   "rank_score": 47.4
+   "ev": 0.8,
+   "rank_score": 58.0
   }
  ],
  "board": {
   "date": "2026-12-25",
-  "qualified": 55,
+  "qualified": 61,
   "positive": 18,
   "top_win": 87.2,
   "trust": {
@@ -127366,36 +127280,36 @@
    "raw": 74.2
   },
   "brain": {
-   "n": 12877,
-   "updated": "2026-12-25 08:30 PM ET",
+   "n": 12901,
+   "updated": "2026-12-25 09:30 PM ET",
    "active": true,
    "recent": {
-    "n": 3544,
+    "n": 3568,
     "said": 49.1,
     "hit": 49.7
    },
    "weights": {
-    "base": -0.214,
-    "price odds": 1.059,
-    "model edge (main lines)": 0.109,
-    "recent hit rate vs price (main lines)": -0.315,
-    "under": 0.117,
-    "alt line": -0.008,
-    "combo stat": 0.019,
-    "minutes trend": -0.329,
+    "base": -0.215,
+    "price odds": 1.062,
+    "model edge (main lines)": 0.107,
+    "recent hit rate vs price (main lines)": -0.304,
+    "under": 0.114,
+    "alt line": -0.007,
+    "combo stat": 0.02,
+    "minutes trend": -0.324,
     "model edge (alt lines)": 0.122,
     "recent hit rate vs price (alt lines)": -0.082,
-    "price odds (alt lines)": -0.013,
-    "game line": 0.034,
-    "usage trend": -0.036,
-    "starter shift": 0.079,
-    "market fair vs price": 0.861,
-    "chance trend": -0.048
+    "price odds (alt lines)": -0.015,
+    "game line": 0.036,
+    "usage trend": -0.031,
+    "starter shift": 0.072,
+    "market fair vs price": 0.865,
+    "chance trend": -0.065
    },
    "by_kind": {
-    "main": 10023,
+    "main": 10045,
     "alt": 2392,
-    "game": 462
+    "game": 464
    }
   },
   "note": null
@@ -129024,10 +128938,9 @@
        "under": -117,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 10.9,
+       "model": 10.1,
        "best_over": [
         -105,
         "BetMGM"
@@ -129037,7 +128950,7 @@
         -117,
         "DraftKings"
        ],
-       "win_under": 48.3
+       "win_under": 48.4
       }
      },
      "REB": {
@@ -129055,20 +128968,19 @@
        "under": 112,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 3.2,
+       "model": 3.0,
        "best_over": [
         -135,
         "Fanatics"
        ],
-       "win_over": 52.6,
+       "win_over": 52.5,
        "best_under": [
         113,
         "Caesars"
        ],
-       "win_under": 43.1
+       "win_under": 43.2
       }
      },
      "AST": {
@@ -129086,20 +128998,19 @@
        "under": -132,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 3.2,
+       "model": 2.9,
        "best_over": [
         120,
         "BetMGM"
        ],
-       "win_over": 42.7,
+       "win_over": 42.6,
        "best_under": [
         -132,
         "DraftKings"
        ],
-       "win_under": 53.1
+       "win_under": 53.2
       }
      },
      "3PM": {
@@ -129115,10 +129026,9 @@
        "under": -223,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 1.6,
+       "model": 1.5,
        "best_over": [
         175,
         "BetMGM"
@@ -129128,7 +129038,7 @@
         -223,
         "DraftKings"
        ],
-       "win_under": 31.7
+       "win_under": 31.8
       }
      },
      "PR": {
@@ -129146,10 +129056,9 @@
        "under": -119,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 14.1,
+       "model": 13.1,
        "best_over": [
         -104,
         "FanDuel"
@@ -129159,7 +129068,7 @@
         -119,
         "DraftKings"
        ],
-       "win_under": 50.0
+       "win_under": 50.1
       }
      },
      "PA": {
@@ -129177,20 +129086,19 @@
        "under": -131,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 14.1,
+       "model": 13.0,
        "best_over": [
         100,
         "DraftKings"
        ],
-       "win_over": 45.7,
+       "win_over": 45.6,
        "best_under": [
         -131,
         "DraftKings"
        ],
-       "win_under": 43.6
+       "win_under": 43.7
       }
      },
      "RA": {
@@ -129209,20 +129117,19 @@
        "under": -122,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 6.4,
+       "model": 5.9,
        "best_over": [
         108,
         "FanDuel"
        ],
-       "win_over": 45.0,
+       "win_over": 44.8,
        "best_under": [
         -122,
         "DraftKings"
        ],
-       "win_under": 50.7
+       "win_under": 51.0
       }
      },
      "PRA": {
@@ -129241,20 +129148,19 @@
        "under": -129,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 17.3,
+       "model": 16.0,
        "best_over": [
         -102,
         "DraftKings"
        ],
-       "win_over": 44.6,
+       "win_over": 44.5,
        "best_under": [
         -129,
         "DraftKings"
        ],
-       "win_under": 45.5
+       "win_under": 45.7
       }
      },
      "MIN": {
@@ -129293,15 +129199,14 @@
        "under": -109,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 17.9,
+       "model": 16.6,
        "best_over": [
         -117,
         "DraftKings"
        ],
-       "win_over": 53.0,
+       "win_over": 52.9,
        "best_under": [
         -102,
         "FanDuel"
@@ -129324,10 +129229,9 @@
        "under": 108,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 7.3,
+       "model": 6.8,
        "best_over": [
         -142,
         "DraftKings"
@@ -129355,15 +129259,14 @@
        "under": -161,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 6.3,
+       "model": 5.7,
        "best_over": [
         122,
         "FanDuel"
        ],
-       "win_over": 46.2,
+       "win_over": 46.1,
        "best_under": [
         -155,
         "BetMGM"
@@ -129386,10 +129289,9 @@
        "under": -103,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 1.6,
+       "model": 1.5,
        "best_over": [
         -115,
         "BetMGM"
@@ -129418,10 +129320,9 @@
        "under": -105,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 25.2,
+       "model": 23.3,
        "best_over": [
         -125,
         "DraftKings"
@@ -129450,10 +129351,9 @@
        "under": -126,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 24.1,
+       "model": 22.2,
        "best_over": [
         -104,
         "DraftKings"
@@ -129463,7 +129363,7 @@
         -115,
         "BetMGM"
        ],
-       "win_under": 50.3
+       "win_under": 50.4
       }
      },
      "RA": {
@@ -129482,20 +129382,19 @@
        "under": -132,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 13.6,
+       "model": 12.5,
        "best_over": [
         101,
         "DraftKings"
        ],
-       "win_over": 52.4,
+       "win_over": 52.3,
        "best_under": [
         -110,
         "BetMGM"
        ],
-       "win_under": 48.6
+       "win_under": 48.7
       }
      },
      "PRA": {
@@ -129515,10 +129414,9 @@
        "under": -119,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 31.5,
+       "model": 29.1,
        "best_over": [
         -110,
         "Fanatics"
@@ -129567,10 +129465,9 @@
        "under": -116,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 31.4,
+       "model": 30.3,
        "best_over": [
         -105,
         "Fanatics"
@@ -129580,7 +129477,7 @@
         -116,
         "DraftKings"
        ],
-       "win_under": 47.1
+       "win_under": 47.2
       }
      },
      "REB": {
@@ -129599,10 +129496,9 @@
        "under": 100,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 4.9,
+       "model": 4.7,
        "best_over": [
         -125,
         "Hard Rock"
@@ -129612,7 +129508,7 @@
         106,
         "betPARX"
        ],
-       "win_under": 42.2
+       "win_under": 42.3
       }
      },
      "AST": {
@@ -129631,10 +129527,9 @@
        "under": -133,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 4.9,
+       "model": 4.6,
        "best_over": [
         112,
         "FanDuel"
@@ -129644,7 +129539,7 @@
         -125,
         "BetMGM"
        ],
-       "win_under": 50.1
+       "win_under": 50.2
       }
      },
      "3PM": {
@@ -129662,15 +129557,14 @@
        "under": -113,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 5.4,
+       "model": 5.2,
        "best_over": [
         104,
         "FanDuel"
        ],
-       "win_over": 45.8,
+       "win_over": 45.9,
        "best_under": [
         -113,
         "DraftKings"
@@ -129694,10 +129588,9 @@
        "under": -119,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 36.3,
+       "model": 35.1,
        "best_over": [
         -110,
         "DraftKings"
@@ -129707,7 +129600,7 @@
         -119,
         "DraftKings"
        ],
-       "win_under": 44.6
+       "win_under": 44.7
       }
      },
      "PA": {
@@ -129726,10 +129619,9 @@
        "under": -108,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 36.3,
+       "model": 34.9,
        "best_over": [
         -112,
         "FanDuel"
@@ -129739,7 +129631,7 @@
         -108,
         "DraftKings"
        ],
-       "win_under": 45.2
+       "win_under": 45.3
       }
      },
      "RA": {
@@ -129759,15 +129651,14 @@
        "under": -135,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 9.8,
+       "model": 9.4,
        "best_over": [
         114,
         "FanDuel"
        ],
-       "win_over": 46.2,
+       "win_over": 46.1,
        "best_under": [
         -130,
         "ESPN BET"
@@ -129792,20 +129683,19 @@
        "under": -109,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 41.2,
+       "model": 39.7,
        "best_over": [
         -108,
         "FanDuel"
        ],
-       "win_over": 49.3,
+       "win_over": 49.2,
        "best_under": [
         -109,
         "DraftKings"
        ],
-       "win_under": 45.6
+       "win_under": 45.7
       }
      },
      "MIN": {
@@ -130301,7 +130191,9 @@
        "under": -124,
        "tier": "soft",
        "inj_out": [
+        "Darius Garland",
         "DeMar DeRozan",
+        "Isaiah Jackson",
         "Rui Hachimura"
        ],
        "model": 13.8,
@@ -130309,12 +130201,12 @@
         -102,
         "FanDuel"
        ],
-       "win_over": 49.9,
+       "win_over": 50.0,
        "best_under": [
         -122,
         "Caesars"
        ],
-       "win_under": 54.5
+       "win_under": 54.3
       }
      },
      "REB": {
@@ -130333,7 +130225,9 @@
        "under": -104,
        "tier": "tough",
        "inj_out": [
+        "Darius Garland",
         "DeMar DeRozan",
+        "Isaiah Jackson",
         "Rui Hachimura"
        ],
        "model": 5.1,
@@ -130341,12 +130235,12 @@
         -120,
         "Fanatics"
        ],
-       "win_over": 54.0,
+       "win_over": 54.2,
        "best_under": [
         108,
         "betPARX"
        ],
-       "win_under": 50.5
+       "win_under": 50.3
       }
      },
      "3PM": {
@@ -130365,7 +130259,9 @@
        "under": -154,
        "tier": "soft",
        "inj_out": [
+        "Darius Garland",
         "DeMar DeRozan",
+        "Isaiah Jackson",
         "Rui Hachimura"
        ],
        "model": 1.5,
@@ -130373,12 +130269,12 @@
         130,
         "BetMGM"
        ],
-       "win_over": 44.0,
+       "win_over": 44.1,
        "best_under": [
         -150,
         "ESPN BET"
        ],
-       "win_under": 60.4
+       "win_under": 60.2
       }
      },
      "PR": {
@@ -130398,7 +130294,9 @@
        "under": -126,
        "tier": "mid",
        "inj_out": [
+        "Darius Garland",
         "DeMar DeRozan",
+        "Isaiah Jackson",
         "Rui Hachimura"
        ],
        "model": 19.0,
@@ -130406,12 +130304,12 @@
         -102,
         "FanDuel"
        ],
-       "win_over": 50.7,
+       "win_over": 50.8,
        "best_under": [
         -120,
         "Hard Rock"
        ],
-       "win_under": 53.7
+       "win_under": 53.5
       }
      },
      "PA": {
@@ -130456,7 +130354,9 @@
        "under": -108,
        "tier": "soft",
        "inj_out": [
+        "Darius Garland",
         "DeMar DeRozan",
+        "Isaiah Jackson",
         "Rui Hachimura"
        ],
        "model": 20.5,
@@ -130464,12 +130364,12 @@
         -120,
         "Fanatics"
        ],
-       "win_over": 54.5,
+       "win_over": 54.7,
        "best_under": [
         -108,
         "DraftKings"
        ],
-       "win_under": 52.7
+       "win_under": 52.5
       }
      },
      "MIN": {
@@ -130641,7 +130541,9 @@
        "under": -128,
        "tier": "mid",
        "inj_out": [
+        "Darius Garland",
         "DeMar DeRozan",
+        "Isaiah Jackson",
         "Rui Hachimura"
        ],
        "model": 12.3,
@@ -130703,7 +130605,7 @@
         -105,
         "BetMGM"
        ],
-       "win_over": 52.4,
+       "win_over": 52.2,
        "best_under": [
         -113,
         "DraftKings"
@@ -130735,7 +130637,7 @@
         115,
         "betPARX"
        ],
-       "win_over": 51.9,
+       "win_over": 51.8,
        "best_under": [
         -115,
         "BetMGM"
@@ -130767,7 +130669,7 @@
         120,
         "BetMGM"
        ],
-       "win_over": 50.0,
+       "win_over": 49.9,
        "best_under": [
         -129,
         "betPARX"
@@ -130800,12 +130702,12 @@
         146,
         "FanDuel"
        ],
-       "win_over": 43.2,
+       "win_over": 43.1,
        "best_under": [
         -155,
         "betPARX"
        ],
-       "win_under": 60.7
+       "win_under": 60.8
       }
      },
      "PR": {
@@ -130868,7 +130770,7 @@
         100,
         "FanDuel"
        ],
-       "win_over": 50.9,
+       "win_over": 50.8,
        "best_under": [
         -129,
         "DraftKings"
@@ -130906,7 +130808,7 @@
         115,
         "ESPN BET"
        ],
-       "win_under": 43.5
+       "win_under": 43.6
       }
      },
      "PRA": {
@@ -130936,12 +130838,12 @@
         -105,
         "BetMGM"
        ],
-       "win_over": 53.3,
+       "win_over": 53.2,
        "best_under": [
         -110,
         "FanDuel"
        ],
-       "win_under": 50.9
+       "win_under": 50.8
       }
      },
      "MIN": {
@@ -131051,12 +130953,12 @@
         -144,
         "DraftKings"
        ],
-       "win_over": 57.2,
+       "win_over": 57.4,
        "best_under": [
         115,
         "Hard Rock"
        ],
-       "win_under": 45.0
+       "win_under": 44.8
       }
      },
      "3PM": {
@@ -131178,12 +131080,12 @@
         -132,
         "DraftKings"
        ],
-       "win_over": 53.8,
+       "win_over": 53.9,
        "best_under": [
         100,
         "BetMGM"
        ],
-       "win_under": 54.8
+       "win_under": 54.7
       }
      },
      "PRA": {
@@ -131299,7 +131201,7 @@
         -140,
         "BetMGM"
        ],
-       "win_under": 56.9
+       "win_under": 56.8
       }
      },
      "AST": {
@@ -131331,7 +131233,7 @@
         -104,
         "DraftKings"
        ],
-       "win_under": 50.3
+       "win_under": 50.2
       }
      },
      "3PM": {
@@ -131425,7 +131327,7 @@
         -114,
         "FanDuel"
        ],
-       "win_under": 50.1
+       "win_under": 50.0
       }
      },
      "RA": {
@@ -131453,7 +131355,7 @@
         -130,
         "Hard Rock"
        ],
-       "win_over": 57.4,
+       "win_over": 57.3,
        "best_under": [
         106,
         "DraftKings"
@@ -131486,12 +131388,12 @@
         -115,
         "BetMGM"
        ],
-       "win_over": 54.1,
+       "win_over": 54.2,
        "best_under": [
         -105,
         "ESPN BET"
        ],
-       "win_under": 48.6
+       "win_under": 48.5
       }
      },
      "MIN": {
@@ -131539,7 +131441,7 @@
         100,
         "DraftKings"
        ],
-       "win_over": 53.4,
+       "win_over": 53.3,
        "best_under": [
         -114,
         "FanDuel"
@@ -131577,7 +131479,7 @@
         -125,
         "betPARX"
        ],
-       "win_under": 57.6
+       "win_under": 57.5
       }
      },
      "AST": {
@@ -131637,7 +131539,7 @@
         130,
         "betPARX"
        ],
-       "win_over": 43.9,
+       "win_over": 43.8,
        "best_under": [
         -158,
         "FanDuel"
@@ -131670,7 +131572,7 @@
         -114,
         "betPARX"
        ],
-       "win_over": 54.4,
+       "win_over": 54.3,
        "best_under": [
         -102,
         "FanDuel"
@@ -131703,7 +131605,7 @@
         -114,
         "betPARX"
        ],
-       "win_over": 54.6,
+       "win_over": 54.5,
        "best_under": [
         -110,
         "ESPN BET"
@@ -131742,7 +131644,7 @@
         108,
         "betPARX"
        ],
-       "win_under": 48.2
+       "win_under": 48.1
       }
      },
      "PRA": {
@@ -131987,10 +131889,9 @@
        "under": -106,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 20.6,
+       "model": 19.8,
        "best_over": [
         -110,
         "BetMGM"
@@ -132018,10 +131919,9 @@
        "under": -153,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 5.7,
+       "model": 5.5,
        "best_over": [
         116,
         "DraftKings"
@@ -132049,10 +131949,9 @@
        "under": -165,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 5.0,
+       "model": 4.8,
        "best_over": [
         125,
         "DraftKings"
@@ -132080,15 +131979,14 @@
        "under": -111,
        "tier": "tough",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 3.5,
+       "model": 3.4,
        "best_over": [
         -105,
         "BetMGM"
        ],
-       "win_over": 49.9,
+       "win_over": 50.0,
        "best_under": [
         -111,
         "DraftKings"
@@ -132112,10 +132010,9 @@
        "under": -125,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 26.3,
+       "model": 25.4,
        "best_over": [
         -105,
         "ESPN BET"
@@ -132144,10 +132041,9 @@
        "under": -125,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 25.6,
+       "model": 24.6,
        "best_over": [
         -105,
         "ESPN BET"
@@ -132157,7 +132053,7 @@
         -125,
         "ESPN BET"
        ],
-       "win_under": 46.0
+       "win_under": 46.1
       }
      },
      "RA": {
@@ -132176,10 +132072,9 @@
        "under": -125,
        "tier": "soft",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 10.7,
+       "model": 10.2,
        "best_over": [
         -102,
         "FanDuel"
@@ -132209,15 +132104,14 @@
        "under": -117,
        "tier": "mid",
        "inj_out": [
-        "De'Anthony Melton",
-        "Draymond Green"
+        "De'Anthony Melton"
        ],
-       "model": 31.3,
+       "model": 30.0,
        "best_over": [
         -105,
         "BetMGM"
        ],
-       "win_over": 51.4,
+       "win_over": 51.3,
        "best_under": [
         -115,
         "ESPN BET"
@@ -132466,7 +132360,7 @@
     "hit10": 8,
     "price": -155,
     "book": "betPARX",
-    "win": 60.7,
+    "win": 60.8,
     "tag": "Real drop",
     "label": "Under 2.5 3PM in 6 straight",
     "why": [
@@ -133817,7 +133711,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/25 08:30 PM ET",
+  "updated": "12/25 09:30 PM ET",
   "games": 456,
   "learn": {
    "tip_first": 0.625,
@@ -140082,9 +139976,7 @@
       "Rui Hachimura",
       "Trevon Brazile"
      ],
-     "GSW": [
-      "Draymond Green"
-     ]
+     "GSW": []
     },
     "players": [
      {
@@ -141592,31 +141484,19 @@
     },
     "missing": {
      "MEM": [],
-     "LAC": []
+     "LAC": [
+      "Darius Garland",
+      "Isaiah Jackson"
+     ]
     },
     "players": [
      {
-      "player": "Darius Garland",
+      "player": "Brandon Ingram",
       "team": "LAC",
       "p": 11.7,
       "share": 21.0,
-      "ppg": 16.9,
-      "fair": 753,
-      "fb": 5,
-      "starts": 28,
-      "fb_won": 2,
-      "start_won": 13,
-      "fb_lost": 3,
-      "start_lost": 15,
-      "jumper": false
-     },
-     {
-      "player": "Brandon Ingram",
-      "team": "LAC",
-      "p": 11.5,
-      "share": 20.6,
       "ppg": 15.8,
-      "fair": 769,
+      "fair": 756,
       "fb": 1,
       "starts": 13,
       "fb_won": 0,
@@ -141626,12 +141506,27 @@
       "jumper": false
      },
      {
+      "player": "Baba Miller",
+      "team": "LAC",
+      "p": 11.1,
+      "share": 19.8,
+      "ppg": 13.0,
+      "fair": 805,
+      "fb": 0,
+      "starts": 2,
+      "fb_won": 0,
+      "start_won": 2,
+      "fb_lost": 0,
+      "start_lost": 0,
+      "jumper": false
+     },
+     {
       "player": "Brook Lopez",
       "team": "LAC",
-      "p": 10.5,
-      "share": 18.9,
+      "p": 10.7,
+      "share": 19.2,
       "ppg": 11.5,
-      "fair": 850,
+      "fair": 835,
       "fb": 1,
       "starts": 22,
       "fb_won": 1,
@@ -141643,10 +141538,10 @@
      {
       "player": "Kobe Sanders",
       "team": "LAC",
-      "p": 10.2,
-      "share": 18.2,
+      "p": 10.3,
+      "share": 18.5,
       "ppg": 10.2,
-      "fair": 883,
+      "fair": 868,
       "fb": 2,
       "starts": 6,
       "fb_won": 2,
@@ -141658,10 +141553,10 @@
      {
       "player": "Aaron Gordon",
       "team": "LAC",
-      "p": 10.2,
-      "share": 18.2,
+      "p": 10.3,
+      "share": 18.5,
       "ppg": 10.1,
-      "fair": 884,
+      "fair": 869,
       "fb": 2,
       "starts": 25,
       "fb_won": 2,
@@ -142788,8 +142683,8 @@
     "price": 115,
     "dk_price": -114,
     "fair": 48.5,
-    "p_est": 52.5,
-    "ev": 12.9,
+    "p_est": 52.4,
+    "ev": 12.7,
     "stake": 2.0,
     "books_n": 8,
     "check": false,
@@ -142811,8 +142706,8 @@
     ],
     "reasons": [
      "Fair price from the other 8 books (sharper books count more): Over 48.5% (+106)",
-     "Best price: BetRivers +115 -> +12.9% expected value",
-     "Learned from past results: +4.1 points on top of the market",
+     "Best price: BetRivers +115 -> +12.7% expected value",
+     "Learned from past results: +4.0 points on top of the market",
      "Usage 14% over the last 5 (17% over the last 10)",
      "50.1 rebound chances a game over his last 10 (season 54.0); turns 6% into rebounds",
      "19.6 assist chances a game over his last 10 (season 21.3); turns 13% into assists"
@@ -142836,8 +142731,8 @@
     "dk_price": 107,
     "fair": 45.4,
     "p_est": 48.5,
-    "ev": 9.2,
-    "stake": 1.84,
+    "ev": 9.1,
+    "stake": 1.83,
     "books_n": 8,
     "check": false,
     "model": 4.3,
@@ -142858,8 +142753,8 @@
     ],
     "reasons": [
      "Fair price from the other 8 books (sharper books count more): Over 45.4% (+120)",
-     "Best price: ESPN BET +125 -> +9.2% expected value",
-     "Learned from past results: +3.2 points on top of the market",
+     "Best price: ESPN BET +125 -> +9.1% expected value",
+     "Learned from past results: +3.1 points on top of the market",
      "Usage 15% over the last 5 (15% over the last 10)",
      "57.6 rebound chances a game over his last 10 (season 62.5); turns 7% into rebounds",
      "23.7 assist chances a game over his last 10 (season 24.5); turns 11% into assists"
@@ -142882,12 +142777,12 @@
     "price": 101,
     "dk_price": 101,
     "fair": 48.8,
-    "p_est": 52.8,
-    "ev": 6.1,
-    "stake": 1.51,
+    "p_est": 52.7,
+    "ev": 5.9,
+    "stake": 1.46,
     "books_n": 5,
     "check": false,
-    "model": 13.6,
+    "model": 12.5,
     "label": "Yaxel Lendeborg Over 11.5 RA",
     "move": [
      [
@@ -142905,8 +142800,8 @@
     ],
     "reasons": [
      "Fair price from the other 5 books (sharper books count more): Over 48.8% (+105)",
-     "Best price: DraftKings +101 -> +6.1% expected value",
-     "Learned from past results: +4.0 points on top of the market",
+     "Best price: DraftKings +101 -> +5.9% expected value",
+     "Learned from past results: +3.9 points on top of the market",
      "Usage 24% over the last 5 (24% over the last 10)",
      "62.1 rebound chances a game over his last 10 (season 63.8); turns 11% into rebounds",
      "23.5 assist chances a game over his last 10 (season 21.8); turns 21% into assists"
@@ -142929,9 +142824,9 @@
     "price": -117,
     "dk_price": -146,
     "fair": 53.0,
-    "p_est": 57.1,
-    "ev": 5.9,
-    "stake": 1.72,
+    "p_est": 57.0,
+    "ev": 5.8,
+    "stake": 1.69,
     "books_n": 8,
     "check": false,
     "model": 3.9,
@@ -142952,7 +142847,7 @@
     ],
     "reasons": [
      "Fair price from the other 8 books (sharper books count more): Over 53.0% (-113)",
-     "Best price: BetRivers -117 -> +5.9% expected value",
+     "Best price: BetRivers -117 -> +5.8% expected value",
      "Learned from past results: +4.0 points on top of the market",
      "Usage 30% over the last 5 (29% over the last 10)",
      "66.5 rebound chances a game over his last 10 (season 70.0); turns 6% into rebounds",
@@ -142976,9 +142871,9 @@
     "price": 108,
     "dk_price": -104,
     "fair": 47.4,
-    "p_est": 50.8,
-    "ev": 5.7,
-    "stake": 1.32,
+    "p_est": 50.6,
+    "ev": 5.3,
+    "stake": 1.22,
     "books_n": 8,
     "check": false,
     "model": 5.1,
@@ -142999,8 +142894,8 @@
     ],
     "reasons": [
      "Fair price from the other 8 books (sharper books count more): Under 47.4% (+111)",
-     "Best price: BetRivers +108 -> +5.7% expected value",
-     "Learned from past results: +3.4 points on top of the market",
+     "Best price: BetRivers +108 -> +5.3% expected value",
+     "Learned from past results: +3.2 points on top of the market",
      "Moved to the bench last game: projected 22 minutes (was averaging 24)",
      "Usage 16% over the last 5 (17% over the last 10)",
      "50.6 rebound chances a game over his last 10 (season 52.9); turns 9% into rebounds",
@@ -143009,7 +142904,7 @@
     "tag": "No clear cause"
    },
    {
-    "kind": "Market value",
+    "kind": "News",
     "player": "Kris Dunn",
     "team": "DEN",
     "opp": "GSW",
@@ -143024,9 +142919,9 @@
     "price": 101,
     "dk_price": 101,
     "fair": 48.2,
-    "p_est": 51.1,
-    "ev": 2.8,
-    "stake": 0.69,
+    "p_est": 51.0,
+    "ev": 2.6,
+    "stake": 0.64,
     "books_n": 7,
     "check": false,
     "model": 4.9,
@@ -143046,9 +142941,10 @@
      ]
     ],
     "reasons": [
+     "Darius Garland, Isaiah Jackson ruled out after these lines were posted: +20% to his projection. Prices shown are from the last update, so check they're still there",
      "Fair price from the other 7 books (sharper books count more): Over 48.2% (+107)",
-     "Best price: DraftKings +101 -> +2.8% expected value",
-     "Learned from past results: +2.9 points on top of the market",
+     "Best price: DraftKings +101 -> +2.6% expected value",
+     "Learned from past results: +2.8 points on top of the market",
      "Usage 13% over the last 5 (14% over the last 10)",
      "38.9 rebound chances a game over his last 10 (season 45.6); turns 9% into rebounds",
      "15.4 assist chances a game over his last 10 (season 17.5); turns 22% into assists"
@@ -143058,9 +142954,9 @@
   ],
   "found": 29,
   "kinds": {
-   "News": 0,
+   "News": 2,
    "Stale line": 0,
-   "Market value": 23,
+   "Market value": 21,
    "Alt value": 6
   },
   "tracked": {
@@ -144417,8 +144313,8 @@
     "line": 3.5,
     "alt": false,
     "label": "Cameron Johnson Over 3.5 REB",
-    "p": 50.6,
-    "src": "market fair from 9 books, +2.8 learned",
+    "p": 50.5,
+    "src": "market fair from 9 books, +2.7 learned",
     "books": {
      "fanduel": -106,
      "betparx": 115,
@@ -144432,7 +144328,7 @@
      "draftkings": -114
     },
     "best": "betparx",
-    "ev": 8.7,
+    "ev": 8.6,
     "edge": true
    },
    {
@@ -144491,7 +144387,7 @@
      "draftkings": 105
     },
     "best": "betmgm",
-    "ev": 7.4,
+    "ev": 7.3,
     "edge": true
    },
    {
@@ -144520,7 +144416,7 @@
      "draftkings": 110
     },
     "best": "draftkings",
-    "ev": 5.5,
+    "ev": 5.4,
     "edge": true
    },
    {
@@ -144535,8 +144431,8 @@
     "line": 4.5,
     "alt": false,
     "label": "Derrick Jones Jr. Under 4.5 REB",
-    "p": 50.6,
-    "src": "market fair from 9 books, +3.6 learned",
+    "p": 50.4,
+    "src": "market fair from 9 books, +3.4 learned",
     "books": {
      "fanduel": 100,
      "betparx": 108,
@@ -144549,7 +144445,7 @@
      "draftkings": -104
     },
     "best": "betparx",
-    "ev": 5.3,
+    "ev": 4.9,
     "edge": true
    },
    {
@@ -144565,7 +144461,7 @@
     "alt": false,
     "label": "Kris Dunn Under 6.5 PTS",
     "p": 55.7,
-    "src": "market fair from 8 books, +3.8 learned",
+    "src": "market fair from 8 books, +3.7 learned",
     "books": {
      "fanduel": -132,
      "betparx": -114,
@@ -144577,7 +144473,7 @@
      "draftkings": -128
     },
     "best": "betparx",
-    "ev": 4.6,
+    "ev": 4.5,
     "edge": true
    },
    {
@@ -144603,7 +144499,7 @@
      "draftkings": -113
     },
     "best": "fanduel",
-    "ev": 4.6,
+    "ev": 4.5,
     "edge": true
    },
    {
@@ -144633,7 +144529,7 @@
      "draftkings": -146
     },
     "best": "betparx",
-    "ev": 4.6,
+    "ev": 4.5,
     "edge": true
    },
    {
@@ -144648,8 +144544,8 @@
     "line": 4.5,
     "alt": false,
     "label": "Christian Braun Under 4.5 REB",
-    "p": 57.9,
-    "src": "market fair from 9 books, +2.9 learned",
+    "p": 57.8,
+    "src": "market fair from 9 books, +2.8 learned",
     "books": {
      "fanduel": -158,
      "betparx": -125,
@@ -144662,7 +144558,7 @@
      "draftkings": -141
     },
     "best": "betparx",
-    "ev": 4.2,
+    "ev": 4.1,
     "edge": true
    },
    {
@@ -144677,8 +144573,8 @@
     "line": 11.5,
     "alt": false,
     "label": "Yaxel Lendeborg Over 11.5 RA",
-    "p": 51.7,
-    "src": "market fair from 6 books, +3.2 learned",
+    "p": 51.6,
+    "src": "market fair from 6 books, +3.1 learned",
     "books": {
      "fanduel": -108,
      "betparx": 100,
@@ -144690,7 +144586,7 @@
      "draftkings": 101
     },
     "best": "draftkings",
-    "ev": 3.8,
+    "ev": 3.7,
     "edge": true
    },
    {
@@ -144705,7 +144601,7 @@
     "line": 5.5,
     "alt": false,
     "label": "Cameron Johnson Over 5.5 RA",
-    "p": 58.6,
+    "p": 58.5,
     "src": "market fair from 5 books, +3.5 learned",
     "books": {
      "fanduel": -146,
@@ -144718,33 +144614,6 @@
     },
     "best": "betparx",
     "ev": 3.6,
-    "edge": true
-   },
-   {
-    "id": "christian braun|PTS|Under|11.5",
-    "player": "Christian Braun",
-    "team": "DEN",
-    "game": "DEN@GSW",
-    "eid": "401909101",
-    "time": "10:30 PM ET",
-    "stat": "PTS",
-    "side": "Under",
-    "line": 11.5,
-    "alt": false,
-    "label": "Christian Braun Under 11.5 PTS",
-    "p": 55.2,
-    "src": "market fair from 7 books, +3.6 learned",
-    "books": {
-     "fanduel": -114,
-     "betmgm": -125,
-     "williamhill_us": -125,
-     "espnbet": -115,
-     "hardrockbet": -125,
-     "fanatics": -125,
-     "draftkings": -127
-    },
-    "best": "fanduel",
-    "ev": 3.5,
     "edge": true
    },
    {
@@ -144770,6 +144639,33 @@
     "edge": true
    },
    {
+    "id": "christian braun|PTS|Under|11.5",
+    "player": "Christian Braun",
+    "team": "DEN",
+    "game": "DEN@GSW",
+    "eid": "401909101",
+    "time": "10:30 PM ET",
+    "stat": "PTS",
+    "side": "Under",
+    "line": 11.5,
+    "alt": false,
+    "label": "Christian Braun Under 11.5 PTS",
+    "p": 55.1,
+    "src": "market fair from 7 books, +3.6 learned",
+    "books": {
+     "fanduel": -114,
+     "betmgm": -125,
+     "williamhill_us": -125,
+     "espnbet": -115,
+     "hardrockbet": -125,
+     "fanatics": -125,
+     "draftkings": -127
+    },
+    "best": "fanduel",
+    "ev": 3.4,
+    "edge": true
+   },
+   {
     "id": "yaxel lendeborg|AST|Over|4.5",
     "player": "Yaxel Lendeborg",
     "team": "GSW",
@@ -144781,8 +144677,8 @@
     "line": 4.5,
     "alt": false,
     "label": "Yaxel Lendeborg Over 4.5 AST",
-    "p": 46.6,
-    "src": "market fair from 7 books, +3.8 learned",
+    "p": 46.5,
+    "src": "market fair from 7 books, +3.7 learned",
     "books": {
      "fanduel": 122,
      "betmgm": 115,
@@ -144793,7 +144689,7 @@
      "draftkings": 122
     },
     "best": "fanduel",
-    "ev": 3.4,
+    "ev": 3.2,
     "edge": true
    },
    {
@@ -144808,8 +144704,8 @@
     "line": 18.5,
     "alt": false,
     "label": "Christian Braun Under 18.5 PRA",
-    "p": 54.8,
-    "src": "market fair from 5 books, +3.2 learned",
+    "p": 54.7,
+    "src": "market fair from 5 books, +3.1 learned",
     "books": {
      "fanduel": -114,
      "betmgm": -125,
@@ -144818,7 +144714,7 @@
      "draftkings": -125
     },
     "best": "fanduel",
-    "ev": 2.9,
+    "ev": 2.7,
     "edge": true
    },
    {
@@ -144833,8 +144729,8 @@
     "line": 10.5,
     "alt": false,
     "label": "Nikola Jokic Under 10.5 REB",
-    "p": 49.0,
-    "src": "market fair from 8 books, +3.4 learned",
+    "p": 48.9,
+    "src": "market fair from 8 books, +3.3 learned",
     "books": {
      "betparx": 110,
      "betrivers": 110,
@@ -144846,35 +144742,6 @@
      "draftkings": 101
     },
     "best": "betparx",
-    "ev": 2.8,
-    "edge": true
-   },
-   {
-    "id": "christian braun|3PM|Under|1.5",
-    "player": "Christian Braun",
-    "team": "DEN",
-    "game": "DEN@GSW",
-    "eid": "401909101",
-    "time": "10:30 PM ET",
-    "stat": "3PM",
-    "side": "Under",
-    "line": 1.5,
-    "alt": false,
-    "label": "Christian Braun Under 1.5 3PM",
-    "p": 62.9,
-    "src": "market fair from 9 books, +4.2 learned",
-    "books": {
-     "fanduel": -158,
-     "betparx": -177,
-     "betrivers": -180,
-     "betmgm": -165,
-     "williamhill_us": -164,
-     "espnbet": -165,
-     "hardrockbet": -170,
-     "fanatics": -180,
-     "draftkings": -162
-    },
-    "best": "fanduel",
     "ev": 2.7,
     "edge": true
    },
@@ -144904,6 +144771,35 @@
     "edge": true
    },
    {
+    "id": "christian braun|3PM|Under|1.5",
+    "player": "Christian Braun",
+    "team": "DEN",
+    "game": "DEN@GSW",
+    "eid": "401909101",
+    "time": "10:30 PM ET",
+    "stat": "3PM",
+    "side": "Under",
+    "line": 1.5,
+    "alt": false,
+    "label": "Christian Braun Under 1.5 3PM",
+    "p": 62.8,
+    "src": "market fair from 9 books, +4.2 learned",
+    "books": {
+     "fanduel": -158,
+     "betparx": -177,
+     "betrivers": -180,
+     "betmgm": -165,
+     "williamhill_us": -164,
+     "espnbet": -165,
+     "hardrockbet": -170,
+     "fanatics": -180,
+     "draftkings": -162
+    },
+    "best": "fanduel",
+    "ev": 2.6,
+    "edge": true
+   },
+   {
     "id": "cameron johnson|3PM|Over|2.5",
     "player": "Cameron Johnson",
     "team": "DEN",
@@ -144916,7 +144812,7 @@
     "alt": false,
     "label": "Cameron Johnson Over 2.5 3PM",
     "p": 41.7,
-    "src": "market fair from 7 books, +1.4 learned",
+    "src": "market fair from 7 books, +1.3 learned",
     "books": {
      "fanduel": 146,
      "betparx": 114,
@@ -144928,7 +144824,7 @@
      "draftkings": 129
     },
     "best": "fanduel",
-    "ev": 2.6,
+    "ev": 2.5,
     "edge": true
    },
    {
@@ -144944,7 +144840,7 @@
     "alt": false,
     "label": "Brandin Podziemski Over 15.5 PTS",
     "p": 53.6,
-    "src": "market fair from 9 books, +3.0 learned",
+    "src": "market fair from 9 books, +2.9 learned",
     "books": {
      "fanduel": -114,
      "betparx": -124,
@@ -144958,7 +144854,7 @@
      "draftkings": -120
     },
     "best": "betmgm",
-    "ev": 2.4,
+    "ev": 2.3,
     "edge": true
    },
    {
@@ -144973,7 +144869,7 @@
     "line": 6.5,
     "alt": false,
     "label": "Christian Braun Over 6.5 RA",
-    "p": 57.1,
+    "p": 57.0,
     "src": "market fair from 6 books, +3.8 learned",
     "books": {
      "fanduel": -132,
@@ -145017,35 +144913,6 @@
     "edge": true
    },
    {
-    "id": "derrick jones|3PM|Under|1.5",
-    "player": "Derrick Jones Jr.",
-    "team": "DEN",
-    "game": "DEN@GSW",
-    "eid": "401909101",
-    "time": "10:30 PM ET",
-    "stat": "3PM",
-    "side": "Under",
-    "line": 1.5,
-    "alt": false,
-    "label": "Derrick Jones Jr. Under 1.5 3PM",
-    "p": 61.1,
-    "src": "market fair from 9 books, +3.7 learned",
-    "books": {
-     "fanduel": -160,
-     "betparx": -155,
-     "betrivers": -155,
-     "betmgm": -175,
-     "williamhill_us": -157,
-     "espnbet": -150,
-     "hardrockbet": -155,
-     "fanatics": -180,
-     "draftkings": -154
-    },
-    "best": "espnbet",
-    "ev": 1.9,
-    "edge": true
-   },
-   {
     "id": "jamal murray|PTS|Over|23.5",
     "player": "Jamal Murray",
     "team": "DEN",
@@ -145073,6 +144940,35 @@
     "edge": true
    },
    {
+    "id": "derrick jones|3PM|Under|1.5",
+    "player": "Derrick Jones Jr.",
+    "team": "DEN",
+    "game": "DEN@GSW",
+    "eid": "401909101",
+    "time": "10:30 PM ET",
+    "stat": "3PM",
+    "side": "Under",
+    "line": 1.5,
+    "alt": false,
+    "label": "Derrick Jones Jr. Under 1.5 3PM",
+    "p": 60.9,
+    "src": "market fair from 9 books, +3.5 learned",
+    "books": {
+     "fanduel": -160,
+     "betparx": -155,
+     "betrivers": -155,
+     "betmgm": -175,
+     "williamhill_us": -157,
+     "espnbet": -150,
+     "hardrockbet": -155,
+     "fanatics": -180,
+     "draftkings": -154
+    },
+    "best": "espnbet",
+    "ev": 1.6,
+    "edge": true
+   },
+   {
     "id": "brandin podziemski|PRA|Over|25.5",
     "player": "Brandin Podziemski",
     "team": "GSW",
@@ -145084,8 +144980,8 @@
     "line": 25.5,
     "alt": false,
     "label": "Brandin Podziemski Over 25.5 PRA",
-    "p": 52.1,
-    "src": "market fair from 8 books, +2.9 learned",
+    "p": 52.0,
+    "src": "market fair from 8 books, +2.8 learned",
     "books": {
      "fanduel": -108,
      "betparx": -113,
@@ -145098,7 +144994,7 @@
      "draftkings": -113
     },
     "best": "betmgm",
-    "ev": 1.7,
+    "ev": 1.5,
     "edge": true
    },
    {
@@ -145201,14 +145097,14 @@
     "line": 1.5,
     "alt": false,
     "label": "Gui Santos Under 1.5 3PM",
-    "p": 60.9,
-    "src": "DraftKings price, cut removed, -4.0 learned",
+    "p": 61.0,
+    "src": "DraftKings price, cut removed, -3.9 learned",
     "books": {
      "betmgm": -235,
      "draftkings": -223
     },
     "best": "draftkings",
-    "ev": -11.8,
+    "ev": -11.7,
     "edge": false
    },
    {
@@ -145223,8 +145119,8 @@
     "line": 8.5,
     "alt": false,
     "label": "Nikola Jokic Over 8.5 AST",
-    "p": 57.3,
-    "src": "market fair from 4 books, +1.6 learned",
+    "p": 57.4,
+    "src": "market fair from 4 books, +1.8 learned",
     "books": {
      "williamhill_us": -148,
      "hardrockbet": -145,
@@ -145232,7 +145128,7 @@
      "draftkings": -144
     },
     "best": "draftkings",
-    "ev": -2.9,
+    "ev": -2.7,
     "edge": false
    },
    {
@@ -145261,7 +145157,7 @@
      "draftkings": -149
     },
     "best": "betmgm",
-    "ev": -2.2,
+    "ev": -2.3,
     "edge": false
    },
    {
@@ -145282,29 +145178,7 @@
      "draftkings": -165
     },
     "best": "draftkings",
-    "ev": -9.0,
-    "edge": false
-   },
-   {
-    "id": "kris dunn|PRA|Under|14.5",
-    "player": "Kris Dunn",
-    "team": "DEN",
-    "game": "DEN@GSW",
-    "eid": "401909101",
-    "time": "10:30 PM ET",
-    "stat": "PRA",
-    "side": "Under",
-    "line": 14.5,
-    "alt": false,
-    "label": "Kris Dunn Under 14.5 PRA",
-    "p": 55.8,
-    "src": "DraftKings price, cut removed, +3.2 learned",
-    "books": {
-     "espnbet": -130,
-     "draftkings": -128
-    },
-    "best": "draftkings",
-    "ev": -0.7,
+    "ev": -8.9,
     "edge": false
    },
    {
@@ -145329,7 +145203,29 @@
      "draftkings": -142
     },
     "best": "draftkings",
-    "ev": -5.0,
+    "ev": -4.9,
+    "edge": false
+   },
+   {
+    "id": "kris dunn|PRA|Under|14.5",
+    "player": "Kris Dunn",
+    "team": "DEN",
+    "game": "DEN@GSW",
+    "eid": "401909101",
+    "time": "10:30 PM ET",
+    "stat": "PRA",
+    "side": "Under",
+    "line": 14.5,
+    "alt": false,
+    "label": "Kris Dunn Under 14.5 PRA",
+    "p": 55.6,
+    "src": "DraftKings price, cut removed, +3.1 learned",
+    "books": {
+     "espnbet": -130,
+     "draftkings": -128
+    },
+    "best": "draftkings",
+    "ev": -1.0,
     "edge": false
    },
    {
@@ -145353,7 +145249,7 @@
      "draftkings": -123
     },
     "best": "draftkings",
-    "ev": 0.5,
+    "ev": 0.4,
     "edge": false
    },
    {
@@ -145378,7 +145274,7 @@
      "draftkings": -140
     },
     "best": "hardrockbet",
-    "ev": -2.2,
+    "ev": -2.1,
     "edge": false
    },
    {
@@ -145394,7 +145290,7 @@
     "alt": false,
     "label": "Christian Braun Under 2.5 AST",
     "p": 55.1,
-    "src": "market fair from 7 books, +1.6 learned",
+    "src": "market fair from 7 books, +1.5 learned",
     "books": {
      "fanduel": -125,
      "betparx": -134,
@@ -145405,7 +145301,7 @@
      "draftkings": -145
     },
     "best": "fanduel",
-    "ev": -0.7,
+    "ev": -0.8,
     "edge": false
    },
    {
@@ -145436,30 +145332,6 @@
     "edge": false
    },
    {
-    "id": "jamal murray|PR|Over|27.5",
-    "player": "Jamal Murray",
-    "team": "DEN",
-    "game": "DEN@GSW",
-    "eid": "401909101",
-    "time": "10:30 PM ET",
-    "stat": "PR",
-    "side": "Over",
-    "line": 27.5,
-    "alt": false,
-    "label": "Jamal Murray Over 27.5 PR",
-    "p": 55.0,
-    "src": "market fair from 4 books, +2.9 learned",
-    "books": {
-     "betmgm": -125,
-     "espnbet": -125,
-     "hardrockbet": -125,
-     "draftkings": -125
-    },
-    "best": "betmgm",
-    "ev": -1.1,
-    "edge": false
-   },
-   {
     "id": "cameron johnson|PA|Under|16.5",
     "player": "Cameron Johnson",
     "team": "DEN",
@@ -145480,7 +145352,7 @@
      "draftkings": -129
     },
     "best": "draftkings",
-    "ev": -2.3,
+    "ev": -2.4,
     "edge": false
    }
   ],
@@ -145495,19 +145367,19 @@
    "cameron johnson|PTS|Over|11.5~yaxel lendeborg|AST|Over|4.5": -0.22,
    "cameron johnson|PTS|Over|11.5~christian braun|PRA|Under|18.5": -0.27,
    "cameron johnson|PTS|Over|11.5~nikola jokic|REB|Under|10.5": -0.08,
-   "cameron johnson|PTS|Over|11.5~christian braun|3PM|Under|1.5": -0.22,
    "cameron johnson|PTS|Over|11.5~jamal murray|PA|Over|30.5": 0.12,
+   "cameron johnson|PTS|Over|11.5~christian braun|3PM|Under|1.5": -0.22,
    "cameron johnson|PTS|Over|11.5~christian braun|RA|Over|6.5": 0.21,
-   "cameron johnson|PTS|Over|11.5~derrick jones|3PM|Under|1.5": -0.15,
    "cameron johnson|PTS|Over|11.5~jamal murray|PTS|Over|23.5": 0.07,
+   "cameron johnson|PTS|Over|11.5~derrick jones|3PM|Under|1.5": -0.15,
    "cameron johnson|PTS|Over|11.5~brandin podziemski|PRA|Over|25.5": 0.14,
    "cameron johnson|PTS|Over|11.5~stephen curry|3PM|Over|3.5": -0.22,
    "cameron johnson|PTS|Over|11.5~nikola jokic|3PM|Over|1.5": -0.13,
    "cameron johnson|PTS|Over|11.5~nikola jokic|3PM|Over|0.5": -0.13,
    "cameron johnson|PTS|Over|11.5~gui santos|3PM|Under|1.5": -0.06,
    "cameron johnson|PTS|Over|11.5~jamal murray|REB|Under|4.5": 0.12,
-   "cameron johnson|PTS|Over|11.5~kris dunn|PRA|Under|14.5": 0.18,
    "cameron johnson|PTS|Over|11.5~yaxel lendeborg|REB|Over|6.5": 0.23,
+   "cameron johnson|PTS|Over|11.5~kris dunn|PRA|Under|14.5": 0.18,
    "cameron johnson|PTS|Over|11.5~jamal murray|RA|Over|10.5": 0.08,
    "cameron johnson|PTS|Over|11.5~christian braun|AST|Under|2.5": -0.2,
    "cameron johnson|PTS|Over|9.5~christian braun|REB|Over|4.5": 0.12,
@@ -145520,19 +145392,19 @@
    "cameron johnson|PTS|Over|9.5~yaxel lendeborg|AST|Over|4.5": -0.22,
    "cameron johnson|PTS|Over|9.5~christian braun|PRA|Under|18.5": -0.27,
    "cameron johnson|PTS|Over|9.5~nikola jokic|REB|Under|10.5": -0.08,
-   "cameron johnson|PTS|Over|9.5~christian braun|3PM|Under|1.5": -0.22,
    "cameron johnson|PTS|Over|9.5~jamal murray|PA|Over|30.5": 0.12,
+   "cameron johnson|PTS|Over|9.5~christian braun|3PM|Under|1.5": -0.22,
    "cameron johnson|PTS|Over|9.5~christian braun|RA|Over|6.5": 0.21,
-   "cameron johnson|PTS|Over|9.5~derrick jones|3PM|Under|1.5": -0.15,
    "cameron johnson|PTS|Over|9.5~jamal murray|PTS|Over|23.5": 0.07,
+   "cameron johnson|PTS|Over|9.5~derrick jones|3PM|Under|1.5": -0.15,
    "cameron johnson|PTS|Over|9.5~brandin podziemski|PRA|Over|25.5": 0.14,
    "cameron johnson|PTS|Over|9.5~stephen curry|3PM|Over|3.5": -0.22,
    "cameron johnson|PTS|Over|9.5~nikola jokic|3PM|Over|1.5": -0.13,
    "cameron johnson|PTS|Over|9.5~nikola jokic|3PM|Over|0.5": -0.13,
    "cameron johnson|PTS|Over|9.5~gui santos|3PM|Under|1.5": -0.06,
    "cameron johnson|PTS|Over|9.5~jamal murray|REB|Under|4.5": 0.12,
-   "cameron johnson|PTS|Over|9.5~kris dunn|PRA|Under|14.5": 0.18,
    "cameron johnson|PTS|Over|9.5~yaxel lendeborg|REB|Over|6.5": 0.23,
+   "cameron johnson|PTS|Over|9.5~kris dunn|PRA|Under|14.5": 0.18,
    "cameron johnson|PTS|Over|9.5~jamal murray|RA|Over|10.5": 0.08,
    "cameron johnson|PTS|Over|9.5~christian braun|AST|Under|2.5": -0.2,
    "cameron johnson|REB|Over|3.5~christian braun|REB|Over|4.5": -0.18,
@@ -145547,22 +145419,21 @@
    "cameron johnson|REB|Over|3.5~yaxel lendeborg|AST|Over|4.5": -0.1,
    "cameron johnson|REB|Over|3.5~christian braun|PRA|Under|18.5": -0.26,
    "cameron johnson|REB|Over|3.5~nikola jokic|REB|Under|10.5": 0.25,
-   "cameron johnson|REB|Over|3.5~christian braun|3PM|Under|1.5": -0.39,
    "cameron johnson|REB|Over|3.5~jamal murray|PA|Over|30.5": 0.18,
+   "cameron johnson|REB|Over|3.5~christian braun|3PM|Under|1.5": -0.39,
    "cameron johnson|REB|Over|3.5~christian braun|RA|Over|6.5": -0.26,
-   "cameron johnson|REB|Over|3.5~derrick jones|3PM|Under|1.5": -0.14,
    "cameron johnson|REB|Over|3.5~jamal murray|PTS|Over|23.5": 0.16,
+   "cameron johnson|REB|Over|3.5~derrick jones|3PM|Under|1.5": -0.14,
    "cameron johnson|REB|Over|3.5~stephen curry|3PM|Over|3.5": 0.16,
    "cameron johnson|REB|Over|3.5~nikola jokic|3PM|Over|1.5": -0.21,
    "cameron johnson|REB|Over|3.5~nikola jokic|3PM|Over|0.5": -0.21,
    "cameron johnson|REB|Over|3.5~gui santos|3PM|Under|1.5": 0.3,
    "cameron johnson|REB|Over|3.5~jamal murray|REB|Under|4.5": -0.3,
    "cameron johnson|REB|Over|3.5~brandin podziemski|AST|Under|4.5": -0.08,
-   "cameron johnson|REB|Over|3.5~kris dunn|PRA|Under|14.5": -0.27,
    "cameron johnson|REB|Over|3.5~yaxel lendeborg|REB|Over|6.5": -0.35,
+   "cameron johnson|REB|Over|3.5~kris dunn|PRA|Under|14.5": -0.27,
    "cameron johnson|REB|Over|3.5~jamal murray|RA|Over|10.5": 0.25,
    "cameron johnson|REB|Over|3.5~christian braun|AST|Under|2.5": 0.18,
-   "cameron johnson|REB|Over|3.5~jamal murray|PR|Over|27.5": 0.21,
    "christian braun|REB|Over|4.5~kris dunn|PTS|Under|6.5": 0.17,
    "christian braun|REB|Over|4.5~cameron johnson|RA|Over|5.5": -0.14,
    "christian braun|REB|Over|4.5~cameron johnson|REB|Over|2.5": -0.18,
@@ -145580,7 +145451,6 @@
    "christian braun|REB|Over|4.5~jamal murray|REB|Under|4.5": -0.1,
    "christian braun|REB|Over|4.5~brandin podziemski|AST|Under|4.5": 0.15,
    "christian braun|REB|Over|4.5~kris dunn|PRA|Under|14.5": 0.12,
-   "christian braun|REB|Over|4.5~jamal murray|PR|Over|27.5": 0.16,
    "christian braun|REB|Over|4.5~cameron johnson|PA|Under|16.5": -0.08,
    "cameron johnson|AST|Over|2.5~derrick jones|REB|Under|4.5": 0.12,
    "cameron johnson|AST|Over|2.5~kris dunn|PTS|Under|6.5": -0.26,
@@ -145591,11 +145461,11 @@
    "cameron johnson|AST|Over|2.5~yaxel lendeborg|AST|Over|4.5": 0.14,
    "cameron johnson|AST|Over|2.5~christian braun|PRA|Under|18.5": -0.34,
    "cameron johnson|AST|Over|2.5~nikola jokic|REB|Under|10.5": 0.07,
-   "cameron johnson|AST|Over|2.5~christian braun|3PM|Under|1.5": -0.32,
    "cameron johnson|AST|Over|2.5~jamal murray|PA|Over|30.5": 0.18,
+   "cameron johnson|AST|Over|2.5~christian braun|3PM|Under|1.5": -0.32,
    "cameron johnson|AST|Over|2.5~brandin podziemski|PTS|Over|15.5": 0.19,
-   "cameron johnson|AST|Over|2.5~derrick jones|3PM|Under|1.5": -0.12,
    "cameron johnson|AST|Over|2.5~jamal murray|PTS|Over|23.5": 0.2,
+   "cameron johnson|AST|Over|2.5~derrick jones|3PM|Under|1.5": -0.12,
    "cameron johnson|AST|Over|2.5~brandin podziemski|PRA|Over|25.5": 0.2,
    "cameron johnson|AST|Over|2.5~stephen curry|3PM|Over|3.5": -0.14,
    "cameron johnson|AST|Over|2.5~nikola jokic|3PM|Over|1.5": -0.21,
@@ -145606,7 +145476,6 @@
    "cameron johnson|AST|Over|2.5~jamal murray|REB|Under|4.5": 0.07,
    "cameron johnson|AST|Over|2.5~kris dunn|PRA|Under|14.5": -0.39,
    "cameron johnson|AST|Over|2.5~jamal murray|RA|Over|10.5": -0.09,
-   "cameron johnson|AST|Over|2.5~jamal murray|PR|Over|27.5": 0.18,
    "christian braun|AST|Over|2.5~yaxel lendeborg|RA|Over|11.5": 0.08,
    "christian braun|AST|Over|2.5~cameron johnson|RA|Over|5.5": -0.13,
    "christian braun|AST|Over|2.5~cameron johnson|REB|Over|2.5": -0.18,
@@ -145623,8 +145492,8 @@
    "christian braun|AST|Over|2.5~nikola jokic|AST|Over|8.5": -0.16,
    "christian braun|AST|Over|2.5~jamal murray|REB|Under|4.5": 0.3,
    "christian braun|AST|Over|2.5~brandin podziemski|AST|Under|4.5": -0.1,
-   "christian braun|AST|Over|2.5~kris dunn|PRA|Under|14.5": 0.32,
    "christian braun|AST|Over|2.5~yaxel lendeborg|REB|Over|6.5": 0.17,
+   "christian braun|AST|Over|2.5~kris dunn|PRA|Under|14.5": 0.32,
    "christian braun|AST|Over|2.5~cameron johnson|PR|Under|17.5": -0.11,
    "christian braun|AST|Over|2.5~jamal murray|RA|Over|10.5": -0.13,
    "christian braun|AST|Over|2.5~cameron johnson|PA|Under|16.5": -0.16,
@@ -145633,24 +145502,23 @@
    "derrick jones|REB|Under|4.5~jamal murray|3PM|Over|2.5": 0.25,
    "derrick jones|REB|Under|4.5~yaxel lendeborg|RA|Over|11.5": -0.14,
    "derrick jones|REB|Under|4.5~cameron johnson|RA|Over|5.5": 0.28,
-   "derrick jones|REB|Under|4.5~christian braun|PTS|Under|11.5": -0.37,
    "derrick jones|REB|Under|4.5~cameron johnson|REB|Over|2.5": 0.3,
+   "derrick jones|REB|Under|4.5~christian braun|PTS|Under|11.5": -0.37,
    "derrick jones|REB|Under|4.5~yaxel lendeborg|AST|Over|4.5": -0.19,
    "derrick jones|REB|Under|4.5~christian braun|PRA|Under|18.5": -0.36,
    "derrick jones|REB|Under|4.5~nikola jokic|REB|Under|10.5": 0.12,
-   "derrick jones|REB|Under|4.5~christian braun|3PM|Under|1.5": -0.38,
    "derrick jones|REB|Under|4.5~jamal murray|PA|Over|30.5": 0.36,
+   "derrick jones|REB|Under|4.5~christian braun|3PM|Under|1.5": -0.38,
    "derrick jones|REB|Under|4.5~cameron johnson|3PM|Over|2.5": -0.19,
    "derrick jones|REB|Under|4.5~cameron johnson|3PM|Under|2.5": 0.19,
    "derrick jones|REB|Under|4.5~jamal murray|PTS|Over|23.5": 0.34,
    "derrick jones|REB|Under|4.5~brandin podziemski|PRA|Over|25.5": -0.07,
    "derrick jones|REB|Under|4.5~jamal murray|REB|Under|4.5": -0.31,
-   "derrick jones|REB|Under|4.5~kris dunn|PRA|Under|14.5": 0.08,
    "derrick jones|REB|Under|4.5~yaxel lendeborg|REB|Over|6.5": -0.05,
+   "derrick jones|REB|Under|4.5~kris dunn|PRA|Under|14.5": 0.08,
    "derrick jones|REB|Under|4.5~cameron johnson|PR|Under|17.5": -0.21,
    "derrick jones|REB|Under|4.5~jamal murray|RA|Over|10.5": 0.22,
    "derrick jones|REB|Under|4.5~cameron johnson|AST|Under|2.5": -0.12,
-   "derrick jones|REB|Under|4.5~jamal murray|PR|Over|27.5": 0.35,
    "derrick jones|REB|Under|4.5~cameron johnson|PA|Under|16.5": -0.1,
    "kris dunn|PTS|Under|6.5~christian braun|PR|Under|15.5": -0.08,
    "kris dunn|PTS|Under|6.5~jamal murray|3PM|Over|2.5": -0.17,
@@ -145660,8 +145528,8 @@
    "kris dunn|PTS|Under|6.5~cameron johnson|REB|Over|2.5": -0.18,
    "kris dunn|PTS|Under|6.5~yaxel lendeborg|AST|Over|4.5": -0.14,
    "kris dunn|PTS|Under|6.5~christian braun|PRA|Under|18.5": -0.08,
-   "kris dunn|PTS|Under|6.5~christian braun|3PM|Under|1.5": -0.06,
    "kris dunn|PTS|Under|6.5~jamal murray|PA|Over|30.5": -0.2,
+   "kris dunn|PTS|Under|6.5~christian braun|3PM|Under|1.5": -0.06,
    "kris dunn|PTS|Under|6.5~cameron johnson|3PM|Over|2.5": 0.29,
    "kris dunn|PTS|Under|6.5~christian braun|RA|Over|6.5": 0.16,
    "kris dunn|PTS|Under|6.5~cameron johnson|3PM|Under|2.5": -0.29,
@@ -145674,7 +145542,6 @@
    "kris dunn|PTS|Under|6.5~cameron johnson|PR|Under|17.5": -0.09,
    "kris dunn|PTS|Under|6.5~jamal murray|RA|Over|10.5": -0.16,
    "kris dunn|PTS|Under|6.5~cameron johnson|AST|Under|2.5": 0.26,
-   "kris dunn|PTS|Under|6.5~jamal murray|PR|Over|27.5": -0.19,
    "kris dunn|PTS|Under|6.5~cameron johnson|PA|Under|16.5": -0.12,
    "christian braun|PR|Under|15.5~jamal murray|3PM|Over|2.5": -0.17,
    "christian braun|PR|Under|15.5~yaxel lendeborg|RA|Over|11.5": 0.35,
@@ -145684,23 +145551,22 @@
    "christian braun|PR|Under|15.5~jamal murray|PA|Over|30.5": -0.25,
    "christian braun|PR|Under|15.5~cameron johnson|3PM|Over|2.5": -0.09,
    "christian braun|PR|Under|15.5~cameron johnson|3PM|Under|2.5": 0.09,
-   "christian braun|PR|Under|15.5~derrick jones|3PM|Under|1.5": 0.05,
    "christian braun|PR|Under|15.5~jamal murray|PTS|Over|23.5": -0.27,
+   "christian braun|PR|Under|15.5~derrick jones|3PM|Under|1.5": 0.05,
    "christian braun|PR|Under|15.5~stephen curry|3PM|Over|3.5": -0.2,
    "christian braun|PR|Under|15.5~gui santos|3PM|Under|1.5": 0.08,
    "christian braun|PR|Under|15.5~nikola jokic|AST|Over|8.5": -0.21,
    "christian braun|PR|Under|15.5~jamal murray|REB|Under|4.5": 0.15,
    "christian braun|PR|Under|15.5~brandin podziemski|AST|Under|4.5": 0.15,
-   "christian braun|PR|Under|15.5~kris dunn|PRA|Under|14.5": 0.14,
    "christian braun|PR|Under|15.5~yaxel lendeborg|REB|Over|6.5": 0.35,
+   "christian braun|PR|Under|15.5~kris dunn|PRA|Under|14.5": 0.14,
    "christian braun|PR|Under|15.5~cameron johnson|PR|Under|17.5": 0.31,
    "christian braun|PR|Under|15.5~cameron johnson|AST|Under|2.5": 0.35,
-   "christian braun|PR|Under|15.5~jamal murray|PR|Over|27.5": -0.3,
    "christian braun|PR|Under|15.5~cameron johnson|PA|Under|16.5": 0.32,
    "jamal murray|3PM|Over|2.5~yaxel lendeborg|RA|Over|11.5": -0.07,
    "jamal murray|3PM|Over|2.5~cameron johnson|RA|Over|5.5": 0.34,
-   "jamal murray|3PM|Over|2.5~christian braun|PTS|Under|11.5": -0.2,
    "jamal murray|3PM|Over|2.5~cameron johnson|REB|Over|2.5": 0.27,
+   "jamal murray|3PM|Over|2.5~christian braun|PTS|Under|11.5": -0.2,
    "jamal murray|3PM|Over|2.5~christian braun|PRA|Under|18.5": -0.17,
    "jamal murray|3PM|Over|2.5~nikola jokic|REB|Under|10.5": -0.21,
    "jamal murray|3PM|Over|2.5~christian braun|3PM|Under|1.5": -0.14,
@@ -145713,8 +145579,8 @@
    "jamal murray|3PM|Over|2.5~brandin podziemski|PTS|Over|11.5": 0.12,
    "jamal murray|3PM|Over|2.5~gui santos|3PM|Under|1.5": 0.08,
    "jamal murray|3PM|Over|2.5~nikola jokic|AST|Over|8.5": 0.26,
-   "jamal murray|3PM|Over|2.5~kris dunn|PRA|Under|14.5": -0.21,
    "jamal murray|3PM|Over|2.5~yaxel lendeborg|REB|Over|6.5": -0.07,
+   "jamal murray|3PM|Over|2.5~kris dunn|PRA|Under|14.5": -0.21,
    "jamal murray|3PM|Over|2.5~cameron johnson|PR|Under|17.5": -0.17,
    "jamal murray|3PM|Over|2.5~cameron johnson|AST|Under|2.5": -0.26,
    "jamal murray|3PM|Over|2.5~cameron johnson|PA|Under|16.5": -0.16,
@@ -145734,18 +145600,17 @@
    "christian braun|REB|Under|4.5~jamal murray|REB|Under|4.5": 0.1,
    "christian braun|REB|Under|4.5~brandin podziemski|AST|Under|4.5": -0.15,
    "christian braun|REB|Under|4.5~kris dunn|PRA|Under|14.5": -0.12,
-   "christian braun|REB|Under|4.5~jamal murray|PR|Over|27.5": -0.16,
    "christian braun|REB|Under|4.5~cameron johnson|PA|Under|16.5": 0.08,
    "yaxel lendeborg|RA|Over|11.5~cameron johnson|RA|Over|5.5": -0.1,
-   "yaxel lendeborg|RA|Over|11.5~christian braun|PTS|Under|11.5": 0.37,
    "yaxel lendeborg|RA|Over|11.5~cameron johnson|REB|Over|2.5": -0.26,
+   "yaxel lendeborg|RA|Over|11.5~christian braun|PTS|Under|11.5": 0.37,
    "yaxel lendeborg|RA|Over|11.5~christian braun|PRA|Under|18.5": 0.34,
    "yaxel lendeborg|RA|Over|11.5~nikola jokic|REB|Under|10.5": 0.16,
-   "yaxel lendeborg|RA|Over|11.5~christian braun|3PM|Under|1.5": 0.38,
    "yaxel lendeborg|RA|Over|11.5~jamal murray|PA|Over|30.5": -0.12,
+   "yaxel lendeborg|RA|Over|11.5~christian braun|3PM|Under|1.5": 0.38,
    "yaxel lendeborg|RA|Over|11.5~brandin podziemski|PTS|Over|15.5": 0.11,
-   "yaxel lendeborg|RA|Over|11.5~derrick jones|3PM|Under|1.5": 0.08,
    "yaxel lendeborg|RA|Over|11.5~jamal murray|PTS|Over|23.5": -0.16,
+   "yaxel lendeborg|RA|Over|11.5~derrick jones|3PM|Under|1.5": 0.08,
    "yaxel lendeborg|RA|Over|11.5~brandin podziemski|PRA|Over|25.5": 0.08,
    "yaxel lendeborg|RA|Over|11.5~stephen curry|3PM|Over|3.5": -0.08,
    "yaxel lendeborg|RA|Over|11.5~nikola jokic|3PM|Over|1.5": 0.13,
@@ -145759,16 +145624,15 @@
    "yaxel lendeborg|RA|Over|11.5~cameron johnson|PR|Under|17.5": 0.13,
    "yaxel lendeborg|RA|Over|11.5~christian braun|AST|Under|2.5": -0.08,
    "yaxel lendeborg|RA|Over|11.5~cameron johnson|AST|Under|2.5": -0.1,
-   "yaxel lendeborg|RA|Over|11.5~jamal murray|PR|Over|27.5": -0.19,
    "cameron johnson|RA|Over|5.5~christian braun|PTS|Under|11.5": -0.48,
    "cameron johnson|RA|Over|5.5~christian braun|PRA|Under|18.5": -0.38,
    "cameron johnson|RA|Over|5.5~nikola jokic|REB|Under|10.5": 0.2,
-   "cameron johnson|RA|Over|5.5~christian braun|3PM|Under|1.5": -0.45,
    "cameron johnson|RA|Over|5.5~jamal murray|PA|Over|30.5": 0.23,
+   "cameron johnson|RA|Over|5.5~christian braun|3PM|Under|1.5": -0.45,
    "cameron johnson|RA|Over|5.5~brandin podziemski|PTS|Over|15.5": 0.14,
    "cameron johnson|RA|Over|5.5~christian braun|RA|Over|6.5": -0.19,
-   "cameron johnson|RA|Over|5.5~derrick jones|3PM|Under|1.5": -0.16,
    "cameron johnson|RA|Over|5.5~jamal murray|PTS|Over|23.5": 0.23,
+   "cameron johnson|RA|Over|5.5~derrick jones|3PM|Under|1.5": -0.16,
    "cameron johnson|RA|Over|5.5~brandin podziemski|PRA|Over|25.5": 0.15,
    "cameron johnson|RA|Over|5.5~nikola jokic|3PM|Over|1.5": -0.27,
    "cameron johnson|RA|Over|5.5~nikola jokic|3PM|Over|0.5": -0.27,
@@ -145777,20 +145641,37 @@
    "cameron johnson|RA|Over|5.5~nikola jokic|AST|Over|8.5": 0.17,
    "cameron johnson|RA|Over|5.5~jamal murray|REB|Under|4.5": -0.14,
    "cameron johnson|RA|Over|5.5~brandin podziemski|AST|Under|4.5": -0.06,
-   "cameron johnson|RA|Over|5.5~kris dunn|PRA|Under|14.5": -0.38,
    "cameron johnson|RA|Over|5.5~yaxel lendeborg|REB|Over|6.5": -0.21,
+   "cameron johnson|RA|Over|5.5~kris dunn|PRA|Under|14.5": -0.38,
    "cameron johnson|RA|Over|5.5~jamal murray|RA|Over|10.5": 0.1,
    "cameron johnson|RA|Over|5.5~christian braun|AST|Under|2.5": 0.13,
-   "cameron johnson|RA|Over|5.5~jamal murray|PR|Over|27.5": 0.25,
-   "christian braun|PTS|Under|11.5~cameron johnson|REB|Over|2.5": -0.36,
+   "cameron johnson|REB|Over|2.5~christian braun|PTS|Under|11.5": -0.36,
+   "cameron johnson|REB|Over|2.5~yaxel lendeborg|AST|Over|4.5": -0.1,
+   "cameron johnson|REB|Over|2.5~christian braun|PRA|Under|18.5": -0.26,
+   "cameron johnson|REB|Over|2.5~nikola jokic|REB|Under|10.5": 0.25,
+   "cameron johnson|REB|Over|2.5~jamal murray|PA|Over|30.5": 0.18,
+   "cameron johnson|REB|Over|2.5~christian braun|3PM|Under|1.5": -0.39,
+   "cameron johnson|REB|Over|2.5~christian braun|RA|Over|6.5": -0.26,
+   "cameron johnson|REB|Over|2.5~jamal murray|PTS|Over|23.5": 0.16,
+   "cameron johnson|REB|Over|2.5~derrick jones|3PM|Under|1.5": -0.14,
+   "cameron johnson|REB|Over|2.5~stephen curry|3PM|Over|3.5": 0.16,
+   "cameron johnson|REB|Over|2.5~nikola jokic|3PM|Over|1.5": -0.21,
+   "cameron johnson|REB|Over|2.5~nikola jokic|3PM|Over|0.5": -0.21,
+   "cameron johnson|REB|Over|2.5~gui santos|3PM|Under|1.5": 0.3,
+   "cameron johnson|REB|Over|2.5~jamal murray|REB|Under|4.5": -0.3,
+   "cameron johnson|REB|Over|2.5~brandin podziemski|AST|Under|4.5": -0.08,
+   "cameron johnson|REB|Over|2.5~yaxel lendeborg|REB|Over|6.5": -0.35,
+   "cameron johnson|REB|Over|2.5~kris dunn|PRA|Under|14.5": -0.27,
+   "cameron johnson|REB|Over|2.5~jamal murray|RA|Over|10.5": 0.25,
+   "cameron johnson|REB|Over|2.5~christian braun|AST|Under|2.5": 0.18,
    "christian braun|PTS|Under|11.5~yaxel lendeborg|AST|Over|4.5": 0.21,
    "christian braun|PTS|Under|11.5~nikola jokic|REB|Under|10.5": -0.06,
    "christian braun|PTS|Under|11.5~jamal murray|PA|Over|30.5": -0.23,
    "christian braun|PTS|Under|11.5~cameron johnson|3PM|Over|2.5": -0.09,
    "christian braun|PTS|Under|11.5~brandin podziemski|PTS|Over|15.5": 0.07,
    "christian braun|PTS|Under|11.5~cameron johnson|3PM|Under|2.5": 0.09,
-   "christian braun|PTS|Under|11.5~derrick jones|3PM|Under|1.5": 0.07,
    "christian braun|PTS|Under|11.5~jamal murray|PTS|Over|23.5": -0.25,
+   "christian braun|PTS|Under|11.5~derrick jones|3PM|Under|1.5": 0.07,
    "christian braun|PTS|Under|11.5~stephen curry|3PM|Over|3.5": -0.23,
    "christian braun|PTS|Under|11.5~nikola jokic|3PM|Over|1.5": 0.11,
    "christian braun|PTS|Under|11.5~nikola jokic|3PM|Over|0.5": 0.11,
@@ -145798,41 +145679,21 @@
    "christian braun|PTS|Under|11.5~nikola jokic|AST|Over|8.5": -0.2,
    "christian braun|PTS|Under|11.5~jamal murray|REB|Under|4.5": 0.13,
    "christian braun|PTS|Under|11.5~brandin podziemski|AST|Under|4.5": 0.2,
-   "christian braun|PTS|Under|11.5~kris dunn|PRA|Under|14.5": 0.18,
    "christian braun|PTS|Under|11.5~yaxel lendeborg|REB|Over|6.5": 0.39,
+   "christian braun|PTS|Under|11.5~kris dunn|PRA|Under|14.5": 0.18,
    "christian braun|PTS|Under|11.5~cameron johnson|PR|Under|17.5": 0.33,
    "christian braun|PTS|Under|11.5~cameron johnson|AST|Under|2.5": 0.39,
-   "christian braun|PTS|Under|11.5~jamal murray|PR|Over|27.5": -0.27,
    "christian braun|PTS|Under|11.5~cameron johnson|PA|Under|16.5": 0.32,
-   "cameron johnson|REB|Over|2.5~yaxel lendeborg|AST|Over|4.5": -0.1,
-   "cameron johnson|REB|Over|2.5~christian braun|PRA|Under|18.5": -0.26,
-   "cameron johnson|REB|Over|2.5~nikola jokic|REB|Under|10.5": 0.25,
-   "cameron johnson|REB|Over|2.5~christian braun|3PM|Under|1.5": -0.39,
-   "cameron johnson|REB|Over|2.5~jamal murray|PA|Over|30.5": 0.18,
-   "cameron johnson|REB|Over|2.5~christian braun|RA|Over|6.5": -0.26,
-   "cameron johnson|REB|Over|2.5~derrick jones|3PM|Under|1.5": -0.14,
-   "cameron johnson|REB|Over|2.5~jamal murray|PTS|Over|23.5": 0.16,
-   "cameron johnson|REB|Over|2.5~stephen curry|3PM|Over|3.5": 0.16,
-   "cameron johnson|REB|Over|2.5~nikola jokic|3PM|Over|1.5": -0.21,
-   "cameron johnson|REB|Over|2.5~nikola jokic|3PM|Over|0.5": -0.21,
-   "cameron johnson|REB|Over|2.5~gui santos|3PM|Under|1.5": 0.3,
-   "cameron johnson|REB|Over|2.5~jamal murray|REB|Under|4.5": -0.3,
-   "cameron johnson|REB|Over|2.5~brandin podziemski|AST|Under|4.5": -0.08,
-   "cameron johnson|REB|Over|2.5~kris dunn|PRA|Under|14.5": -0.27,
-   "cameron johnson|REB|Over|2.5~yaxel lendeborg|REB|Over|6.5": -0.35,
-   "cameron johnson|REB|Over|2.5~jamal murray|RA|Over|10.5": 0.25,
-   "cameron johnson|REB|Over|2.5~christian braun|AST|Under|2.5": 0.18,
-   "cameron johnson|REB|Over|2.5~jamal murray|PR|Over|27.5": 0.21,
    "yaxel lendeborg|AST|Over|4.5~christian braun|PRA|Under|18.5": 0.23,
    "yaxel lendeborg|AST|Over|4.5~nikola jokic|REB|Under|10.5": 0.3,
-   "yaxel lendeborg|AST|Over|4.5~christian braun|3PM|Under|1.5": 0.27,
    "yaxel lendeborg|AST|Over|4.5~jamal murray|PA|Over|30.5": -0.09,
+   "yaxel lendeborg|AST|Over|4.5~christian braun|3PM|Under|1.5": 0.27,
    "yaxel lendeborg|AST|Over|4.5~cameron johnson|3PM|Over|2.5": -0.11,
    "yaxel lendeborg|AST|Over|4.5~brandin podziemski|PTS|Over|15.5": 0.26,
    "yaxel lendeborg|AST|Over|4.5~christian braun|RA|Over|6.5": -0.09,
    "yaxel lendeborg|AST|Over|4.5~cameron johnson|3PM|Under|2.5": 0.11,
-   "yaxel lendeborg|AST|Over|4.5~derrick jones|3PM|Under|1.5": 0.23,
    "yaxel lendeborg|AST|Over|4.5~jamal murray|PTS|Over|23.5": -0.1,
+   "yaxel lendeborg|AST|Over|4.5~derrick jones|3PM|Under|1.5": 0.23,
    "yaxel lendeborg|AST|Over|4.5~brandin podziemski|PRA|Over|25.5": 0.26,
    "yaxel lendeborg|AST|Over|4.5~stephen curry|3PM|Over|3.5": -0.08,
    "yaxel lendeborg|AST|Over|4.5~nikola jokic|3PM|Over|1.5": 0.14,
@@ -145844,7 +145705,6 @@
    "yaxel lendeborg|AST|Over|4.5~kris dunn|PRA|Under|14.5": 0.07,
    "yaxel lendeborg|AST|Over|4.5~cameron johnson|PR|Under|17.5": 0.23,
    "yaxel lendeborg|AST|Over|4.5~cameron johnson|AST|Under|2.5": -0.14,
-   "yaxel lendeborg|AST|Over|4.5~jamal murray|PR|Over|27.5": -0.1,
    "yaxel lendeborg|AST|Over|4.5~cameron johnson|PA|Under|16.5": 0.12,
    "christian braun|PRA|Under|18.5~jamal murray|PA|Over|30.5": -0.26,
    "christian braun|PRA|Under|18.5~cameron johnson|3PM|Over|2.5": -0.13,
@@ -145857,48 +145717,30 @@
    "christian braun|PRA|Under|18.5~nikola jokic|AST|Over|8.5": -0.18,
    "christian braun|PRA|Under|18.5~jamal murray|REB|Under|4.5": 0.1,
    "christian braun|PRA|Under|18.5~brandin podziemski|AST|Under|4.5": 0.16,
-   "christian braun|PRA|Under|18.5~kris dunn|PRA|Under|14.5": 0.1,
    "christian braun|PRA|Under|18.5~yaxel lendeborg|REB|Over|6.5": 0.33,
+   "christian braun|PRA|Under|18.5~kris dunn|PRA|Under|14.5": 0.1,
    "christian braun|PRA|Under|18.5~cameron johnson|PR|Under|17.5": 0.33,
    "christian braun|PRA|Under|18.5~cameron johnson|AST|Under|2.5": 0.34,
-   "christian braun|PRA|Under|18.5~jamal murray|PR|Over|27.5": -0.3,
    "christian braun|PRA|Under|18.5~cameron johnson|PA|Under|16.5": 0.34,
-   "nikola jokic|REB|Under|10.5~christian braun|3PM|Under|1.5": -0.11,
    "nikola jokic|REB|Under|10.5~jamal murray|PA|Over|30.5": -0.25,
+   "nikola jokic|REB|Under|10.5~christian braun|3PM|Under|1.5": -0.11,
    "nikola jokic|REB|Under|10.5~cameron johnson|3PM|Over|2.5": -0.09,
    "nikola jokic|REB|Under|10.5~brandin podziemski|PTS|Over|15.5": 0.19,
    "nikola jokic|REB|Under|10.5~christian braun|RA|Over|6.5": -0.1,
    "nikola jokic|REB|Under|10.5~cameron johnson|3PM|Under|2.5": 0.09,
-   "nikola jokic|REB|Under|10.5~derrick jones|3PM|Under|1.5": 0.22,
    "nikola jokic|REB|Under|10.5~jamal murray|PTS|Over|23.5": -0.27,
+   "nikola jokic|REB|Under|10.5~derrick jones|3PM|Under|1.5": 0.22,
    "nikola jokic|REB|Under|10.5~brandin podziemski|PRA|Over|25.5": 0.25,
    "nikola jokic|REB|Under|10.5~stephen curry|3PM|Over|3.5": 0.07,
    "nikola jokic|REB|Under|10.5~brandin podziemski|PTS|Over|11.5": 0.19,
    "nikola jokic|REB|Under|10.5~jamal murray|REB|Under|4.5": -0.22,
    "nikola jokic|REB|Under|10.5~brandin podziemski|AST|Under|4.5": -0.23,
-   "nikola jokic|REB|Under|10.5~kris dunn|PRA|Under|14.5": 0.06,
    "nikola jokic|REB|Under|10.5~yaxel lendeborg|REB|Over|6.5": -0.06,
+   "nikola jokic|REB|Under|10.5~kris dunn|PRA|Under|14.5": 0.06,
    "nikola jokic|REB|Under|10.5~jamal murray|RA|Over|10.5": 0.17,
    "nikola jokic|REB|Under|10.5~christian braun|AST|Under|2.5": 0.08,
    "nikola jokic|REB|Under|10.5~cameron johnson|AST|Under|2.5": -0.07,
-   "nikola jokic|REB|Under|10.5~jamal murray|PR|Over|27.5": -0.22,
-   "christian braun|3PM|Under|1.5~jamal murray|PA|Over|30.5": -0.12,
-   "christian braun|3PM|Under|1.5~cameron johnson|3PM|Over|2.5": -0.12,
-   "christian braun|3PM|Under|1.5~cameron johnson|3PM|Under|2.5": 0.12,
-   "christian braun|3PM|Under|1.5~derrick jones|3PM|Under|1.5": 0.08,
-   "christian braun|3PM|Under|1.5~jamal murray|PTS|Over|23.5": -0.13,
-   "christian braun|3PM|Under|1.5~brandin podziemski|PRA|Over|25.5": -0.1,
-   "christian braun|3PM|Under|1.5~stephen curry|3PM|Over|3.5": -0.23,
-   "christian braun|3PM|Under|1.5~nikola jokic|3PM|Over|1.5": 0.3,
-   "christian braun|3PM|Under|1.5~nikola jokic|3PM|Over|0.5": 0.3,
-   "christian braun|3PM|Under|1.5~jamal murray|REB|Under|4.5": 0.11,
-   "christian braun|3PM|Under|1.5~brandin podziemski|AST|Under|4.5": 0.26,
-   "christian braun|3PM|Under|1.5~kris dunn|PRA|Under|14.5": 0.12,
-   "christian braun|3PM|Under|1.5~yaxel lendeborg|REB|Over|6.5": 0.35,
-   "christian braun|3PM|Under|1.5~cameron johnson|PR|Under|17.5": 0.33,
-   "christian braun|3PM|Under|1.5~cameron johnson|AST|Under|2.5": 0.32,
-   "christian braun|3PM|Under|1.5~jamal murray|PR|Over|27.5": -0.15,
-   "christian braun|3PM|Under|1.5~cameron johnson|PA|Under|16.5": 0.3,
+   "jamal murray|PA|Over|30.5~christian braun|3PM|Under|1.5": -0.12,
    "jamal murray|PA|Over|30.5~cameron johnson|3PM|Over|2.5": 0.13,
    "jamal murray|PA|Over|30.5~brandin podziemski|PTS|Over|15.5": 0.19,
    "jamal murray|PA|Over|30.5~christian braun|RA|Over|6.5": 0.15,
@@ -145910,16 +145752,31 @@
    "jamal murray|PA|Over|30.5~brandin podziemski|PTS|Over|11.5": 0.19,
    "jamal murray|PA|Over|30.5~nikola jokic|AST|Over|8.5": 0.25,
    "jamal murray|PA|Over|30.5~brandin podziemski|AST|Under|4.5": 0.13,
-   "jamal murray|PA|Over|30.5~kris dunn|PRA|Under|14.5": -0.19,
    "jamal murray|PA|Over|30.5~yaxel lendeborg|REB|Over|6.5": -0.1,
+   "jamal murray|PA|Over|30.5~kris dunn|PRA|Under|14.5": -0.19,
    "jamal murray|PA|Over|30.5~cameron johnson|PR|Under|17.5": -0.17,
    "jamal murray|PA|Over|30.5~christian braun|AST|Under|2.5": -0.08,
    "jamal murray|PA|Over|30.5~cameron johnson|AST|Under|2.5": -0.18,
    "jamal murray|PA|Over|30.5~cameron johnson|PA|Under|16.5": -0.16,
+   "christian braun|3PM|Under|1.5~cameron johnson|3PM|Over|2.5": -0.12,
+   "christian braun|3PM|Under|1.5~cameron johnson|3PM|Under|2.5": 0.12,
+   "christian braun|3PM|Under|1.5~jamal murray|PTS|Over|23.5": -0.13,
+   "christian braun|3PM|Under|1.5~derrick jones|3PM|Under|1.5": 0.08,
+   "christian braun|3PM|Under|1.5~brandin podziemski|PRA|Over|25.5": -0.1,
+   "christian braun|3PM|Under|1.5~stephen curry|3PM|Over|3.5": -0.23,
+   "christian braun|3PM|Under|1.5~nikola jokic|3PM|Over|1.5": 0.3,
+   "christian braun|3PM|Under|1.5~nikola jokic|3PM|Over|0.5": 0.3,
+   "christian braun|3PM|Under|1.5~jamal murray|REB|Under|4.5": 0.11,
+   "christian braun|3PM|Under|1.5~brandin podziemski|AST|Under|4.5": 0.26,
+   "christian braun|3PM|Under|1.5~yaxel lendeborg|REB|Over|6.5": 0.35,
+   "christian braun|3PM|Under|1.5~kris dunn|PRA|Under|14.5": 0.12,
+   "christian braun|3PM|Under|1.5~cameron johnson|PR|Under|17.5": 0.33,
+   "christian braun|3PM|Under|1.5~cameron johnson|AST|Under|2.5": 0.32,
+   "christian braun|3PM|Under|1.5~cameron johnson|PA|Under|16.5": 0.3,
    "cameron johnson|3PM|Over|2.5~brandin podziemski|PTS|Over|15.5": 0.23,
    "cameron johnson|3PM|Over|2.5~christian braun|RA|Over|6.5": 0.18,
-   "cameron johnson|3PM|Over|2.5~derrick jones|3PM|Under|1.5": -0.22,
    "cameron johnson|3PM|Over|2.5~jamal murray|PTS|Over|23.5": 0.09,
+   "cameron johnson|3PM|Over|2.5~derrick jones|3PM|Under|1.5": -0.22,
    "cameron johnson|3PM|Over|2.5~brandin podziemski|PRA|Over|25.5": 0.31,
    "cameron johnson|3PM|Over|2.5~stephen curry|3PM|Over|3.5": -0.21,
    "cameron johnson|3PM|Over|2.5~nikola jokic|3PM|Over|1.5": -0.36,
@@ -145929,21 +145786,20 @@
    "cameron johnson|3PM|Over|2.5~nikola jokic|AST|Over|8.5": 0.11,
    "cameron johnson|3PM|Over|2.5~jamal murray|REB|Under|4.5": 0.22,
    "cameron johnson|3PM|Over|2.5~brandin podziemski|AST|Under|4.5": -0.11,
-   "cameron johnson|3PM|Over|2.5~kris dunn|PRA|Under|14.5": 0.27,
    "cameron johnson|3PM|Over|2.5~yaxel lendeborg|REB|Over|6.5": 0.17,
+   "cameron johnson|3PM|Over|2.5~kris dunn|PRA|Under|14.5": 0.27,
    "cameron johnson|3PM|Over|2.5~christian braun|AST|Under|2.5": -0.28,
    "brandin podziemski|PTS|Over|15.5~cameron johnson|3PM|Under|2.5": -0.23,
-   "brandin podziemski|PTS|Over|15.5~derrick jones|3PM|Under|1.5": 0.32,
    "brandin podziemski|PTS|Over|15.5~jamal murray|PTS|Over|23.5": 0.18,
+   "brandin podziemski|PTS|Over|15.5~derrick jones|3PM|Under|1.5": 0.32,
    "brandin podziemski|PTS|Over|15.5~stephen curry|3PM|Over|3.5": -0.28,
    "brandin podziemski|PTS|Over|15.5~nikola jokic|3PM|Over|1.5": -0.1,
    "brandin podziemski|PTS|Over|15.5~nikola jokic|3PM|Over|0.5": -0.1,
    "brandin podziemski|PTS|Over|15.5~gui santos|3PM|Under|1.5": -0.19,
    "brandin podziemski|PTS|Over|15.5~nikola jokic|AST|Over|8.5": -0.15,
-   "brandin podziemski|PTS|Over|15.5~kris dunn|PRA|Under|14.5": 0.08,
    "brandin podziemski|PTS|Over|15.5~yaxel lendeborg|REB|Over|6.5": -0.07,
+   "brandin podziemski|PTS|Over|15.5~kris dunn|PRA|Under|14.5": 0.08,
    "brandin podziemski|PTS|Over|15.5~cameron johnson|AST|Under|2.5": -0.19,
-   "brandin podziemski|PTS|Over|15.5~jamal murray|PR|Over|27.5": 0.16,
    "brandin podziemski|PTS|Over|15.5~cameron johnson|PA|Under|16.5": -0.09,
    "christian braun|RA|Over|6.5~cameron johnson|3PM|Under|2.5": -0.18,
    "christian braun|RA|Over|6.5~jamal murray|PTS|Over|23.5": 0.17,
@@ -145953,14 +145809,13 @@
    "christian braun|RA|Over|6.5~gui santos|3PM|Under|1.5": -0.24,
    "christian braun|RA|Over|6.5~jamal murray|REB|Under|4.5": 0.05,
    "christian braun|RA|Over|6.5~brandin podziemski|AST|Under|4.5": 0.09,
-   "christian braun|RA|Over|6.5~kris dunn|PRA|Under|14.5": 0.25,
    "christian braun|RA|Over|6.5~yaxel lendeborg|REB|Over|6.5": 0.09,
+   "christian braun|RA|Over|6.5~kris dunn|PRA|Under|14.5": 0.25,
    "christian braun|RA|Over|6.5~cameron johnson|PR|Under|17.5": -0.09,
    "christian braun|RA|Over|6.5~jamal murray|RA|Over|10.5": -0.08,
-   "christian braun|RA|Over|6.5~jamal murray|PR|Over|27.5": 0.16,
    "christian braun|RA|Over|6.5~cameron johnson|PA|Under|16.5": -0.16,
-   "cameron johnson|3PM|Under|2.5~derrick jones|3PM|Under|1.5": 0.22,
    "cameron johnson|3PM|Under|2.5~jamal murray|PTS|Over|23.5": -0.09,
+   "cameron johnson|3PM|Under|2.5~derrick jones|3PM|Under|1.5": 0.22,
    "cameron johnson|3PM|Under|2.5~brandin podziemski|PRA|Over|25.5": -0.31,
    "cameron johnson|3PM|Under|2.5~stephen curry|3PM|Over|3.5": 0.21,
    "cameron johnson|3PM|Under|2.5~nikola jokic|3PM|Over|1.5": 0.36,
@@ -145970,10 +145825,22 @@
    "cameron johnson|3PM|Under|2.5~nikola jokic|AST|Over|8.5": -0.11,
    "cameron johnson|3PM|Under|2.5~jamal murray|REB|Under|4.5": -0.22,
    "cameron johnson|3PM|Under|2.5~brandin podziemski|AST|Under|4.5": 0.11,
-   "cameron johnson|3PM|Under|2.5~kris dunn|PRA|Under|14.5": -0.27,
    "cameron johnson|3PM|Under|2.5~yaxel lendeborg|REB|Over|6.5": -0.17,
+   "cameron johnson|3PM|Under|2.5~kris dunn|PRA|Under|14.5": -0.27,
    "cameron johnson|3PM|Under|2.5~christian braun|AST|Under|2.5": 0.28,
-   "derrick jones|3PM|Under|1.5~jamal murray|PTS|Over|23.5": -0.23,
+   "jamal murray|PTS|Over|23.5~derrick jones|3PM|Under|1.5": -0.23,
+   "jamal murray|PTS|Over|23.5~brandin podziemski|PRA|Over|25.5": 0.1,
+   "jamal murray|PTS|Over|23.5~nikola jokic|3PM|Over|1.5": 0.09,
+   "jamal murray|PTS|Over|23.5~nikola jokic|3PM|Over|0.5": 0.09,
+   "jamal murray|PTS|Over|23.5~brandin podziemski|PTS|Over|11.5": 0.18,
+   "jamal murray|PTS|Over|23.5~nikola jokic|AST|Over|8.5": 0.25,
+   "jamal murray|PTS|Over|23.5~brandin podziemski|AST|Under|4.5": 0.11,
+   "jamal murray|PTS|Over|23.5~yaxel lendeborg|REB|Over|6.5": -0.17,
+   "jamal murray|PTS|Over|23.5~kris dunn|PRA|Under|14.5": -0.21,
+   "jamal murray|PTS|Over|23.5~cameron johnson|PR|Under|17.5": -0.12,
+   "jamal murray|PTS|Over|23.5~christian braun|AST|Under|2.5": -0.07,
+   "jamal murray|PTS|Over|23.5~cameron johnson|AST|Under|2.5": -0.2,
+   "jamal murray|PTS|Over|23.5~cameron johnson|PA|Under|16.5": -0.12,
    "derrick jones|3PM|Under|1.5~brandin podziemski|PRA|Over|25.5": 0.33,
    "derrick jones|3PM|Under|1.5~nikola jokic|3PM|Over|1.5": 0.34,
    "derrick jones|3PM|Under|1.5~nikola jokic|3PM|Over|0.5": 0.34,
@@ -145981,36 +145848,22 @@
    "derrick jones|3PM|Under|1.5~gui santos|3PM|Under|1.5": -0.16,
    "derrick jones|3PM|Under|1.5~nikola jokic|AST|Over|8.5": -0.08,
    "derrick jones|3PM|Under|1.5~brandin podziemski|AST|Under|4.5": -0.18,
-   "derrick jones|3PM|Under|1.5~kris dunn|PRA|Under|14.5": -0.09,
    "derrick jones|3PM|Under|1.5~yaxel lendeborg|REB|Over|6.5": -0.07,
+   "derrick jones|3PM|Under|1.5~kris dunn|PRA|Under|14.5": -0.09,
    "derrick jones|3PM|Under|1.5~cameron johnson|PR|Under|17.5": 0.2,
    "derrick jones|3PM|Under|1.5~cameron johnson|AST|Under|2.5": 0.12,
-   "derrick jones|3PM|Under|1.5~jamal murray|PR|Over|27.5": -0.21,
    "derrick jones|3PM|Under|1.5~cameron johnson|PA|Under|16.5": 0.21,
-   "jamal murray|PTS|Over|23.5~brandin podziemski|PRA|Over|25.5": 0.1,
-   "jamal murray|PTS|Over|23.5~nikola jokic|3PM|Over|1.5": 0.09,
-   "jamal murray|PTS|Over|23.5~nikola jokic|3PM|Over|0.5": 0.09,
-   "jamal murray|PTS|Over|23.5~brandin podziemski|PTS|Over|11.5": 0.18,
-   "jamal murray|PTS|Over|23.5~nikola jokic|AST|Over|8.5": 0.25,
-   "jamal murray|PTS|Over|23.5~brandin podziemski|AST|Under|4.5": 0.11,
-   "jamal murray|PTS|Over|23.5~kris dunn|PRA|Under|14.5": -0.21,
-   "jamal murray|PTS|Over|23.5~yaxel lendeborg|REB|Over|6.5": -0.17,
-   "jamal murray|PTS|Over|23.5~cameron johnson|PR|Under|17.5": -0.12,
-   "jamal murray|PTS|Over|23.5~christian braun|AST|Under|2.5": -0.07,
-   "jamal murray|PTS|Over|23.5~cameron johnson|AST|Under|2.5": -0.2,
-   "jamal murray|PTS|Over|23.5~cameron johnson|PA|Under|16.5": -0.12,
    "brandin podziemski|PRA|Over|25.5~stephen curry|3PM|Over|3.5": -0.23,
    "brandin podziemski|PRA|Over|25.5~nikola jokic|3PM|Over|1.5": -0.2,
    "brandin podziemski|PRA|Over|25.5~nikola jokic|3PM|Over|0.5": -0.2,
    "brandin podziemski|PRA|Over|25.5~gui santos|3PM|Under|1.5": -0.27,
    "brandin podziemski|PRA|Over|25.5~nikola jokic|AST|Over|8.5": -0.07,
-   "brandin podziemski|PRA|Over|25.5~kris dunn|PRA|Under|14.5": 0.08,
    "brandin podziemski|PRA|Over|25.5~yaxel lendeborg|REB|Over|6.5": -0.13,
+   "brandin podziemski|PRA|Over|25.5~kris dunn|PRA|Under|14.5": 0.08,
    "brandin podziemski|PRA|Over|25.5~cameron johnson|PR|Under|17.5": -0.14,
    "brandin podziemski|PRA|Over|25.5~jamal murray|RA|Over|10.5": 0.09,
    "brandin podziemski|PRA|Over|25.5~christian braun|AST|Under|2.5": 0.05,
    "brandin podziemski|PRA|Over|25.5~cameron johnson|AST|Under|2.5": -0.2,
-   "brandin podziemski|PRA|Over|25.5~jamal murray|PR|Over|27.5": 0.09,
    "brandin podziemski|PRA|Over|25.5~cameron johnson|PA|Under|16.5": -0.19,
    "stephen curry|3PM|Over|3.5~brandin podziemski|PTS|Over|11.5": -0.28,
    "stephen curry|3PM|Over|3.5~gui santos|3PM|Under|1.5": -0.13,
@@ -146018,7 +145871,6 @@
    "stephen curry|3PM|Over|3.5~cameron johnson|PR|Under|17.5": 0.13,
    "stephen curry|3PM|Over|3.5~christian braun|AST|Under|2.5": 0.14,
    "stephen curry|3PM|Over|3.5~cameron johnson|AST|Under|2.5": 0.14,
-   "stephen curry|3PM|Over|3.5~jamal murray|PR|Over|27.5": 0.05,
    "stephen curry|3PM|Over|3.5~cameron johnson|PA|Under|16.5": 0.26,
    "nikola jokic|3PM|Over|1.5~brandin podziemski|PTS|Over|11.5": -0.1,
    "nikola jokic|3PM|Over|1.5~gui santos|3PM|Under|1.5": -0.13,
@@ -146027,7 +145879,6 @@
    "nikola jokic|3PM|Over|1.5~cameron johnson|PR|Under|17.5": 0.19,
    "nikola jokic|3PM|Over|1.5~christian braun|AST|Under|2.5": -0.08,
    "nikola jokic|3PM|Over|1.5~cameron johnson|AST|Under|2.5": 0.21,
-   "nikola jokic|3PM|Over|1.5~jamal murray|PR|Over|27.5": 0.08,
    "nikola jokic|3PM|Over|1.5~cameron johnson|PA|Under|16.5": 0.18,
    "nikola jokic|3PM|Over|0.5~brandin podziemski|PTS|Over|11.5": -0.1,
    "nikola jokic|3PM|Over|0.5~gui santos|3PM|Under|1.5": -0.13,
@@ -146036,19 +145887,17 @@
    "nikola jokic|3PM|Over|0.5~cameron johnson|PR|Under|17.5": 0.19,
    "nikola jokic|3PM|Over|0.5~christian braun|AST|Under|2.5": -0.08,
    "nikola jokic|3PM|Over|0.5~cameron johnson|AST|Under|2.5": 0.21,
-   "nikola jokic|3PM|Over|0.5~jamal murray|PR|Over|27.5": 0.08,
    "nikola jokic|3PM|Over|0.5~cameron johnson|PA|Under|16.5": 0.18,
    "brandin podziemski|PTS|Over|11.5~gui santos|3PM|Under|1.5": -0.19,
    "brandin podziemski|PTS|Over|11.5~nikola jokic|AST|Over|8.5": -0.15,
-   "brandin podziemski|PTS|Over|11.5~kris dunn|PRA|Under|14.5": 0.08,
    "brandin podziemski|PTS|Over|11.5~yaxel lendeborg|REB|Over|6.5": -0.07,
+   "brandin podziemski|PTS|Over|11.5~kris dunn|PRA|Under|14.5": 0.08,
    "brandin podziemski|PTS|Over|11.5~cameron johnson|AST|Under|2.5": -0.19,
-   "brandin podziemski|PTS|Over|11.5~jamal murray|PR|Over|27.5": 0.16,
    "brandin podziemski|PTS|Over|11.5~cameron johnson|PA|Under|16.5": -0.09,
    "gui santos|3PM|Under|1.5~jamal murray|REB|Under|4.5": -0.22,
    "gui santos|3PM|Under|1.5~brandin podziemski|AST|Under|4.5": 0.26,
-   "gui santos|3PM|Under|1.5~kris dunn|PRA|Under|14.5": -0.23,
    "gui santos|3PM|Under|1.5~yaxel lendeborg|REB|Over|6.5": -0.06,
+   "gui santos|3PM|Under|1.5~kris dunn|PRA|Under|14.5": -0.23,
    "gui santos|3PM|Under|1.5~cameron johnson|PR|Under|17.5": -0.09,
    "gui santos|3PM|Under|1.5~christian braun|AST|Under|2.5": 0.21,
    "gui santos|3PM|Under|1.5~cameron johnson|AST|Under|2.5": -0.09,
@@ -146056,35 +145905,28 @@
    "nikola jokic|AST|Over|8.5~kris dunn|PRA|Under|14.5": -0.1,
    "nikola jokic|AST|Over|8.5~christian braun|AST|Under|2.5": 0.16,
    "nikola jokic|AST|Over|8.5~cameron johnson|AST|Under|2.5": -0.24,
-   "nikola jokic|AST|Over|8.5~jamal murray|PR|Over|27.5": 0.24,
    "nikola jokic|AST|Over|8.5~cameron johnson|PA|Under|16.5": -0.11,
    "jamal murray|REB|Under|4.5~brandin podziemski|AST|Under|4.5": -0.16,
-   "jamal murray|REB|Under|4.5~kris dunn|PRA|Under|14.5": 0.25,
    "jamal murray|REB|Under|4.5~yaxel lendeborg|REB|Over|6.5": 0.24,
+   "jamal murray|REB|Under|4.5~kris dunn|PRA|Under|14.5": 0.25,
    "jamal murray|REB|Under|4.5~christian braun|AST|Under|2.5": -0.3,
    "jamal murray|REB|Under|4.5~cameron johnson|AST|Under|2.5": -0.07,
    "jamal murray|REB|Under|4.5~cameron johnson|PA|Under|16.5": -0.12,
    "brandin podziemski|AST|Under|4.5~yaxel lendeborg|REB|Over|6.5": 0.23,
    "brandin podziemski|AST|Under|4.5~jamal murray|RA|Over|10.5": 0.16,
    "brandin podziemski|AST|Under|4.5~christian braun|AST|Under|2.5": 0.1,
-   "brandin podziemski|AST|Under|4.5~jamal murray|PR|Over|27.5": 0.13,
-   "kris dunn|PRA|Under|14.5~yaxel lendeborg|REB|Over|6.5": 0.08,
+   "yaxel lendeborg|REB|Over|6.5~kris dunn|PRA|Under|14.5": 0.08,
+   "yaxel lendeborg|REB|Over|6.5~jamal murray|RA|Over|10.5": 0.07,
+   "yaxel lendeborg|REB|Over|6.5~christian braun|AST|Under|2.5": -0.17,
+   "yaxel lendeborg|REB|Over|6.5~cameron johnson|PA|Under|16.5": -0.2,
    "kris dunn|PRA|Under|14.5~jamal murray|RA|Over|10.5": -0.07,
    "kris dunn|PRA|Under|14.5~christian braun|AST|Under|2.5": -0.32,
    "kris dunn|PRA|Under|14.5~cameron johnson|AST|Under|2.5": 0.39,
-   "kris dunn|PRA|Under|14.5~jamal murray|PR|Over|27.5": -0.23,
-   "yaxel lendeborg|REB|Over|6.5~jamal murray|RA|Over|10.5": 0.07,
-   "yaxel lendeborg|REB|Over|6.5~christian braun|AST|Under|2.5": -0.17,
-   "yaxel lendeborg|REB|Over|6.5~jamal murray|PR|Over|27.5": -0.21,
-   "yaxel lendeborg|REB|Over|6.5~cameron johnson|PA|Under|16.5": -0.2,
    "cameron johnson|PR|Under|17.5~jamal murray|RA|Over|10.5": -0.16,
    "cameron johnson|PR|Under|17.5~christian braun|AST|Under|2.5": 0.11,
-   "cameron johnson|PR|Under|17.5~jamal murray|PR|Over|27.5": -0.11,
    "jamal murray|RA|Over|10.5~christian braun|AST|Under|2.5": 0.13,
    "jamal murray|RA|Over|10.5~cameron johnson|AST|Under|2.5": 0.09,
-   "christian braun|AST|Under|2.5~cameron johnson|PA|Under|16.5": 0.16,
-   "cameron johnson|AST|Under|2.5~jamal murray|PR|Over|27.5": -0.18,
-   "jamal murray|PR|Over|27.5~cameron johnson|PA|Under|16.5": -0.1
+   "christian braun|AST|Under|2.5~cameron johnson|PA|Under|16.5": 0.16
   },
   "suggested": [],
   "tracked": {
@@ -162331,11 +162173,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 10785,
+     "bets": 10783,
      "won": 5171,
      "lost": 5457,
      "push": 99,
-     "pending": 58,
+     "pending": 56,
      "units": -1013.16
     },
     "Alt Ladder": {
@@ -162373,11 +162215,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 4760,
+     "bets": 4758,
      "won": 2272,
      "lost": 2413,
      "push": 17,
-     "pending": 58,
+     "pending": 56,
      "units": -454.18
     },
     "Alt Ladder": {
@@ -162452,14 +162294,14 @@
     "edge": 2.7,
     "edge_pct": null,
     "best": null,
-    "confidence": 76.4,
-    "win_chance": 76.4,
+    "confidence": 76.3,
+    "win_chance": 76.3,
     "result": null,
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Alt line 10+ PTS at -235: 76.4% to hit (the market's main line across 9 books implies 76.4%, half trusted) | Confidence 76.4%: the market's fair chance is 76.4% (every book's price, cut removed, sharper books counted more). At -235 that's +8.9% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 10+ in 12 of his last 15 games | We project 12.2 PTS (DraftKings main line 12.5)",
-    "picked_at": "2026-12-25 08:30 PM ET",
+    "why": "Alt line 10+ PTS at -235: 76.3% to hit (the market's main line across 9 books implies 76.4%, half trusted) | Confidence 76.3%: the market's fair chance is 76.4% (every book's price, cut removed, sharper books counted more), -0.1 points from what 12,901 graded bets have taught it. At -235 that's +8.8% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 10+ in 12 of his last 15 games | We project 12.2 PTS (DraftKings main line 12.5)",
+    "picked_at": "2026-12-25 09:30 PM ET",
     "graded_at": null,
     "clv": {
      "line": 4.0,
@@ -165942,9 +165784,9 @@
     "dir": "Over",
     "line": 27.5,
     "price": -110,
-    "model": 31.4,
-    "edge": 3.9,
-    "confidence": 55.8,
+    "model": 30.3,
+    "edge": 2.8,
+    "confidence": 48.6,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.4861,
@@ -165958,7 +165800,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 31.4 vs DraftKings 27.5 (edge 3.9)"
+    "why": "Model 30.3 vs DraftKings 27.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Jamal Murray|PTS",
@@ -166008,8 +165850,8 @@
     "dir": "Over",
     "line": 15.5,
     "price": -120,
-    "model": 20.6,
-    "edge": 5.1,
+    "model": 19.8,
+    "edge": 4.3,
     "confidence": 78.0,
     "win_chance": 52.0,
     "price_book": "draftkings",
@@ -166024,40 +165866,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 20.6 vs DraftKings 15.5 (edge 5.1)"
-   },
-   {
-    "id": "model|2026-12-25|DEN @ GSW|Gui Santos|PTS",
-    "source": "Model bet",
-    "date": "2026-12-25",
-    "game": "DEN @ GSW",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Gui Santos Over 9.5 PTS",
-    "player": "Gui Santos",
-    "team": "GSW",
-    "opp": "DEN",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 9.5,
-    "price": -109,
-    "model": 10.9,
-    "edge": 1.4,
-    "confidence": 54.9,
-    "win_chance": 49.4,
-    "price_book": "draftkings",
-    "fair": 0.4828,
-    "sig": {
-     "usg_tr": -0.176,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.26
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 10.9 vs DraftKings 9.5 (edge 1.4)"
+    "why": "Model 19.8 vs DraftKings 15.5 (edge 4.3)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Stephen Curry|PA",
@@ -166074,9 +165883,9 @@
     "dir": "Over",
     "line": 31.5,
     "price": -122,
-    "model": 36.3,
-    "edge": 4.8,
-    "confidence": 57.7,
+    "model": 34.9,
+    "edge": 3.4,
+    "confidence": 49.7,
     "win_chance": 51.8,
     "price_book": "draftkings",
     "fair": 0.5039,
@@ -166090,7 +165899,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 36.3 vs DraftKings 31.5 (edge 4.8)"
+    "why": "Model 34.9 vs DraftKings 31.5 (edge 3.4)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Jamal Murray|PA",
@@ -166140,9 +165949,9 @@
     "dir": "Over",
     "line": 20.5,
     "price": -105,
-    "model": 25.6,
-    "edge": 5.1,
-    "confidence": 75.9,
+    "model": 24.6,
+    "edge": 4.1,
+    "confidence": 67.2,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.5071,
@@ -166156,40 +165965,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 25.6 vs DraftKings 20.5 (edge 5.1)"
-   },
-   {
-    "id": "model|2026-12-25|DEN @ GSW|Gui Santos|PA",
-    "source": "Model bet",
-    "date": "2026-12-25",
-    "game": "DEN @ GSW",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Gui Santos Over 12.5 PA",
-    "player": "Gui Santos",
-    "team": "GSW",
-    "opp": "DEN",
-    "stat": "PA",
-    "dir": "Over",
-    "line": 12.5,
-    "price": 100,
-    "model": 14.1,
-    "edge": 1.6,
-    "confidence": 51.5,
-    "win_chance": 49.7,
-    "price_book": "draftkings",
-    "fair": 0.5033,
-    "sig": {
-     "usg_tr": -0.176,
-     "role": 0,
-     "ch_tr": 0.221,
-     "mt": 0.26
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 14.1 vs DraftKings 12.5 (edge 1.6)"
+    "why": "Model 24.6 vs DraftKings 20.5 (edge 4.1)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Stephen Curry|PR",
@@ -166206,9 +165982,9 @@
     "dir": "Over",
     "line": 31.5,
     "price": -110,
-    "model": 36.3,
-    "edge": 4.8,
-    "confidence": 56.8,
+    "model": 35.1,
+    "edge": 3.6,
+    "confidence": 49.9,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "fair": 0.5127,
@@ -166222,7 +165998,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 36.3 vs DraftKings 31.5 (edge 4.8)"
+    "why": "Model 35.1 vs DraftKings 31.5 (edge 3.6)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Jamal Murray|PR",
@@ -166242,7 +166018,7 @@
     "model": 33.4,
     "edge": 5.9,
     "confidence": 68.0,
-    "win_chance": 51.8,
+    "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.5203,
     "sig": {
@@ -166272,9 +166048,9 @@
     "dir": "Over",
     "line": 21.5,
     "price": -106,
-    "model": 26.3,
-    "edge": 4.8,
-    "confidence": 72.3,
+    "model": 25.4,
+    "edge": 3.9,
+    "confidence": 64.7,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.4822,
@@ -166288,7 +166064,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 26.3 vs DraftKings 21.5 (edge 4.8)"
+    "why": "Model 25.4 vs DraftKings 21.5 (edge 3.9)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Stephen Curry|PRA",
@@ -166305,9 +166081,9 @@
     "dir": "Over",
     "line": 35.5,
     "price": -121,
-    "model": 41.2,
-    "edge": 5.7,
-    "confidence": 58.2,
+    "model": 39.7,
+    "edge": 4.2,
+    "confidence": 50.6,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.4987,
@@ -166321,7 +166097,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 41.2 vs DraftKings 35.5 (edge 5.7)"
+    "why": "Model 39.7 vs DraftKings 35.5 (edge 4.2)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Jamal Murray|PRA",
@@ -166371,9 +166147,9 @@
     "dir": "Over",
     "line": 25.5,
     "price": -113,
-    "model": 31.3,
-    "edge": 5.8,
-    "confidence": 73.0,
+    "model": 30.0,
+    "edge": 4.5,
+    "confidence": 63.8,
     "win_chance": 51.9,
     "price_book": "draftkings",
     "fair": 0.4921,
@@ -166387,7 +166163,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 31.3 vs DraftKings 25.5 (edge 5.8)"
+    "why": "Model 30.0 vs DraftKings 25.5 (edge 4.5)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Yaxel Lendeborg|RA",
@@ -166404,9 +166180,9 @@
     "dir": "Over",
     "line": 11.5,
     "price": 101,
-    "model": 13.6,
-    "edge": 2.1,
-    "confidence": 52.1,
+    "model": 12.5,
+    "edge": 1.0,
+    "confidence": 34.9,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "fair": 0.4845,
@@ -166420,40 +166196,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.6 vs DraftKings 11.5 (edge 2.1)"
-   },
-   {
-    "id": "model|2026-12-25|DEN @ GSW|Brandin Podziemski|RA",
-    "source": "Model bet",
-    "date": "2026-12-25",
-    "game": "DEN @ GSW",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brandin Podziemski Over 9.5 RA",
-    "player": "Brandin Podziemski",
-    "team": "GSW",
-    "opp": "DEN",
-    "stat": "RA",
-    "dir": "Over",
-    "line": 9.5,
-    "price": -105,
-    "model": 10.7,
-    "edge": 1.2,
-    "confidence": 50.2,
-    "win_chance": 50.1,
-    "price_book": "draftkings",
-    "fair": 0.477,
-    "sig": {
-     "usg_tr": 0.231,
-     "role": 0,
-     "ch_tr": 0.086,
-     "mt": 0.0
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 10.7 vs DraftKings 9.5 (edge 1.2)"
+    "why": "Model 12.5 vs DraftKings 11.5 (edge 1.0)"
    },
    {
     "id": "model|2026-12-25|DEN @ GSW|Stephen Curry|RA",
@@ -166470,9 +166213,9 @@
     "dir": "Over",
     "line": 8.5,
     "price": 103,
-    "model": 9.8,
-    "edge": 1.3,
-    "confidence": 46.8,
+    "model": 9.4,
+    "edge": 0.9,
+    "confidence": 38.3,
     "win_chance": 49.0,
     "price_book": "draftkings",
     "fair": 0.4557,
@@ -166486,40 +166229,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 9.8 vs DraftKings 8.5 (edge 1.3)"
-   },
-   {
-    "id": "model|2026-12-25|DEN @ GSW|Stephen Curry|3PM",
-    "source": "Model bet",
-    "date": "2026-12-25",
-    "game": "DEN @ GSW",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Stephen Curry Over 4.5 3PM",
-    "player": "Stephen Curry",
-    "team": "GSW",
-    "opp": "DEN",
-    "stat": "3PM",
-    "dir": "Over",
-    "line": 4.5,
-    "price": -116,
-    "model": 5.4,
-    "edge": 0.9,
-    "confidence": 69.9,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "fair": 0.4753,
-    "sig": {
-     "usg_tr": -0.145,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.307
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 5.4 vs DraftKings 4.5 (edge 0.9)"
+    "why": "Model 9.4 vs DraftKings 8.5 (edge 0.9)"
    },
    {
     "id": "model|2026-12-25|MIA @ BOS|Pelle Larsson|PTS",
@@ -167510,6 +167220,72 @@
     "actual": null,
     "units": null,
     "why": "Model 6.5 vs DraftKings 5.5 (edge 1.0)"
+   },
+   {
+    "id": "model|2026-12-25|DEN @ GSW|Yaxel Lendeborg|AST",
+    "source": "Model bet",
+    "date": "2026-12-25",
+    "game": "DEN @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Yaxel Lendeborg Over 4.5 AST",
+    "player": "Yaxel Lendeborg",
+    "team": "GSW",
+    "opp": "DEN",
+    "stat": "AST",
+    "dir": "Over",
+    "line": 4.5,
+    "price": 122,
+    "model": 5.7,
+    "edge": 1.2,
+    "confidence": 73.4,
+    "win_chance": 51.8,
+    "price_book": "draftkings",
+    "fair": 0.4273,
+    "sig": {
+     "usg_tr": 0.031,
+     "role": 0,
+     "ch_tr": 0.075,
+     "mt": -0.067
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 5.7 vs DraftKings 4.5 (edge 1.2)"
+   },
+   {
+    "id": "model|2026-12-25|DEN @ GSW|Stephen Curry|REB",
+    "source": "Model bet",
+    "date": "2026-12-25",
+    "game": "DEN @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Stephen Curry Over 3.5 REB",
+    "player": "Stephen Curry",
+    "team": "GSW",
+    "opp": "DEN",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 3.5,
+    "price": -131,
+    "model": 4.7,
+    "edge": 1.2,
+    "confidence": 80.8,
+    "win_chance": 51.9,
+    "price_book": "draftkings",
+    "fair": 0.5346,
+    "sig": {
+     "usg_tr": -0.145,
+     "role": 0,
+     "ch_tr": -0.015,
+     "mt": 0.307
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 4.7 vs DraftKings 3.5 (edge 1.2)"
    },
    {
     "id": "potd|2026-12-23",
@@ -173011,6 +172787,72 @@
     "actual": "19 PR",
     "units": -1.0,
     "why": "Model 23.2 vs DraftKings 19.5 (edge 3.7)"
+   },
+   {
+    "id": "model|2026-12-23|HOU @ PHI|Dean Wade|PR",
+    "source": "Model bet",
+    "date": "2026-12-23",
+    "game": "HOU @ PHI",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Dean Wade Over 9.5 PR",
+    "player": "Dean Wade",
+    "team": "PHI",
+    "opp": "HOU",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -129,
+    "model": 11.5,
+    "edge": 2.0,
+    "confidence": 56.2,
+    "win_chance": 48.0,
+    "price_book": "draftkings",
+    "fair": 0.5226,
+    "sig": {
+     "usg_tr": 0.172,
+     "role": 0,
+     "ch_tr": -0.031,
+     "mt": 0.067
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "11 PR",
+    "units": 0.78,
+    "why": "Model 11.5 vs DraftKings 9.5 (edge 2.0)"
+   },
+   {
+    "id": "model|2026-12-23|HOU @ PHI|Tari Eason|PRA",
+    "source": "Model bet",
+    "date": "2026-12-23",
+    "game": "HOU @ PHI",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Tari Eason Over 21.5 PRA",
+    "player": "Tari Eason",
+    "team": "HOU",
+    "opp": "PHI",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 21.5,
+    "price": -105,
+    "model": 25.8,
+    "edge": 4.3,
+    "confidence": 62.6,
+    "win_chance": 51.5,
+    "price_book": "draftkings",
+    "fair": 0.4913,
+    "sig": {
+     "usg_tr": 0.065,
+     "role": 0,
+     "ch_tr": -0.093,
+     "mt": 0.34
+    },
+    "result": "L",
+    "status": "Lost",
+    "actual": "20 PRA",
+    "units": -1.0,
+    "why": "Model 25.8 vs DraftKings 21.5 (edge 4.3)"
    },
    {
     "id": "potd|2026-12-22",
