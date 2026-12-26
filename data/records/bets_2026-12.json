@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-25 07:00 PM ET",
+ "updated": "2026-12-25 08:30 PM ET",
  "count": 5139,
  "bets": [
   {
@@ -22,14 +22,14 @@
    "edge": 2.7,
    "edge_pct": null,
    "best": null,
-   "confidence": 76.3,
-   "win_chance": 76.3,
+   "confidence": 76.4,
+   "win_chance": 76.4,
    "result": null,
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Alt line 10+ PTS at -235: 76.3% to hit (the market's main line across 9 books implies 76.4%, half trusted) | Confidence 76.3%: the market's fair chance is 76.4% (every book's price, cut removed, sharper books counted more), -0.1 points from what 12,841 graded bets have taught it. At -235 that's +8.8% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 10+ in 12 of his last 15 games | We project 12.2 PTS (DraftKings main line 12.5)",
-   "picked_at": "2026-12-25 07:00 PM ET",
+   "why": "Alt line 10+ PTS at -235: 76.4% to hit (the market's main line across 9 books implies 76.4%, half trusted) | Confidence 76.4%: the market's fair chance is 76.4% (every book's price, cut removed, sharper books counted more). At -235 that's +8.9% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 10+ in 12 of his last 15 games | We project 12.2 PTS (DraftKings main line 12.5)",
+   "picked_at": "2026-12-25 08:30 PM ET",
    "graded_at": null,
    "clv": {
     "line": 4.0,
@@ -70,15 +70,15 @@
    "day": 3,
    "stake": 27.22,
    "to_win": 18.77,
-   "bankroll_after": null,
+   "bankroll_after": 45.99,
    "win_chance": 60.6,
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "3 AST",
+   "units": 18.77,
    "why": "Highest win chance on the board at a ladder-friendly price: 60.6% to win, +2.4% expected value (best price: Hard Rock -145, DraftKings -159) | Model projects 3.3 AST vs a line of 3.5 (-0.2, 6% edge) | Went under the line in 6 of his last 10 games (3/5 in the last 5) | Averaging 3.0 over the last 5 and 3.1 over the last 15 | Minutes steady: 27 per game over the last 5 (31 over the last 15) | 20.6 assist chances a game over his last 10 (season 21.9); turns 15% into assists | Matchup vs LAL: +10.1% to his AST projection from their defense and pace (works against the under) | LAL ranks among the bottom-10 defenses for AST; he went under 3.5 in 1 of 5 games against that tier | Teammate injury boost: Joel Embiid out, +4.8% to his AST projection (extra minutes and usage) | Best price: -145 at Hard Rock (DraftKings -159; the record is graded at DraftKings) | Not on the injury report at pick time",
    "picked_at": "2026-12-25 05:00 PM ET",
-   "graded_at": null,
+   "graded_at": "2026-12-25 08:30 PM ET",
    "clv": {
     "line": 0.0,
     "price": 3.9,
@@ -243,10 +243,10 @@
    "price_book": null,
    "fair": null,
    "sig": null,
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "126-104",
+   "units": -1.0,
    "why": "Model 5.0 vs DraftKings -2.5 (edge 2.5)"
   },
   {
@@ -271,10 +271,10 @@
    "price_book": null,
    "fair": null,
    "sig": null,
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "Total 230",
+   "units": 0.94,
    "why": "Model 225.9 vs DraftKings 218.5 (edge 7.4)"
   },
   {
@@ -1873,10 +1873,10 @@
     "ch_tr": 0.0,
     "mt": -0.133
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "18 PTS",
+   "units": -1.0,
    "why": "Model 13.9 vs DraftKings 17.5 (edge -3.6)"
   },
   {
@@ -1897,7 +1897,7 @@
    "model": 11.5,
    "edge": -2.0,
    "confidence": 71.6,
-   "win_chance": 52.2,
+   "win_chance": 52.1,
    "price_book": "draftkings",
    "fair": 0.5069,
    "sig": {
@@ -1906,10 +1906,10 @@
     "ch_tr": 0.0,
     "mt": -0.067
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "14 PTS",
+   "units": -1.0,
    "why": "Model 11.5 vs DraftKings 13.5 (edge -2.0)"
   },
   {
@@ -1932,17 +1932,17 @@
    "confidence": 69.3,
    "win_chance": 52.1,
    "price_book": "draftkings",
-   "fair": 0.4904,
+   "fair": 0.4905,
    "sig": {
     "usg_tr": -0.027,
     "role": 0,
     "ch_tr": 0.0,
     "mt": -0.113
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "7 PTS",
+   "units": 0.94,
    "why": "Model 11.0 vs DraftKings 12.5 (edge -1.5)"
   },
   {
@@ -1963,7 +1963,7 @@
    "model": 11.1,
    "edge": 2.6,
    "confidence": 66.1,
-   "win_chance": 48.9,
+   "win_chance": 49.0,
    "price_book": "draftkings",
    "fair": 0.4724,
    "sig": {
@@ -1972,10 +1972,10 @@
     "ch_tr": 0.0,
     "mt": 0.033
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "4 PTS",
+   "units": -1.0,
    "why": "Model 11.1 vs DraftKings 8.5 (edge 2.6)"
   },
   {
@@ -1996,7 +1996,7 @@
    "model": 9.8,
    "edge": 1.3,
    "confidence": 55.9,
-   "win_chance": 50.2,
+   "win_chance": 50.3,
    "price_book": "draftkings",
    "fair": 0.4632,
    "sig": {
@@ -2005,10 +2005,10 @@
     "ch_tr": 0.0,
     "mt": 0.207
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "5 PTS",
+   "units": -1.0,
    "why": "Model 9.8 vs DraftKings 8.5 (edge 1.3)"
   },
   {
@@ -2029,7 +2029,7 @@
    "model": 17.7,
    "edge": -3.8,
    "confidence": 72.1,
-   "win_chance": 52.0,
+   "win_chance": 51.9,
    "price_book": "draftkings",
    "fair": 0.4947,
    "sig": {
@@ -2038,10 +2038,10 @@
     "ch_tr": 0.048,
     "mt": -0.133
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "23 PA",
+   "units": -1.0,
    "why": "Model 17.7 vs DraftKings 21.5 (edge -3.8)"
   },
   {
@@ -2062,7 +2062,7 @@
    "model": 13.8,
    "edge": -2.7,
    "confidence": 74.4,
-   "win_chance": 52.2,
+   "win_chance": 52.1,
    "price_book": "draftkings",
    "fair": 0.5091,
    "sig": {
@@ -2071,10 +2071,10 @@
     "ch_tr": -0.128,
     "mt": -0.067
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "19 PA",
+   "units": -1.0,
    "why": "Model 13.8 vs DraftKings 16.5 (edge -2.7)"
   },
   {
@@ -2095,7 +2095,7 @@
    "model": 13.6,
    "edge": -1.9,
    "confidence": 66.1,
-   "win_chance": 52.1,
+   "win_chance": 52.0,
    "price_book": "draftkings",
    "fair": 0.5256,
    "sig": {
@@ -2104,10 +2104,10 @@
     "ch_tr": 0.045,
     "mt": -0.113
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "8 PA",
+   "units": 0.82,
    "why": "Model 13.6 vs DraftKings 15.5 (edge -1.9)"
   },
   {
@@ -2128,7 +2128,7 @@
    "model": 17.8,
    "edge": -3.7,
    "confidence": 71.3,
-   "win_chance": 52.0,
+   "win_chance": 51.9,
    "price_book": "draftkings",
    "fair": 0.5003,
    "sig": {
@@ -2137,10 +2137,10 @@
     "ch_tr": 0.016,
     "mt": -0.133
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "20 PR",
+   "units": 0.81,
    "why": "Model 17.8 vs DraftKings 21.5 (edge -3.7)"
   },
   {
@@ -2161,7 +2161,7 @@
    "model": 14.4,
    "edge": 2.9,
    "confidence": 69.8,
-   "win_chance": 50.6,
+   "win_chance": 50.7,
    "price_book": "draftkings",
    "fair": 0.4929,
    "sig": {
@@ -2170,10 +2170,10 @@
     "ch_tr": -0.028,
     "mt": 0.033
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "6 PR",
+   "units": -1.0,
    "why": "Model 14.4 vs DraftKings 11.5 (edge 2.9)"
   },
   {
@@ -2194,7 +2194,7 @@
    "model": 13.2,
    "edge": 2.7,
    "confidence": 58.8,
-   "win_chance": 51.7,
+   "win_chance": 51.6,
    "price_book": "draftkings",
    "fair": 0.4994,
    "sig": {
@@ -2203,10 +2203,10 @@
     "ch_tr": 0.059,
     "mt": -0.013
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "6 PR",
+   "units": -1.0,
    "why": "Model 13.2 vs DraftKings 10.5 (edge 2.7)"
   },
   {
@@ -2236,10 +2236,10 @@
     "ch_tr": -0.114,
     "mt": -0.267
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "15 PR",
+   "units": -1.0,
    "why": "Model 7.2 vs DraftKings 9.5 (edge -2.3)"
   },
   {
@@ -2269,10 +2269,10 @@
     "ch_tr": 0.064,
     "mt": -0.133
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "25 PRA",
+   "units": 0.86,
    "why": "Model 21.5 vs DraftKings 25.5 (edge -4.0)"
   },
   {
@@ -2302,10 +2302,10 @@
     "ch_tr": -0.284,
     "mt": -0.067
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "23 PRA",
+   "units": -1.0,
    "why": "Model 16.0 vs DraftKings 18.5 (edge -2.5)"
   },
   {
@@ -2328,17 +2328,17 @@
    "confidence": 60.6,
    "win_chance": 50.1,
    "price_book": "draftkings",
-   "fair": 0.4939,
+   "fair": 0.494,
    "sig": {
     "usg_tr": -0.155,
     "role": 1,
     "ch_tr": 0.059,
     "mt": -0.013
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "2 REB",
+   "units": -1.0,
    "why": "Model 7.0 vs DraftKings 5.5 (edge 1.5)"
   },
   {
@@ -2368,10 +2368,10 @@
     "ch_tr": -0.108,
     "mt": 0.06
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "10 RA",
+   "units": 0.82,
    "why": "Model 10.6 vs DraftKings 9.5 (edge 1.1)"
   },
   {
@@ -3283,7 +3283,7 @@
    "model": 36.3,
    "edge": 4.8,
    "confidence": 57.7,
-   "win_chance": 51.7,
+   "win_chance": 51.8,
    "price_book": "draftkings",
    "fair": 0.5039,
    "sig": {
@@ -3316,7 +3316,7 @@
    "model": 35.4,
    "edge": 4.9,
    "confidence": 57.3,
-   "win_chance": 51.5,
+   "win_chance": 51.6,
    "price_book": "draftkings",
    "fair": 0.495,
    "sig": {
@@ -3445,10 +3445,10 @@
    "dir": "Over",
    "line": 27.5,
    "price": -125,
-   "model": 33.5,
-   "edge": 6.0,
-   "confidence": 68.6,
-   "win_chance": 51.7,
+   "model": 33.4,
+   "edge": 5.9,
+   "confidence": 68.0,
+   "win_chance": 51.8,
    "price_book": "draftkings",
    "fair": 0.5203,
    "sig": {
@@ -3461,7 +3461,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 33.5 vs DraftKings 27.5 (edge 6.0)"
+   "why": "Model 33.4 vs DraftKings 27.5 (edge 5.9)"
   },
   {
    "id": "model|2026-12-25|DEN @ GSW|Brandin Podziemski|PR",
@@ -3514,7 +3514,7 @@
    "model": 41.2,
    "edge": 5.7,
    "confidence": 58.2,
-   "win_chance": 51.6,
+   "win_chance": 51.7,
    "price_book": "draftkings",
    "fair": 0.4987,
    "sig": {
@@ -3547,9 +3547,9 @@
    "model": 39.9,
    "edge": 5.4,
    "confidence": 56.6,
-   "win_chance": 51.5,
+   "win_chance": 51.6,
    "price_book": "draftkings",
-   "fair": 0.5101,
+   "fair": 0.5102,
    "sig": {
     "usg_tr": 0.252,
     "role": 0,
@@ -3646,7 +3646,7 @@
    "model": 10.7,
    "edge": 1.2,
    "confidence": 50.2,
-   "win_chance": 50.0,
+   "win_chance": 50.1,
    "price_book": "draftkings",
    "fair": 0.477,
    "sig": {
@@ -4051,10 +4051,10 @@
     "ch_tr": -0.079,
     "mt": 0.06
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "25 PA",
+   "units": 0.83,
    "why": "Model 18.5 vs DraftKings 16.5 (edge 2.0)"
   },
   {
@@ -4108,7 +4108,7 @@
    "model": 4.9,
    "edge": -1.6,
    "confidence": 87.4,
-   "win_chance": 51.9,
+   "win_chance": 52.0,
    "price_book": "draftkings",
    "fair": 0.5192,
    "sig": {
@@ -4141,7 +4141,7 @@
    "model": 20.5,
    "edge": 3.0,
    "confidence": 51.0,
-   "win_chance": 47.9,
+   "win_chance": 47.8,
    "price_book": "draftkings",
    "fair": 0.4788,
    "sig": {
@@ -4183,10 +4183,10 @@
     "ch_tr": 0.0,
     "mt": 0.033
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "24 PTS",
+   "units": 0.94,
    "why": "Model 21.9 vs DraftKings 19.5 (edge 2.4)"
   },
   {
@@ -4216,10 +4216,10 @@
     "ch_tr": -0.154,
     "mt": -0.247
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "8 PR",
+   "units": 0.84,
    "why": "Model 11.0 vs DraftKings 12.5 (edge -1.5)"
   },
   {
@@ -4240,7 +4240,7 @@
    "model": 13.6,
    "edge": 3.1,
    "confidence": 58.8,
-   "win_chance": 51.9,
+   "win_chance": 51.8,
    "price_book": "draftkings",
    "fair": null,
    "sig": {
@@ -4249,10 +4249,10 @@
     "ch_tr": 0.094,
     "mt": -0.013
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "7 PRA",
+   "units": -1.0,
    "why": "Model 13.6 vs DraftKings 10.5 (edge 3.1)"
   },
   {
@@ -4282,10 +4282,10 @@
     "ch_tr": -0.23,
     "mt": -0.267
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "L",
+   "status": "Lost",
+   "actual": "15 PRA",
+   "units": -1.0,
    "why": "Model 8.5 vs DraftKings 10.5 (edge -2.0)"
   },
   {
@@ -4315,10 +4315,10 @@
     "ch_tr": -0.154,
     "mt": -0.247
    },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
+   "result": "W",
+   "status": "Won",
+   "actual": "1 REB",
+   "units": 0.7,
    "why": "Model 3.4 vs DraftKings 4.5 (edge -1.1)"
   },
   {
@@ -4534,10 +4534,10 @@
    "dir": "Over",
    "line": 8.5,
    "price": -144,
-   "model": 9.6,
-   "edge": 1.1,
-   "confidence": 56.3,
-   "win_chance": 51.6,
+   "model": 9.7,
+   "edge": 1.2,
+   "confidence": 58.4,
+   "win_chance": 51.7,
    "price_book": "draftkings",
    "fair": 0.5568,
    "sig": {
@@ -4550,7 +4550,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 9.6 vs DraftKings 8.5 (edge 1.1)"
+   "why": "Model 9.7 vs DraftKings 8.5 (edge 1.2)"
   },
   {
    "id": "model|2026-12-25|DEN @ GSW|Derrick Jones Jr.|PTS",
@@ -4702,7 +4702,7 @@
    "model": 6.5,
    "edge": 1.0,
    "confidence": 50.1,
-   "win_chance": 51.1,
+   "win_chance": 51.2,
    "price_book": "draftkings",
    "fair": 0.5507,
    "sig": {
