@@ -2,6 +2,93 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
+   "type": "Prop",
+   "kind": "alt",
+   "date": "2026-12-27",
+   "player": "Karl-Anthony Towns",
+   "team": "NYK",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 17.5,
+   "price": -214,
+   "p_model": 65.5,
+   "alt_hit": [
+    10,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.441,
+   "role": 0,
+   "eid": "401910198",
+   "game": "BKN@NYK",
+   "time": "6:00 PM ET",
+   "home": "NYK",
+   "away": "BKN",
+   "model": 21.4,
+   "edge": 3.9,
+   "label": "Karl-Anthony Towns 18+ PTS",
+   "hits": {
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     23.0,
+     20.0,
+     33.0,
+     15.0,
+     17.0,
+     16.0,
+     23.0,
+     22.0,
+     22.0,
+     15.0
+    ],
+    "line": 17.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "CHI",
+     "WAS",
+     "CHA",
+     "MIA",
+     "HOU",
+     "NOP",
+     "WAS",
+     "CLE",
+     "UTA",
+     "SAS"
+    ]
+   },
+   "p_fair": 69.1,
+   "p_adj": 0.0,
+   "learned": true,
+   "p_win": 69.1,
+   "ev": 1.4,
+   "score": 69.1,
+   "reasons": [
+    "Alt line 18+ PTS at -214: 69.1% to hit (the market's main line across 9 books implies 69.1%, half trusted)",
+    "Confidence 69.1%: the market's fair chance is 69.1% (every book's price, cut removed, sharper books counted more). At -214 that's +1.4% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 18+ in 10 of his last 15 games",
+    "We project 21.4 PTS (DraftKings main line 20.5)"
+   ],
+   "picked_at": "2026-12-27 10:00 AM ET",
+   "open_line": 17.5,
+   "open_price": -214,
+   "close_line": 20.5,
+   "close_price": -112,
+   "close_at": "2026-12-27 10:00 AM ET",
+   "clv": {
+    "line": 3.0,
+    "price": -15.3,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
    "date": "2026-12-26",
    "eid": "401910187",
    "game": "POR@WAS",

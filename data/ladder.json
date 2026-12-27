@@ -6,6 +6,106 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Brandon Ingram Under 4.5 AST",
+   "game": "PHI@LAC",
+   "eid": "401910205",
+   "time": "9:00 PM ET",
+   "home": "LAC",
+   "away": "PHI",
+   "side": "Under",
+   "line": 4.5,
+   "price": -140,
+   "model": 3.4,
+   "edge": -1.1,
+   "edge_pct": 24.4,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     6,
+     10
+    ],
+    "l15": [
+     10,
+     14
+    ]
+   },
+   "chart": {
+    "vals": [
+     9.0,
+     4.0,
+     8.0,
+     6.0,
+     1.0,
+     3.0,
+     2.0,
+     0.0,
+     6.0,
+     0.0
+    ],
+    "line": 4.5,
+    "side": "Under",
+    "label": "AST",
+    "opps": [
+     "PHX",
+     "MIN",
+     "HOU",
+     "SAS",
+     "CHA",
+     "MIA",
+     "IND",
+     "DEN",
+     "GSW",
+     "MEM"
+    ]
+   },
+   "reasons": [
+    "Model projects 3.4 AST vs a line of 4.5 (-1.1, 24% edge)",
+    "Went under the line in 6 of his last 10 games (4/5 in the last 5)",
+    "Averaging 2.2 over the last 5 and 3.9 over the last 14",
+    "Minutes steady: 26 per game over the last 5 (30 over the last 14)",
+    "19.5 assist chances a game over his last 10 (season 19.6); turns 20% into assists",
+    "Matchup vs PHI: -1.6% to his AST projection from their defense and pace (helps the under)",
+    "PHI ranks among the middle-10 defenses for AST; he went under 4.5 in 3 of 6 games against that tier",
+    "Teammate injury boost: Isaiah Jackson out, +5.7% to his AST projection (extra minutes and usage)",
+    "Game script / rest: blowout risk (8.5-pt spread) -0.25%, back-to-back -3% (net -3.2%)",
+    "Best price: -140 at BetMGM (DraftKings -146; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 62.4,
+   "p_model": 74.4,
+   "ev": 7.0,
+   "score": 62.4,
+   "best": null,
+   "book": "betmgm",
+   "dk_price": -146,
+   "p_fair": 57.4,
+   "player": "Brandon Ingram",
+   "team": "LAC",
+   "stat": "AST",
+   "date": "2026-12-27",
+   "attempt": 22,
+   "day": 1,
+   "stake": 10,
+   "to_win": 7.14,
+   "picked_at": "2026-12-27 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 62.4% to win, +7% expected value (best price: BetMGM -140, DraftKings -146)",
+   "open_line": 4.5,
+   "open_price": -140,
+   "close_line": 4.5,
+   "close_price": -146,
+   "close_at": "2026-12-27 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 1.0,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Brice Sensabaugh Under 2.5 AST",
    "game": "IND@UTA",
    "eid": "401910189",
@@ -5131,5 +5231,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": null
+ "attempt_started": "2026-12-27"
 }
