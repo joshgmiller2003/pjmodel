@@ -1,9 +1,108 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 22,
+ "attempt": 23,
  "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Paul George Under 8.5 RA",
+   "game": "CLE@BOS",
+   "eid": "401910208",
+   "time": "8:00 PM ET",
+   "home": "BOS",
+   "away": "CLE",
+   "side": "Under",
+   "line": 8.5,
+   "price": -134,
+   "model": 7.0,
+   "edge": -1.5,
+   "edge_pct": 17.6,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     9,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     7.0,
+     6.0,
+     13.0,
+     7.0,
+     11.0,
+     9.0,
+     2.0,
+     6.0,
+     4.0,
+     5.0
+    ],
+    "line": 8.5,
+    "side": "Under",
+    "label": "RA",
+    "opps": [
+     "SAS",
+     "CHA",
+     "DET",
+     "ATL",
+     "SAS",
+     "WAS",
+     "UTA",
+     "DET",
+     "POR",
+     "MIA"
+    ]
+   },
+   "reasons": [
+    "Model projects 7 RA vs a line of 8.5 (-1.5, 18% edge)",
+    "Went under the line in 7 of his last 10 games (4/5 in the last 5)",
+    "Averaging 5.2 over the last 5 and 7.7 over the last 15",
+    "Minutes steady: 29 per game over the last 5 (31 over the last 15)",
+    "65.4 rebound chances a game over his last 10 (season 64.5); turns 7% into rebounds",
+    "22.4 assist chances a game over his last 10 (season 21.4); turns 16% into assists",
+    "Matchup vs CLE: -1.7% to his RA projection from their defense and pace (helps the under)",
+    "CLE ranks among the top-10 defenses for RA; he went under 8.5 in 4 of 5 games against that tier",
+    "Best price: -134 at betPARX (DraftKings -147; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 57.6,
+   "p_model": 67.7,
+   "ev": 0.6,
+   "score": 57.6,
+   "best": null,
+   "book": "betparx",
+   "dk_price": -147,
+   "p_fair": 54.8,
+   "player": "Paul George",
+   "team": "BOS",
+   "stat": "RA",
+   "date": "2026-12-28",
+   "attempt": 23,
+   "day": 1,
+   "stake": 10,
+   "to_win": 7.46,
+   "picked_at": "2026-12-28 10:01 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 57.6% to win, +0.6% expected value (best price: betPARX -134, DraftKings -147)",
+   "open_line": 8.5,
+   "open_price": -134,
+   "close_line": 8.5,
+   "close_price": -147,
+   "close_at": "2026-12-28 10:01 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 2.2,
+    "beat": true,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Jaylen Brown Under 5.5 REB",
@@ -101,7 +200,13 @@
     "beat": false,
     "final": true
    },
-   "locked_at": "2026-12-27 09:30 PM ET"
+   "locked_at": "2026-12-27 09:30 PM ET",
+   "result": "L",
+   "actual": "8 REB",
+   "units": -1.0,
+   "graded_at": "2026-12-28 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -5062,6 +5167,14 @@
  ],
  "attempts": [
   {
+   "attempt": 22,
+   "start": "2026-12-27",
+   "end": "2026-12-27",
+   "days": 1,
+   "peak": 10,
+   "result": "Busted"
+  },
+  {
    "attempt": 21,
    "start": "2026-12-22",
    "end": "2026-12-26",
@@ -5230,5 +5343,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-27"
+ "attempt_started": "2026-12-28"
 }

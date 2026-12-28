@@ -2,6 +2,377 @@
  "note": "Every suggested alt-line ladder: 1 unit split across its rungs (50/30/20, or 60/40), graded after the game. Never trimmed.",
  "ladders": [
   {
+   "id": "2026-12-28|Saddiq Bey|REB",
+   "date": "2026-12-28",
+   "player": "Saddiq Bey",
+   "team": "NOP",
+   "stat": "REB",
+   "game": "NOP@TOR",
+   "eid": "401910207",
+   "time": "7:30 PM ET",
+   "main_line": 3.5,
+   "model": 3.9,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": -213,
+     "p": 71.7,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -213,
+     78.6
+    ],
+    [
+     3.5,
+     106,
+     55.2
+    ],
+    [
+     4.5,
+     218,
+     35.6
+    ],
+    [
+     5.5,
+     438,
+     21.0
+    ],
+    [
+     6.5,
+     820,
+     10.5
+    ],
+    [
+     7.5,
+     1460,
+     4.8
+    ],
+    [
+     8.5,
+     2300,
+     1.3
+    ]
+   ],
+   "saved_at": "2026-12-28 10:01 AM ET",
+   "updated_at": "2026-12-28 10:01 AM ET"
+  },
+  {
+   "id": "2026-12-28|Neemias Queta|AST",
+   "date": "2026-12-28",
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "stat": "AST",
+   "game": "CLE@BOS",
+   "eid": "401910208",
+   "time": "8:00 PM ET",
+   "main_line": null,
+   "model": 2.8,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": 129,
+     "p": 44.2,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     129,
+     53.1
+    ],
+    [
+     3.5,
+     307,
+     28.2
+    ],
+    [
+     4.5,
+     690,
+     13.2
+    ],
+    [
+     5.5,
+     1460,
+     6.5
+    ],
+    [
+     6.5,
+     2600,
+     1.9
+    ]
+   ],
+   "saved_at": "2026-12-28 10:01 AM ET",
+   "updated_at": "2026-12-28 10:01 AM ET"
+  },
+  {
+   "id": "2026-12-28|Jayson Tatum|3PM",
+   "date": "2026-12-28",
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "stat": "3PM",
+   "game": "CLE@BOS",
+   "eid": "401910208",
+   "time": "8:00 PM ET",
+   "main_line": 3.5,
+   "model": 3.8,
+   "rungs": [
+    {
+     "line": 3.5,
+     "price": 129,
+     "p": 44.7,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     1.5,
+     -595,
+     85.1
+    ],
+    [
+     2.5,
+     -190,
+     69.3
+    ],
+    [
+     3.5,
+     129,
+     53.6
+    ],
+    [
+     4.5,
+     282,
+     32.5
+    ],
+    [
+     5.5,
+     610,
+     18.3
+    ],
+    [
+     6.5,
+     1220,
+     9.8
+    ],
+    [
+     7.5,
+     2300,
+     2.9
+    ]
+   ],
+   "saved_at": "2026-12-28 10:01 AM ET",
+   "updated_at": "2026-12-28 10:01 AM ET"
+  },
+  {
+   "id": "2026-12-28|James Harden|PTS",
+   "date": "2026-12-28",
+   "player": "James Harden",
+   "team": "CLE",
+   "stat": "PTS",
+   "game": "CLE@BOS",
+   "eid": "401910208",
+   "time": "8:00 PM ET",
+   "main_line": 17.5,
+   "model": 18.9,
+   "rungs": [
+    {
+     "line": 19.5,
+     "price": 139,
+     "p": 43.1,
+     "stake": 0.6
+    },
+    {
+     "line": 24.5,
+     "price": 381,
+     "p": 22.7,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     9.5,
+     -930,
+     88.1
+    ],
+    [
+     11.5,
+     -474,
+     83.7
+    ],
+    [
+     14.5,
+     -219,
+     72.5
+    ],
+    [
+     17.5,
+     -110,
+     60.0
+    ],
+    [
+     19.5,
+     139,
+     51.9
+    ],
+    [
+     24.5,
+     381,
+     28.6
+    ],
+    [
+     29.5,
+     990,
+     11.2
+    ],
+    [
+     34.5,
+     2200,
+     5.1
+    ]
+   ],
+   "saved_at": "2026-12-28 10:01 AM ET",
+   "updated_at": "2026-12-28 10:01 AM ET"
+  },
+  {
+   "id": "2026-12-28|Donovan Mitchell|PTS",
+   "date": "2026-12-28",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "stat": "PTS",
+   "game": "CLE@BOS",
+   "eid": "401910208",
+   "time": "8:00 PM ET",
+   "main_line": 22.5,
+   "model": 23.4,
+   "rungs": [
+    {
+     "line": 19.5,
+     "price": -222,
+     "p": 70.9,
+     "stake": 1.0
+    }
+   ],
+   "all_rungs": [
+    [
+     14.5,
+     -710,
+     95.2
+    ],
+    [
+     17.5,
+     -343,
+     88.2
+    ],
+    [
+     19.5,
+     -222,
+     77.8
+    ],
+    [
+     22.5,
+     -124,
+     58.9
+    ],
+    [
+     24.5,
+     117,
+     47.0
+    ],
+    [
+     29.5,
+     289,
+     17.9
+    ],
+    [
+     34.5,
+     700,
+     3.9
+    ],
+    [
+     39.5,
+     1560,
+     0.2
+    ],
+    [
+     44.5,
+     2900,
+     0.0
+    ]
+   ],
+   "saved_at": "2026-12-28 10:01 AM ET",
+   "updated_at": "2026-12-28 10:01 AM ET"
+  },
+  {
+   "id": "2026-12-28|Collin Gillespie|REB",
+   "date": "2026-12-28",
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "stat": "REB",
+   "game": "GSW@PHX",
+   "eid": "401910209",
+   "time": "9:00 PM ET",
+   "main_line": 3.5,
+   "model": 4.1,
+   "rungs": [
+    {
+     "line": 2.5,
+     "price": -203,
+     "p": 72.8,
+     "stake": 0.6
+    },
+    {
+     "line": 3.5,
+     "price": 113,
+     "p": 48.1,
+     "stake": 0.4
+    }
+   ],
+   "all_rungs": [
+    [
+     2.5,
+     -203,
+     79.8
+    ],
+    [
+     3.5,
+     113,
+     57.3
+    ],
+    [
+     4.5,
+     236,
+     36.1
+    ],
+    [
+     5.5,
+     468,
+     23.9
+    ],
+    [
+     6.5,
+     900,
+     12.4
+    ],
+    [
+     7.5,
+     1580,
+     7.6
+    ],
+    [
+     8.5,
+     2500,
+     3.5
+    ]
+   ],
+   "saved_at": "2026-12-28 10:01 AM ET",
+   "updated_at": "2026-12-28 10:01 AM ET"
+  },
+  {
    "id": "2026-12-27|Toumani Camara|PTS",
    "date": "2026-12-27",
    "player": "Toumani Camara",

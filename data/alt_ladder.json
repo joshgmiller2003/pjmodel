@@ -6,6 +6,143 @@
  "steps": [
   {
    "type": "Parlay",
+   "label": "Derrick White 10+ PTS + Collin Gillespie 3+ REB",
+   "game": "CLE@BOS / GSW@PHX",
+   "eid": "401910208",
+   "time": "8:00 PM ET",
+   "home": "BOS",
+   "away": "CLE",
+   "side": null,
+   "line": null,
+   "price": -124,
+   "reasons": [
+    "Leg 1: Derrick White 10+ PTS (-472): 87% to win. Alt line 10+ PTS at -472: our chance 87% vs the book's 82.5% (+5.4% expected value)",
+    "Leg 2: Collin Gillespie 3+ REB (-203): 72.8% to win. Alt line 3+ REB at -203: our chance 72.8% vs the book's 67% (+8.6% expected value)"
+   ],
+   "p_win": 63.3,
+   "p_model": 63.3,
+   "ev": 14.6,
+   "score": 72.8,
+   "legs": [
+    {
+     "type": "Prop",
+     "label": "Derrick White 10+ PTS",
+     "game": "CLE@BOS",
+     "eid": "401910208",
+     "time": "8:00 PM ET",
+     "home": "BOS",
+     "away": "CLE",
+     "side": "Over",
+     "line": 9.5,
+     "price": -472,
+     "model": 15.9,
+     "chart": {
+      "vals": [
+       18.0,
+       12.0,
+       16.0,
+       19.0,
+       22.0,
+       23.0,
+       11.0,
+       16.0,
+       15.0,
+       20.0
+      ],
+      "line": 9.5,
+      "side": "Over",
+      "label": "PTS",
+      "opps": [
+       "CHA",
+       "DET",
+       "ATL",
+       "SAS",
+       "BKN",
+       "WAS",
+       "UTA",
+       "DET",
+       "POR",
+       "MIA"
+      ]
+     },
+     "reasons": [
+      "Alt line 10+ PTS at -472: our chance 87% vs the book's 82.5% (+5.4% expected value)",
+      "Cleared 10+ in 14 of his last 15 games",
+      "We project 15.9 PTS (DraftKings main line 14.5)"
+     ],
+     "p_win": 87.0,
+     "p_model": 87.0,
+     "ev": 5.4,
+     "score": 87.0,
+     "player": "Derrick White",
+     "team": "BOS",
+     "stat": "PTS"
+    },
+    {
+     "type": "Prop",
+     "label": "Collin Gillespie 3+ REB",
+     "game": "GSW@PHX",
+     "eid": "401910209",
+     "time": "9:00 PM ET",
+     "home": "PHX",
+     "away": "GSW",
+     "side": "Over",
+     "line": 2.5,
+     "price": -203,
+     "model": 4.1,
+     "chart": {
+      "vals": [
+       4.0,
+       9.0,
+       6.0,
+       1.0,
+       8.0,
+       6.0,
+       0.0,
+       3.0,
+       4.0,
+       3.0
+      ],
+      "line": 2.5,
+      "side": "Over",
+      "label": "REB",
+      "opps": [
+       "HOU",
+       "DAL",
+       "UTA",
+       "LAC",
+       "SAC",
+       "HOU",
+       "OKC",
+       "MIN",
+       "ATL",
+       "DAL"
+      ]
+     },
+     "reasons": [
+      "Alt line 3+ REB at -203: our chance 72.8% vs the book's 67% (+8.6% expected value)",
+      "Cleared 3+ in 13 of his last 15 games",
+      "We project 4.1 REB (DraftKings main line 3.5)"
+     ],
+     "p_win": 72.8,
+     "p_model": 72.8,
+     "ev": 8.6,
+     "score": 72.8,
+     "player": "Collin Gillespie",
+     "team": "PHX",
+     "stat": "REB"
+    }
+   ],
+   "date": "2026-12-28",
+   "attempt": 12,
+   "day": 3,
+   "stake": 26.52,
+   "to_win": 21.39,
+   "picked_at": "2026-12-28 10:01 AM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 63% to hit by our numbers (63% trusting only half our edge) at -124. The most likely winner on today's alt lines at a ladder price"
+  },
+  {
+   "type": "Parlay",
    "label": "Karl-Anthony Towns 10+ REB + Duncan Robinson 10+ PTS",
    "game": "BKN@NYK / POR@DET",
    "eid": "401910198",
