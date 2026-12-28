@@ -62,29 +62,29 @@
      "WAS"
     ]
    },
-   "p_fair": 70.1,
+   "p_fair": 69.8,
    "p_adj": -0.5,
    "learned": true,
-   "p_win": 69.6,
-   "ev": 0.3,
-   "score": 69.6,
+   "p_win": 69.4,
+   "ev": -0.0,
+   "score": 69.4,
    "reasons": [
-    "Alt line 4+ AST at -227: 69.6% to hit (the market's main line across 9 books implies 70.1%, half trusted)",
-    "Confidence 69.6%: the market's fair chance is 70.1% (every book's price, cut removed, sharper books counted more), -0.5 points from what 13,560 graded bets have taught it. At -227 that's +0.3% expected value",
+    "Alt line 4+ AST at -227: 69.4% to hit (the market's main line across 9 books implies 69.8%, half trusted)",
+    "Confidence 69.4%: the market's fair chance is 69.8% (every book's price, cut removed, sharper books counted more), -0.5 points from what 13,560 graded bets have taught it. At -227 that's -0% expected value",
     "Highest win chance on today's board among bets that aren't losing bets at their best price",
     "Cleared 4+ in 12 of his last 15 games",
-    "We project 4.8 AST (DraftKings main line 4.5)",
-    "Replaced the earlier pick (Christian Braun Under 1.5 3PM) because this one has a clearly higher win chance"
+    "We project 4.8 AST (DraftKings main line 4.5)"
    ],
-   "picked_at": "2026-12-28 02:00 PM ET",
+   "picked_at": "2026-12-28 05:01 PM ET",
    "open_line": 3.5,
    "open_price": -227,
+   "first_picked_at": "2026-12-28 02:00 PM ET",
    "close_line": 4.5,
-   "close_price": -114,
-   "close_at": "2026-12-28 02:00 PM ET",
+   "close_price": -109,
+   "close_at": "2026-12-28 05:01 PM ET",
    "clv": {
     "line": 1.0,
-    "price": -16.1,
+    "price": -17.3,
     "beat": true,
     "final": false
    }
