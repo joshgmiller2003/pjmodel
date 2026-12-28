@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 12,
- "bankroll": 15.65,
+ "bankroll": 26.52,
  "steps": [
   {
    "type": "Parlay",
@@ -76,7 +76,11 @@
      "score": 79.8,
      "player": "Karl-Anthony Towns",
      "team": "NYK",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "W",
+     "actual": "13 REB",
+     "units": 0.26,
+     "graded_at": "2026-12-27 09:30 PM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +134,11 @@
      "score": 75.2,
      "player": "Duncan Robinson",
      "team": "DET",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "12 PTS",
+     "units": 0.34,
+     "graded_at": "2026-12-27 09:30 PM ET"
     }
    ],
    "date": "2026-12-27",
@@ -141,7 +149,12 @@
    "picked_at": "2026-12-27 05:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 60% to hit by our numbers (60% trusting only half our edge) at -144. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-27 02:01 PM ET",
-   "locked_at": "2026-12-27 07:00 PM ET"
+   "locked_at": "2026-12-27 07:00 PM ET",
+   "result": "W",
+   "actual": "Karl-Anthony Towns 10+ REB: 13 REB \u2713 \u00b7 Duncan Robinson 10+ PTS: 12 PTS \u2713",
+   "graded_at": "2026-12-27 09:30 PM ET",
+   "applied": true,
+   "bankroll_after": 26.52
   },
   {
    "type": "Prop",
