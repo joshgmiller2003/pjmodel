@@ -2,157 +2,89 @@
  "note": "Every Pick of the Day with its reasons and result. Never trimmed.",
  "picks": [
   {
-   "date": "2026-12-28",
-   "eid": "401910210",
-   "game": "MIN@DEN",
-   "time": "10:30 PM ET",
-   "home": "DEN",
-   "away": "MIN",
    "type": "Prop",
-   "player": "Christian Braun",
-   "team": "DEN",
-   "stat": "3PM",
-   "side": "Under",
-   "line": 1.5,
-   "price": -185,
-   "model": 1.1,
-   "edge": -0.4,
-   "edge_pct": 26.7,
-   "label": "Christian Braun Under 1.5 3PM",
-   "mt": -0.547,
+   "kind": "alt",
+   "date": "2026-12-28",
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "stat": "AST",
+   "side": "Over",
+   "line": 3.5,
+   "price": -227,
+   "p_model": 66.8,
+   "alt_hit": [
+    12,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": -0.109,
    "role": 0,
-   "usg_tr": 0.087,
-   "books": {
-    "fanduel": [
-     142,
-     -192
-    ],
-    "fanatics": [
-     155,
-     -220
-    ],
-    "williamhill_us": [
-     139,
-     -190
-    ],
-    "espnbet": [
-     140,
-     -190
-    ],
-    "betmgm": [
-     170,
-     -235
-    ],
-    "hardrockbet": [
-     140,
-     -185
-    ],
-    "betrivers": [
-     145,
-     -200
-    ],
-    "ballybet": [
-     145,
-     null
-    ],
-    "betparx": [
-     145,
-     -200
-    ],
-    "draftkings": [
-     145,
-     -193
-    ]
-   },
-   "sig": {
-    "usg_tr": 0.087,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": -0.547
-   },
-   "opp_price": 145,
-   "old_ok": false,
-   "best": null,
+   "eid": "401910208",
+   "game": "CLE@BOS",
+   "time": "8:00 PM ET",
+   "home": "BOS",
+   "away": "CLE",
+   "model": 4.8,
+   "edge": 1.3,
+   "label": "Donovan Mitchell 4+ AST",
    "hits": {
-    "l5": [
-     4,
-     5
-    ],
-    "l10": [
-     8,
-     10
-    ],
     "l15": [
-     10,
+     12,
      15
     ]
    },
    "chart": {
     "vals": [
-     1.0,
-     1.0,
+     8.0,
      3.0,
-     1.0,
-     0.0,
-     2.0,
-     0.0,
-     1.0,
-     1.0,
-     1.0
+     4.0,
+     7.0,
+     7.0,
+     3.0,
+     4.0,
+     7.0,
+     6.0,
+     5.0
     ],
-    "line": 1.5,
-    "side": "Under",
-    "label": "3PM",
+    "line": 3.5,
+    "side": "Over",
+    "label": "AST",
     "opps": [
-     "SAC",
+     "ORL",
+     "MIA",
      "GSW",
+     "SAS",
+     "ORL",
+     "DET",
      "UTA",
-     "POR",
-     "ATL",
-     "LAL",
-     "LAC",
-     "LAL",
-     "GSW",
-     "IND"
+     "NYK",
+     "WAS",
+     "WAS"
     ]
    },
-   "score": 66.7,
-   "reasons": [
-    "Model projects 1.1 3PM vs a line of 1.5 (-0.4, 27% edge)",
-    "Confidence 66.7%: the market's fair chance is 62.2% (every book's price, cut removed, sharper books counted more), +4.5 points from what 13,453 graded bets have taught it. At -185 that's +2.8% expected value",
-    "Best price: Hard Rock -185 (DraftKings -193)",
-    "Highest win chance on today's board among bets that aren't losing bets at their best price",
-    "Went under the line in 8 of his last 10 games (4/5 in the last 5)",
-    "Averaging 1.0 over the last 5 and 1.3 over the last 15",
-    "Minutes steady: 24 per game over the last 5 (29 over the last 15)",
-    "Matchup vs MIN: -2.5% to his 3PM projection from their defense and pace (helps the under)",
-    "MIN ranks among the top-10 defenses for 3PM; he went under 1.5 in 6 of 7 games against that tier",
-    "Teammate injury boost: DeMar DeRozan, Rui Hachimura, Trevon Brazile out, +18.3% to his 3PM projection (extra minutes and usage)",
-    "Game script / rest: back-to-back -3%, opponent on a back-to-back +1.5% (net -1.5%)",
-    "Best price: -185 at Hard Rock (DraftKings -193; the record is graded at DraftKings)",
-    "Not on the injury report at pick time"
-   ],
-   "candidates_considered": 235,
-   "p_model": 69.9,
-   "p_win_raw": 68.6,
-   "p_honest": 52.2,
-   "dk_price": -193,
-   "book": "hardrockbet",
-   "p_fair": 62.2,
-   "p_adj": 4.5,
-   "p_win": 66.7,
+   "p_fair": 70.1,
+   "p_adj": -0.5,
    "learned": true,
-   "ev": 2.8,
-   "rank_score": 87.2,
-   "picked_at": "2026-12-28 10:01 AM ET",
-   "open_line": 1.5,
-   "open_price": -185,
-   "close_line": 1.5,
-   "close_price": -193,
-   "close_at": "2026-12-28 10:01 AM ET",
+   "p_win": 69.6,
+   "ev": 0.3,
+   "score": 69.6,
+   "reasons": [
+    "Alt line 4+ AST at -227: 69.6% to hit (the market's main line across 9 books implies 70.1%, half trusted)",
+    "Confidence 69.6%: the market's fair chance is 70.1% (every book's price, cut removed, sharper books counted more), -0.5 points from what 13,560 graded bets have taught it. At -227 that's +0.3% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 4+ in 12 of his last 15 games",
+    "We project 4.8 AST (DraftKings main line 4.5)",
+    "Replaced the earlier pick (Christian Braun Under 1.5 3PM) because this one has a clearly higher win chance"
+   ],
+   "picked_at": "2026-12-28 02:00 PM ET",
+   "open_line": 3.5,
+   "open_price": -227,
+   "close_line": 4.5,
+   "close_price": -114,
+   "close_at": "2026-12-28 02:00 PM ET",
    "clv": {
-    "line": 0.0,
-    "price": 1.0,
+    "line": 1.0,
+    "price": -16.1,
     "beat": true,
     "final": false
    }

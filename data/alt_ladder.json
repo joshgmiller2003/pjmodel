@@ -14,14 +14,14 @@
    "away": "CLE",
    "side": null,
    "line": null,
-   "price": -124,
+   "price": -122,
    "reasons": [
-    "Leg 1: Derrick White 10+ PTS (-472): 87% to win. Alt line 10+ PTS at -472: our chance 87% vs the book's 82.5% (+5.4% expected value)",
-    "Leg 2: Collin Gillespie 3+ REB (-203): 72.8% to win. Alt line 3+ REB at -203: our chance 72.8% vs the book's 67% (+8.6% expected value)"
+    "Leg 1: Derrick White 10+ PTS (-432): 87% to win. Alt line 10+ PTS at -432: our chance 87% vs the book's 81.2% (+7.1% expected value)",
+    "Leg 2: Collin Gillespie 3+ REB (-209): 72.8% to win. Alt line 3+ REB at -209: our chance 72.8% vs the book's 67.6% (+7.6% expected value)"
    ],
    "p_win": 63.3,
    "p_model": 63.3,
-   "ev": 14.6,
+   "ev": 15.3,
    "score": 72.8,
    "legs": [
     {
@@ -34,7 +34,7 @@
      "away": "CLE",
      "side": "Over",
      "line": 9.5,
-     "price": -472,
+     "price": -432,
      "model": 15.9,
      "chart": {
       "vals": [
@@ -66,13 +66,13 @@
       ]
      },
      "reasons": [
-      "Alt line 10+ PTS at -472: our chance 87% vs the book's 82.5% (+5.4% expected value)",
+      "Alt line 10+ PTS at -432: our chance 87% vs the book's 81.2% (+7.1% expected value)",
       "Cleared 10+ in 14 of his last 15 games",
       "We project 15.9 PTS (DraftKings main line 14.5)"
      ],
      "p_win": 87.0,
      "p_model": 87.0,
-     "ev": 5.4,
+     "ev": 7.1,
      "score": 87.0,
      "player": "Derrick White",
      "team": "BOS",
@@ -88,7 +88,7 @@
      "away": "GSW",
      "side": "Over",
      "line": 2.5,
-     "price": -203,
+     "price": -209,
      "model": 4.1,
      "chart": {
       "vals": [
@@ -120,13 +120,13 @@
       ]
      },
      "reasons": [
-      "Alt line 3+ REB at -203: our chance 72.8% vs the book's 67% (+8.6% expected value)",
+      "Alt line 3+ REB at -209: our chance 72.8% vs the book's 67.6% (+7.6% expected value)",
       "Cleared 3+ in 13 of his last 15 games",
       "We project 4.1 REB (DraftKings main line 3.5)"
      ],
      "p_win": 72.8,
      "p_model": 72.8,
-     "ev": 8.6,
+     "ev": 7.6,
      "score": 72.8,
      "player": "Collin Gillespie",
      "team": "PHX",
@@ -137,9 +137,10 @@
    "attempt": 12,
    "day": 3,
    "stake": 26.52,
-   "to_win": 21.39,
-   "picked_at": "2026-12-28 10:01 AM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 63% to hit by our numbers (63% trusting only half our edge) at -124. The most likely winner on today's alt lines at a ladder price"
+   "to_win": 21.74,
+   "picked_at": "2026-12-28 02:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 63% to hit by our numbers (63% trusting only half our edge) at -122. The most likely winner on today's alt lines at a ladder price",
+   "first_picked_at": "2026-12-28 10:01 AM ET"
   },
   {
    "type": "Parlay",
