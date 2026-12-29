@@ -1,9 +1,106 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 23,
+ "attempt": 24,
  "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Cameron Boozer Under 1.5 3PM",
+   "game": "SAS@MEM",
+   "eid": "401910215",
+   "time": "8:00 PM ET",
+   "home": "MEM",
+   "away": "SAS",
+   "side": "Under",
+   "line": 1.5,
+   "price": -155,
+   "model": 1.1,
+   "edge": -0.4,
+   "edge_pct": 26.7,
+   "hits": {
+    "l5": [
+     5,
+     5
+    ],
+    "l10": [
+     8,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     2.0,
+     1.0,
+     0.0,
+     7.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "line": 1.5,
+    "side": "Under",
+    "label": "3PM",
+    "opps": [
+     "DEN",
+     "NOP",
+     "BKN",
+     "WAS",
+     "CLE",
+     "GSW",
+     "NOP",
+     "TOR",
+     "LAC",
+     "LAL"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.1 3PM vs a line of 1.5 (-0.4, 27% edge)",
+    "Went under the line in 8 of his last 10 games (5/5 in the last 5)",
+    "Averaging 0.4 over the last 5 and 1.3 over the last 15",
+    "Minutes steady: 23 per game over the last 5 (28 over the last 15)",
+    "Matchup vs SAS: -11.5% to his 3PM projection from their defense and pace (helps the under)",
+    "SAS ranks among the top-10 defenses for 3PM; he went under 1.5 in 5 of 7 games against that tier",
+    "Best price: -155 at betPARX (DraftKings -185; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 63.6,
+   "p_model": 69.9,
+   "ev": 4.6,
+   "score": 63.6,
+   "best": null,
+   "book": "betparx",
+   "dk_price": -185,
+   "p_fair": 59.4,
+   "player": "Cameron Boozer",
+   "team": "MEM",
+   "stat": "3PM",
+   "date": "2026-12-29",
+   "attempt": 24,
+   "day": 1,
+   "stake": 10,
+   "to_win": 6.45,
+   "picked_at": "2026-12-29 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 63.6% to win, +4.6% expected value (best price: betPARX -155, DraftKings -185)",
+   "open_line": 1.5,
+   "open_price": -155,
+   "close_line": 1.5,
+   "close_price": -185,
+   "close_at": "2026-12-29 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 4.1,
+    "beat": true,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Christian Braun Under 1.5 3PM",
@@ -101,8 +198,14 @@
     "line": 0.0,
     "price": -2.3,
     "beat": false,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "L",
+   "actual": "4 3PM",
+   "units": -1.0,
+   "graded_at": "2026-12-29 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -5168,6 +5271,14 @@
  ],
  "attempts": [
   {
+   "attempt": 23,
+   "start": "2026-12-28",
+   "end": "2026-12-28",
+   "days": 1,
+   "peak": 10,
+   "result": "Busted"
+  },
+  {
    "attempt": 22,
    "start": "2026-12-27",
    "end": "2026-12-27",
@@ -5344,5 +5455,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-28"
+ "attempt_started": "2026-12-29"
 }

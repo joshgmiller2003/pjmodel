@@ -1,9 +1,70 @@
 {
  "start": 10.0,
  "goal": 1000.0,
- "attempt": 12,
- "bankroll": 26.52,
+ "attempt": 13,
+ "bankroll": 10.0,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Marcus Smart 2+ REB",
+   "game": "HOU@LAL",
+   "eid": "401910219",
+   "time": "10:30 PM ET",
+   "home": "LAL",
+   "away": "HOU",
+   "side": "Over",
+   "line": 1.5,
+   "price": -183,
+   "model": 3.0,
+   "chart": {
+    "vals": [
+     2.0,
+     4.0,
+     3.0,
+     3.0,
+     5.0,
+     1.0,
+     0.0,
+     6.0,
+     5.0,
+     1.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "TOR",
+     "PHX",
+     "LAC",
+     "CHI",
+     "NYK",
+     "MIL",
+     "MEM",
+     "TOR",
+     "PHI",
+     "OKC"
+    ]
+   },
+   "reasons": [
+    "Alt line 2+ REB at -183: our chance 71.6% vs the book's 64.7% (+10.7% expected value)",
+    "Cleared 2+ in 11 of his last 15 games",
+    "We project 3.0 REB"
+   ],
+   "p_win": 71.6,
+   "p_model": 71.6,
+   "ev": 10.7,
+   "score": 71.6,
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "stat": "REB",
+   "date": "2026-12-29",
+   "attempt": 13,
+   "day": 1,
+   "stake": 10.0,
+   "to_win": 5.46,
+   "picked_at": "2026-12-29 10:00 AM ET",
+   "why_ladder": "Single alt line: 71.6% to hit by our numbers (72% trusting only half our edge) at -183, +10.7% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
   {
    "type": "Parlay",
    "label": "Derrick White 10+ PTS + Collin Gillespie 3+ REB",
@@ -76,7 +137,11 @@
      "score": 87.0,
      "player": "Derrick White",
      "team": "BOS",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "W",
+     "actual": "12 PTS",
+     "units": 0.23,
+     "graded_at": "2026-12-29 10:01 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +195,11 @@
      "score": 72.8,
      "player": "Collin Gillespie",
      "team": "PHX",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "L",
+     "actual": "0 REB",
+     "units": -1.0,
+     "graded_at": "2026-12-29 10:01 AM ET"
     }
    ],
    "date": "2026-12-28",
@@ -141,7 +210,12 @@
    "picked_at": "2026-12-28 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 63% to hit by our numbers (63% trusting only half our edge) at -122. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-28 10:01 AM ET",
-   "locked_at": "2026-12-28 08:30 PM ET"
+   "locked_at": "2026-12-28 08:30 PM ET",
+   "result": "L",
+   "actual": "Derrick White 10+ PTS: 12 PTS \u2713 \u00b7 Collin Gillespie 3+ REB: 0 REB \u2717",
+   "graded_at": "2026-12-29 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Parlay",
@@ -4960,6 +5034,14 @@
  ],
  "attempts": [
   {
+   "attempt": 12,
+   "start": "2026-12-26",
+   "end": "2026-12-28",
+   "days": 3,
+   "peak": 26.52,
+   "result": "Busted"
+  },
+  {
    "attempt": 11,
    "start": "2026-12-22",
    "end": "2026-12-25",
@@ -5048,5 +5130,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-26"
+ "attempt_started": "2026-12-29"
 }
