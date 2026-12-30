@@ -2,7 +2,7 @@
  "start": 10.0,
  "goal": 1000.0,
  "attempt": 13,
- "bankroll": 10.0,
+ "bankroll": 13.57,
  "steps": [
   {
    "type": "Parlay",
@@ -14,7 +14,7 @@
    "away": "MIA",
    "side": null,
    "line": null,
-   "price": -154,
+   "price": -280,
    "reasons": [
     "Leg 1: Cooper Flagg 6+ REB (-280): 76.2% to win. Alt line 6+ REB at -280: our chance 76.2% vs the book's 73.7% (+3.4% expected value)",
     "Leg 2: Tari Eason 6+ PTS (-463): 87.7% to win. Alt line 6+ PTS at -463: our chance 87.7% vs the book's 82.2% (+6.6% expected value)"
@@ -76,7 +76,11 @@
      "score": 76.2,
      "player": "Cooper Flagg",
      "team": "DAL",
-     "stat": "REB"
+     "stat": "REB",
+     "result": "W",
+     "actual": "11 REB",
+     "units": 0.36,
+     "graded_at": "2026-12-30 10:01 AM ET"
     },
     {
      "type": "Prop",
@@ -130,7 +134,10 @@
      "score": 87.7,
      "player": "Tari Eason",
      "team": "HOU",
-     "stat": "PTS"
+     "stat": "PTS",
+     "result": "P",
+     "actual": "Did not play (void)",
+     "units": 0.0
     }
    ],
    "date": "2026-12-29",
@@ -141,7 +148,12 @@
    "picked_at": "2026-12-29 07:00 PM ET",
    "why_ladder": "2-leg alt-line parlay, every leg from a different game: 67% to hit by our numbers (67% trusting only half our edge) at -154. The most likely winner on today's alt lines at a ladder price",
    "first_picked_at": "2026-12-29 02:00 PM ET",
-   "locked_at": "2026-12-29 08:30 PM ET"
+   "locked_at": "2026-12-29 08:30 PM ET",
+   "result": "W",
+   "actual": "Cooper Flagg 6+ REB: 11 REB \u2713 \u00b7 Tari Eason 6+ PTS: Did not play (void) (push)",
+   "graded_at": "2026-12-30 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 13.57
   },
   {
    "type": "Parlay",
