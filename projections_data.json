@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T22:01:09Z",
+ "generated_at": "2026-12-30T00:00:53Z",
  "season": "2026-27",
  "games": [
   {
@@ -294,19 +294,19 @@
     "ml_away": 0.3
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "-9.5",
+    "total": 220.5,
+    "ml_away": "+295",
+    "ml_home": "-371"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 2
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": -3.3,
+   "total_edge": 4.1,
+   "note": "Model DET -6.2, total 224.6; leans NOP vs the market spread."
   },
   {
    "id": "WAS@TOR",
@@ -18597,13 +18597,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "AST",
-   "model": 5.7,
-   "base": 5.6,
+   "model": 5.5,
+   "base": 5.4,
    "matchup": -5.1,
-   "injury": 16.9,
+   "injury": 11.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -18635,7 +18634,7 @@
      -156
     ]
    },
-   "model_classic": 5.2,
+   "model_classic": 4.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -18724,23 +18723,23 @@
    ],
    "hits": {
     "l5": [
-     1,
+     4,
      5
     ],
     "l10": [
-     2,
+     8,
      10
     ],
     "l15": [
-     4,
+     11,
      15
     ]
    },
-   "conf": 18.5,
-   "win_raw": 41.0,
-   "win_chance": 48.4,
-   "edge": 0.2,
-   "side": "Over",
+   "conf": 43.1,
+   "win_raw": 59.0,
+   "win_chance": 51.6,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.209,
     "role": 1,
@@ -18750,15 +18749,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     0,
+     2,
      2
     ],
     "mid": [
-     2,
+     9,
      11
     ],
     "soft": [
-     3,
+     4,
      7
     ]
    }
@@ -19225,13 +19224,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "AST",
-   "model": 4.7,
-   "base": 4.8,
+   "model": 4.4,
+   "base": 4.5,
    "matchup": 5.5,
-   "injury": 16.2,
+   "injury": 9.1,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -19291,7 +19289,7 @@
      -142
     ]
    },
-   "model_classic": 4.8,
+   "model_classic": 4.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -19399,7 +19397,7 @@
    "conf": 76.2,
    "win_raw": 60.1,
    "win_chance": 51.6,
-   "edge": 1.2,
+   "edge": 0.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -19429,13 +19427,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "AST",
-   "model": 3.2,
-   "base": 3.3,
+   "model": 3.1,
+   "base": 3.2,
    "matchup": -4.5,
-   "injury": 20.0,
+   "injury": 16.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -19491,7 +19488,7 @@
      133
     ]
    },
-   "model_classic": 2.9,
+   "model_classic": 2.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -19608,10 +19605,10 @@
      15
     ]
    },
-   "conf": 72.5,
+   "conf": 70.7,
    "win_raw": 61.2,
    "win_chance": 51.7,
-   "edge": 0.7,
+   "edge": 0.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.119,
@@ -19852,10 +19849,9 @@
    "model": 3.3,
    "base": 3.2,
    "matchup": 2.1,
-   "injury": 10.8,
+   "injury": 9.8,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -19911,7 +19907,7 @@
      -109
     ]
    },
-   "model_classic": 3.4,
+   "model_classic": 3.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -20681,13 +20677,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PTS",
-   "model": 25.8,
-   "base": 25.1,
+   "model": 24.3,
+   "base": 23.6,
    "matchup": 2.3,
-   "injury": 14.6,
+   "injury": 7.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -20747,7 +20742,7 @@
      -123
     ]
    },
-   "model_classic": 25.7,
+   "model_classic": 24.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -20876,10 +20871,10 @@
      15
     ]
    },
-   "conf": 61.7,
+   "conf": 49.1,
    "win_raw": 59.0,
    "win_chance": 51.6,
-   "edge": 4.3,
+   "edge": 2.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -21113,13 +21108,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PTS",
-   "model": 19.3,
-   "base": 19.0,
+   "model": 19.2,
+   "base": 18.9,
    "matchup": -2.9,
-   "injury": 8.6,
+   "injury": 7.8,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -21183,7 +21177,7 @@
      -121
     ]
    },
-   "model_classic": 19.0,
+   "model_classic": 18.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -21312,10 +21306,10 @@
      15
     ]
    },
-   "conf": 47.8,
+   "conf": 46.8,
    "win_raw": 56.4,
    "win_chance": 50.8,
-   "edge": 1.8,
+   "edge": 1.7,
    "side": "Over",
    "sig": {
     "usg_tr": 0.179,
@@ -21545,13 +21539,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PTS",
-   "model": 16.1,
-   "base": 16.1,
+   "model": 15.5,
+   "base": 15.5,
    "matchup": -6.2,
-   "injury": 20.0,
+   "injury": 15.4,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -21615,7 +21608,7 @@
      -115
     ]
    },
-   "model_classic": 15.4,
+   "model_classic": 14.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -21744,10 +21737,10 @@
      15
     ]
    },
-   "conf": 47.4,
+   "conf": 39.9,
    "win_raw": 51.4,
    "win_chance": 47.7,
-   "edge": 1.6,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.119,
@@ -22449,13 +22442,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PTS",
-   "model": 13.1,
-   "base": 12.7,
+   "model": 12.5,
+   "base": 12.1,
    "matchup": -5.8,
-   "injury": 15.8,
+   "injury": 10.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -22515,7 +22507,7 @@
      -106
     ]
    },
-   "model_classic": 11.9,
+   "model_classic": 11.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -22644,10 +22636,10 @@
      15
     ]
    },
-   "conf": 67.5,
+   "conf": 57.2,
    "win_raw": 50.4,
    "win_chance": 49.3,
-   "edge": 2.6,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.209,
@@ -23017,13 +23009,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PTS",
-   "model": 12.9,
-   "base": 12.7,
+   "model": 11.9,
+   "base": 11.7,
    "matchup": 2.2,
-   "injury": 15.7,
+   "injury": 6.2,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23083,7 +23074,7 @@
      -106
     ]
    },
-   "model_classic": 11.2,
+   "model_classic": 10.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -23203,7 +23194,7 @@
    "conf": 71.6,
    "win_raw": 71.8,
    "win_chance": 52.2,
-   "edge": 6.4,
+   "edge": 5.4,
    "side": "Over",
    "sig": {
     "usg_tr": 0.258,
@@ -23233,13 +23224,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PTS",
-   "model": 7.7,
-   "base": 7.9,
+   "model": 7.3,
+   "base": 7.5,
    "matchup": -2.3,
-   "injury": 11.6,
+   "injury": 6.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23291,7 +23281,7 @@
      -134
     ]
    },
-   "model_classic": 7.6,
+   "model_classic": 7.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -23411,7 +23401,7 @@
    "conf": 77.1,
    "win_raw": 68.2,
    "win_chance": 52.2,
-   "edge": 3.2,
+   "edge": 2.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.059,
@@ -23441,13 +23431,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PA",
-   "model": 30.5,
-   "base": 29.9,
+   "model": 28.6,
+   "base": 28.0,
    "matchup": 2.8,
-   "injury": 14.9,
+   "injury": 7.8,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -23503,7 +23492,7 @@
      -109
     ]
    },
-   "model_classic": 30.5,
+   "model_classic": 28.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -23616,10 +23605,10 @@
      15
     ]
    },
-   "conf": 76.2,
+   "conf": 62.2,
    "win_raw": 65.4,
    "win_chance": 52.1,
-   "edge": 6.0,
+   "edge": 4.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -24001,13 +23990,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PA",
-   "model": 22.6,
-   "base": 22.2,
+   "model": 22.5,
+   "base": 22.1,
    "matchup": -2.2,
-   "injury": 8.9,
+   "injury": 8.1,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -24047,7 +24035,7 @@
      -127
     ]
    },
-   "model_classic": 22.4,
+   "model_classic": 22.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -24148,10 +24136,10 @@
      15
     ]
    },
-   "conf": 46.9,
+   "conf": 46.0,
    "win_raw": 54.5,
    "win_chance": 49.6,
-   "edge": 2.1,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": 0.179,
@@ -24385,13 +24373,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PA",
-   "model": 18.9,
-   "base": 19.4,
+   "model": 18.2,
+   "base": 18.7,
    "matchup": -5.9,
-   "injury": 20.0,
+   "injury": 15.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -24431,7 +24418,7 @@
      -109
     ]
    },
-   "model_classic": 17.8,
+   "model_classic": 17.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -24532,10 +24519,10 @@
      15
     ]
    },
-   "conf": 42.8,
+   "conf": 35.6,
    "win_raw": 53.1,
    "win_chance": 48.7,
-   "edge": 1.4,
+   "edge": 0.7,
    "side": "Over",
    "sig": {
     "usg_tr": 0.119,
@@ -24565,13 +24552,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PA",
-   "model": 18.9,
-   "base": 18.4,
+   "model": 18.0,
+   "base": 17.5,
    "matchup": -5.6,
-   "injury": 16.1,
+   "injury": 10.8,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -24591,7 +24577,7 @@
      -129
     ]
    },
-   "model_classic": 17.1,
+   "model_classic": 16.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -24648,10 +24634,10 @@
      15
     ]
    },
-   "conf": 45.4,
+   "conf": 35.6,
    "win_raw": 46.0,
    "win_chance": 50.7,
-   "edge": 2.4,
+   "edge": 1.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.209,
@@ -25437,13 +25423,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PR",
-   "model": 31.4,
-   "base": 30.8,
+   "model": 29.3,
+   "base": 28.7,
    "matchup": 0.5,
-   "injury": 15.0,
+   "injury": 7.2,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -25463,7 +25448,7 @@
      -107
     ]
    },
-   "model_classic": 31.8,
+   "model_classic": 29.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -25548,10 +25533,10 @@
      15
     ]
    },
-   "conf": 67.3,
+   "conf": 52.5,
    "win_raw": 61.4,
    "win_chance": 51.8,
-   "edge": 5.9,
+   "edge": 3.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -25581,13 +25566,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PR",
-   "model": 29.7,
-   "base": 29.2,
+   "model": 29.1,
+   "base": 28.6,
    "matchup": -2.9,
-   "injury": 9.4,
+   "injury": 7.0,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -25639,7 +25623,7 @@
      -123
     ]
    },
-   "model_classic": 30.1,
+   "model_classic": 29.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -25736,10 +25720,10 @@
      15
     ]
    },
-   "conf": 66.3,
+   "conf": 62.1,
    "win_raw": 67.3,
    "win_chance": 52.2,
-   "edge": 4.2,
+   "edge": 3.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.179,
@@ -26469,13 +26453,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PR",
-   "model": 19.8,
-   "base": 19.8,
+   "model": 19.0,
+   "base": 19.0,
    "matchup": -5.7,
-   "injury": 20.0,
+   "injury": 15.0,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -26515,7 +26498,7 @@
      -104
     ]
    },
-   "model_classic": 18.9,
+   "model_classic": 18.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -26604,10 +26587,10 @@
      15
     ]
    },
-   "conf": 44.7,
+   "conf": 36.5,
    "win_raw": 50.6,
    "win_chance": 49.0,
-   "edge": 2.3,
+   "edge": 1.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.119,
@@ -26985,13 +26968,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PR",
-   "model": 15.9,
-   "base": 15.6,
+   "model": 15.1,
+   "base": 14.8,
    "matchup": -5.4,
-   "injury": 16.0,
+   "injury": 10.2,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27031,7 +27013,7 @@
      -109
     ]
    },
-   "model_classic": 14.3,
+   "model_classic": 13.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27108,10 +27090,10 @@
      15
     ]
    },
-   "conf": 51.3,
+   "conf": 40.6,
    "win_raw": 46.6,
    "win_chance": 51.1,
-   "edge": 2.4,
+   "edge": 1.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.209,
@@ -27301,13 +27283,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PR",
-   "model": 16.3,
-   "base": 16.0,
+   "model": 14.9,
+   "base": 14.6,
    "matchup": 0.0,
-   "injury": 16.0,
+   "injury": 5.8,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27363,7 +27344,7 @@
      -129
     ]
    },
-   "model_classic": 13.9,
+   "model_classic": 12.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27475,7 +27456,7 @@
    "conf": 67.9,
    "win_raw": 66.5,
    "win_chance": 52.2,
-   "edge": 5.8,
+   "edge": 4.4,
    "side": "Over",
    "sig": {
     "usg_tr": 0.258,
@@ -27505,13 +27486,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PR",
-   "model": 16.2,
-   "base": 16.2,
+   "model": 15.2,
+   "base": 15.2,
    "matchup": -2.7,
-   "injury": 12.4,
+   "injury": 5.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27539,7 +27519,7 @@
      100
     ]
    },
-   "model_classic": 16.0,
+   "model_classic": 15.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27615,7 +27595,7 @@
    "conf": 79.8,
    "win_raw": 73.2,
    "win_chance": 52.2,
-   "edge": 7.7,
+   "edge": 6.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.059,
@@ -27645,13 +27625,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PRA",
-   "model": 36.0,
-   "base": 35.5,
+   "model": 33.6,
+   "base": 33.1,
    "matchup": 1.1,
-   "injury": 15.2,
+   "injury": 7.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27707,7 +27686,7 @@
      -117
     ]
    },
-   "model_classic": 36.6,
+   "model_classic": 34.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -27828,10 +27807,10 @@
      15
     ]
    },
-   "conf": 71.7,
+   "conf": 57.1,
    "win_raw": 65.2,
    "win_chance": 52.1,
-   "edge": 6.5,
+   "edge": 4.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -27861,13 +27840,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PRA",
-   "model": 33.0,
-   "base": 32.5,
+   "model": 32.3,
+   "base": 31.8,
    "matchup": -2.5,
-   "injury": 9.5,
+   "injury": 7.3,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -27915,7 +27893,7 @@
      -126
     ]
    },
-   "model_classic": 33.4,
+   "model_classic": 32.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -28012,10 +27990,10 @@
      15
     ]
    },
-   "conf": 64.2,
+   "conf": 59.7,
    "win_raw": 65.2,
    "win_chance": 52.1,
-   "edge": 4.5,
+   "edge": 3.8,
    "side": "Over",
    "sig": {
     "usg_tr": 0.179,
@@ -28601,13 +28579,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PRA",
-   "model": 22.5,
-   "base": 23.1,
+   "model": 21.6,
+   "base": 22.2,
    "matchup": -5.5,
-   "injury": 20.0,
+   "injury": 15.2,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -28647,7 +28624,7 @@
      -126
     ]
    },
-   "model_classic": 21.2,
+   "model_classic": 20.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -28740,10 +28717,10 @@
      15
     ]
    },
-   "conf": 29.5,
+   "conf": 21.9,
    "win_raw": 46.3,
    "win_chance": 51.0,
-   "edge": 1.0,
+   "edge": 0.1,
    "side": "Over",
    "sig": {
     "usg_tr": 0.119,
@@ -28961,13 +28938,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "PRA",
-   "model": 21.6,
-   "base": 21.2,
+   "model": 20.6,
+   "base": 20.2,
    "matchup": -5.3,
-   "injury": 16.2,
+   "injury": 10.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -28987,7 +28963,7 @@
      -127
     ]
    },
-   "model_classic": 19.5,
+   "model_classic": 18.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -29056,10 +29032,10 @@
      15
     ]
    },
-   "conf": 38.6,
+   "conf": 29.4,
    "win_raw": 44.7,
    "win_chance": 49.9,
-   "edge": 2.1,
+   "edge": 1.1,
    "side": "Over",
    "sig": {
     "usg_tr": 0.209,
@@ -29673,13 +29649,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "REB",
-   "model": 10.3,
-   "base": 10.2,
+   "model": 9.8,
+   "base": 9.7,
    "matchup": -3.1,
-   "injury": 10.9,
+   "injury": 5.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -29743,7 +29718,7 @@
      -106
     ]
    },
-   "model_classic": 11.0,
+   "model_classic": 10.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -29855,7 +29830,7 @@
    "conf": 93.6,
    "win_raw": 77.7,
    "win_chance": 52.2,
-   "edge": 2.8,
+   "edge": 2.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.179,
@@ -30545,13 +30520,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "REB",
-   "model": 5.6,
-   "base": 5.7,
+   "model": 5.0,
+   "base": 5.1,
    "matchup": -7.0,
-   "injury": 16.9,
+   "injury": 5.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -30615,7 +30589,7 @@
      -114
     ]
    },
-   "model_classic": 6.1,
+   "model_classic": 5.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -30744,10 +30718,10 @@
      15
     ]
    },
-   "conf": 77.9,
+   "conf": 53.9,
    "win_raw": 58.1,
    "win_chance": 51.5,
-   "edge": 1.1,
+   "edge": 0.5,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -31005,13 +30979,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "REB",
-   "model": 8.2,
-   "base": 8.3,
+   "model": 7.6,
+   "base": 7.7,
    "matchup": -3.1,
-   "injury": 13.2,
+   "injury": 4.7,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -31067,7 +31040,7 @@
      -127
     ]
    },
-   "model_classic": 8.0,
+   "model_classic": 7.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -31175,7 +31148,7 @@
    "conf": 83.5,
    "win_raw": 78.7,
    "win_chance": 52.2,
-   "edge": 3.7,
+   "edge": 3.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.059,
@@ -31633,13 +31606,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "REB",
-   "model": 3.7,
-   "base": 3.7,
+   "model": 3.5,
+   "base": 3.5,
    "matchup": -3.8,
-   "injury": 20.0,
+   "injury": 13.0,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -31703,7 +31675,7 @@
      -143
     ]
    },
-   "model_classic": 3.5,
+   "model_classic": 3.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -31820,7 +31792,7 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
@@ -31828,15 +31800,15 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 39.6,
-   "win_raw": 51.7,
-   "win_chance": 47.8,
-   "edge": 0.2,
-   "side": "Over",
+   "conf": 25.7,
+   "win_raw": 48.3,
+   "win_chance": 52.2,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.119,
     "role": 0,
@@ -31846,15 +31818,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     4,
      6
     ],
     "mid": [
-     4,
+     8,
      12
     ],
     "soft": [
-     5,
+     3,
      8
     ]
    }
@@ -32053,13 +32025,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "REB",
-   "model": 3.3,
-   "base": 3.3,
+   "model": 2.9,
+   "base": 2.9,
    "matchup": -7.6,
-   "injury": 16.9,
+   "injury": 4.5,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -32107,7 +32078,7 @@
      -168
     ]
    },
-   "model_classic": 2.6,
+   "model_classic": 2.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -32204,10 +32175,10 @@
      15
     ]
    },
-   "conf": 47.9,
+   "conf": 68.4,
    "win_raw": 56.1,
    "win_chance": 50.6,
-   "edge": -0.2,
+   "edge": -0.6,
    "side": "Under",
    "sig": {
     "usg_tr": 0.258,
@@ -32237,13 +32208,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "REB",
-   "model": 2.9,
-   "base": 2.9,
+   "model": 2.7,
+   "base": 2.7,
    "matchup": -3.3,
-   "injury": 17.1,
+   "injury": 8.8,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -32299,7 +32269,7 @@
      111
     ]
    },
-   "model_classic": 2.5,
+   "model_classic": 2.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -32416,10 +32386,10 @@
      15
     ]
    },
-   "conf": 43.5,
+   "conf": 29.1,
    "win_raw": 43.9,
    "win_chance": 49.4,
-   "edge": 0.4,
+   "edge": 0.2,
    "side": "Over",
    "sig": {
     "usg_tr": 0.209,
@@ -32449,13 +32419,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "RA",
-   "model": 13.6,
-   "base": 13.4,
+   "model": 13.1,
+   "base": 12.9,
    "matchup": -1.9,
-   "injury": 10.9,
+   "injury": 6.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -32511,7 +32480,7 @@
      -120
     ]
    },
-   "model_classic": 14.4,
+   "model_classic": 13.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -32612,10 +32581,10 @@
      15
     ]
    },
-   "conf": 89.0,
+   "conf": 88.6,
    "win_raw": 71.6,
    "win_chance": 52.2,
-   "edge": 3.1,
+   "edge": 2.6,
    "side": "Over",
    "sig": {
     "usg_tr": 0.179,
@@ -33401,13 +33370,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "RA",
-   "model": 10.3,
-   "base": 10.4,
+   "model": 9.5,
+   "base": 9.6,
    "matchup": -1.7,
-   "injury": 16.6,
+   "injury": 7.2,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -33447,7 +33415,7 @@
      111
     ]
    },
-   "model_classic": 11.0,
+   "model_classic": 10.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -33539,7 +33507,7 @@
    "conf": 83.5,
    "win_raw": 70.6,
    "win_chance": 52.2,
-   "edge": 2.8,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -33569,13 +33537,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "RA",
-   "model": 8.5,
-   "base": 8.5,
+   "model": 8.0,
+   "base": 8.0,
    "matchup": -4.5,
-   "injury": 17.0,
+   "injury": 10.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -33627,7 +33594,7 @@
      106
     ]
    },
-   "model_classic": 7.6,
+   "model_classic": 7.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -33740,10 +33707,10 @@
      15
     ]
    },
-   "conf": 39.6,
+   "conf": 27.6,
    "win_raw": 51.6,
    "win_chance": 47.8,
-   "edge": 1.0,
+   "edge": 0.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.209,
@@ -33949,13 +33916,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "RA",
-   "model": 6.8,
-   "base": 7.0,
+   "model": 6.5,
+   "base": 6.7,
    "matchup": -4.1,
-   "injury": 20.0,
+   "injury": 14.7,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -34007,7 +33973,7 @@
      -121
     ]
    },
-   "model_classic": 6.3,
+   "model_classic": 6.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -34108,23 +34074,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     7,
+     8,
      15
     ]
    },
-   "conf": 31.2,
-   "win_raw": 51.1,
-   "win_chance": 48.3,
-   "edge": 0.3,
-   "side": "Over",
+   "conf": 32.1,
+   "win_raw": 48.9,
+   "win_chance": 51.7,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.119,
     "role": 0,
@@ -34134,15 +34100,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     6,
      8
     ],
     "mid": [
-     5,
+     4,
      9
     ],
     "soft": [
-     5,
+     4,
      9
     ]
    }
@@ -34973,13 +34939,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "3PM",
-   "model": 3.1,
-   "base": 3.0,
+   "model": 2.9,
+   "base": 2.8,
    "matchup": 2.0,
-   "injury": 13.5,
+   "injury": 6.9,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -35043,7 +35008,7 @@
      119
     ]
    },
-   "model_classic": 3.1,
+   "model_classic": 2.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -35172,10 +35137,10 @@
      15
     ]
    },
-   "conf": 64.3,
+   "conf": 49.9,
    "win_raw": 49.3,
    "win_chance": 51.2,
-   "edge": 0.6,
+   "edge": 0.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.148,
@@ -35205,13 +35170,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "3PM",
-   "model": 2.8,
-   "base": 2.8,
+   "model": 2.7,
+   "base": 2.7,
    "matchup": -2.1,
-   "injury": 20.0,
+   "injury": 14.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -35275,7 +35239,7 @@
      102
     ]
    },
-   "model_classic": 2.8,
+   "model_classic": 2.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -35404,10 +35368,10 @@
      15
     ]
    },
-   "conf": 46.3,
+   "conf": 39.2,
    "win_raw": 47.9,
    "win_chance": 51.9,
-   "edge": 0.3,
+   "edge": 0.2,
    "side": "Over",
    "sig": {
     "usg_tr": 0.119,
@@ -35440,10 +35404,9 @@
    "model": 2.7,
    "base": 2.6,
    "matchup": -6.0,
-   "injury": 7.4,
+   "injury": 7.0,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -35825,13 +35788,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "3PM",
-   "model": 2.8,
-   "base": 2.8,
+   "model": 2.6,
+   "base": 2.6,
    "matchup": 1.1,
-   "injury": 14.8,
+   "injury": 5.6,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -35891,7 +35853,7 @@
      -131
     ]
    },
-   "model_classic": 2.4,
+   "model_classic": 2.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -36015,7 +35977,7 @@
    "conf": 74.3,
    "win_raw": 67.5,
    "win_chance": 52.2,
-   "edge": 1.3,
+   "edge": 1.1,
    "side": "Over",
    "sig": {
     "usg_tr": 0.258,
@@ -36269,13 +36231,12 @@
    "opp": "ORL",
    "game": "ORL@CHA",
    "stat": "3PM",
-   "model": 1.6,
-   "base": 1.6,
+   "model": 1.5,
+   "base": 1.5,
    "matchup": -2.6,
-   "injury": 14.9,
+   "injury": 9.9,
    "inj_out": [
-    "Coby White",
-    "Moussa Diabate"
+    "Coby White"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -36456,23 +36417,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     4,
+     6,
      10
     ],
     "l15": [
-     4,
+     11,
      15
     ]
    },
-   "conf": 32.2,
-   "win_raw": 39.2,
-   "win_chance": 48.3,
-   "edge": 0.1,
-   "side": "Over",
+   "conf": 34.8,
+   "win_raw": 60.8,
+   "win_chance": 51.7,
+   "edge": 0.0,
+   "side": "Under",
    "sig": {
     "usg_tr": 0.209,
     "role": 1,
@@ -36482,15 +36443,15 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     3,
+     7,
      10
     ],
     "mid": [
-     1,
+     4,
      5
     ],
     "soft": [
-     2,
+     3,
      5
     ]
    }
@@ -37253,12 +37214,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "AST",
-   "model": 3.6,
-   "base": 3.9,
+   "model": 3.8,
+   "base": 4.1,
    "matchup": -0.5,
-   "injury": 5.5,
+   "injury": 11.9,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -37324,7 +37285,7 @@
      112
     ]
    },
-   "model_classic": 3.6,
+   "model_classic": 3.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -37452,10 +37413,10 @@
      14
     ]
    },
-   "conf": 29.5,
+   "conf": 39.8,
    "win_raw": 52.0,
    "win_chance": 48.0,
-   "edge": 0.1,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.404,
@@ -37485,11 +37446,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "AST",
-   "model": 3.2,
-   "base": 3.0,
+   "model": 3.3,
+   "base": 3.1,
    "matchup": -1.0,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 4.6,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -37548,7 +37511,7 @@
      -104
     ]
    },
-   "model_classic": 3.4,
+   "model_classic": 3.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -37666,10 +37629,10 @@
      15
     ]
    },
-   "conf": 48.4,
+   "conf": 43.3,
    "win_raw": 60.2,
    "win_chance": 51.7,
-   "edge": -0.3,
+   "edge": -0.2,
    "side": "Under",
    "sig": {
     "usg_tr": 0.745,
@@ -37923,12 +37886,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "AST",
-   "model": 2.3,
-   "base": 2.3,
+   "model": 2.5,
+   "base": 2.5,
    "matchup": -1.2,
-   "injury": 2.5,
+   "injury": 14.4,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -37988,7 +37951,7 @@
      -159
     ]
    },
-   "model_classic": 2.3,
+   "model_classic": 2.5,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -38099,7 +38062,7 @@
    "conf": 89.0,
    "win_raw": 79.9,
    "win_chance": 52.2,
-   "edge": -1.2,
+   "edge": -1.0,
    "side": "Under",
    "sig": {
     "usg_tr": -0.061,
@@ -38521,12 +38484,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PTS",
-   "model": 15.8,
-   "base": 16.1,
+   "model": 16.1,
+   "base": 16.4,
    "matchup": 0.1,
-   "injury": 5.5,
+   "injury": 7.6,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -38572,7 +38535,7 @@
      -112
     ]
    },
-   "model_classic": 16.5,
+   "model_classic": 16.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -38684,10 +38647,10 @@
      14
     ]
    },
-   "conf": 60.8,
+   "conf": 57.9,
    "win_raw": 66.7,
    "win_chance": 52.2,
-   "edge": -2.7,
+   "edge": -2.4,
    "side": "Under",
    "sig": {
     "usg_tr": -0.404,
@@ -38929,12 +38892,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PTS",
-   "model": 13.7,
-   "base": 13.8,
+   "model": 14.8,
+   "base": 14.9,
    "matchup": 1.2,
-   "injury": 2.5,
+   "injury": 10.5,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -38994,7 +38957,7 @@
      -108
     ]
    },
-   "model_classic": 13.8,
+   "model_classic": 14.9,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -39082,23 +39045,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     12,
+     3,
      15
     ]
    },
-   "conf": 48.4,
-   "win_raw": 64.7,
-   "win_chance": 52.0,
-   "edge": -0.8,
-   "side": "Under",
+   "conf": 20.2,
+   "win_raw": 35.3,
+   "win_chance": 48.0,
+   "edge": 0.3,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.061,
     "role": 1,
@@ -39108,15 +39071,15 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     5,
+     0,
      5
     ],
     "mid": [
-     9,
+     3,
      12
     ],
     "soft": [
-     9,
+     4,
      13
     ]
    }
@@ -39127,11 +39090,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PTS",
-   "model": 10.3,
-   "base": 10.2,
+   "model": 10.5,
+   "base": 10.4,
    "matchup": -3.0,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 2.5,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -39182,7 +39147,7 @@
      -119
     ]
    },
-   "model_classic": 9.4,
+   "model_classic": 9.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -39303,7 +39268,7 @@
    "conf": 91.8,
    "win_raw": 77.9,
    "win_chance": 52.2,
-   "edge": -4.2,
+   "edge": -4.0,
    "side": "Under",
    "sig": {
     "usg_tr": 0.745,
@@ -39977,12 +39942,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PTS",
-   "model": 14.0,
-   "base": 13.5,
+   "model": 14.6,
+   "base": 14.1,
    "matchup": 8.7,
-   "injury": 2.3,
+   "injury": 6.3,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -40014,7 +39979,7 @@
      100
     ]
    },
-   "model_classic": 13.1,
+   "model_classic": 13.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -40097,7 +40062,7 @@
    "conf": 79.8,
    "win_raw": 61.9,
    "win_chance": 51.8,
-   "edge": 3.5,
+   "edge": 4.1,
    "side": "Over",
    "sig": {
     "usg_tr": 0.123,
@@ -40127,12 +40092,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PTS",
-   "model": 11.2,
-   "base": 11.2,
+   "model": 11.5,
+   "base": 11.5,
    "matchup": -1.2,
-   "injury": 3.7,
+   "injury": 6.1,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -40176,7 +40141,7 @@
      100
     ]
    },
-   "model_classic": 10.4,
+   "model_classic": 10.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -40280,10 +40245,10 @@
      15
     ]
    },
-   "conf": 57.0,
+   "conf": 62.6,
    "win_raw": 54.0,
    "win_chance": 49.2,
-   "edge": 1.7,
+   "edge": 2.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.017,
@@ -40509,12 +40474,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PA",
-   "model": 19.4,
-   "base": 20.0,
+   "model": 19.9,
+   "base": 20.5,
    "matchup": -0.0,
-   "injury": 5.5,
+   "injury": 8.4,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -40536,7 +40501,7 @@
      -105
     ]
    },
-   "model_classic": 20.0,
+   "model_classic": 20.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -40620,10 +40585,10 @@
      14
     ]
    },
-   "conf": 58.4,
+   "conf": 54.4,
    "win_raw": 64.0,
    "win_chance": 52.0,
-   "edge": -3.1,
+   "edge": -2.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.404,
@@ -41001,12 +40966,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PA",
-   "model": 16.0,
-   "base": 16.1,
+   "model": 17.3,
+   "base": 17.4,
    "matchup": 0.9,
-   "injury": 2.5,
+   "injury": 11.1,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -41054,7 +41019,7 @@
      -122
     ]
    },
-   "model_classic": 16.1,
+   "model_classic": 17.4,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -41130,10 +41095,10 @@
      15
     ]
    },
-   "conf": 62.8,
+   "conf": 50.2,
    "win_raw": 69.6,
    "win_chance": 52.2,
-   "edge": -2.5,
+   "edge": -1.2,
    "side": "Under",
    "sig": {
     "usg_tr": -0.061,
@@ -41163,11 +41128,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PA",
-   "model": 13.5,
-   "base": 13.2,
+   "model": 13.9,
+   "base": 13.6,
    "matchup": -2.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 3.0,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -41202,7 +41169,7 @@
      -126
     ]
    },
-   "model_classic": 12.9,
+   "model_classic": 13.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -41296,10 +41263,10 @@
      15
     ]
    },
-   "conf": 85.3,
+   "conf": 85.1,
    "win_raw": 76.7,
    "win_chance": 52.2,
-   "edge": -5.0,
+   "edge": -4.6,
    "side": "Under",
    "sig": {
     "usg_tr": 0.745,
@@ -41681,12 +41648,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PR",
-   "model": 19.9,
-   "base": 20.5,
+   "model": 20.2,
+   "base": 20.8,
    "matchup": 1.0,
-   "injury": 5.7,
+   "injury": 7.3,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -41744,7 +41711,7 @@
      -116
     ]
    },
-   "model_classic": 20.2,
+   "model_classic": 20.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -41856,10 +41823,10 @@
      14
     ]
    },
-   "conf": 64.9,
+   "conf": 62.6,
    "win_raw": 69.1,
    "win_chance": 52.2,
-   "edge": -3.6,
+   "edge": -3.3,
    "side": "Under",
    "sig": {
     "usg_tr": -0.404,
@@ -42077,11 +42044,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PR",
-   "model": 16.0,
-   "base": 15.8,
+   "model": 16.3,
+   "base": 16.1,
    "matchup": -0.5,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 2.3,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -42116,7 +42085,7 @@
      -119
     ]
    },
-   "model_classic": 15.1,
+   "model_classic": 15.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -42210,10 +42179,10 @@
      15
     ]
    },
-   "conf": 85.3,
+   "conf": 82.7,
    "win_raw": 73.9,
    "win_chance": 52.2,
-   "edge": -4.5,
+   "edge": -4.2,
    "side": "Under",
    "sig": {
     "usg_tr": 0.745,
@@ -42243,12 +42212,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PR",
-   "model": 17.6,
-   "base": 17.7,
+   "model": 18.9,
+   "base": 19.0,
    "matchup": 0.7,
-   "injury": 2.7,
+   "injury": 10.3,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -42296,7 +42265,7 @@
      -119
     ]
    },
-   "model_classic": 17.8,
+   "model_classic": 19.1,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -42376,10 +42345,10 @@
      15
     ]
    },
-   "conf": 56.0,
+   "conf": 44.0,
    "win_raw": 67.9,
    "win_chance": 52.2,
-   "edge": -1.9,
+   "edge": -0.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.061,
@@ -42789,12 +42758,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PR",
-   "model": 17.9,
-   "base": 17.9,
+   "model": 18.1,
+   "base": 18.1,
    "matchup": 0.4,
-   "injury": 4.0,
+   "injury": 5.6,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -42834,7 +42803,7 @@
      -104
     ]
    },
-   "model_classic": 16.8,
+   "model_classic": 17.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -42914,10 +42883,10 @@
      15
     ]
    },
-   "conf": 52.6,
+   "conf": 54.9,
    "win_raw": 53.9,
    "win_chance": 49.2,
-   "edge": 2.4,
+   "edge": 2.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.017,
@@ -42947,12 +42916,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PR",
-   "model": 19.2,
-   "base": 18.7,
+   "model": 19.9,
+   "base": 19.4,
    "matchup": 8.4,
-   "injury": 2.6,
+   "injury": 5.9,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -42996,7 +42965,7 @@
      -107
     ]
    },
-   "model_classic": 17.9,
+   "model_classic": 18.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -43088,10 +43057,10 @@
      15
     ]
    },
-   "conf": 71.4,
+   "conf": 73.4,
    "win_raw": 57.3,
    "win_chance": 51.3,
-   "edge": 3.7,
+   "edge": 4.4,
    "side": "Over",
    "sig": {
     "usg_tr": 0.123,
@@ -43309,12 +43278,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PRA",
-   "model": 23.5,
-   "base": 24.4,
+   "model": 24.0,
+   "base": 24.9,
    "matchup": 0.8,
-   "injury": 5.7,
+   "injury": 8.0,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -43376,7 +43345,7 @@
      -111
     ]
    },
-   "model_classic": 23.7,
+   "model_classic": 24.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -43496,10 +43465,10 @@
      14
     ]
    },
-   "conf": 66.3,
+   "conf": 63.0,
    "win_raw": 68.8,
    "win_chance": 52.2,
-   "edge": -4.0,
+   "edge": -3.5,
    "side": "Under",
    "sig": {
     "usg_tr": -0.404,
@@ -43685,11 +43654,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PRA",
-   "model": 19.2,
-   "base": 18.8,
+   "model": 19.7,
+   "base": 19.3,
    "matchup": -0.6,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 2.7,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -43732,7 +43703,7 @@
      -125
     ]
    },
-   "model_classic": 18.6,
+   "model_classic": 19.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -43834,10 +43805,10 @@
      15
     ]
    },
-   "conf": 80.2,
+   "conf": 76.5,
    "win_raw": 78.0,
    "win_chance": 52.2,
-   "edge": -5.3,
+   "edge": -4.8,
    "side": "Under",
    "sig": {
     "usg_tr": 0.745,
@@ -44051,12 +44022,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "PRA",
-   "model": 19.9,
-   "base": 20.0,
+   "model": 21.4,
+   "base": 21.5,
    "matchup": 0.5,
-   "injury": 2.7,
+   "injury": 10.8,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -44104,7 +44075,7 @@
      -110
     ]
    },
-   "model_classic": 20.1,
+   "model_classic": 21.7,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -44184,10 +44155,10 @@
      15
     ]
    },
-   "conf": 59.3,
+   "conf": 47.3,
    "win_raw": 69.4,
    "win_chance": 52.2,
-   "edge": -2.6,
+   "edge": -1.1,
    "side": "Under",
    "sig": {
     "usg_tr": -0.061,
@@ -44429,11 +44400,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "REB",
-   "model": 5.7,
-   "base": 5.6,
+   "model": 5.8,
+   "base": 5.7,
    "matchup": 4.2,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 1.9,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -44492,7 +44465,7 @@
      101
     ]
    },
-   "model_classic": 5.7,
+   "model_classic": 5.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -44618,10 +44591,10 @@
      15
     ]
    },
-   "conf": 38.6,
+   "conf": 41.9,
    "win_raw": 51.6,
    "win_chance": 47.8,
-   "edge": 0.2,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.745,
@@ -44651,12 +44624,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "REB",
-   "model": 6.6,
-   "base": 6.6,
+   "model": 6.7,
+   "base": 6.7,
    "matchup": 3.2,
-   "injury": 4.5,
+   "injury": 4.9,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -44720,7 +44693,7 @@
      -101
     ]
    },
-   "model_classic": 6.3,
+   "model_classic": 6.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -44844,10 +44817,10 @@
      15
     ]
    },
-   "conf": 58.9,
+   "conf": 62.2,
    "win_raw": 49.4,
    "win_chance": 51.0,
-   "edge": 1.1,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.017,
@@ -45097,12 +45070,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "REB",
-   "model": 5.2,
-   "base": 5.2,
+   "model": 5.3,
+   "base": 5.3,
    "matchup": 7.4,
-   "injury": 3.2,
+   "injury": 5.1,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -45162,7 +45135,7 @@
      -115
     ]
    },
-   "model_classic": 4.8,
+   "model_classic": 4.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -45290,10 +45263,10 @@
      15
     ]
    },
-   "conf": 53.7,
+   "conf": 57.7,
    "win_raw": 54.3,
    "win_chance": 49.5,
-   "edge": 0.7,
+   "edge": 0.8,
    "side": "Over",
    "sig": {
     "usg_tr": 0.123,
@@ -45326,9 +45299,9 @@
    "model": 4.1,
    "base": 4.4,
    "matchup": 4.6,
-   "injury": 6.5,
+   "injury": 6.1,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -45783,12 +45756,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "REB",
-   "model": 3.9,
-   "base": 3.9,
+   "model": 4.1,
+   "base": 4.1,
    "matchup": -1.3,
-   "injury": 3.6,
+   "injury": 9.5,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -45852,7 +45825,7 @@
      -141
     ]
    },
-   "model_classic": 4.0,
+   "model_classic": 4.2,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -45960,10 +45933,10 @@
      15
     ]
    },
-   "conf": 62.5,
+   "conf": 54.5,
    "win_raw": 70.9,
    "win_chance": 52.2,
-   "edge": -0.6,
+   "edge": -0.4,
    "side": "Under",
    "sig": {
     "usg_tr": -0.061,
@@ -46569,11 +46542,13 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "RA",
-   "model": 8.9,
-   "base": 8.6,
+   "model": 9.1,
+   "base": 8.8,
    "matchup": 2.3,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 2.9,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -46624,7 +46599,7 @@
      -112
     ]
    },
-   "model_classic": 9.1,
+   "model_classic": 9.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -46734,10 +46709,10 @@
      15
     ]
    },
-   "conf": 47.1,
+   "conf": 43.3,
    "win_raw": 58.9,
    "win_chance": 51.6,
-   "edge": -0.6,
+   "edge": -0.4,
    "side": "Under",
    "sig": {
     "usg_tr": 0.745,
@@ -46963,12 +46938,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "RA",
-   "model": 7.7,
-   "base": 8.3,
+   "model": 7.9,
+   "base": 8.5,
    "matchup": 2.2,
-   "injury": 6.0,
+   "injury": 8.8,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -47022,7 +46997,7 @@
      -110
     ]
    },
-   "model_classic": 7.3,
+   "model_classic": 7.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -47134,10 +47109,10 @@
      14
     ]
    },
-   "conf": 51.3,
+   "conf": 47.1,
    "win_raw": 54.9,
    "win_chance": 49.8,
-   "edge": -0.8,
+   "edge": -0.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.404,
@@ -47167,12 +47142,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "RA",
-   "model": 6.1,
-   "base": 6.1,
+   "model": 6.6,
+   "base": 6.6,
    "matchup": -1.2,
-   "injury": 3.2,
+   "injury": 11.3,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -47228,7 +47203,7 @@
      -111
     ]
    },
-   "model_classic": 6.3,
+   "model_classic": 6.8,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -47320,10 +47295,10 @@
      15
     ]
    },
-   "conf": 78.5,
+   "conf": 66.5,
    "win_raw": 78.2,
    "win_chance": 52.2,
-   "edge": -1.4,
+   "edge": -0.9,
    "side": "Under",
    "sig": {
     "usg_tr": -0.061,
@@ -47789,12 +47764,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "3PM",
-   "model": 1.6,
-   "base": 1.6,
+   "model": 1.7,
+   "base": 1.7,
    "matchup": 2.9,
-   "injury": 2.5,
+   "injury": 9.5,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -47858,7 +47833,7 @@
      107
     ]
    },
-   "model_classic": 1.6,
+   "model_classic": 1.7,
    "mkt_hist": [
     {
      "t": "2:00 PM",
@@ -47966,10 +47941,10 @@
      15
     ]
    },
-   "conf": 28.5,
+   "conf": 40.5,
    "win_raw": 36.5,
    "win_chance": 48.1,
-   "edge": 0.1,
+   "edge": 0.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.061,
@@ -48223,12 +48198,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "3PM",
-   "model": 2.6,
-   "base": 2.4,
+   "model": 2.7,
+   "base": 2.5,
    "matchup": -0.8,
-   "injury": 2.3,
+   "injury": 5.1,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": 0.0,
    "sched_notes": [],
@@ -48288,7 +48263,7 @@
      102
     ]
    },
-   "model_classic": 2.6,
+   "model_classic": 2.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -48419,7 +48394,7 @@
    "conf": 77.1,
    "win_raw": 65.3,
    "win_chance": 52.1,
-   "edge": 1.1,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": 0.123,
@@ -48677,12 +48652,12 @@
    "opp": "IND",
    "game": "LAC@IND",
    "stat": "3PM",
-   "model": 1.7,
-   "base": 1.7,
+   "model": 1.8,
+   "base": 1.8,
    "matchup": 2.9,
-   "injury": 5.5,
+   "injury": 6.1,
    "inj_out": [
-    "Isaiah Jackson"
+    "Darius Garland"
    ],
    "sched": -0.2,
    "sched_notes": [
@@ -48748,7 +48723,7 @@
      -120
     ]
    },
-   "model_classic": 1.7,
+   "model_classic": 1.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -48876,10 +48851,10 @@
      14
     ]
    },
-   "conf": 49.1,
+   "conf": 61.1,
    "win_raw": 47.6,
    "win_chance": 51.7,
-   "edge": 0.2,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.404,
@@ -49140,8 +49115,10 @@
    "model": 0.7,
    "base": 0.7,
    "matchup": -0.7,
-   "injury": 0.0,
-   "inj_out": [],
+   "injury": 1.9,
+   "inj_out": [
+    "Darius Garland"
+   ],
    "sched": 0.0,
    "sched_notes": [],
    "role_note": null,
@@ -147255,13 +147232,6 @@
  },
  "injuries": [
   {
-   "player": "CJ McCollum",
-   "team": "ATL",
-   "status": "Out",
-   "reason": "Left Calf",
-   "game": "CHI@ATL"
-  },
-  {
    "player": "Mouhamed Gueye",
    "team": "ATL",
    "status": "Out",
@@ -147283,13 +147253,6 @@
    "game": "CHI@ATL"
   },
   {
-   "player": "Corey Kispert",
-   "team": "ATL",
-   "status": "Day-To-Day",
-   "reason": "Personal",
-   "game": "CHI@ATL"
-  },
-  {
    "player": "Asa Newell",
    "team": "ATL",
    "status": "Out",
@@ -147307,7 +147270,7 @@
    "player": "Devin Carter",
    "team": "BOS",
    "status": "Day-To-Day",
-   "reason": "Wrist",
+   "reason": "Right Wrist",
    "game": "BOS@CHI"
   },
   {
@@ -147330,34 +147293,6 @@
    "status": "Out",
    "reason": "Left Groin",
    "game": "ORL@CHA"
-  },
-  {
-   "player": "Moussa Diabate",
-   "team": "CHA",
-   "status": "Out",
-   "reason": "Concussion",
-   "game": "ORL@CHA"
-  },
-  {
-   "player": "Naz Reid",
-   "team": "CHA",
-   "status": "Day-To-Day",
-   "reason": "Right Knee",
-   "game": "ORL@CHA"
-  },
-  {
-   "player": "Zach Collins",
-   "team": "CHI",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "BOS@CHI"
-  },
-  {
-   "player": "Nic Claxton",
-   "team": "CHI",
-   "status": "Day-To-Day",
-   "reason": "Foot",
-   "game": "BOS@CHI"
   },
   {
    "player": "Jalen Smith",
@@ -147439,7 +147374,7 @@
   {
    "player": "Anthony Davis",
    "team": "GSW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Not Injury Related",
    "game": "HOU@GSW"
   },
@@ -147486,20 +147421,6 @@
    "game": "HOU@GSW"
   },
   {
-   "player": "Jarace Walker",
-   "team": "IND",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "LAC@IND"
-  },
-  {
-   "player": "Pascal Siakam",
-   "team": "IND",
-   "status": "Day-To-Day",
-   "reason": "Personal",
-   "game": "LAC@IND"
-  },
-  {
    "player": "Tyrese Haliburton",
    "team": "IND",
    "status": "Out",
@@ -147521,23 +147442,9 @@
    "game": "LAC@IND"
   },
   {
-   "player": "Baba Miller",
-   "team": "LAC",
-   "status": "Day-To-Day",
-   "reason": "Right Foot",
-   "game": "LAC@IND"
-  },
-  {
-   "player": "Isaiah Jackson",
-   "team": "LAC",
-   "status": "Out",
-   "reason": "Illness",
-   "game": "LAC@IND"
-  },
-  {
    "player": "Darius Garland",
    "team": "LAC",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Left Ankle",
    "game": "LAC@IND"
   },
@@ -147654,6 +147561,20 @@
    "game": "NOP@DET"
   },
   {
+   "player": "Landry Shamet",
+   "team": "NYK",
+   "status": "Day-To-Day",
+   "reason": "Right Calf",
+   "game": "NYK@UTA"
+  },
+  {
+   "player": "Miles McBride",
+   "team": "NYK",
+   "status": "Out",
+   "reason": "Left Groin",
+   "game": "NYK@UTA"
+  },
+  {
    "player": "Tyler Nickel",
    "team": "NYK",
    "status": "Day-To-Day",
@@ -147665,13 +147586,6 @@
    "team": "NYK",
    "status": "Out",
    "reason": "Left Calf",
-   "game": "NYK@UTA"
-  },
-  {
-   "player": "Miles McBride",
-   "team": "NYK",
-   "status": "Out",
-   "reason": "Left Groin",
    "game": "NYK@UTA"
   },
   {
@@ -147850,13 +147764,6 @@
    "game": "PHI@SAC"
   },
   {
-   "player": "Jordan McLaughlin",
-   "team": "SAS",
-   "status": "Day-To-Day",
-   "reason": "Illness",
-   "game": "SAS@MEM"
-  },
-  {
    "player": "Victor Wembanyama",
    "team": "SAS",
    "status": "Day-To-Day",
@@ -147890,6 +147797,13 @@
    "status": "Out",
    "reason": "Right Hamstring",
    "game": "SAS@MEM"
+  },
+  {
+   "player": "Nate Bittle",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "reason": "Right Lower Leg",
+   "game": "WAS@TOR"
   },
   {
    "player": "Immanuel Quickley",
@@ -147948,6 +147862,20 @@
    "game": "NYK@UTA"
   },
   {
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "status": "Day-To-Day",
+   "reason": "Right Groin",
+   "game": "WAS@TOR"
+  },
+  {
+   "player": "Will Riley",
+   "team": "WAS",
+   "status": "Day-To-Day",
+   "reason": "Head",
+   "game": "WAS@TOR"
+  },
+  {
    "player": "Kristaps Porzingis",
    "team": "WAS",
    "status": "Out",
@@ -147966,20 +147894,6 @@
    "team": "WAS",
    "status": "Day-To-Day",
    "reason": "Not Injury Related",
-   "game": "WAS@TOR"
-  },
-  {
-   "player": "Kyshawn George",
-   "team": "WAS",
-   "status": "Day-To-Day",
-   "reason": "Right Groin",
-   "game": "WAS@TOR"
-  },
-  {
-   "player": "Will Riley",
-   "team": "WAS",
-   "status": "Day-To-Day",
-   "reason": "Head",
    "game": "WAS@TOR"
   },
   {
@@ -148004,7 +147918,7 @@
    "game": "WAS@TOR"
   }
  ],
- "injuries_updated": "12/29 05:00 PM ET",
+ "injuries_updated": "12/29 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -150377,335 +150291,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-19T19:00",
-   "games": [
-    {
-     "id": "POR@CHA",
-     "matchup": "POR @ CHA",
-     "model_spread": 0.8,
-     "model_total": 219.9,
-     "dk_spread": "+4.5",
-     "dk_total": 213.5
-    },
-    {
-     "id": "ORL@ATL",
-     "matchup": "ORL @ ATL",
-     "model_spread": -3.1,
-     "model_total": 223.2,
-     "dk_spread": "-4.5",
-     "dk_total": 216.5
-    },
-    {
-     "id": "CHI@DAL",
-     "matchup": "CHI @ DAL",
-     "model_spread": -4.2,
-     "model_total": 228.4,
-     "dk_spread": "-6.5",
-     "dk_total": 226.5
-    },
-    {
-     "id": "LAL@DEN",
-     "matchup": "LAL @ DEN",
-     "model_spread": 0.2,
-     "model_total": 229.5,
-     "dk_spread": "-7.5",
-     "dk_total": 231.5
-    },
-    {
-     "id": "WAS@BKN",
-     "matchup": "WAS @ BKN",
-     "model_spread": -2.7,
-     "model_total": 225.6,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "HOU@TOR",
-     "matchup": "HOU @ TOR",
-     "model_spread": 1.1,
-     "model_total": 225.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "PHX@MEM",
-     "matchup": "PHX @ MEM",
-     "model_spread": -5.1,
-     "model_total": 226.2,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "UTA@CLE",
-     "matchup": "UTA @ CLE",
-     "model_spread": -3.9,
-     "model_total": 229.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "SAC@MIA",
-     "matchup": "SAC @ MIA",
-     "model_spread": -7.6,
-     "model_total": 228.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "OKC@ATL",
-     "matchup": "OKC @ ATL",
-     "model_spread": -2.2,
-     "model_total": 225.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "SAS@NOP",
-     "matchup": "SAS @ NOP",
-     "model_spread": 3.6,
-     "model_total": 227.3,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DET@BOS",
-     "matchup": "DET @ BOS",
-     "model_spread": -4.5,
-     "model_total": 219.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "GSW@MIL",
-     "matchup": "GSW @ MIL",
-     "model_spread": 1.6,
-     "model_total": 228.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "IND@LAC",
-     "matchup": "IND @ LAC",
-     "model_spread": 0.2,
-     "model_total": 225.2,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Collin Sexton",
-     "stat": "PA",
-     "model": 11.2,
-     "dk": 17.5,
-     "edge": -6.3
-    },
-    {
-     "player": "Nic Claxton",
-     "stat": "PR",
-     "model": 12.4,
-     "dk": 18.5,
-     "edge": -6.1
-    },
-    {
-     "player": "Collin Sexton",
-     "stat": "PRA",
-     "model": 13.5,
-     "dk": 19.5,
-     "edge": -6.0
-    },
-    {
-     "player": "Daniel Gafford",
-     "stat": "PR",
-     "model": 27.3,
-     "dk": 21.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PRA",
-     "model": 51.2,
-     "dk": 45.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Collin Sexton",
-     "stat": "PR",
-     "model": 11.4,
-     "dk": 16.5,
-     "edge": -5.1
-    },
-    {
-     "player": "Jrue Holiday",
-     "stat": "PRA",
-     "model": 23.5,
-     "dk": 18.5,
-     "edge": 5.0
-    },
-    {
-     "player": "Jrue Holiday",
-     "stat": "PA",
-     "model": 19.4,
-     "dk": 14.5,
-     "edge": 4.9
-    },
-    {
-     "player": "Brandon Miller",
-     "stat": "PTS",
-     "model": 15.0,
-     "dk": 19.5,
-     "edge": -4.5
-    },
-    {
-     "player": "Daniel Gafford",
-     "stat": "PTS",
-     "model": 18.0,
-     "dk": 13.5,
-     "edge": 4.5
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PA",
-     "model": 42.9,
-     "dk": 38.5,
-     "edge": 4.4
-    },
-    {
-     "player": "Collin Sexton",
-     "stat": "PTS",
-     "model": 9.1,
-     "dk": 13.5,
-     "edge": -4.4
-    },
-    {
-     "player": "Brandon Miller",
-     "stat": "PA",
-     "model": 18.2,
-     "dk": 22.5,
-     "edge": -4.3
-    },
-    {
-     "player": "Anthony Black",
-     "stat": "PR",
-     "model": 15.3,
-     "dk": 19.5,
-     "edge": -4.2
-    },
-    {
-     "player": "Jrue Holiday",
-     "stat": "PR",
-     "model": 18.6,
-     "dk": 14.5,
-     "edge": 4.1
-    },
-    {
-     "player": "Tre Jones",
-     "stat": "PA",
-     "model": 19.6,
-     "dk": 15.5,
-     "edge": 4.1
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PTS",
-     "model": 28.6,
-     "dk": 24.5,
-     "edge": 4.1
-    },
-    {
-     "player": "Caleb Martin",
-     "stat": "PA",
-     "model": 13.5,
-     "dk": 9.5,
-     "edge": 4.0
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PR",
-     "model": 32.5,
-     "dk": 28.5,
-     "edge": 4.0
-    },
-    {
-     "player": "Toumani Camara",
-     "stat": "PR",
-     "model": 21.4,
-     "dk": 17.5,
-     "edge": 3.9
-    },
-    {
-     "player": "Anthony Black",
-     "stat": "PTS",
-     "model": 10.7,
-     "dk": 14.5,
-     "edge": -3.8
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "RA",
-     "model": 19.3,
-     "dk": 15.5,
-     "edge": 3.8
-    },
-    {
-     "player": "Toumani Camara",
-     "stat": "PTS",
-     "model": 16.2,
-     "dk": 12.5,
-     "edge": 3.7
-    },
-    {
-     "player": "Brandon Miller",
-     "stat": "PR",
-     "model": 19.8,
-     "dk": 23.5,
-     "edge": -3.7
-    },
-    {
-     "player": "Anthony Black",
-     "stat": "PA",
-     "model": 15.8,
-     "dk": 19.5,
-     "edge": -3.7
-    },
-    {
-     "player": "Cooper Flagg",
-     "stat": "PR",
-     "model": 40.2,
-     "dk": 36.5,
-     "edge": 3.7
-    },
-    {
-     "player": "Caleb Martin",
-     "stat": "PRA",
-     "model": 18.2,
-     "dk": 14.5,
-     "edge": 3.7
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PA",
-     "model": 34.2,
-     "dk": 30.5,
-     "edge": 3.7
-    },
-    {
-     "player": "Quentin Grimes",
-     "stat": "PR",
-     "model": 17.8,
-     "dk": 21.5,
-     "edge": -3.7
-    },
-    {
-     "player": "Jamal Murray",
-     "stat": "PRA",
-     "model": 38.2,
-     "dk": 34.5,
-     "edge": 3.7
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-19T20:30",
    "games": [
@@ -168792,6 +168377,343 @@
      "model": 22.6,
      "dk": 17.5,
      "edge": 5.1
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-29T19:00",
+   "games": [
+    {
+     "id": "CHI@ATL",
+     "matchup": "CHI @ ATL",
+     "model_spread": -4.1,
+     "model_total": 228.9,
+     "dk_spread": "-5.5",
+     "dk_total": 233.5
+    },
+    {
+     "id": "ORL@CHA",
+     "matchup": "ORL @ CHA",
+     "model_spread": -0.5,
+     "model_total": 217.8,
+     "dk_spread": "-1.5",
+     "dk_total": 204.5
+    },
+    {
+     "id": "LAC@IND",
+     "matchup": "LAC @ IND",
+     "model_spread": -5.6,
+     "model_total": 225.4,
+     "dk_spread": "-8.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "MIA@DAL",
+     "matchup": "MIA @ DAL",
+     "model_spread": -3.4,
+     "model_total": 229.5,
+     "dk_spread": "+1.5",
+     "dk_total": 230.5
+    },
+    {
+     "id": "SAS@MEM",
+     "matchup": "SAS @ MEM",
+     "model_spread": -1.0,
+     "model_total": 222.1,
+     "dk_spread": "+3.5",
+     "dk_total": 218.5
+    },
+    {
+     "id": "MIL@OKC",
+     "matchup": "MIL @ OKC",
+     "model_spread": -7.9,
+     "model_total": 225.9,
+     "dk_spread": "-12.5",
+     "dk_total": 226.5
+    },
+    {
+     "id": "BKN@POR",
+     "matchup": "BKN @ POR",
+     "model_spread": -4.7,
+     "model_total": 223.7,
+     "dk_spread": "-9.5",
+     "dk_total": 223.5
+    },
+    {
+     "id": "PHI@SAC",
+     "matchup": "PHI @ SAC",
+     "model_spread": 1.8,
+     "model_total": 224.7,
+     "dk_spread": "+8.5",
+     "dk_total": 227.5
+    },
+    {
+     "id": "HOU@LAL",
+     "matchup": "HOU @ LAL",
+     "model_spread": -0.6,
+     "model_total": 227.3,
+     "dk_spread": "+1.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "NOP@DET",
+     "matchup": "NOP @ DET",
+     "model_spread": -6.2,
+     "model_total": 224.6,
+     "dk_spread": "-9.5",
+     "dk_total": 220.5
+    },
+    {
+     "id": "WAS@TOR",
+     "matchup": "WAS @ TOR",
+     "model_spread": -4.4,
+     "model_total": 223.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "BOS@CHI",
+     "matchup": "BOS @ CHI",
+     "model_spread": 3.2,
+     "model_total": 225.8,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "PHI@PHX",
+     "matchup": "PHI @ PHX",
+     "model_spread": -2.1,
+     "model_total": 224.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "NYK@UTA",
+     "matchup": "NYK @ UTA",
+     "model_spread": 0.8,
+     "model_total": 222.9,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "HOU@GSW",
+     "matchup": "HOU @ GSW",
+     "model_spread": 1.3,
+     "model_total": 226.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Damian Lillard",
+     "stat": "PA",
+     "model": 27.8,
+     "dk": 19.5,
+     "edge": 8.3
+    },
+    {
+     "player": "Damian Lillard",
+     "stat": "PRA",
+     "model": 30.8,
+     "dk": 22.5,
+     "edge": 8.3
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PTS",
+     "model": 25.4,
+     "dk": 17.5,
+     "edge": 7.9
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PRA",
+     "model": 31.4,
+     "dk": 23.5,
+     "edge": 7.9
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PRA",
+     "model": 54.1,
+     "dk": 46.5,
+     "edge": 7.6
+    },
+    {
+     "player": "Damian Lillard",
+     "stat": "PR",
+     "model": 26.1,
+     "dk": 18.5,
+     "edge": 7.6
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PA",
+     "model": 28.0,
+     "dk": 20.5,
+     "edge": 7.5
+    },
+    {
+     "player": "Jared McCain",
+     "stat": "PR",
+     "model": 28.8,
+     "dk": 21.5,
+     "edge": 7.3
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PR",
+     "model": 24.4,
+     "dk": 17.5,
+     "edge": 6.9
+    },
+    {
+     "player": "Ryan Kalkbrenner",
+     "stat": "PR",
+     "model": 15.2,
+     "dk": 8.5,
+     "edge": 6.7
+    },
+    {
+     "player": "Damian Lillard",
+     "stat": "PTS",
+     "model": 23.2,
+     "dk": 16.5,
+     "edge": 6.7
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PA",
+     "model": 46.1,
+     "dk": 39.5,
+     "edge": 6.6
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PRA",
+     "model": 27.8,
+     "dk": 21.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PRA",
+     "model": 29.8,
+     "dk": 23.5,
+     "edge": 6.3
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PTS",
+     "model": 18.7,
+     "dk": 12.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PRA",
+     "model": 25.7,
+     "dk": 19.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Bennett Stirtz",
+     "stat": "PR",
+     "model": 16.5,
+     "dk": 10.5,
+     "edge": 6.0
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "stat": "PRA",
+     "model": 33.1,
+     "dk": 27.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Toumani Camara",
+     "stat": "PA",
+     "model": 20.1,
+     "dk": 14.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "stat": "PA",
+     "model": 25.0,
+     "dk": 19.5,
+     "edge": 5.5
+    },
+    {
+     "player": "Daniel Gafford",
+     "stat": "PR",
+     "model": 25.0,
+     "dk": 19.5,
+     "edge": 5.5
+    },
+    {
+     "player": "Kingston Flemings",
+     "stat": "PRA",
+     "model": 25.9,
+     "dk": 20.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Grant Williams",
+     "stat": "PTS",
+     "model": 11.9,
+     "dk": 6.5,
+     "edge": 5.4
+    },
+    {
+     "player": "Aaron Nesmith",
+     "stat": "PA",
+     "model": 23.7,
+     "dk": 18.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Kingston Flemings",
+     "stat": "PA",
+     "model": 22.6,
+     "dk": 17.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "stat": "PR",
+     "model": 29.6,
+     "dk": 24.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PR",
+     "model": 42.6,
+     "dk": 37.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Aday Mara",
+     "stat": "PR",
+     "model": 26.6,
+     "dk": 21.5,
+     "edge": 5.1
+    },
+    {
+     "player": "Onyeka Okongwu",
+     "stat": "PTS",
+     "model": 21.5,
+     "dk": 16.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Cooper Flagg",
+     "stat": "PTS",
+     "model": 34.5,
+     "dk": 29.5,
+     "edge": 5.0
     }
    ]
   }
@@ -192389,7 +192311,7 @@
     "Best price: -210 at BetMGM (DraftKings -237; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 509,
+   "candidates_considered": 526,
    "p_model": 73.6,
    "p_win_raw": 65.5,
    "p_honest": 52.1,
@@ -192401,13 +192323,13 @@
    "learned": true,
    "ev": 1.3,
    "rank_score": 77.1,
-   "picked_at": "2026-12-29 05:00 PM ET",
+   "picked_at": "2026-12-29 07:00 PM ET",
    "open_line": 1.5,
    "open_price": -210,
    "first_picked_at": "2026-12-29 02:00 PM ET",
    "close_line": 1.5,
    "close_price": -237,
-   "close_at": "2026-12-29 05:00 PM ET",
+   "close_at": "2026-12-29 07:00 PM ET",
    "clv": {
     "line": 0.0,
     "price": 2.6,
@@ -197554,7 +197476,7 @@
     "Best price: -155 at betPARX (DraftKings -178; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 509,
+   "candidates_considered": 526,
    "p_model": 69.9,
    "p_win_raw": 68.6,
    "p_honest": 52.2,
@@ -197688,7 +197610,7 @@
     "LAL ranks among the middle-10 defenses for 3PM; he went under 1.5 in 2 of 6 games against that tier",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 509,
+   "candidates_considered": 526,
    "p_model": 69.9,
    "p_win_raw": 71.3,
    "p_honest": 52.2,
@@ -197825,7 +197747,7 @@
     "Best price: -152 at betPARX (DraftKings -170; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 509,
+   "candidates_considered": 526,
    "p_model": 73.6,
    "p_win_raw": 68.1,
    "p_honest": 52.2,
@@ -197841,8 +197763,8 @@
  ],
  "board": {
   "date": "2026-12-29",
-  "qualified": 502,
-  "positive": 119,
+  "qualified": 515,
+  "positive": 121,
   "top_win": 85.3,
   "trust": {
    "s": 0.20588729996645883,
@@ -197852,7 +197774,7 @@
   },
   "brain": {
    "n": 13727,
-   "updated": "2026-12-29 05:01 PM ET",
+   "updated": "2026-12-29 07:00 PM ET",
    "active": true,
    "recent": {
     "n": 3416,
@@ -210760,10 +210682,9 @@
        "under": -123,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 25.8,
+       "model": 24.3,
        "best_over": [
         -103,
         "DraftKings"
@@ -210792,10 +210713,9 @@
        "under": -114,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 5.6,
+       "model": 5.0,
        "best_over": [
         -110,
         "Fanatics"
@@ -210824,10 +210744,9 @@
        "under": -142,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 4.7,
+       "model": 4.4,
        "best_over": [
         130,
         "BetMGM"
@@ -210856,10 +210775,9 @@
        "under": 119,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 3.1,
+       "model": 2.9,
        "best_over": [
         -155,
         "Fanatics"
@@ -210889,10 +210807,9 @@
        "under": -107,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 31.4,
+       "model": 29.3,
        "best_over": [
         -123,
         "DraftKings"
@@ -210922,10 +210839,9 @@
        "under": -109,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 30.5,
+       "model": 28.6,
        "best_over": [
         -118,
         "BetRivers"
@@ -210955,10 +210871,9 @@
        "under": 111,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 10.3,
+       "model": 9.5,
        "best_over": [
         -138,
         "FanDuel"
@@ -210989,10 +210904,9 @@
        "under": -117,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 36.0,
+       "model": 33.6,
        "best_over": [
         -113,
         "FanDuel"
@@ -211043,10 +210957,9 @@
        "under": -121,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 19.3,
+       "model": 19.2,
        "best_over": [
         -104,
         "FanDuel"
@@ -211074,10 +210987,9 @@
        "under": -106,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 10.3,
+       "model": 9.8,
        "best_over": [
         -114,
         "BetRivers"
@@ -211105,8 +211017,7 @@
        "under": -109,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
        "model": 3.3,
        "best_over": [
@@ -211136,8 +211047,7 @@
        "under": -147,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
        "model": 2.7,
        "best_over": [
@@ -211168,10 +211078,9 @@
        "under": -123,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 29.7,
+       "model": 29.1,
        "best_over": [
         -105,
         "ESPN BET"
@@ -211200,10 +211109,9 @@
        "under": -127,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 22.6,
+       "model": 22.5,
        "best_over": [
         -104,
         "DraftKings"
@@ -211232,10 +211140,9 @@
        "under": -120,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 13.6,
+       "model": 13.1,
        "best_over": [
         106,
         "BetRivers"
@@ -211265,10 +211172,9 @@
        "under": -126,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 33.0,
+       "model": 32.3,
        "best_over": [
         100,
         "Fanatics"
@@ -211318,10 +211224,9 @@
        "under": -106,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 13.1,
+       "model": 12.5,
        "best_over": [
         105,
         "BetMGM"
@@ -211350,10 +211255,9 @@
        "under": -156,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 5.7,
+       "model": 5.5,
        "best_over": [
         118,
         "DraftKings"
@@ -211382,10 +211286,9 @@
        "under": -190,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 1.6,
+       "model": 1.5,
        "best_over": [
         150,
         "Fanatics"
@@ -211415,10 +211318,9 @@
        "under": -109,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 15.9,
+       "model": 15.1,
        "best_over": [
         -105,
         "BetMGM"
@@ -211448,10 +211350,9 @@
        "under": -129,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 18.9,
+       "model": 18.0,
        "best_over": [
         -102,
         "DraftKings"
@@ -211481,10 +211382,9 @@
        "under": 106,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 8.5,
+       "model": 8.0,
        "best_over": [
         -115,
         "BetMGM"
@@ -211515,10 +211415,9 @@
        "under": -127,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 21.6,
+       "model": 20.6,
        "best_over": [
         -103,
         "DraftKings"
@@ -211651,10 +211550,9 @@
        "under": -127,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 8.2,
+       "model": 7.6,
        "best_over": [
         -104,
         "DraftKings"
@@ -211684,10 +211582,9 @@
        "under": 100,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 16.2,
+       "model": 15.2,
        "best_over": [
         -130,
         "ESPN BET"
@@ -211763,10 +211660,9 @@
        "under": -115,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 16.1,
+       "model": 15.5,
        "best_over": [
         -105,
         "Fanatics"
@@ -211794,10 +211690,9 @@
        "under": -143,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 3.7,
+       "model": 3.5,
        "best_over": [
         125,
         "BetMGM"
@@ -211825,10 +211720,9 @@
        "under": 133,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 3.2,
+       "model": 3.1,
        "best_over": [
         -148,
         "BetRivers"
@@ -211854,10 +211748,9 @@
        "under": 102,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 2.8,
+       "model": 2.7,
        "best_over": [
         -125,
         "FanDuel"
@@ -211885,10 +211778,9 @@
        "under": -104,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 19.8,
+       "model": 19.0,
        "best_over": [
         -111,
         "BetMGM"
@@ -211916,10 +211808,9 @@
        "under": -109,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 18.9,
+       "model": 18.2,
        "best_over": [
         -105,
         "BetMGM"
@@ -211948,10 +211839,9 @@
        "under": -121,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 6.8,
+       "model": 6.5,
        "best_over": [
         115,
         "BetMGM"
@@ -211980,10 +211870,9 @@
        "under": -126,
        "tier": "tough",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 22.5,
+       "model": 21.6,
        "best_over": [
         -104,
         "DraftKings"
@@ -225158,9 +225047,9 @@
        "under": 100,
        "tier": "tough",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 11.2,
+       "model": 11.5,
        "best_over": [
         -115,
         "ESPN BET"
@@ -225190,9 +225079,9 @@
        "under": -101,
        "tier": "soft",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 6.6,
+       "model": 6.7,
        "best_over": [
         -125,
         "Fanatics"
@@ -225223,9 +225112,9 @@
        "under": -104,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 17.9,
+       "model": 18.1,
        "best_over": [
         -120,
         "ESPN BET"
@@ -225317,9 +225206,9 @@
        "under": 100,
        "tier": "soft",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 14.0,
+       "model": 14.6,
        "best_over": [
         -125,
         "Fanatics"
@@ -225347,9 +225236,9 @@
        "under": -115,
        "tier": "soft",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 5.2,
+       "model": 5.3,
        "best_over": [
         105,
         "BetRivers"
@@ -225377,9 +225266,9 @@
        "under": 102,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 2.6,
+       "model": 2.7,
        "best_over": [
         -118,
         "FanDuel"
@@ -225408,9 +225297,9 @@
        "under": -107,
        "tier": "soft",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 19.2,
+       "model": 19.9,
        "best_over": [
         -111,
         "BetMGM"
@@ -225638,9 +225527,9 @@
        "under": -108,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 13.7,
+       "model": 14.8,
        "best_over": [
         -108,
         "FanDuel"
@@ -225670,9 +225559,9 @@
        "under": -141,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 3.9,
+       "model": 4.1,
        "best_over": [
         115,
         "Fanatics"
@@ -225702,9 +225591,9 @@
        "under": 107,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 1.6,
+       "model": 1.7,
        "best_over": [
         -130,
         "BetRivers"
@@ -225735,9 +225624,9 @@
        "under": -119,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 17.6,
+       "model": 18.9,
        "best_over": [
         -103,
         "BetRivers"
@@ -225768,9 +225657,9 @@
        "under": -122,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 16.0,
+       "model": 17.3,
        "best_over": [
         -104,
         "BetRivers"
@@ -225801,9 +225690,9 @@
        "under": -111,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 6.1,
+       "model": 6.6,
        "best_over": [
         -112,
         "BetRivers"
@@ -225835,9 +225724,9 @@
        "under": -110,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 19.9,
+       "model": 21.4,
        "best_over": [
         -105,
         "Fanatics"
@@ -225888,8 +225777,10 @@
        "over": -107,
        "under": -119,
        "tier": "tough",
-       "inj_out": [],
-       "model": 10.3,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 10.5,
        "best_over": [
         100,
         "FanDuel"
@@ -225916,8 +225807,10 @@
        "over": -133,
        "under": 101,
        "tier": "soft",
-       "inj_out": [],
-       "model": 5.7,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 5.8,
        "best_over": [
         -110,
         "Fanatics"
@@ -225944,8 +225837,10 @@
        "over": -127,
        "under": -104,
        "tier": "mid",
-       "inj_out": [],
-       "model": 3.2,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 3.3,
        "best_over": [
         -111,
         "FanDuel"
@@ -225973,8 +225868,10 @@
        "over": -110,
        "under": -119,
        "tier": "mid",
-       "inj_out": [],
-       "model": 16.0,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 16.3,
        "best_over": [
         100,
         "BetRivers"
@@ -226002,8 +225899,10 @@
        "over": -104,
        "under": -126,
        "tier": "tough",
-       "inj_out": [],
-       "model": 13.5,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 13.9,
        "best_over": [
         102,
         "BetRivers"
@@ -226031,8 +225930,10 @@
        "over": -118,
        "under": -112,
        "tier": "mid",
-       "inj_out": [],
-       "model": 8.9,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 9.1,
        "best_over": [
         102,
         "FanDuel"
@@ -226061,8 +225962,10 @@
        "over": -105,
        "under": -125,
        "tier": "mid",
-       "inj_out": [],
-       "model": 19.2,
+       "inj_out": [
+        "Darius Garland"
+       ],
+       "model": 19.7,
        "best_over": [
         102,
         "BetRivers"
@@ -229753,10 +229656,9 @@
        "under": -106,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 12.9,
+       "model": 11.9,
        "best_over": [
         -120,
         "Hard Rock"
@@ -229784,10 +229686,9 @@
        "under": -131,
        "tier": "soft",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 2.8,
+       "model": 2.6,
        "best_over": [
         100,
         "Fanatics"
@@ -229816,10 +229717,9 @@
        "under": -129,
        "tier": "mid",
        "inj_out": [
-        "Coby White",
-        "Moussa Diabate"
+        "Coby White"
        ],
-       "model": 16.3,
+       "model": 14.9,
        "best_over": [
         102,
         "FanDuel"
@@ -230090,9 +229990,9 @@
        "under": -112,
        "tier": "tough",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 15.8,
+       "model": 16.1,
        "best_over": [
         -114,
         "DraftKings"
@@ -230121,7 +230021,7 @@
        "under": -115,
        "tier": "soft",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
        "model": 4.1,
        "best_over": [
@@ -230152,9 +230052,9 @@
        "under": 112,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 3.6,
+       "model": 3.8,
        "best_over": [
         -135,
         "BetMGM"
@@ -230183,9 +230083,9 @@
        "under": -120,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 1.7,
+       "model": 1.8,
        "best_over": [
         -103,
         "BetRivers"
@@ -230215,9 +230115,9 @@
        "under": -116,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 19.9,
+       "model": 20.2,
        "best_over": [
         -112,
         "BetRivers"
@@ -230247,9 +230147,9 @@
        "under": -105,
        "tier": "tough",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 19.4,
+       "model": 19.9,
        "best_over": [
         -125,
         "DraftKings"
@@ -230279,9 +230179,9 @@
        "under": -110,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 7.7,
+       "model": 7.9,
        "best_over": [
         100,
         "BetMGM"
@@ -230312,9 +230212,9 @@
        "under": -111,
        "tier": "mid",
        "inj_out": [
-        "Isaiah Jackson"
+        "Darius Garland"
        ],
-       "model": 23.5,
+       "model": 24.0,
        "best_over": [
         -115,
         "BetRivers"
@@ -234651,7 +234551,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/29 05:00 PM ET",
+  "updated": "12/29 07:00 PM ET",
   "games": 482,
   "learn": {
    "tip_first": 0.617,
@@ -241146,8 +241046,7 @@
       "Goga Bitadze"
      ],
      "CHA": [
-      "Coby White",
-      "Moussa Diabate"
+      "Coby White"
      ]
     },
     "players": [
@@ -241333,7 +241232,9 @@
      }
     },
     "missing": {
-     "LAC": [],
+     "LAC": [
+      "Darius Garland"
+     ],
      "IND": []
     },
     "players": [
@@ -245152,7 +245053,7 @@
     "stake": 1.88,
     "books_n": 5,
     "check": false,
-    "model": 19.9,
+    "model": 20.2,
     "label": "Brandon Ingram Under 23.5 PR",
     "move": [
      [
@@ -245230,9 +245131,9 @@
   ],
   "found": 120,
   "kinds": {
-   "News": 0,
+   "News": 2,
    "Stale line": 1,
-   "Market value": 118,
+   "Market value": 116,
    "Alt value": 1
   },
   "tracked": {
@@ -251051,14 +250952,14 @@
     "day": 1,
     "stake": 10,
     "to_win": 6.45,
-    "picked_at": "2026-12-29 05:00 PM ET",
+    "picked_at": "2026-12-29 07:00 PM ET",
     "why_ladder": "Highest win chance on the board at a ladder-friendly price: 63.5% to win, +4.5% expected value (best price: betPARX -155, DraftKings -178)",
     "open_line": 1.5,
     "open_price": -155,
     "first_picked_at": "2026-12-29 10:00 AM ET",
     "close_line": 1.5,
     "close_price": -178,
-    "close_at": "2026-12-29 05:00 PM ET",
+    "close_at": "2026-12-29 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 3.2,
@@ -256474,7 +256375,7 @@
     "day": 1,
     "stake": 10.0,
     "to_win": 6.49,
-    "picked_at": "2026-12-29 05:00 PM ET",
+    "picked_at": "2026-12-29 07:00 PM ET",
     "why_ladder": "2-leg alt-line parlay, every leg from a different game: 67% to hit by our numbers (67% trusting only half our edge) at -154. The most likely winner on today's alt lines at a ladder price",
     "first_picked_at": "2026-12-29 02:00 PM ET"
    },
@@ -265914,7 +265815,7 @@
   "remaining": 3633,
   "allowed_now": 0,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "02:01 PM",
@@ -266020,7 +265921,7 @@
   "history": [
    {
     "date": "2026-12-29",
-    "used": 175,
+    "used": 250,
     "limit": 250
    },
    {
@@ -266308,11 +266209,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 11706,
+     "bets": 11701,
      "won": 5528,
      "lost": 5811,
      "push": 104,
-     "pending": 263,
+     "pending": 258,
      "units": -1059.88
     },
     "Alt Ladder": {
@@ -266350,11 +266251,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 5681,
+     "bets": 5676,
      "won": 2629,
      "lost": 2767,
      "push": 22,
-     "pending": 263,
+     "pending": 258,
      "units": -500.9
     },
     "Alt Ladder": {
@@ -266436,7 +266337,7 @@
     "actual": null,
     "units": null,
     "why": "Model projects 1 3PM vs a line of 1.5 (-0.5, 33% edge) | Confidence 68.6%: the market's fair chance is 65.2% (every book's price, cut removed, sharper books counted more), +3.4 points from what 13,727 graded bets have taught it. At -210 that's +1.3% expected value | Best price: BetMGM -210 (DraftKings -237) | Highest win chance on today's board among bets that aren't losing bets at their best price | Went under the line in 5 of his last 10 games (4/5 in the last 5) | Averaging 0.6 over the last 5 and 1.2 over the last 15 | Minutes steady: 31 per game over the last 5 (33 over the last 15) | Matchup vs DAL: -9% to his 3PM projection from their defense and pace (helps the under) | DAL ranks among the top-10 defenses for 3PM; he went under 1.5 in 11 of 15 games against that tier | Best price: -210 at BetMGM (DraftKings -237; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-29 05:00 PM ET",
+    "picked_at": "2026-12-29 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -266484,7 +266385,7 @@
     "actual": null,
     "units": null,
     "why": "Highest win chance on the board at a ladder-friendly price: 63.5% to win, +4.5% expected value (best price: betPARX -155, DraftKings -178) | Model projects 1.1 3PM vs a line of 1.5 (-0.4, 27% edge) | Went under the line in 8 of his last 10 games (5/5 in the last 5) | Averaging 0.4 over the last 5 and 1.3 over the last 15 | Minutes steady: 23 per game over the last 5 (28 over the last 15) | Matchup vs SAS: -11.5% to his 3PM projection from their defense and pace (helps the under) | SAS ranks among the top-10 defenses for 3PM; he went under 1.5 in 5 of 7 games against that tier | Best price: -155 at betPARX (DraftKings -178; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-29 05:00 PM ET",
+    "picked_at": "2026-12-29 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -266532,7 +266433,7 @@
     "actual": null,
     "units": null,
     "why": "2-leg alt-line parlay, every leg from a different game: 67% to hit by our numbers (67% trusting only half our edge) at -154. The most likely winner on today's alt lines at a ladder price | Leg 1: Cooper Flagg 6+ REB (-280): 76.2% to win. Alt line 6+ REB at -280: our chance 76.2% vs the book's 73.7% (+3.4% expected value) | Leg 2: Tari Eason 6+ PTS (-463): 87.7% to win. Alt line 6+ PTS at -463: our chance 87.7% vs the book's 82.2% (+6.6% expected value)",
-    "picked_at": "2026-12-29 05:00 PM ET",
+    "picked_at": "2026-12-29 07:00 PM ET",
     "graded_at": null,
     "clv": null,
     "open": [
@@ -267984,9 +267885,9 @@
     "dir": "Over",
     "line": 21.5,
     "price": -103,
-    "model": 25.8,
-    "edge": 4.3,
-    "confidence": 61.7,
+    "model": 24.3,
+    "edge": 2.8,
+    "confidence": 49.1,
     "win_chance": 51.6,
     "price_book": "draftkings",
     "fair": 0.4909,
@@ -268000,7 +267901,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 25.8 vs DraftKings 21.5 (edge 4.3)"
+    "why": "Model 24.3 vs DraftKings 21.5 (edge 2.8)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Desmond Bane|PTS",
@@ -268067,39 +267968,6 @@
     "actual": null,
     "units": null,
     "why": "Model 18.8 vs DraftKings 15.5 (edge 3.3)"
-   },
-   {
-    "id": "model|2026-12-29|ORL @ CHA|Grayson Allen|PTS",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "ORL @ CHA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Grayson Allen Over 14.5 PTS",
-    "player": "Grayson Allen",
-    "team": "CHA",
-    "opp": "ORL",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 14.5,
-    "price": -111,
-    "model": 16.1,
-    "edge": 1.6,
-    "confidence": 47.4,
-    "win_chance": 47.7,
-    "price_book": "draftkings",
-    "fair": 0.495,
-    "sig": {
-     "usg_tr": 0.119,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.1
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 16.1 vs DraftKings 14.5 (edge 1.6)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Anthony Black|PTS",
@@ -268182,9 +268050,9 @@
     "dir": "Over",
     "line": 10.5,
     "price": -120,
-    "model": 13.1,
-    "edge": 2.6,
-    "confidence": 67.5,
+    "model": 12.5,
+    "edge": 2.0,
+    "confidence": 57.2,
     "win_chance": 49.3,
     "price_book": "draftkings",
     "fair": 0.4943,
@@ -268198,7 +268066,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.1 vs DraftKings 10.5 (edge 2.6)"
+    "why": "Model 12.5 vs DraftKings 10.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Brandon Miller|PA",
@@ -268215,9 +268083,9 @@
     "dir": "Over",
     "line": 24.5,
     "price": -120,
-    "model": 30.5,
-    "edge": 6.0,
-    "confidence": 76.2,
+    "model": 28.6,
+    "edge": 4.1,
+    "confidence": 62.2,
     "win_chance": 52.1,
     "price_book": "draftkings",
     "fair": 0.5097,
@@ -268231,7 +268099,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 30.5 vs DraftKings 24.5 (edge 6.0)"
+    "why": "Model 28.6 vs DraftKings 24.5 (edge 4.1)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Desmond Bane|PA",
@@ -268347,9 +268215,9 @@
     "dir": "Over",
     "line": 16.5,
     "price": -102,
-    "model": 18.9,
-    "edge": 2.4,
-    "confidence": 45.4,
+    "model": 18.0,
+    "edge": 1.5,
+    "confidence": 35.6,
     "win_chance": 50.7,
     "price_book": "draftkings",
     "fair": 0.498,
@@ -268363,7 +268231,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 18.9 vs DraftKings 16.5 (edge 2.4)"
+    "why": "Model 18.0 vs DraftKings 16.5 (edge 1.5)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Tristan da Silva|PA",
@@ -268479,9 +268347,9 @@
     "dir": "Over",
     "line": 25.5,
     "price": -107,
-    "model": 29.7,
-    "edge": 4.2,
-    "confidence": 66.3,
+    "model": 29.1,
+    "edge": 3.6,
+    "confidence": 62.1,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4897,
@@ -268495,7 +268363,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 29.7 vs DraftKings 25.5 (edge 4.2)"
+    "why": "Model 29.1 vs DraftKings 25.5 (edge 3.6)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Brandon Miller|PR",
@@ -268512,9 +268380,9 @@
     "dir": "Over",
     "line": 25.5,
     "price": -123,
-    "model": 31.4,
-    "edge": 5.9,
-    "confidence": 67.3,
+    "model": 29.3,
+    "edge": 3.8,
+    "confidence": 52.5,
     "win_chance": 51.8,
     "price_book": "draftkings",
     "fair": 0.4877,
@@ -268528,7 +268396,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 31.4 vs DraftKings 25.5 (edge 5.9)"
+    "why": "Model 29.3 vs DraftKings 25.5 (edge 3.8)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Desmond Bane|PR",
@@ -268644,9 +268512,9 @@
     "dir": "Over",
     "line": 17.5,
     "price": -126,
-    "model": 19.8,
-    "edge": 2.3,
-    "confidence": 44.7,
+    "model": 19.0,
+    "edge": 1.5,
+    "confidence": 36.5,
     "win_chance": 49.0,
     "price_book": "draftkings",
     "fair": 0.5094,
@@ -268660,7 +268528,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 19.8 vs DraftKings 17.5 (edge 2.3)"
+    "why": "Model 19.0 vs DraftKings 17.5 (edge 1.5)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Tristan da Silva|PR",
@@ -268710,9 +268578,9 @@
     "dir": "Over",
     "line": 13.5,
     "price": -121,
-    "model": 15.9,
-    "edge": 2.4,
-    "confidence": 51.3,
+    "model": 15.1,
+    "edge": 1.6,
+    "confidence": 40.6,
     "win_chance": 51.1,
     "price_book": "draftkings",
     "fair": 0.4912,
@@ -268726,7 +268594,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 15.9 vs DraftKings 13.5 (edge 2.4)"
+    "why": "Model 15.1 vs DraftKings 13.5 (edge 1.6)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Brandon Miller|PRA",
@@ -268743,9 +268611,9 @@
     "dir": "Over",
     "line": 29.5,
     "price": -113,
-    "model": 36.0,
-    "edge": 6.5,
-    "confidence": 71.7,
+    "model": 33.6,
+    "edge": 4.1,
+    "confidence": 57.1,
     "win_chance": 52.1,
     "price_book": "draftkings",
     "fair": 0.4995,
@@ -268759,7 +268627,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 36.0 vs DraftKings 29.5 (edge 6.5)"
+    "why": "Model 33.6 vs DraftKings 29.5 (edge 4.1)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Naz Reid|PRA",
@@ -268776,9 +268644,9 @@
     "dir": "Over",
     "line": 28.5,
     "price": -104,
-    "model": 33.0,
-    "edge": 4.5,
-    "confidence": 64.2,
+    "model": 32.3,
+    "edge": 3.8,
+    "confidence": 59.7,
     "win_chance": 52.1,
     "price_book": "draftkings",
     "fair": 0.4787,
@@ -268792,7 +268660,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 33.0 vs DraftKings 28.5 (edge 4.5)"
+    "why": "Model 32.3 vs DraftKings 28.5 (edge 3.8)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Jalen Suggs|PRA",
@@ -268960,39 +268828,6 @@
     "why": "Model 20.8 vs DraftKings 18.5 (edge 2.3)"
    },
    {
-    "id": "model|2026-12-29|ORL @ CHA|Dennis Schroder|PRA",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "ORL @ CHA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dennis Schroder Over 19.5 PRA",
-    "player": "Dennis Schroder",
-    "team": "CHA",
-    "opp": "ORL",
-    "stat": "PRA",
-    "dir": "Over",
-    "line": 19.5,
-    "price": -103,
-    "model": 21.6,
-    "edge": 2.1,
-    "confidence": 38.6,
-    "win_chance": 49.9,
-    "price_book": "draftkings",
-    "fair": 0.4936,
-    "sig": {
-     "usg_tr": 0.209,
-     "role": 1,
-     "ch_tr": -0.248,
-     "mt": 0.28
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 21.6 vs DraftKings 19.5 (edge 2.1)"
-   },
-   {
     "id": "model|2026-12-29|ORL @ CHA|Kevin Porter Jr.|PRA",
     "source": "Model bet",
     "date": "2026-12-29",
@@ -269092,39 +268927,6 @@
     "why": "Model 8.4 vs DraftKings 6.5 (edge 1.9)"
    },
    {
-    "id": "model|2026-12-29|ORL @ CHA|Brandon Miller|REB",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "ORL @ CHA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brandon Miller Over 4.5 REB",
-    "player": "Brandon Miller",
-    "team": "CHA",
-    "opp": "ORL",
-    "stat": "REB",
-    "dir": "Over",
-    "line": 4.5,
-    "price": -116,
-    "model": 5.6,
-    "edge": 1.1,
-    "confidence": 77.9,
-    "win_chance": 51.5,
-    "price_book": "draftkings",
-    "fair": 0.5128,
-    "sig": {
-     "usg_tr": -0.148,
-     "role": 0,
-     "ch_tr": -0.004,
-     "mt": 0.313
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 5.6 vs DraftKings 4.5 (edge 1.1)"
-   },
-   {
     "id": "model|2026-12-29|ORL @ CHA|Anthony Black|REB",
     "source": "Model bet",
     "date": "2026-12-29",
@@ -269172,9 +268974,9 @@
     "dir": "Over",
     "line": 10.5,
     "price": -110,
-    "model": 13.6,
-    "edge": 3.1,
-    "confidence": 89.0,
+    "model": 13.1,
+    "edge": 2.6,
+    "confidence": 88.6,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4802,
@@ -269188,7 +268990,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.6 vs DraftKings 10.5 (edge 3.1)"
+    "why": "Model 13.1 vs DraftKings 10.5 (edge 2.6)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Jalen Suggs|RA",
@@ -269323,39 +269125,6 @@
     "why": "Model 10.9 vs DraftKings 8.5 (edge 2.4)"
    },
    {
-    "id": "model|2026-12-29|ORL @ CHA|Dennis Schroder|RA",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "ORL @ CHA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Dennis Schroder Over 7.5 RA",
-    "player": "Dennis Schroder",
-    "team": "CHA",
-    "opp": "ORL",
-    "stat": "RA",
-    "dir": "Over",
-    "line": 7.5,
-    "price": -139,
-    "model": 8.5,
-    "edge": 1.0,
-    "confidence": 39.6,
-    "win_chance": 47.8,
-    "price_book": "draftkings",
-    "fair": 0.5213,
-    "sig": {
-     "usg_tr": 0.209,
-     "role": 1,
-     "ch_tr": -0.248,
-     "mt": 0.28
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 8.5 vs DraftKings 7.5 (edge 1.0)"
-   },
-   {
     "id": "model|2026-12-29|ORL @ CHA|Desmond Bane|3PM",
     "source": "Model bet",
     "date": "2026-12-29",
@@ -269403,9 +269172,9 @@
     "dir": "Under",
     "line": 18.5,
     "price": -112,
-    "model": 15.8,
-    "edge": -2.7,
-    "confidence": 60.8,
+    "model": 16.1,
+    "edge": -2.4,
+    "confidence": 57.9,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4887,
@@ -269419,7 +269188,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 15.8 vs DraftKings 18.5 (edge -2.7)"
+    "why": "Model 16.1 vs DraftKings 18.5 (edge -2.4)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Aaron Nesmith|PTS",
@@ -269535,8 +269304,8 @@
     "dir": "Under",
     "line": 14.5,
     "price": -119,
-    "model": 10.3,
-    "edge": -4.2,
+    "model": 10.5,
+    "edge": -4.0,
     "confidence": 91.8,
     "win_chance": 52.2,
     "price_book": "draftkings",
@@ -269551,73 +269320,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 10.3 vs DraftKings 14.5 (edge -4.2)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Brook Lopez|PTS",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brook Lopez Over 10.5 PTS",
-    "player": "Brook Lopez",
-    "team": "LAC",
-    "opp": "IND",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 10.5,
-    "price": -128,
-    "model": 14.0,
-    "edge": 3.5,
-    "confidence": 79.8,
-    "win_chance": 51.8,
-    "price_book": "draftkings",
-    "fair": 0.5231,
-    "sig": {
-     "usg_tr": 0.123,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.133
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 14.0 vs DraftKings 10.5 (edge 3.5)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Brandon Ingram|PA",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brandon Ingram Under 22.5 PA",
-    "player": "Brandon Ingram",
-    "team": "LAC",
-    "opp": "IND",
-    "stat": "PA",
-    "dir": "Under",
-    "line": 22.5,
-    "price": -105,
-    "model": 19.4,
-    "edge": -3.1,
-    "confidence": 58.4,
-    "win_chance": 52.0,
-    "price_book": "draftkings",
-    "fair": 0.4955,
-    "sig": {
-     "usg_tr": -0.404,
-     "role": 0,
-     "ch_tr": -0.002,
-     "mt": -0.411
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 19.4 vs DraftKings 22.5 (edge -3.1)"
+    "why": "Model 10.5 vs DraftKings 14.5 (edge -4.0)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Andrew Nembhard|PA",
@@ -269700,9 +269403,9 @@
     "dir": "Under",
     "line": 18.5,
     "price": -126,
-    "model": 13.5,
-    "edge": -5.0,
-    "confidence": 85.3,
+    "model": 13.9,
+    "edge": -4.6,
+    "confidence": 85.1,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4796,
@@ -269716,7 +269419,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.5 vs DraftKings 18.5 (edge -5.0)"
+    "why": "Model 13.9 vs DraftKings 18.5 (edge -4.6)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Brandon Ingram|PR",
@@ -269733,9 +269436,9 @@
     "dir": "Under",
     "line": 23.5,
     "price": -116,
-    "model": 19.9,
-    "edge": -3.6,
-    "confidence": 64.9,
+    "model": 20.2,
+    "edge": -3.3,
+    "confidence": 62.6,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4941,
@@ -269749,7 +269452,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 19.9 vs DraftKings 23.5 (edge -3.6)"
+    "why": "Model 20.2 vs DraftKings 23.5 (edge -3.3)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Aaron Nesmith|PR",
@@ -269799,9 +269502,9 @@
     "dir": "Under",
     "line": 20.5,
     "price": -119,
-    "model": 16.0,
-    "edge": -4.5,
-    "confidence": 85.3,
+    "model": 16.3,
+    "edge": -4.2,
+    "confidence": 82.7,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.5045,
@@ -269815,7 +269518,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 16.0 vs DraftKings 20.5 (edge -4.5)"
+    "why": "Model 16.3 vs DraftKings 20.5 (edge -4.2)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Andrew Nembhard|PR",
@@ -269865,9 +269568,9 @@
     "dir": "Over",
     "line": 15.5,
     "price": -123,
-    "model": 19.2,
-    "edge": 3.7,
-    "confidence": 71.4,
+    "model": 19.9,
+    "edge": 4.4,
+    "confidence": 73.4,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "fair": 0.5082,
@@ -269881,7 +269584,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 19.2 vs DraftKings 15.5 (edge 3.7)"
+    "why": "Model 19.9 vs DraftKings 15.5 (edge 4.4)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Baba Miller|PR",
@@ -269898,9 +269601,9 @@
     "dir": "Over",
     "line": 15.5,
     "price": -126,
-    "model": 17.9,
-    "edge": 2.4,
-    "confidence": 52.6,
+    "model": 18.1,
+    "edge": 2.6,
+    "confidence": 54.9,
     "win_chance": 49.2,
     "price_book": "draftkings",
     "fair": 0.5215,
@@ -269914,7 +269617,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 17.9 vs DraftKings 15.5 (edge 2.4)"
+    "why": "Model 18.1 vs DraftKings 15.5 (edge 2.6)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Brandon Ingram|PRA",
@@ -269931,9 +269634,9 @@
     "dir": "Under",
     "line": 27.5,
     "price": -111,
-    "model": 23.5,
-    "edge": -4.0,
-    "confidence": 66.3,
+    "model": 24.0,
+    "edge": -3.5,
+    "confidence": 63.0,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4924,
@@ -269947,7 +269650,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 23.5 vs DraftKings 27.5 (edge -4.0)"
+    "why": "Model 24.0 vs DraftKings 27.5 (edge -3.5)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Andrew Nembhard|PRA",
@@ -270030,9 +269733,9 @@
     "dir": "Over",
     "line": 5.5,
     "price": -130,
-    "model": 6.6,
-    "edge": 1.1,
-    "confidence": 58.9,
+    "model": 6.7,
+    "edge": 1.2,
+    "confidence": 62.2,
     "win_chance": 51.0,
     "price_book": "draftkings",
     "fair": 0.5258,
@@ -270046,7 +269749,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.6 vs DraftKings 5.5 (edge 1.1)"
+    "why": "Model 6.7 vs DraftKings 5.5 (edge 1.2)"
    },
    {
     "id": "model|2026-12-29|MIA @ DAL|Cooper Flagg|AST",
@@ -274079,8 +273782,8 @@
     "dir": "Over",
     "line": 3.5,
     "price": 108,
-    "model": 4.7,
-    "edge": 1.2,
+    "model": 4.4,
+    "edge": 0.9,
     "confidence": 76.2,
     "win_chance": 51.6,
     "price_book": "draftkings",
@@ -274095,7 +273798,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 4.7 vs DraftKings 3.5 (edge 1.2)"
+    "why": "Model 4.4 vs DraftKings 3.5 (edge 0.9)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Naz Reid|PTS",
@@ -274112,9 +273815,9 @@
     "dir": "Over",
     "line": 17.5,
     "price": -105,
-    "model": 19.3,
-    "edge": 1.8,
-    "confidence": 47.8,
+    "model": 19.2,
+    "edge": 1.7,
+    "confidence": 46.8,
     "win_chance": 50.8,
     "price_book": "draftkings",
     "fair": 0.4923,
@@ -274128,7 +273831,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 19.3 vs DraftKings 17.5 (edge 1.8)"
+    "why": "Model 19.2 vs DraftKings 17.5 (edge 1.7)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Naz Reid|PA",
@@ -274145,9 +273848,9 @@
     "dir": "Over",
     "line": 20.5,
     "price": -104,
-    "model": 22.6,
-    "edge": 2.1,
-    "confidence": 46.9,
+    "model": 22.5,
+    "edge": 2.0,
+    "confidence": 46.0,
     "win_chance": 49.6,
     "price_book": "draftkings",
     "fair": 0.4867,
@@ -274161,7 +273864,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 22.6 vs DraftKings 20.5 (edge 2.1)"
+    "why": "Model 22.5 vs DraftKings 20.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-29|ORL @ CHA|Kevin Porter Jr.|PR",
@@ -274211,8 +273914,8 @@
     "dir": "Under",
     "line": 3.5,
     "price": -159,
-    "model": 2.3,
-    "edge": -1.2,
+    "model": 2.5,
+    "edge": -1.0,
     "confidence": 89.0,
     "win_chance": 52.2,
     "price_book": "draftkings",
@@ -274227,40 +273930,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 2.3 vs DraftKings 3.5 (edge -1.2)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Keaton Wagler|PA",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Keaton Wagler Under 18.5 PA",
-    "player": "Keaton Wagler",
-    "team": "LAC",
-    "opp": "IND",
-    "stat": "PA",
-    "dir": "Under",
-    "line": 18.5,
-    "price": -122,
-    "model": 16.0,
-    "edge": -2.5,
-    "confidence": 62.8,
-    "win_chance": 52.2,
-    "price_book": "draftkings",
-    "fair": 0.5178,
-    "sig": {
-     "usg_tr": -0.061,
-     "role": 1,
-     "ch_tr": 0.01,
-     "mt": 0.38
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 16.0 vs DraftKings 18.5 (edge -2.5)"
+    "why": "Model 2.5 vs DraftKings 3.5 (edge -1.0)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Aaron Gordon|PRA",
@@ -274277,9 +273947,9 @@
     "dir": "Under",
     "line": 24.5,
     "price": -125,
-    "model": 19.2,
-    "edge": -5.3,
-    "confidence": 80.2,
+    "model": 19.7,
+    "edge": -4.8,
+    "confidence": 76.5,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.5274,
@@ -274293,7 +273963,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 19.2 vs DraftKings 24.5 (edge -5.3)"
+    "why": "Model 19.7 vs DraftKings 24.5 (edge -4.8)"
    },
    {
     "id": "model|2026-12-29|LAC @ IND|Keaton Wagler|RA",
@@ -274310,9 +273980,9 @@
     "dir": "Under",
     "line": 7.5,
     "price": -111,
-    "model": 6.1,
-    "edge": -1.4,
-    "confidence": 78.5,
+    "model": 6.6,
+    "edge": -0.9,
+    "confidence": 66.5,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4928,
@@ -274326,7 +273996,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.1 vs DraftKings 7.5 (edge -1.4)"
+    "why": "Model 6.6 vs DraftKings 7.5 (edge -0.9)"
    },
    {
     "id": "model|2026-12-29|MIA @ DAL|Morez Johnson Jr.|PTS",
@@ -275003,9 +274673,9 @@
     "dir": "Over",
     "line": 9.5,
     "price": -128,
-    "model": 11.2,
-    "edge": 1.7,
-    "confidence": 57.0,
+    "model": 11.5,
+    "edge": 2.0,
+    "confidence": 62.6,
     "win_chance": 49.2,
     "price_book": "draftkings",
     "fair": 0.5206,
@@ -275019,7 +274689,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 11.2 vs DraftKings 9.5 (edge 1.7)"
+    "why": "Model 11.5 vs DraftKings 9.5 (edge 2.0)"
    },
    {
     "id": "model|2026-12-29|MIA @ DAL|Zaccharie Risacher|PTS",
@@ -275350,6 +275020,72 @@
     "actual": null,
     "units": null,
     "why": "Model 14.1 vs DraftKings 12.5 (edge 1.6)"
+   },
+   {
+    "id": "model|2026-12-29|ORL @ CHA|Naz Reid|REB",
+    "source": "Model bet",
+    "date": "2026-12-29",
+    "game": "ORL @ CHA",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Naz Reid Over 7.5 REB",
+    "player": "Naz Reid",
+    "team": "CHA",
+    "opp": "ORL",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 7.5,
+    "price": -124,
+    "model": 9.8,
+    "edge": 2.3,
+    "confidence": 93.6,
+    "win_chance": 52.2,
+    "price_book": "draftkings",
+    "fair": 0.5134,
+    "sig": {
+     "usg_tr": 0.179,
+     "role": 0,
+     "ch_tr": 0.048,
+     "mt": 0.18
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 9.8 vs DraftKings 7.5 (edge 2.3)"
+   },
+   {
+    "id": "model|2026-12-29|ORL @ CHA|Brandon Miller|RA",
+    "source": "Model bet",
+    "date": "2026-12-29",
+    "game": "ORL @ CHA",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Brandon Miller Over 7.5 RA",
+    "player": "Brandon Miller",
+    "team": "CHA",
+    "opp": "ORL",
+    "stat": "RA",
+    "dir": "Over",
+    "line": 7.5,
+    "price": -146,
+    "model": 9.5,
+    "edge": 2.0,
+    "confidence": 83.5,
+    "win_chance": 52.2,
+    "price_book": "draftkings",
+    "fair": 0.5473,
+    "sig": {
+     "usg_tr": -0.148,
+     "role": 0,
+     "ch_tr": 0.082,
+     "mt": 0.313
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 9.5 vs DraftKings 7.5 (edge 2.0)"
    },
    {
     "id": "potd|2026-12-28",
@@ -276852,6 +276588,171 @@
     "actual": "15 PR",
     "units": -1.0,
     "why": "Model 22.5 vs DraftKings 18.5 (edge 4.0)"
+   },
+   {
+    "id": "model|2026-12-28|CLE @ BOS|Mitchell Robinson|PR",
+    "source": "Model bet",
+    "date": "2026-12-28",
+    "game": "CLE @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Mitchell Robinson Over 11.5 PR",
+    "player": "Mitchell Robinson",
+    "team": "BOS",
+    "opp": "CLE",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 11.5,
+    "price": -134,
+    "model": 13.4,
+    "edge": 1.9,
+    "confidence": 60.9,
+    "win_chance": 51.1,
+    "price_book": "draftkings",
+    "fair": 0.5195,
+    "sig": {
+     "usg_tr": 0.021,
+     "role": 0,
+     "ch_tr": 0.138,
+     "mt": 0.06
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "16 PR",
+    "units": 0.75,
+    "why": "Model 13.4 vs DraftKings 11.5 (edge 1.9)"
+   },
+   {
+    "id": "model|2026-12-28|CLE @ BOS|Jordan Walsh|PR",
+    "source": "Model bet",
+    "date": "2026-12-28",
+    "game": "CLE @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Jordan Walsh Over 9.5 PR",
+    "player": "Jordan Walsh",
+    "team": "BOS",
+    "opp": "CLE",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 9.5,
+    "price": -108,
+    "model": 11.9,
+    "edge": 2.4,
+    "confidence": 72.5,
+    "win_chance": 49.3,
+    "price_book": "draftkings",
+    "fair": 0.4747,
+    "sig": {
+     "usg_tr": -0.103,
+     "role": 0,
+     "ch_tr": 0.062,
+     "mt": 0.407
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "11 PR",
+    "units": 0.93,
+    "why": "Model 11.9 vs DraftKings 9.5 (edge 2.4)"
+   },
+   {
+    "id": "model|2026-12-28|CLE @ BOS|James Harden|PRA",
+    "source": "Model bet",
+    "date": "2026-12-28",
+    "game": "CLE @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "James Harden Over 27.5 PRA",
+    "player": "James Harden",
+    "team": "CLE",
+    "opp": "BOS",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 27.5,
+    "price": -119,
+    "model": 31.6,
+    "edge": 4.1,
+    "confidence": 65.3,
+    "win_chance": 52.3,
+    "price_book": "draftkings",
+    "fair": 0.5158,
+    "sig": {
+     "usg_tr": -0.188,
+     "role": 0,
+     "ch_tr": -0.055,
+     "mt": 0.053
+    },
+    "result": "W",
+    "status": "Won",
+    "actual": "33 PRA",
+    "units": 0.84,
+    "why": "Model 31.6 vs DraftKings 27.5 (edge 4.1)"
+   },
+   {
+    "id": "model|2026-12-28|CLE @ BOS|Derrick White|PRA",
+    "source": "Model bet",
+    "date": "2026-12-28",
+    "game": "CLE @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Derrick White Over 23.5 PRA",
+    "player": "Derrick White",
+    "team": "BOS",
+    "opp": "CLE",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 23.5,
+    "price": -119,
+    "model": 28.1,
+    "edge": 4.6,
+    "confidence": 76.5,
+    "win_chance": 52.2,
+    "price_book": "draftkings",
+    "fair": 0.4979,
+    "sig": {
+     "usg_tr": 0.085,
+     "role": 0,
+     "ch_tr": 0.132,
+     "mt": -0.027
+    },
+    "result": "L",
+    "status": "Lost",
+    "actual": "22 PRA",
+    "units": -1.0,
+    "why": "Model 28.1 vs DraftKings 23.5 (edge 4.6)"
+   },
+   {
+    "id": "model|2026-12-28|CLE @ BOS|Mitchell Robinson|REB",
+    "source": "Model bet",
+    "date": "2026-12-28",
+    "game": "CLE @ BOS",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Mitchell Robinson Over 6.5 REB",
+    "player": "Mitchell Robinson",
+    "team": "BOS",
+    "opp": "CLE",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 6.5,
+    "price": -121,
+    "model": 7.9,
+    "edge": 1.4,
+    "confidence": 67.2,
+    "win_chance": 51.5,
+    "price_book": "draftkings",
+    "fair": 0.5036,
+    "sig": {
+     "usg_tr": 0.021,
+     "role": 0,
+     "ch_tr": 0.138,
+     "mt": 0.06
+    },
+    "result": "L",
+    "status": "Lost",
+    "actual": "6 REB",
+    "units": -1.0,
+    "why": "Model 7.9 vs DraftKings 6.5 (edge 1.4)"
    },
    {
     "id": "potd|2026-12-27",
