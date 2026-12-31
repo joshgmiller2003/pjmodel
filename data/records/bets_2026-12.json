@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "updated": "2026-12-30 08:30 PM ET",
- "count": 6338,
+ "updated": "2026-12-30 09:30 PM ET",
+ "count": 6336,
  "bets": [
   {
    "id": "potd|2026-12-30",
@@ -76,8 +76,8 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Highest win chance on the board at a ladder-friendly price: 65.3% to win, +1.6% expected value (best price: ESPN BET -180, DraftKings -193) | Model projects 1.8 3PM vs a line of 2.5 (-0.7, 28% edge) | Went under the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 1.2 over the last 5 and 1.8 over the last 15 | Minutes steady: 25 per game over the last 5 (30 over the last 15) | Matchup vs GSW: +3.6% to his 3PM projection from their defense and pace (works against the under) | GSW ranks among the middle-10 defenses for 3PM; he went under 2.5 in 4 of 9 games against that tier | Teammate injury boost: Fred VanVleet, Kevin Durant out, +20% to his 3PM projection (extra minutes and usage) | Game script / rest: back-to-back -3% (net -3%) | Best price: -180 at ESPN BET (DraftKings -193; the record is graded at DraftKings) | Not on the injury report at pick time",
-   "picked_at": "2026-12-30 08:30 PM ET",
+   "why": "Highest win chance on the board at a ladder-friendly price: 65.3% to win, +1.6% expected value (best price: ESPN BET -180, DraftKings -193) | Model projects 1.8 3PM vs a line of 2.5 (-0.7, 28% edge) | Went under the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 1.2 over the last 5 and 1.8 over the last 15 | Minutes steady: 25 per game over the last 5 (30 over the last 15) | Matchup vs GSW: +3.6% to his 3PM projection from their defense and pace (works against the under) | GSW ranks among the middle-10 defenses for 3PM; he went under 2.5 in 4 of 9 games against that tier | Teammate injury boost: Fred VanVleet, Kevin Durant, Tari Eason out, +20% to his 3PM projection (extra minutes and usage) | Game script / rest: back-to-back -3% (net -3%) | Best price: -180 at ESPN BET (DraftKings -193; the record is graded at DraftKings) | Not on the injury report at pick time",
+   "picked_at": "2026-12-30 09:30 PM ET",
    "graded_at": null,
    "clv": {
     "line": 0.0,
@@ -3585,8 +3585,8 @@
    "dir": "Over",
    "line": 22.5,
    "price": -119,
-   "model": 28.4,
-   "edge": 5.9,
+   "model": 29.0,
+   "edge": 6.5,
    "confidence": 83.5,
    "win_chance": 52.2,
    "price_book": "draftkings",
@@ -3601,7 +3601,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 28.4 vs DraftKings 22.5 (edge 5.9)"
+   "why": "Model 29.0 vs DraftKings 22.5 (edge 6.5)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Brandin Podziemski|PTS",
@@ -3668,39 +3668,6 @@
    "actual": null,
    "units": null,
    "why": "Model 8.4 vs DraftKings 11.5 (edge -3.1)"
-  },
-  {
-   "id": "model|2026-12-30|HOU @ GSW|Tari Eason|PTS",
-   "source": "Model bet",
-   "date": "2026-12-30",
-   "game": "HOU @ GSW",
-   "market": "Player Prop",
-   "type": "Prop",
-   "pick": "Tari Eason Over 12.5 PTS",
-   "player": "Tari Eason",
-   "team": "HOU",
-   "opp": "GSW",
-   "stat": "PTS",
-   "dir": "Over",
-   "line": 12.5,
-   "price": -104,
-   "model": 15.2,
-   "edge": 2.7,
-   "confidence": 66.4,
-   "win_chance": 51.7,
-   "price_book": "draftkings",
-   "fair": 0.4728,
-   "sig": {
-    "usg_tr": 0.039,
-    "role": 0,
-    "ch_tr": 0.0,
-    "mt": 0.193
-   },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
-   "why": "Model 15.2 vs DraftKings 12.5 (edge 2.7)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Marcus Smart|PTS",
@@ -3783,9 +3750,9 @@
    "dir": "Over",
    "line": 30.5,
    "price": -110,
-   "model": 36.7,
-   "edge": 6.2,
-   "confidence": 78.8,
+   "model": 37.4,
+   "edge": 6.9,
+   "confidence": 82.9,
    "win_chance": 52.2,
    "price_book": "draftkings",
    "fair": 0.4939,
@@ -3799,7 +3766,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 36.7 vs DraftKings 30.5 (edge 6.2)"
+   "why": "Model 37.4 vs DraftKings 30.5 (edge 6.9)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Brandin Podziemski|PA",
@@ -3981,9 +3948,9 @@
    "dir": "Over",
    "line": 32.5,
    "price": -110,
-   "model": 38.7,
-   "edge": 6.2,
-   "confidence": 65.5,
+   "model": 39.3,
+   "edge": 6.8,
+   "confidence": 68.8,
    "win_chance": 51.8,
    "price_book": "draftkings",
    "fair": 0.492,
@@ -3997,7 +3964,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 38.7 vs DraftKings 32.5 (edge 6.2)"
+   "why": "Model 39.3 vs DraftKings 32.5 (edge 6.8)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Brandin Podziemski|PR",
@@ -4064,39 +4031,6 @@
    "actual": null,
    "units": null,
    "why": "Model 15.8 vs DraftKings 20.5 (edge -4.7)"
-  },
-  {
-   "id": "model|2026-12-30|HOU @ GSW|Tari Eason|PR",
-   "source": "Model bet",
-   "date": "2026-12-30",
-   "game": "HOU @ GSW",
-   "market": "Player Prop",
-   "type": "Prop",
-   "pick": "Tari Eason Over 18.5 PR",
-   "player": "Tari Eason",
-   "team": "HOU",
-   "opp": "GSW",
-   "stat": "PR",
-   "dir": "Over",
-   "line": 18.5,
-   "price": -119,
-   "model": 22.5,
-   "edge": 4.0,
-   "confidence": 66.4,
-   "win_chance": 51.7,
-   "price_book": "draftkings",
-   "fair": 0.4906,
-   "sig": {
-    "usg_tr": 0.039,
-    "role": 0,
-    "ch_tr": 0.029,
-    "mt": 0.193
-   },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
-   "why": "Model 22.5 vs DraftKings 18.5 (edge 4.0)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Brandon Williams|PR",
@@ -4245,9 +4179,9 @@
    "dir": "Over",
    "line": 39.5,
    "price": -118,
-   "model": 46.9,
-   "edge": 7.4,
-   "confidence": 68.6,
+   "model": 47.5,
+   "edge": 8.0,
+   "confidence": 71.3,
    "win_chance": 52.1,
    "price_book": "draftkings",
    "fair": 0.5012,
@@ -4261,7 +4195,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 46.9 vs DraftKings 39.5 (edge 7.4)"
+   "why": "Model 47.5 vs DraftKings 39.5 (edge 8.0)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Brandin Podziemski|PRA",
@@ -6846,39 +6780,6 @@
    "why": "Model 18.0 vs DraftKings 14.5 (edge 3.5)"
   },
   {
-   "id": "model|2026-12-30|HOU @ GSW|Tari Eason|REB",
-   "source": "Model bet",
-   "date": "2026-12-30",
-   "game": "HOU @ GSW",
-   "market": "Player Prop",
-   "type": "Prop",
-   "pick": "Tari Eason Over 6.5 REB",
-   "player": "Tari Eason",
-   "team": "HOU",
-   "opp": "GSW",
-   "stat": "REB",
-   "dir": "Over",
-   "line": 6.5,
-   "price": 101,
-   "model": 7.4,
-   "edge": 0.9,
-   "confidence": 51.5,
-   "win_chance": 50.3,
-   "price_book": "draftkings",
-   "fair": 0.4465,
-   "sig": {
-    "usg_tr": 0.039,
-    "role": 0,
-    "ch_tr": 0.029,
-    "mt": 0.193
-   },
-   "result": null,
-   "status": "Pending",
-   "actual": null,
-   "units": null,
-   "why": "Model 7.4 vs DraftKings 6.5 (edge 0.9)"
-  },
-  {
    "id": "model|2026-12-30|HOU @ GSW|Reed Sheppard|REB",
    "source": "Model bet",
    "date": "2026-12-30",
@@ -6926,9 +6827,9 @@
    "dir": "Over",
    "line": 16.5,
    "price": -111,
-   "model": 18.4,
-   "edge": 1.9,
-   "confidence": 56.5,
+   "model": 18.5,
+   "edge": 2.0,
+   "confidence": 57.6,
    "win_chance": 51.9,
    "price_book": "draftkings",
    "fair": 0.4969,
@@ -6942,7 +6843,7 @@
    "status": "Pending",
    "actual": null,
    "units": null,
-   "why": "Model 18.4 vs DraftKings 16.5 (edge 1.9)"
+   "why": "Model 18.5 vs DraftKings 16.5 (edge 2.0)"
   },
   {
    "id": "model|2026-12-30|HOU @ GSW|Gui Santos|PTS",
@@ -7240,6 +7141,39 @@
    "actual": null,
    "units": null,
    "why": "Model 9.6 vs DraftKings 8.5 (edge 1.1)"
+  },
+  {
+   "id": "model|2026-12-30|HOU @ GSW|Alperen Sengun|AST",
+   "source": "Model bet",
+   "date": "2026-12-30",
+   "game": "HOU @ GSW",
+   "market": "Player Prop",
+   "type": "Prop",
+   "pick": "Alperen Sengun Over 7.5 AST",
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "opp": "GSW",
+   "stat": "AST",
+   "dir": "Over",
+   "line": 7.5,
+   "price": 111,
+   "model": 8.3,
+   "edge": 0.8,
+   "confidence": 36.6,
+   "win_chance": 48.7,
+   "price_book": "draftkings",
+   "fair": 0.4449,
+   "sig": {
+    "usg_tr": 0.213,
+    "role": 0,
+    "ch_tr": -0.009,
+    "mt": 0.173
+   },
+   "result": null,
+   "status": "Pending",
+   "actual": null,
+   "units": null,
+   "why": "Model 8.3 vs DraftKings 7.5 (edge 0.8)"
   },
   {
    "id": "alt|2026-12-30|Trae Young|AST",
