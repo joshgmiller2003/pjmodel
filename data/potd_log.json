@@ -10,8 +10,8 @@
    "stat": "PTS",
    "side": "Over",
    "line": 17.5,
-   "price": -222,
-   "p_model": 68.5,
+   "price": -225,
+   "p_model": 68.7,
    "alt_hit": [
     12,
     15
@@ -63,27 +63,28 @@
     ]
    },
    "p_fair": 69.4,
-   "p_adj": 0.0,
+   "p_adj": -0.1,
    "learned": true,
-   "p_win": 69.4,
-   "ev": 0.7,
-   "score": 69.4,
+   "p_win": 69.3,
+   "ev": 0.1,
+   "score": 69.3,
    "reasons": [
-    "Alt line 18+ PTS at -222: 69.4% to hit (the market's main line across 8 books implies 69.4%, half trusted)",
-    "Confidence 69.4%: the market's fair chance is 69.4% (every book's price, cut removed, sharper books counted more). At -222 that's +0.7% expected value",
+    "Alt line 18+ PTS at -225: 69.3% to hit (the market's main line across 8 books implies 69.4%, half trusted)",
+    "Confidence 69.3%: the market's fair chance is 69.4% (every book's price, cut removed, sharper books counted more), -0.1 points from what 14,265 graded bets have taught it. At -225 that's +0.1% expected value",
     "Highest win chance on today's board among bets that aren't losing bets at their best price",
     "Cleared 18+ in 12 of his last 15 games",
     "We project 21.4 PTS (DraftKings main line 20.5)"
    ],
-   "picked_at": "2026-12-31 10:00 AM ET",
+   "picked_at": "2026-12-31 02:00 PM ET",
    "open_line": 17.5,
    "open_price": -222,
+   "first_picked_at": "2026-12-31 10:00 AM ET",
    "close_line": 20.5,
-   "close_price": -116,
-   "close_at": "2026-12-31 10:00 AM ET",
+   "close_price": -115,
+   "close_at": "2026-12-31 02:00 PM ET",
    "clv": {
     "line": 3.0,
-    "price": -15.2,
+    "price": -15.5,
     "beat": true,
     "final": false
    }
