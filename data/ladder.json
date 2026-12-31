@@ -1,9 +1,107 @@
 {
  "start": 10,
  "goal": 1000,
- "attempt": 24,
- "bankroll": 16.45,
+ "attempt": 25,
+ "bankroll": 10,
  "steps": [
+  {
+   "type": "Prop",
+   "label": "Ayo Dosunmu Over 1.5 3PM",
+   "game": "DEN@MIN",
+   "eid": "401910230",
+   "time": "4:00 PM ET",
+   "home": "MIN",
+   "away": "DEN",
+   "side": "Over",
+   "line": 1.5,
+   "price": -159,
+   "model": 1.9,
+   "edge": 0.4,
+   "edge_pct": 26.7,
+   "hits": {
+    "l5": [
+     2,
+     5
+    ],
+    "l10": [
+     5,
+     10
+    ],
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     1.0,
+     4.0,
+     2.0,
+     1.0,
+     2.0,
+     1.0,
+     0.0,
+     3.0,
+     1.0,
+     2.0
+    ],
+    "line": 1.5,
+    "side": "Over",
+    "label": "3PM",
+    "opps": [
+     "SAC",
+     "PHX",
+     "UTA",
+     "LAL",
+     "LAL",
+     "PHX",
+     "MIL",
+     "OKC",
+     "GSW",
+     "DEN"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.9 3PM vs a line of 1.5 (+0.4, 27% edge)",
+    "Went over the line in 5 of his last 10 games (2/5 in the last 5)",
+    "Averaging 1.4 over the last 5 and 1.8 over the last 15",
+    "Minutes steady: 32 per game over the last 5 (35 over the last 15)",
+    "Matchup vs DEN: -4.6% to his 3PM projection from their defense and pace (works against the over)",
+    "DEN ranks among the top-10 defenses for 3PM; he went over 1.5 in 5 of 9 games against that tier",
+    "Teammate injury boost: Bones Hyland, Jaylen Clark, Jonathan Kuminga, Terrence Shannon Jr. out, +17.7% to his 3PM projection (extra minutes and usage)",
+    "Best price: -159 at BetRivers (DraftKings -190; the record is graded at DraftKings)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 62.2,
+   "p_model": 56.6,
+   "ev": 1.3,
+   "score": 62.2,
+   "best": null,
+   "book": "betrivers",
+   "dk_price": -190,
+   "p_fair": 60.2,
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "stat": "3PM",
+   "date": "2026-12-31",
+   "attempt": 25,
+   "day": 1,
+   "stake": 10,
+   "to_win": 6.29,
+   "picked_at": "2026-12-31 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 62.2% to win, +1.3% expected value (best price: BetRivers -159, DraftKings -190)",
+   "open_line": 1.5,
+   "open_price": -159,
+   "close_line": 1.5,
+   "close_price": -190,
+   "close_at": "2026-12-31 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 4.1,
+    "beat": true,
+    "final": false
+   }
+  },
   {
    "type": "Prop",
    "label": "Jabari Smith Jr. Under 2.5 3PM",
@@ -101,8 +199,14 @@
     "line": 0.0,
     "price": 1.6,
     "beat": true,
-    "final": false
-   }
+    "final": true
+   },
+   "result": "L",
+   "actual": "4 3PM",
+   "units": -1.0,
+   "graded_at": "2026-12-31 10:01 AM ET",
+   "applied": true,
+   "bankroll_after": 0
   },
   {
    "type": "Prop",
@@ -5379,6 +5483,14 @@
  ],
  "attempts": [
   {
+   "attempt": 24,
+   "start": "2026-12-29",
+   "end": "2026-12-30",
+   "days": 2,
+   "peak": 16.45,
+   "result": "Busted"
+  },
+  {
    "attempt": 23,
    "start": "2026-12-28",
    "end": "2026-12-28",
@@ -5563,5 +5675,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": "2026-12-29"
+ "attempt_started": "2026-12-31"
 }

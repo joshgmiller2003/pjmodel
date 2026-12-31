@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2026-12-31",
+   "player": "Pascal Siakam",
+   "team": "IND",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 17.5,
+   "price": -222,
+   "p_model": 68.5,
+   "alt_hit": [
+    12,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.089,
+   "role": 0,
+   "eid": "401910229",
+   "game": "ORL@IND",
+   "time": "3:00 PM ET",
+   "home": "IND",
+   "away": "ORL",
+   "model": 21.4,
+   "edge": 3.9,
+   "label": "Pascal Siakam 18+ PTS",
+   "hits": {
+    "l15": [
+     12,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     22.0,
+     20.0,
+     19.0,
+     14.0,
+     18.0,
+     24.0,
+     22.0,
+     20.0,
+     20.0,
+     26.0
+    ],
+    "line": 17.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "MIA",
+     "WAS",
+     "DET",
+     "GSW",
+     "POR",
+     "LAC",
+     "LAL",
+     "PHX",
+     "UTA",
+     "LAC"
+    ]
+   },
+   "p_fair": 69.4,
+   "p_adj": 0.0,
+   "learned": true,
+   "p_win": 69.4,
+   "ev": 0.7,
+   "score": 69.4,
+   "reasons": [
+    "Alt line 18+ PTS at -222: 69.4% to hit (the market's main line across 8 books implies 69.4%, half trusted)",
+    "Confidence 69.4%: the market's fair chance is 69.4% (every book's price, cut removed, sharper books counted more). At -222 that's +0.7% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 18+ in 12 of his last 15 games",
+    "We project 21.4 PTS (DraftKings main line 20.5)"
+   ],
+   "picked_at": "2026-12-31 10:00 AM ET",
+   "open_line": 17.5,
+   "open_price": -222,
+   "close_line": 20.5,
+   "close_price": -116,
+   "close_at": "2026-12-31 10:00 AM ET",
+   "clv": {
+    "line": 3.0,
+    "price": -15.2,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-30",
    "player": "Bilal Coulibaly",
    "team": "WAS",
@@ -88,7 +175,11 @@
     "beat": true,
     "final": true
    },
-   "locked_at": "2026-12-30 08:30 PM ET"
+   "locked_at": "2026-12-30 08:30 PM ET",
+   "result": "W",
+   "actual": "1 AST",
+   "units": 0.45,
+   "graded_at": "2026-12-31 10:01 AM ET"
   },
   {
    "date": "2026-12-29",

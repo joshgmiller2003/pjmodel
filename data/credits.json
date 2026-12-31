@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "used_today": 115,
+ "date": "2026-12-31",
+ "used_today": 88,
  "calls": [
   {
    "time": "10:01 AM",
@@ -19,32 +19,47 @@
   },
   {
    "time": "10:01 AM",
-   "call": "props NOP@DET",
+   "call": "props SAS@CHA",
    "cost": 8
   },
   {
    "time": "10:01 AM",
-   "call": "props WAS@TOR",
+   "call": "props MIL@ATL",
    "cost": 8
   },
   {
    "time": "10:01 AM",
-   "call": "props BOS@CHI",
+   "call": "props LAC@CLE",
    "cost": 8
   },
   {
    "time": "10:01 AM",
-   "call": "props PHI@PHX",
+   "call": "props ORL@IND",
    "cost": 8
   },
   {
    "time": "10:01 AM",
-   "call": "props NYK@UTA",
+   "call": "props DEN@MIN",
    "cost": 8
   },
   {
    "time": "10:01 AM",
-   "call": "props HOU@GSW",
+   "call": "props BKN@SAC",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props LAL@NOP",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props MIA@OKC",
+   "cost": 8
+  },
+  {
+   "time": "10:01 AM",
+   "call": "props NYK@PHX",
    "cost": 8
   },
   {
@@ -59,67 +74,27 @@
   },
   {
    "time": "10:01 AM",
-   "call": "alt lines WAS@TOR",
+   "call": "alt lines ORL@IND",
    "cost": 4
   },
   {
    "time": "10:01 AM",
-   "call": "alt lines NYK@UTA",
+   "call": "alt lines DEN@MIN",
    "cost": 4
   },
   {
    "time": "10:01 AM",
-   "call": "alt lines HOU@GSW",
+   "call": "alt lines LAL@NOP",
    "cost": 4
-  },
-  {
-   "time": "06:21 PM",
-   "call": "balance check",
-   "cost": 0
-  },
-  {
-   "time": "06:21 PM",
-   "call": "game lines",
-   "cost": 3
-  },
-  {
-   "time": "06:21 PM",
-   "call": "event list",
-   "cost": 0
-  },
-  {
-   "time": "06:21 PM",
-   "call": "props NOP@DET",
-   "cost": 8
-  },
-  {
-   "time": "06:21 PM",
-   "call": "props WAS@TOR",
-   "cost": 8
-  },
-  {
-   "time": "06:21 PM",
-   "call": "props BOS@CHI",
-   "cost": 8
-  },
-  {
-   "time": "06:21 PM",
-   "call": "props PHI@PHX",
-   "cost": 8
-  },
-  {
-   "time": "06:21 PM",
-   "call": "props NYK@UTA",
-   "cost": 8
-  },
-  {
-   "time": "06:21 PM",
-   "call": "props HOU@GSW",
-   "cost": 8
   }
  ],
- "remaining": 3372,
+ "remaining": 3094,
  "history": [
+  {
+   "date": "2026-12-31",
+   "used": 88,
+   "limit": 250
+  },
   {
    "date": "2026-12-30",
    "used": 115,
@@ -408,7 +383,7 @@
  ],
  "adjust": null,
  "limit": 250,
- "days_to_reset": 5,
- "month_used": 3986,
+ "days_to_reset": 4,
+ "month_used": 4074,
  "month_limit": 5500
 }

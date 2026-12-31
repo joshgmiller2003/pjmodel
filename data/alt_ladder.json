@@ -5,6 +5,67 @@
  "bankroll": 13.57,
  "steps": [
   {
+   "type": "Prop",
+   "label": "Wendell Carter Jr 7+ REB",
+   "game": "ORL@IND",
+   "eid": "401910229",
+   "time": "3:00 PM ET",
+   "home": "IND",
+   "away": "ORL",
+   "side": "Over",
+   "line": 6.5,
+   "price": -188,
+   "model": 8.4,
+   "chart": {
+    "vals": [
+     11.0,
+     10.0,
+     7.0,
+     8.0,
+     10.0,
+     7.0,
+     3.0,
+     12.0,
+     8.0,
+     6.0
+    ],
+    "line": 6.5,
+    "side": "Over",
+    "label": "REB",
+    "opps": [
+     "CHI",
+     "PHI",
+     "PHI",
+     "CLE",
+     "ATL",
+     "SAC",
+     "CHA",
+     "TOR",
+     "MIL",
+     "CHA"
+    ]
+   },
+   "reasons": [
+    "Alt line 7+ REB at -188: our chance 70.2% vs the book's 65.3% (+7.6% expected value)",
+    "Cleared 7+ in 13 of his last 15 games",
+    "We project 8.4 REB (DraftKings main line 7.5)"
+   ],
+   "p_win": 70.2,
+   "p_model": 70.2,
+   "ev": 7.6,
+   "score": 70.2,
+   "player": "Wendell Carter Jr",
+   "team": "ORL",
+   "stat": "REB",
+   "date": "2026-12-31",
+   "attempt": 13,
+   "day": 2,
+   "stake": 13.57,
+   "to_win": 7.22,
+   "picked_at": "2026-12-31 10:00 AM ET",
+   "why_ladder": "Single alt line: 70.2% to hit by our numbers (70% trusting only half our edge) at -188, +7.6% expected value. The most likely winner on today's alt lines at a ladder price"
+  },
+  {
    "type": "Parlay",
    "label": "Cooper Flagg 6+ REB + Tari Eason 6+ PTS",
    "game": "MIA@DAL / HOU@LAL",
