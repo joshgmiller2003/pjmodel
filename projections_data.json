@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:21:48Z",
+ "generated_at": "2026-12-31T00:00:48Z",
  "season": "2026-27",
  "games": [
   {
@@ -201,19 +201,19 @@
     "ml_away": 0.59
    },
    "dk": {
-    "spread": "N/A",
-    "total": 0,
-    "ml_away": "N/A",
-    "ml_home": "N/A"
+    "spread": "+9.5",
+    "total": 209.5,
+    "ml_away": "-363",
+    "ml_home": "+289"
    },
    "status": "Upcoming",
    "rest": {
     "away": 1,
     "home": 1
    },
-   "spread_edge": 0,
-   "total_edge": 0,
-   "note": "No market line available yet."
+   "spread_edge": 6.7,
+   "total_edge": 8.7,
+   "note": "Model CHA +2.8, total 218.2; leans CHA vs the market spread."
   },
   {
    "id": "MIL@ATL",
@@ -85385,12 +85385,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "AST",
-   "model": 5.7,
-   "base": 5.7,
+   "model": 6.0,
+   "base": 6.0,
    "matchup": -3.0,
-   "injury": 7.9,
+   "injury": 14.4,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -85437,7 +85438,7 @@
      -157
     ]
    },
-   "model_classic": 6.0,
+   "model_classic": 6.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -85542,10 +85543,10 @@
      15
     ]
    },
-   "conf": 35.0,
+   "conf": 44.8,
    "win_raw": 49.0,
    "win_chance": 51.6,
-   "edge": 0.2,
+   "edge": 0.5,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -85789,12 +85790,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "AST",
-   "model": 4.2,
-   "base": 4.4,
+   "model": 4.3,
+   "base": 4.5,
    "matchup": -3.4,
-   "injury": 10.9,
+   "injury": 12.7,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -85974,10 +85976,10 @@
      15
     ]
    },
-   "conf": 51.4,
+   "conf": 47.4,
    "win_raw": 62.1,
    "win_chance": 51.7,
-   "edge": -0.3,
+   "edge": -0.2,
    "side": "Under",
    "sig": {
     "usg_tr": -0.021,
@@ -86415,12 +86417,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "AST",
-   "model": 2.7,
-   "base": 2.6,
+   "model": 2.8,
+   "base": 2.7,
    "matchup": -3.2,
-   "injury": 14.6,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -86471,7 +86474,7 @@
      -165
     ]
    },
-   "model_classic": 2.6,
+   "model_classic": 2.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -86572,10 +86575,10 @@
      15
     ]
    },
-   "conf": 88.8,
+   "conf": 83.7,
    "win_raw": 77.5,
    "win_chance": 52.2,
-   "edge": -0.8,
+   "edge": -0.7,
    "side": "Under",
    "sig": {
     "usg_tr": 0.297,
@@ -86605,12 +86608,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "AST",
-   "model": 3.6,
-   "base": 3.5,
+   "model": 3.7,
+   "base": 3.6,
    "matchup": -2.8,
-   "injury": 7.6,
+   "injury": 13.8,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -86665,7 +86669,7 @@
      128
     ]
    },
-   "model_classic": 3.6,
+   "model_classic": 3.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -86777,7 +86781,7 @@
    "conf": 77.1,
    "win_raw": 63.2,
    "win_chance": 51.8,
-   "edge": 1.1,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.069,
@@ -86807,11 +86811,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "AST",
-   "model": 1.2,
-   "base": 1.2,
+   "model": 1.3,
+   "base": 1.3,
    "matchup": -3.6,
-   "injury": 11.9,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -86858,7 +86863,7 @@
      -149
     ]
    },
-   "model_classic": 1.2,
+   "model_classic": 1.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -86938,10 +86943,10 @@
      15
     ]
    },
-   "conf": 71.8,
+   "conf": 59.8,
    "win_raw": 63.8,
    "win_chance": 51.9,
-   "edge": -0.3,
+   "edge": -0.2,
    "side": "Under",
    "sig": {
     "usg_tr": -0.057,
@@ -87149,12 +87154,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 18.7,
-   "base": 18.8,
+   "model": 19.7,
+   "base": 19.8,
    "matchup": -4.9,
-   "injury": 13.1,
+   "injury": 19.2,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -87201,7 +87207,7 @@
      -105
     ]
    },
-   "model_classic": 18.2,
+   "model_classic": 19.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -87306,10 +87312,10 @@
      15
     ]
    },
-   "conf": 18.4,
+   "conf": 28.2,
    "win_raw": 46.7,
    "win_chance": 51.2,
-   "edge": 0.2,
+   "edge": 1.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -87489,12 +87495,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 21.1,
-   "base": 21.5,
+   "model": 21.4,
+   "base": 21.8,
    "matchup": 1.3,
-   "injury": 16.2,
+   "injury": 17.7,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -87553,7 +87560,7 @@
      -108
     ]
    },
-   "model_classic": 21.0,
+   "model_classic": 21.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -87673,7 +87680,7 @@
    "conf": 67.9,
    "win_raw": 63.8,
    "win_chance": 51.9,
-   "edge": 4.6,
+   "edge": 4.9,
    "side": "Over",
    "sig": {
     "usg_tr": -0.021,
@@ -87837,12 +87844,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 17.9,
-   "base": 17.5,
+   "model": 18.0,
+   "base": 17.6,
    "matchup": 1.3,
-   "injury": 19.4,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -87885,7 +87893,7 @@
      -126
     ]
    },
-   "model_classic": 17.3,
+   "model_classic": 17.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -87978,10 +87986,10 @@
      15
     ]
    },
-   "conf": 59.6,
+   "conf": 60.9,
    "win_raw": 50.7,
    "win_chance": 48.8,
-   "edge": 3.4,
+   "edge": 3.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.297,
@@ -88355,12 +88363,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 7.9,
-   "base": 8.0,
+   "model": 8.4,
+   "base": 8.5,
    "matchup": -6.3,
-   "injury": 13.8,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -88419,7 +88428,7 @@
      -111
     ]
    },
-   "model_classic": 7.9,
+   "model_classic": 8.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -88527,7 +88536,7 @@
    "conf": 76.2,
    "win_raw": 65.0,
    "win_chance": 52.0,
-   "edge": -3.6,
+   "edge": -3.1,
    "side": "Under",
    "sig": {
     "usg_tr": -0.344,
@@ -88557,12 +88566,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 10.9,
-   "base": 11.0,
+   "model": 11.5,
+   "base": 11.6,
    "matchup": -4.7,
-   "injury": 12.8,
+   "injury": 18.6,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -88625,7 +88635,7 @@
      -113
     ]
    },
-   "model_classic": 11.1,
+   "model_classic": 11.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -88742,10 +88752,10 @@
      15
     ]
    },
-   "conf": 35.3,
+   "conf": 45.6,
    "win_raw": 50.3,
    "win_chance": 49.5,
-   "edge": 0.4,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.069,
@@ -88965,12 +88975,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 6.7,
-   "base": 7.3,
+   "model": 7.1,
+   "base": 7.7,
    "matchup": -4.6,
-   "injury": 12.8,
+   "injury": 18.9,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -89009,7 +89020,7 @@
      -123
     ]
    },
-   "model_classic": 6.4,
+   "model_classic": 6.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -89102,10 +89113,10 @@
      15
     ]
    },
-   "conf": 59.5,
+   "conf": 49.9,
    "win_raw": 63.7,
    "win_chance": 51.9,
-   "edge": -0.8,
+   "edge": -0.4,
    "side": "Under",
    "sig": {
     "usg_tr": 0.63,
@@ -89135,11 +89146,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PTS",
-   "model": 4.7,
-   "base": 5.1,
+   "model": 4.9,
+   "base": 5.3,
    "matchup": 1.5,
-   "injury": 17.1,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -89202,7 +89214,7 @@
      -118
     ]
    },
-   "model_classic": 4.6,
+   "model_classic": 4.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -89318,10 +89330,10 @@
      15
     ]
    },
-   "conf": 89.9,
+   "conf": 89.2,
    "win_raw": 74.1,
    "win_chance": 52.2,
-   "edge": -1.8,
+   "edge": -1.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.057,
@@ -89517,12 +89529,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PA",
-   "model": 24.4,
-   "base": 24.5,
+   "model": 25.8,
+   "base": 25.9,
    "matchup": -4.4,
-   "injury": 11.8,
+   "injury": 18.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -89545,7 +89558,7 @@
      -127
     ]
    },
-   "model_classic": 24.2,
+   "model_classic": 25.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -89610,23 +89623,23 @@
    ],
    "hits": {
     "l5": [
-     4,
+     1,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     9,
+     6,
      15
     ]
    },
-   "conf": 39.2,
-   "win_raw": 54.3,
-   "win_chance": 49.4,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 26.1,
+   "win_raw": 45.7,
+   "win_chance": 50.6,
+   "edge": 1.3,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.064,
     "role": 0,
@@ -89636,15 +89649,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     9,
+     6,
      15
     ],
     "mid": [
-     6,
+     3,
      9
     ],
     "soft": [
-     4,
+     5,
      9
     ]
    }
@@ -89805,12 +89818,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PA",
-   "model": 25.3,
-   "base": 25.9,
+   "model": 25.7,
+   "base": 26.3,
    "matchup": 0.4,
-   "injury": 15.3,
+   "injury": 16.8,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -89849,7 +89863,7 @@
      -118
     ]
    },
-   "model_classic": 25.4,
+   "model_classic": 25.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -89910,10 +89924,10 @@
      15
     ]
    },
-   "conf": 54.7,
+   "conf": 58.1,
    "win_raw": 59.5,
    "win_chance": 51.4,
-   "edge": 3.8,
+   "edge": 4.2,
    "side": "Over",
    "sig": {
     "usg_tr": -0.021,
@@ -89943,12 +89957,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PA",
-   "model": 20.7,
-   "base": 20.1,
+   "model": 20.9,
+   "base": 20.3,
    "matchup": 0.7,
-   "injury": 18.7,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -90003,7 +90018,7 @@
      -117
     ]
    },
-   "model_classic": 20.0,
+   "model_classic": 20.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -90088,10 +90103,10 @@
      15
     ]
    },
-   "conf": 49.4,
+   "conf": 51.5,
    "win_raw": 46.9,
    "win_chance": 51.3,
-   "edge": 3.2,
+   "edge": 3.4,
    "side": "Over",
    "sig": {
     "usg_tr": 0.297,
@@ -90437,12 +90452,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PA",
-   "model": 14.5,
-   "base": 14.5,
+   "model": 15.3,
+   "base": 15.3,
    "matchup": -4.3,
-   "injury": 11.5,
+   "injury": 17.4,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -90481,7 +90497,7 @@
      -107
     ]
    },
-   "model_classic": 14.7,
+   "model_classic": 15.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -90558,10 +90574,10 @@
      15
     ]
    },
-   "conf": 41.8,
+   "conf": 52.4,
    "win_raw": 52.6,
    "win_chance": 48.4,
-   "edge": 1.0,
+   "edge": 1.8,
    "side": "Over",
    "sig": {
     "usg_tr": -0.069,
@@ -90591,11 +90607,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PA",
-   "model": 6.4,
-   "base": 6.4,
+   "model": 6.6,
+   "base": 6.6,
    "matchup": 0.4,
-   "injury": 16.1,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -90634,7 +90651,7 @@
      -102
     ]
    },
-   "model_classic": 6.2,
+   "model_classic": 6.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -90706,10 +90723,10 @@
      15
     ]
    },
-   "conf": 71.3,
+   "conf": 66.5,
    "win_raw": 70.8,
    "win_chance": 52.2,
-   "edge": -1.1,
+   "edge": -0.9,
    "side": "Under",
    "sig": {
     "usg_tr": -0.057,
@@ -91083,12 +91100,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 26.0,
-   "base": 26.2,
+   "model": 27.6,
+   "base": 27.8,
    "matchup": -3.6,
-   "injury": 11.6,
+   "injury": 18.1,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -91135,7 +91153,7 @@
      -108
     ]
    },
-   "model_classic": 25.1,
+   "model_classic": 26.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -91232,10 +91250,10 @@
      15
     ]
    },
-   "conf": 20.0,
+   "conf": 31.3,
    "win_raw": 47.4,
    "win_chance": 51.6,
-   "edge": 0.5,
+   "edge": 2.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -91439,12 +91457,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 25.5,
-   "base": 26.2,
+   "model": 25.9,
+   "base": 26.6,
    "matchup": -0.7,
-   "injury": 15.2,
+   "injury": 17.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -91495,7 +91514,7 @@
      -120
     ]
    },
-   "model_classic": 25.3,
+   "model_classic": 25.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -91580,10 +91599,10 @@
      15
     ]
    },
-   "conf": 56.4,
+   "conf": 59.8,
    "win_raw": 62.2,
    "win_chance": 51.7,
-   "edge": 4.0,
+   "edge": 4.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.021,
@@ -91613,12 +91632,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 14.9,
-   "base": 14.7,
+   "model": 15.8,
+   "base": 15.6,
    "matchup": -7.4,
-   "injury": 11.2,
+   "injury": 18.2,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -91661,7 +91681,7 @@
      -113
     ]
    },
-   "model_classic": 14.6,
+   "model_classic": 15.5,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -91750,10 +91770,10 @@
      15
     ]
    },
-   "conf": 87.2,
+   "conf": 83.4,
    "win_raw": 71.8,
    "win_chance": 52.2,
-   "edge": -5.6,
+   "edge": -4.7,
    "side": "Under",
    "sig": {
     "usg_tr": -0.344,
@@ -91961,12 +91981,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 20.8,
-   "base": 20.0,
+   "model": 21.0,
+   "base": 20.2,
    "matchup": -0.1,
-   "injury": 18.7,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -92017,7 +92038,7 @@
      -112
     ]
    },
-   "model_classic": 20.1,
+   "model_classic": 20.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -92113,7 +92134,7 @@
    "conf": 62.4,
    "win_raw": 52.2,
    "win_chance": 48.2,
-   "edge": 4.3,
+   "edge": 4.5,
    "side": "Over",
    "sig": {
     "usg_tr": 0.297,
@@ -92143,12 +92164,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 15.4,
-   "base": 15.4,
+   "model": 16.3,
+   "base": 16.3,
    "matchup": -3.4,
-   "injury": 11.2,
+   "injury": 17.5,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -92187,7 +92209,7 @@
      -128
     ]
    },
-   "model_classic": 15.4,
+   "model_classic": 16.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -92248,7 +92270,7 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
@@ -92256,15 +92278,15 @@
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 27.7,
-   "win_raw": 51.6,
-   "win_chance": 47.8,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 37.7,
+   "win_raw": 48.4,
+   "win_chance": 52.2,
+   "edge": 0.8,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.069,
     "role": 0,
@@ -92274,15 +92296,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     10,
+     3,
      13
     ],
     "mid": [
-     3,
+     6,
      9
     ],
     "soft": [
-     5,
+     3,
      8
     ]
    }
@@ -92641,12 +92663,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 9.1,
-   "base": 9.5,
+   "model": 9.7,
+   "base": 10.1,
    "matchup": -3.6,
-   "injury": 11.6,
+   "injury": 18.1,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -92685,7 +92708,7 @@
      101
     ]
    },
-   "model_classic": 8.8,
+   "model_classic": 9.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -92742,23 +92765,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     8,
+     2,
      10
     ],
     "l15": [
-     11,
+     4,
      15
     ]
    },
-   "conf": 47.9,
-   "win_raw": 61.1,
-   "win_chance": 51.6,
-   "edge": -0.4,
-   "side": "Under",
+   "conf": 18.5,
+   "win_raw": 38.9,
+   "win_chance": 48.4,
+   "edge": 0.2,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.63,
     "role": 0,
@@ -92768,15 +92791,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     10,
+     5,
      15
     ],
     "mid": [
-     3,
+     7,
      10
     ],
     "soft": [
-     6,
+     2,
      8
     ]
    }
@@ -92787,11 +92810,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PR",
-   "model": 6.9,
-   "base": 7.3,
+   "model": 7.2,
+   "base": 7.6,
    "matchup": -2.0,
-   "injury": 15.5,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -92834,7 +92858,7 @@
      -107
     ]
    },
-   "model_classic": 6.8,
+   "model_classic": 7.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -92906,10 +92930,10 @@
      15
     ]
    },
-   "conf": 75.1,
+   "conf": 68.8,
    "win_raw": 70.2,
    "win_chance": 52.2,
-   "edge": -1.6,
+   "edge": -1.3,
    "side": "Under",
    "sig": {
     "usg_tr": -0.057,
@@ -93255,12 +93279,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PRA",
-   "model": 31.7,
-   "base": 31.9,
+   "model": 33.6,
+   "base": 33.8,
    "matchup": -3.5,
-   "injury": 10.9,
+   "injury": 17.4,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -93283,7 +93308,7 @@
      -126
     ]
    },
-   "model_classic": 31.0,
+   "model_classic": 32.9,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -93360,10 +93385,10 @@
      15
     ]
    },
-   "conf": 17.6,
+   "conf": 28.5,
    "win_raw": 46.5,
    "win_chance": 51.1,
-   "edge": 0.2,
+   "edge": 2.1,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -93393,12 +93418,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PRA",
-   "model": 29.7,
-   "base": 30.6,
+   "model": 30.2,
+   "base": 31.1,
    "matchup": -1.1,
-   "injury": 14.6,
+   "injury": 16.3,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -93453,7 +93479,7 @@
      -104
     ]
    },
-   "model_classic": 29.6,
+   "model_classic": 30.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -93558,10 +93584,10 @@
      15
     ]
    },
-   "conf": 52.6,
+   "conf": 56.1,
    "win_raw": 60.5,
    "win_chance": 51.5,
-   "edge": 4.2,
+   "edge": 4.7,
    "side": "Over",
    "sig": {
     "usg_tr": -0.021,
@@ -93699,12 +93725,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PRA",
-   "model": 23.5,
-   "base": 22.6,
+   "model": 23.8,
+   "base": 22.9,
    "matchup": -0.5,
-   "injury": 18.2,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -93751,7 +93778,7 @@
      -106
     ]
    },
-   "model_classic": 22.7,
+   "model_classic": 23.0,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -93840,10 +93867,10 @@
      15
     ]
    },
-   "conf": 54.3,
+   "conf": 57.1,
    "win_raw": 50.8,
    "win_chance": 48.7,
-   "edge": 4.0,
+   "edge": 4.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.297,
@@ -93873,12 +93900,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PRA",
-   "model": 19.0,
-   "base": 18.9,
+   "model": 20.1,
+   "base": 20.0,
    "matchup": -3.3,
-   "injury": 10.5,
+   "injury": 16.8,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -93925,7 +93953,7 @@
      -120
     ]
    },
-   "model_classic": 19.0,
+   "model_classic": 20.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -94006,10 +94034,10 @@
      15
     ]
    },
-   "conf": 29.6,
+   "conf": 40.3,
    "win_raw": 47.6,
    "win_chance": 51.7,
-   "edge": 0.5,
+   "edge": 1.6,
    "side": "Over",
    "sig": {
     "usg_tr": -0.069,
@@ -94407,11 +94435,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "PRA",
-   "model": 8.6,
-   "base": 8.6,
+   "model": 8.9,
+   "base": 8.9,
    "matchup": -2.2,
-   "injury": 15.0,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -94458,7 +94487,7 @@
      -123
     ]
    },
-   "model_classic": 8.4,
+   "model_classic": 8.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -94538,10 +94567,10 @@
      15
     ]
    },
-   "conf": 77.5,
+   "conf": 72.3,
    "win_raw": 74.9,
    "win_chance": 52.2,
-   "edge": -1.9,
+   "edge": -1.6,
    "side": "Under",
    "sig": {
     "usg_tr": -0.057,
@@ -94785,12 +94814,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 7.0,
-   "base": 6.7,
+   "model": 7.5,
+   "base": 7.2,
    "matchup": -8.7,
-   "injury": 8.2,
+   "injury": 16.1,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -94841,7 +94871,7 @@
      -101
     ]
    },
-   "model_classic": 6.7,
+   "model_classic": 7.1,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -94926,10 +94956,10 @@
      15
     ]
    },
-   "conf": 67.5,
+   "conf": 56.9,
    "win_raw": 67.7,
    "win_chance": 52.2,
-   "edge": -1.5,
+   "edge": -1.0,
    "side": "Under",
    "sig": {
     "usg_tr": -0.344,
@@ -95165,12 +95195,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 7.3,
-   "base": 7.4,
+   "model": 7.8,
+   "base": 7.9,
    "matchup": -0.5,
-   "injury": 7.9,
+   "injury": 15.4,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -95217,7 +95248,7 @@
      -104
     ]
    },
-   "model_classic": 6.9,
+   "model_classic": 7.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -95322,10 +95353,10 @@
      15
     ]
    },
-   "conf": 53.3,
+   "conf": 67.2,
    "win_raw": 62.3,
    "win_chance": 51.7,
-   "edge": 0.8,
+   "edge": 1.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -95751,12 +95782,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 4.4,
-   "base": 4.7,
+   "model": 4.5,
+   "base": 4.8,
    "matchup": -8.5,
-   "injury": 10.9,
+   "injury": 13.8,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -95815,7 +95847,7 @@
      -127
     ]
    },
-   "model_classic": 4.2,
+   "model_classic": 4.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -95932,10 +95964,10 @@
      15
     ]
    },
-   "conf": 29.7,
+   "conf": 25.7,
    "win_raw": 51.7,
    "win_chance": 47.9,
-   "edge": -0.1,
+   "edge": 0.0,
    "side": "Under",
    "sig": {
     "usg_tr": -0.021,
@@ -95965,12 +95997,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 4.5,
-   "base": 4.4,
+   "model": 4.8,
+   "base": 4.7,
    "matchup": -0.2,
-   "injury": 7.6,
+   "injury": 14.8,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -96033,7 +96066,7 @@
      -133
     ]
    },
-   "model_classic": 4.3,
+   "model_classic": 4.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -96138,23 +96171,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     10,
+     5,
      15
     ]
    },
-   "conf": 36.7,
-   "win_raw": 58.6,
-   "win_chance": 51.3,
-   "edge": 0.0,
-   "side": "Under",
+   "conf": 30.3,
+   "win_raw": 41.4,
+   "win_chance": 48.7,
+   "edge": 0.3,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.069,
     "role": 0,
@@ -96164,15 +96197,15 @@
    "tiers": {
     "tonight": "mid",
     "tough": [
-     8,
+     5,
      13
     ],
     "mid": [
-     7,
+     1,
      8
     ],
     "soft": [
-     4,
+     5,
      9
     ]
    }
@@ -96389,12 +96422,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 2.2,
-   "base": 2.2,
+   "model": 2.4,
+   "base": 2.4,
    "matchup": -0.4,
-   "injury": 7.8,
+   "injury": 15.4,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -96453,7 +96487,7 @@
      -115
     ]
    },
-   "model_classic": 2.2,
+   "model_classic": 2.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -96558,10 +96592,10 @@
      15
     ]
    },
-   "conf": 57.3,
+   "conf": 43.0,
    "win_raw": 61.4,
    "win_chance": 51.6,
-   "edge": -0.3,
+   "edge": -0.1,
    "side": "Under",
    "sig": {
     "usg_tr": 0.63,
@@ -96789,12 +96823,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 2.6,
-   "base": 2.5,
+   "model": 2.8,
+   "base": 2.7,
    "matchup": -8.6,
-   "injury": 14.5,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -96853,7 +96888,7 @@
      -134
     ]
    },
-   "model_classic": 2.5,
+   "model_classic": 2.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -96958,10 +96993,10 @@
      15
     ]
    },
-   "conf": 36.5,
+   "conf": 50.9,
    "win_raw": 50.3,
    "win_chance": 49.6,
-   "edge": 0.1,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": 0.297,
@@ -96991,11 +97026,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "REB",
-   "model": 2.1,
-   "base": 2.2,
+   "model": 2.2,
+   "base": 2.3,
    "matchup": -8.8,
-   "injury": 11.9,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -97050,7 +97086,7 @@
      -160
     ]
    },
-   "model_classic": 2.0,
+   "model_classic": 2.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -97158,10 +97194,10 @@
      15
     ]
    },
-   "conf": 75.6,
+   "conf": 68.3,
    "win_raw": 71.0,
    "win_chance": 52.2,
-   "edge": -0.4,
+   "edge": -0.3,
    "side": "Under",
    "sig": {
     "usg_tr": -0.057,
@@ -97571,12 +97607,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "RA",
-   "model": 13.0,
-   "base": 13.1,
+   "model": 13.9,
+   "base": 14.0,
    "matchup": -1.6,
-   "injury": 7.9,
+   "injury": 15.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -97615,7 +97652,7 @@
      103
     ]
    },
-   "model_classic": 12.9,
+   "model_classic": 13.7,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -97704,10 +97741,10 @@
      15
     ]
    },
-   "conf": 49.1,
+   "conf": 63.2,
    "win_raw": 59.0,
    "win_chance": 51.4,
-   "edge": 1.5,
+   "edge": 2.4,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -97737,12 +97774,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "RA",
-   "model": 8.6,
-   "base": 9.1,
+   "model": 8.8,
+   "base": 9.3,
    "matchup": -6.1,
-   "injury": 10.9,
+   "injury": 13.3,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -97785,7 +97823,7 @@
      108
     ]
    },
-   "model_classic": 8.6,
+   "model_classic": 8.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -97858,10 +97896,10 @@
      15
     ]
    },
-   "conf": 21.4,
+   "conf": 25.6,
    "win_raw": 46.7,
    "win_chance": 51.2,
-   "edge": 0.1,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.021,
@@ -97891,12 +97929,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "RA",
-   "model": 8.0,
-   "base": 7.8,
+   "model": 8.5,
+   "base": 8.3,
    "matchup": -1.4,
-   "injury": 7.6,
+   "injury": 14.4,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -97951,7 +97990,7 @@
      -121
     ]
    },
-   "model_classic": 8.0,
+   "model_classic": 8.4,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -98048,10 +98087,10 @@
      15
     ]
    },
-   "conf": 36.8,
+   "conf": 48.8,
    "win_raw": 49.9,
    "win_chance": 50.2,
-   "edge": 0.5,
+   "edge": 1.0,
    "side": "Over",
    "sig": {
     "usg_tr": -0.069,
@@ -98397,12 +98436,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "RA",
-   "model": 5.3,
-   "base": 5.1,
+   "model": 5.6,
+   "base": 5.4,
    "matchup": -6.0,
-   "injury": 14.5,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -98457,7 +98497,7 @@
      -110
     ]
    },
-   "model_classic": 5.1,
+   "model_classic": 5.3,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -98538,23 +98578,23 @@
    ],
    "hits": {
     "l5": [
-     2,
+     3,
      5
     ],
     "l10": [
-     7,
+     3,
      10
     ],
     "l15": [
-     10,
+     5,
      15
     ]
    },
-   "conf": 40.5,
-   "win_raw": 58.5,
-   "win_chance": 51.3,
-   "edge": -0.2,
-   "side": "Under",
+   "conf": 24.4,
+   "win_raw": 41.5,
+   "win_chance": 48.7,
+   "edge": 0.1,
+   "side": "Over",
    "sig": {
     "usg_tr": 0.297,
     "role": 0,
@@ -98564,15 +98604,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     5,
+     0,
      5
     ],
     "mid": [
-     5,
+     6,
      11
     ],
     "soft": [
-     6,
+     3,
      9
     ]
    }
@@ -98583,11 +98623,12 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "RA",
-   "model": 3.4,
-   "base": 3.4,
+   "model": 3.7,
+   "base": 3.7,
    "matchup": -7.0,
-   "injury": 11.9,
+   "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -98626,7 +98667,7 @@
      -106
     ]
    },
-   "model_classic": 3.3,
+   "model_classic": 3.6,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -98686,23 +98727,23 @@
    ],
    "hits": {
     "l5": [
-     3,
+     2,
      5
     ],
     "l10": [
-     6,
+     4,
      10
     ],
     "l15": [
-     8,
+     7,
      15
     ]
    },
-   "conf": 37.2,
-   "win_raw": 52.5,
-   "win_chance": 48.4,
-   "edge": -0.1,
-   "side": "Under",
+   "conf": 33.2,
+   "win_raw": 47.5,
+   "win_chance": 51.6,
+   "edge": 0.2,
+   "side": "Over",
    "sig": {
     "usg_tr": -0.057,
     "role": 1,
@@ -98712,15 +98753,15 @@
    "tiers": {
     "tonight": "tough",
     "tough": [
-     2,
+     5,
      7
     ],
     "mid": [
-     10,
+     3,
      13
     ],
     "soft": [
-     2,
+     6,
      8
     ]
    }
@@ -98737,6 +98778,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -99543,12 +99585,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "3PM",
-   "model": 1.7,
-   "base": 1.7,
+   "model": 1.8,
+   "base": 1.8,
    "matchup": -10.3,
-   "injury": 19.8,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -99607,7 +99650,7 @@
      -106
     ]
    },
-   "model_classic": 1.7,
+   "model_classic": 1.8,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -99724,10 +99767,10 @@
      15
     ]
    },
-   "conf": 43.2,
+   "conf": 55.3,
    "win_raw": 46.4,
    "win_chance": 51.0,
-   "edge": 0.2,
+   "edge": 0.3,
    "side": "Over",
    "sig": {
     "usg_tr": -0.064,
@@ -99963,12 +100006,13 @@
    "opp": "HOU",
    "game": "HOU@GSW",
    "stat": "3PM",
-   "model": 1.1,
-   "base": 1.2,
+   "model": 1.2,
+   "base": 1.3,
    "matchup": -10.1,
-   "injury": 19.0,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -100027,7 +100071,7 @@
      -177
     ]
    },
-   "model_classic": 1.1,
+   "model_classic": 1.2,
    "mkt_hist": [
     {
      "t": "10:00 AM",
@@ -100144,10 +100188,10 @@
      15
     ]
    },
-   "conf": 81.7,
+   "conf": 72.7,
    "win_raw": 68.6,
    "win_chance": 52.2,
-   "edge": -0.4,
+   "edge": -0.3,
    "side": "Under",
    "sig": {
     "usg_tr": -0.069,
@@ -100180,9 +100224,10 @@
    "model": 0.9,
    "base": 1.0,
    "matchup": -10.0,
-   "injury": 19.6,
+   "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -100393,6 +100438,7 @@
    "injury": 20.0,
    "inj_out": [
     "De'Anthony Melton",
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -100526,6 +100572,7 @@
    "matchup": 1.3,
    "injury": 20.0,
    "inj_out": [
+    "Gary Payton II",
     "Stephen Curry"
    ],
    "sched": 1.5,
@@ -100881,13 +100928,6 @@
    "game": "NOP@DET"
   },
   {
-   "player": "Tolu Smith",
-   "team": "DET",
-   "status": "Day-To-Day",
-   "reason": "Left Knee",
-   "game": "NOP@DET"
-  },
-  {
    "player": "John Collins",
    "team": "DET",
    "status": "Out",
@@ -100911,7 +100951,7 @@
   {
    "player": "Gary Payton II",
    "team": "GSW",
-   "status": "Day-To-Day",
+   "status": "Out",
    "reason": "Knee",
    "game": "HOU@GSW"
   },
@@ -101133,6 +101173,13 @@
    "game": "LAL@NOP"
   },
   {
+   "player": "Mohamed Diawara",
+   "team": "NYK",
+   "status": "Out",
+   "reason": "Left Calf",
+   "game": "NYK@PHX"
+  },
+  {
    "player": "Miles McBride",
    "team": "NYK",
    "status": "Out",
@@ -101147,17 +101194,10 @@
    "game": "NYK@PHX"
   },
   {
-   "player": "Mohamed Diawara",
-   "team": "NYK",
-   "status": "Out",
-   "reason": "Left Calf",
-   "game": "NYK@PHX"
-  },
-  {
-   "player": "Jaylin Williams",
+   "player": "Chet Holmgren",
    "team": "OKC",
    "status": "Out",
-   "reason": "Illness",
+   "reason": "Right Knee",
    "game": "MIA@OKC"
   },
   {
@@ -101186,13 +101226,6 @@
    "team": "OKC",
    "status": "Out",
    "reason": "Left Shoulder",
-   "game": "MIA@OKC"
-  },
-  {
-   "player": "Chet Holmgren",
-   "team": "OKC",
-   "status": "Out",
-   "reason": "Right Knee",
    "game": "MIA@OKC"
   },
   {
@@ -101259,17 +101292,17 @@
    "game": "PHI@PHX"
   },
   {
-   "player": "Dillon Brooks",
-   "team": "PHX",
-   "status": "Out",
-   "reason": "Left Knee",
-   "game": "NYK@PHX"
-  },
-  {
    "player": "Koa Peat",
    "team": "PHX",
    "status": "Out",
    "reason": "Left Ankle",
+   "game": "NYK@PHX"
+  },
+  {
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "status": "Out",
+   "reason": "Left Knee",
    "game": "NYK@PHX"
   },
   {
@@ -101308,13 +101341,6 @@
    "game": "BKN@SAC"
   },
   {
-   "player": "Maliq Brown",
-   "team": "SAS",
-   "status": "Day-To-Day",
-   "reason": "Left Lower Leg",
-   "game": "SAS@CHA"
-  },
-  {
    "player": "Jayden Quaintance",
    "team": "SAS",
    "status": "Out",
@@ -101322,14 +101348,21 @@
    "game": "SAS@CHA"
   },
   {
-   "player": "De'Aaron Fox",
+   "player": "Keldon Johnson",
    "team": "SAS",
    "status": "Out",
    "reason": "Right Hamstring",
    "game": "SAS@CHA"
   },
   {
-   "player": "Keldon Johnson",
+   "player": "Maliq Brown",
+   "team": "SAS",
+   "status": "Day-To-Day",
+   "reason": "Left Lower Leg",
+   "game": "SAS@CHA"
+  },
+  {
+   "player": "De'Aaron Fox",
    "team": "SAS",
    "status": "Out",
    "reason": "Right Hamstring",
@@ -101455,7 +101488,7 @@
    "game": "WAS@TOR"
   }
  ],
- "injuries_updated": "12/30 06:21 PM ET",
+ "injuries_updated": "12/30 07:00 PM ET",
  "residuals": {
   "player": {
    "Cade Cunningham|AST": 2.08,
@@ -103831,375 +103864,6 @@
   "Honest win chances: every win chance shown for a Pick of the Day or ladder pick is calibrated against how the model's past leans actually did, so a pick the raw model rates 80% shows what picks like it have really hit. The map updates after every run"
  ],
  "prediction_history": [
-  {
-   "timestamp": "2026-12-20T17:35",
-   "games": [
-    {
-     "id": "HOU@TOR",
-     "matchup": "HOU @ TOR",
-     "model_spread": 1.1,
-     "model_total": 225.8,
-     "dk_spread": "+8.5",
-     "dk_total": 223.5
-    },
-    {
-     "id": "PHX@MEM",
-     "matchup": "PHX @ MEM",
-     "model_spread": -5.1,
-     "model_total": 226.2,
-     "dk_spread": "-5.5",
-     "dk_total": 220.5
-    },
-    {
-     "id": "UTA@CLE",
-     "matchup": "UTA @ CLE",
-     "model_spread": -3.9,
-     "model_total": 229.3,
-     "dk_spread": "-8.5",
-     "dk_total": 236.5
-    },
-    {
-     "id": "SAC@MIA",
-     "matchup": "SAC @ MIA",
-     "model_spread": -7.6,
-     "model_total": 228.7,
-     "dk_spread": "-14.5",
-     "dk_total": 232.5
-    },
-    {
-     "id": "OKC@ATL",
-     "matchup": "OKC @ ATL",
-     "model_spread": -2.3,
-     "model_total": 224.7,
-     "dk_spread": "+1.5",
-     "dk_total": 229.5
-    },
-    {
-     "id": "SAS@NOP",
-     "matchup": "SAS @ NOP",
-     "model_spread": 3.6,
-     "model_total": 227.3,
-     "dk_spread": "+10.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "DET@BOS",
-     "matchup": "DET @ BOS",
-     "model_spread": -4.5,
-     "model_total": 218.9,
-     "dk_spread": "-9.5",
-     "dk_total": 214.5
-    },
-    {
-     "id": "GSW@MIL",
-     "matchup": "GSW @ MIL",
-     "model_spread": 1.6,
-     "model_total": 228.0,
-     "dk_spread": "+3.5",
-     "dk_total": 232.5
-    },
-    {
-     "id": "IND@LAC",
-     "matchup": "IND @ LAC",
-     "model_spread": 0.2,
-     "model_total": 225.2,
-     "dk_spread": "+4.5",
-     "dk_total": 225.5
-    },
-    {
-     "id": "PHI@CHA",
-     "matchup": "PHI @ CHA",
-     "model_spread": -0.7,
-     "model_total": 219.7,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "NYK@CLE",
-     "matchup": "NYK @ CLE",
-     "model_spread": -0.2,
-     "model_total": 224.6,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "SAC@ORL",
-     "matchup": "SAC @ ORL",
-     "model_spread": -6.5,
-     "model_total": 222.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "POR@BKN",
-     "matchup": "POR @ BKN",
-     "model_spread": 1.1,
-     "model_total": 225.5,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "CHI@MIA",
-     "matchup": "CHI @ MIA",
-     "model_spread": -4.9,
-     "model_total": 232.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "PHX@MIN",
-     "matchup": "PHX @ MIN",
-     "model_spread": -5.7,
-     "model_total": 225.9,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "MEM@NOP",
-     "matchup": "MEM @ NOP",
-     "model_spread": 2.3,
-     "model_total": 228.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "MIL@SAS",
-     "matchup": "MIL @ SAS",
-     "model_spread": -10.0,
-     "model_total": 226.0,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "IND@LAL",
-     "matchup": "IND @ LAL",
-     "model_spread": -4.6,
-     "model_total": 227.6,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    },
-    {
-     "id": "DEN@LAC",
-     "matchup": "DEN @ LAC",
-     "model_spread": -0.1,
-     "model_total": 226.8,
-     "dk_spread": "N/A",
-     "dk_total": 0
-    }
-   ],
-   "props": [
-    {
-     "player": "Brayden Burries",
-     "stat": "PRA",
-     "model": 32.5,
-     "dk": 21.5,
-     "edge": 11.0
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PR",
-     "model": 27.4,
-     "dk": 17.5,
-     "edge": 9.9
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PA",
-     "model": 25.1,
-     "dk": 15.5,
-     "edge": 9.6
-    },
-    {
-     "player": "Brice Sensabaugh",
-     "stat": "PR",
-     "model": 22.8,
-     "dk": 14.5,
-     "edge": 8.3
-    },
-    {
-     "player": "Brice Sensabaugh",
-     "stat": "PRA",
-     "model": 24.8,
-     "dk": 16.5,
-     "edge": 8.3
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PRA",
-     "model": 54.8,
-     "dk": 46.5,
-     "edge": 8.3
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PR",
-     "model": 51.6,
-     "dk": 43.5,
-     "edge": 8.1
-    },
-    {
-     "player": "Brice Sensabaugh",
-     "stat": "PA",
-     "model": 20.3,
-     "dk": 12.5,
-     "edge": 7.8
-    },
-    {
-     "player": "Brayden Burries",
-     "stat": "PTS",
-     "model": 20.0,
-     "dk": 12.5,
-     "edge": 7.5
-    },
-    {
-     "player": "Dejounte Murray",
-     "stat": "PRA",
-     "model": 16.1,
-     "dk": 23.5,
-     "edge": -7.4
-    },
-    {
-     "player": "Precious Achiuwa",
-     "stat": "PR",
-     "model": 24.9,
-     "dk": 17.5,
-     "edge": 7.4
-    },
-    {
-     "player": "Jusuf Nurkic",
-     "stat": "PRA",
-     "model": 27.7,
-     "dk": 20.5,
-     "edge": 7.2
-    },
-    {
-     "player": "Dejounte Murray",
-     "stat": "PA",
-     "model": 12.6,
-     "dk": 19.5,
-     "edge": -6.9
-    },
-    {
-     "player": "Brice Sensabaugh",
-     "stat": "PTS",
-     "model": 18.0,
-     "dk": 11.5,
-     "edge": 6.5
-    },
-    {
-     "player": "Kobe Sanders",
-     "stat": "PRA",
-     "model": 11.0,
-     "dk": 17.5,
-     "edge": -6.5
-    },
-    {
-     "player": "Kobe Sanders",
-     "stat": "PA",
-     "model": 8.1,
-     "dk": 14.5,
-     "edge": -6.4
-    },
-    {
-     "player": "Dejounte Murray",
-     "stat": "PR",
-     "model": 13.2,
-     "dk": 19.5,
-     "edge": -6.3
-    },
-    {
-     "player": "Max Strus",
-     "stat": "PRA",
-     "model": 12.3,
-     "dk": 18.5,
-     "edge": -6.2
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PA",
-     "model": 31.6,
-     "dk": 25.5,
-     "edge": 6.1
-    },
-    {
-     "player": "Domantas Sabonis",
-     "stat": "PRA",
-     "model": 34.3,
-     "dk": 28.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Aday Mara",
-     "stat": "PRA",
-     "model": 29.3,
-     "dk": 23.5,
-     "edge": 5.8
-    },
-    {
-     "player": "Precious Achiuwa",
-     "stat": "PTS",
-     "model": 16.2,
-     "dk": 10.5,
-     "edge": 5.7
-    },
-    {
-     "player": "Max Strus",
-     "stat": "PA",
-     "model": 7.9,
-     "dk": 13.5,
-     "edge": -5.6
-    },
-    {
-     "player": "Ace Bailey",
-     "stat": "PR",
-     "model": 23.0,
-     "dk": 17.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Victor Wembanyama",
-     "stat": "PA",
-     "model": 39.0,
-     "dk": 33.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PR",
-     "model": 28.0,
-     "dk": 22.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Stephon Castle",
-     "stat": "PRA",
-     "model": 37.0,
-     "dk": 31.5,
-     "edge": 5.5
-    },
-    {
-     "player": "Domantas Sabonis",
-     "stat": "PR",
-     "model": 29.9,
-     "dk": 24.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Kelly Oubre Jr.",
-     "stat": "PR",
-     "model": 22.9,
-     "dk": 17.5,
-     "edge": 5.4
-    },
-    {
-     "player": "Max Strus",
-     "stat": "PR",
-     "model": 10.1,
-     "dk": 15.5,
-     "edge": -5.4
-    }
-   ]
-  },
   {
    "timestamp": "2026-12-20T19:39",
    "games": [
@@ -122190,6 +121854,343 @@
      "model": 20.8,
      "dk": 16.5,
      "edge": 4.3
+    }
+   ]
+  },
+  {
+   "timestamp": "2026-12-30T19:00",
+   "games": [
+    {
+     "id": "NOP@DET",
+     "matchup": "NOP @ DET",
+     "model_spread": -6.2,
+     "model_total": 224.6,
+     "dk_spread": "-10.5",
+     "dk_total": 216.5
+    },
+    {
+     "id": "WAS@TOR",
+     "matchup": "WAS @ TOR",
+     "model_spread": -4.4,
+     "model_total": 223.4,
+     "dk_spread": "-7.5",
+     "dk_total": 218.5
+    },
+    {
+     "id": "BOS@CHI",
+     "matchup": "BOS @ CHI",
+     "model_spread": 3.1,
+     "model_total": 225.7,
+     "dk_spread": "+12.5",
+     "dk_total": 225.5
+    },
+    {
+     "id": "PHI@PHX",
+     "matchup": "PHI @ PHX",
+     "model_spread": -1.6,
+     "model_total": 224.3,
+     "dk_spread": "-4.5",
+     "dk_total": 221.5
+    },
+    {
+     "id": "NYK@UTA",
+     "matchup": "NYK @ UTA",
+     "model_spread": 0.8,
+     "model_total": 222.9,
+     "dk_spread": "+5.5",
+     "dk_total": 224.5
+    },
+    {
+     "id": "HOU@GSW",
+     "matchup": "HOU @ GSW",
+     "model_spread": 1.0,
+     "model_total": 226.4,
+     "dk_spread": "+4.5",
+     "dk_total": 219.5
+    },
+    {
+     "id": "SAS@CHA",
+     "matchup": "SAS @ CHA",
+     "model_spread": 2.8,
+     "model_total": 218.2,
+     "dk_spread": "+9.5",
+     "dk_total": 209.5
+    },
+    {
+     "id": "MIL@ATL",
+     "matchup": "MIL @ ATL",
+     "model_spread": -7.3,
+     "model_total": 226.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "LAC@CLE",
+     "matchup": "LAC @ CLE",
+     "model_spread": -4.8,
+     "model_total": 228.0,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "ORL@IND",
+     "matchup": "ORL @ IND",
+     "model_spread": -2.3,
+     "model_total": 222.1,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "DEN@MIN",
+     "matchup": "DEN @ MIN",
+     "model_spread": -4.3,
+     "model_total": 226.2,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "BKN@SAC",
+     "matchup": "BKN @ SAC",
+     "model_spread": 0.9,
+     "model_total": 225.1,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "LAL@NOP",
+     "matchup": "LAL @ NOP",
+     "model_spread": 2.1,
+     "model_total": 228.7,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "MIA@OKC",
+     "matchup": "MIA @ OKC",
+     "model_spread": -3.8,
+     "model_total": 228.3,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    },
+    {
+     "id": "NYK@PHX",
+     "matchup": "NYK @ PHX",
+     "model_spread": -0.8,
+     "model_total": 221.4,
+     "dk_spread": "N/A",
+     "dk_total": 0
+    }
+   ],
+   "props": [
+    {
+     "player": "Jamal Shead",
+     "stat": "PRA",
+     "model": 15.9,
+     "dk": 23.5,
+     "edge": -7.6
+    },
+    {
+     "player": "Alperen Sengun",
+     "stat": "PRA",
+     "model": 46.9,
+     "dk": 39.5,
+     "edge": 7.4
+    },
+    {
+     "player": "Jamal Shead",
+     "stat": "PA",
+     "model": 13.4,
+     "dk": 20.5,
+     "edge": -7.1
+    },
+    {
+     "player": "Alperen Sengun",
+     "stat": "PA",
+     "model": 36.7,
+     "dk": 30.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Alperen Sengun",
+     "stat": "PR",
+     "model": 38.7,
+     "dk": 32.5,
+     "edge": 6.2
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PRA",
+     "model": 18.4,
+     "dk": 12.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Alperen Sengun",
+     "stat": "PTS",
+     "model": 28.4,
+     "dk": 22.5,
+     "edge": 5.9
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "PRA",
+     "model": 27.7,
+     "dk": 33.5,
+     "edge": -5.8
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PA",
+     "model": 23.3,
+     "dk": 17.5,
+     "edge": 5.8
+    },
+    {
+     "player": "Baylor Scheierman",
+     "stat": "PR",
+     "model": 16.2,
+     "dk": 10.5,
+     "edge": 5.7
+    },
+    {
+     "player": "Jamison Battle",
+     "stat": "PR",
+     "model": 19.1,
+     "dk": 13.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Jakob Poeltl",
+     "stat": "PRA",
+     "model": 29.1,
+     "dk": 23.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PRA",
+     "model": 27.1,
+     "dk": 21.5,
+     "edge": 5.6
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "PA",
+     "model": 22.1,
+     "dk": 27.5,
+     "edge": -5.4
+    },
+    {
+     "player": "Jakob Poeltl",
+     "stat": "PR",
+     "model": 26.7,
+     "dk": 21.5,
+     "edge": 5.2
+    },
+    {
+     "player": "Devin Booker",
+     "stat": "PR",
+     "model": 37.5,
+     "dk": 32.5,
+     "edge": 5.0
+    },
+    {
+     "player": "Jakob Poeltl",
+     "stat": "PA",
+     "model": 19.4,
+     "dk": 14.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "PR",
+     "model": 24.6,
+     "dk": 29.5,
+     "edge": -4.9
+    },
+    {
+     "player": "Brandin Podziemski",
+     "stat": "PTS",
+     "model": 21.4,
+     "dk": 16.5,
+     "edge": 4.9
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PTS",
+     "model": 19.3,
+     "dk": 14.5,
+     "edge": 4.8
+    },
+    {
+     "player": "Jakob Poeltl",
+     "stat": "PTS",
+     "model": 17.2,
+     "dk": 12.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Jayson Tatum",
+     "stat": "PA",
+     "model": 38.2,
+     "dk": 33.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Ace Bailey",
+     "stat": "PA",
+     "model": 20.2,
+     "dk": 15.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Charles Bassey",
+     "stat": "PR",
+     "model": 15.8,
+     "dk": 20.5,
+     "edge": -4.7
+    },
+    {
+     "player": "Brandin Podziemski",
+     "stat": "PRA",
+     "model": 30.2,
+     "dk": 25.5,
+     "edge": 4.7
+    },
+    {
+     "player": "Mikal Bridges",
+     "stat": "PR",
+     "model": 23.1,
+     "dk": 18.5,
+     "edge": 4.6
+    },
+    {
+     "player": "Landry Shamet",
+     "stat": "PRA",
+     "model": 18.0,
+     "dk": 13.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Brandon Williams",
+     "stat": "PR",
+     "model": 21.0,
+     "dk": 16.5,
+     "edge": 4.5
+    },
+    {
+     "player": "Jaylen Brown",
+     "stat": "PTS",
+     "model": 19.1,
+     "dk": 23.5,
+     "edge": -4.4
+    },
+    {
+     "player": "Landry Shamet",
+     "stat": "PR",
+     "model": 15.9,
+     "dk": 11.5,
+     "edge": 4.4
     }
    ]
   }
@@ -145941,15 +145942,15 @@
     "Confidence 71.4%: the market's fair chance is 72.2% (every book's price, cut removed, sharper books counted more), -0.8 points from what 14,028 graded bets have taught it. At -222 that's +3.6% expected value",
     "Highest win chance on today's board among bets that aren't losing bets at their best price",
     "Cleared 1+ in 11 of his last 15 games",
-    "We project 1.2 AST",
-    "Replaced the earlier pick (Jabari Smith Jr 12+ PTS), which is no longer playable"
+    "We project 1.2 AST"
    ],
-   "picked_at": "2026-12-30 06:21 PM ET",
+   "picked_at": "2026-12-30 07:00 PM ET",
    "open_line": 0.5,
    "open_price": -222,
+   "first_picked_at": "2026-12-30 06:21 PM ET",
    "close_line": 1.5,
    "close_price": 124,
-   "close_at": "2026-12-30 06:21 PM ET",
+   "close_at": "2026-12-30 07:00 PM ET",
    "clv": {
     "line": 1.0,
     "price": -24.3,
@@ -151218,7 +151219,7 @@
     "Best price: -180 at ESPN BET (DraftKings -193; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 343,
+   "candidates_considered": 346,
    "p_model": 73.1,
    "p_win_raw": 73.2,
    "p_honest": 52.2,
@@ -151348,7 +151349,7 @@
     "Best price: -165 at ESPN BET (DraftKings -182; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 343,
+   "candidates_considered": 346,
    "p_model": 64.5,
    "p_win_raw": 62.7,
    "p_honest": 51.8,
@@ -151563,7 +151564,7 @@
     "Best price: -135 at BetMGM (DraftKings -156; the record is graded at DraftKings)",
     "Not on the injury report at pick time"
    ],
-   "candidates_considered": 343,
+   "candidates_considered": 346,
    "p_model": 75.8,
    "p_win_raw": 69.5,
    "p_honest": 52.2,
@@ -151579,8 +151580,8 @@
  ],
  "board": {
   "date": "2026-12-30",
-  "qualified": 353,
-  "positive": 75,
+  "qualified": 355,
+  "positive": 77,
   "top_win": 89.0,
   "trust": {
    "s": 0.23691205871671064,
@@ -151590,7 +151591,7 @@
   },
   "brain": {
    "n": 14028,
-   "updated": "2026-12-30 06:21 PM ET",
+   "updated": "2026-12-30 07:00 PM ET",
    "active": true,
    "recent": {
     "n": 3616,
@@ -168156,9 +168157,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 10.9,
+       "model": 11.5,
        "best_over": [
         -106,
         "FanDuel"
@@ -168188,9 +168190,10 @@
        "tier": "mid",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 4.5,
+       "model": 4.8,
        "best_over": [
         110,
         "Fanatics"
@@ -168220,9 +168223,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 3.6,
+       "model": 3.7,
        "best_over": [
         -146,
         "FanDuel"
@@ -168251,9 +168255,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 1.1,
+       "model": 1.2,
        "best_over": [
         164,
         "FanDuel"
@@ -168283,9 +168288,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 15.4,
+       "model": 16.3,
        "best_over": [
         -103,
         "DraftKings"
@@ -168315,9 +168321,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 14.5,
+       "model": 15.3,
        "best_over": [
         -108,
         "FanDuel"
@@ -168348,9 +168355,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 8.0,
+       "model": 8.5,
        "best_over": [
         104,
         "FanDuel"
@@ -168381,9 +168389,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 19.0,
+       "model": 20.1,
        "best_over": [
         -105,
         "ESPN BET"
@@ -168435,9 +168444,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 18.7,
+       "model": 19.7,
        "best_over": [
         -102,
         "FanDuel"
@@ -168466,9 +168476,10 @@
        "tier": "mid",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 7.3,
+       "model": 7.8,
        "best_over": [
         -105,
         "Fanatics"
@@ -168497,9 +168508,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 5.7,
+       "model": 6.0,
        "best_over": [
         119,
         "DraftKings"
@@ -168528,9 +168540,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 1.7,
+       "model": 1.8,
        "best_over": [
         -110,
         "Fanatics"
@@ -168560,9 +168573,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 26.0,
+       "model": 27.6,
        "best_over": [
         -109,
         "BetRivers"
@@ -168592,9 +168606,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 24.4,
+       "model": 25.8,
        "best_over": [
         -104,
         "DraftKings"
@@ -168624,9 +168639,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 13.0,
+       "model": 13.9,
        "best_over": [
         -118,
         "FanDuel"
@@ -168657,9 +168673,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 31.7,
+       "model": 33.6,
        "best_over": [
         -104,
         "DraftKings"
@@ -168927,6 +168944,7 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
        "model": 0.9,
@@ -169100,9 +169118,10 @@
        "tier": "soft",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 17.9,
+       "model": 18.0,
        "best_over": [
         102,
         "FanDuel"
@@ -169131,9 +169150,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 2.7,
+       "model": 2.8,
        "best_over": [
         140,
         "FanDuel"
@@ -169160,6 +169180,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
        "model": 1.3,
@@ -169191,9 +169212,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 20.8,
+       "model": 21.0,
        "best_over": [
         -113,
         "FanDuel"
@@ -169222,9 +169244,10 @@
        "tier": "mid",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 20.7,
+       "model": 20.9,
        "best_over": [
         -106,
         "FanDuel"
@@ -169254,9 +169277,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 23.5,
+       "model": 23.8,
        "best_over": [
         -120,
         "Fanatics"
@@ -171362,9 +171386,10 @@
        "tier": "soft",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 21.1,
+       "model": 21.4,
        "best_over": [
         -110,
         "BetRivers"
@@ -171393,9 +171418,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 4.4,
+       "model": 4.5,
        "best_over": [
         -104,
         "DraftKings"
@@ -171424,9 +171450,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 4.2,
+       "model": 4.3,
        "best_over": [
         105,
         "BetRivers"
@@ -171453,6 +171480,7 @@
        "tier": "soft",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
        "model": 4.0,
@@ -171484,9 +171512,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 25.5,
+       "model": 25.9,
        "best_over": [
         -106,
         "FanDuel"
@@ -171515,9 +171544,10 @@
        "tier": "mid",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 25.3,
+       "model": 25.7,
        "best_over": [
         -105,
         "ESPN BET"
@@ -171547,9 +171577,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 8.6,
+       "model": 8.8,
        "best_over": [
         -140,
         "Hard Rock"
@@ -171579,9 +171610,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 29.7,
+       "model": 30.2,
        "best_over": [
         -120,
         "Fanatics"
@@ -171816,9 +171848,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 7.9,
+       "model": 8.4,
        "best_over": [
         -106,
         "FanDuel"
@@ -171847,9 +171880,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 7.0,
+       "model": 7.5,
        "best_over": [
         -125,
         "ESPN BET"
@@ -171879,9 +171913,10 @@
        "tier": "tough",
        "inj_out": [
         "De'Anthony Melton",
+        "Gary Payton II",
         "Stephen Curry"
        ],
-       "model": 14.9,
+       "model": 15.8,
        "best_over": [
         -115,
         "FanDuel"
@@ -176785,7 +176820,7 @@
   }
  },
  "first_basket": {
-  "updated": "12/30 06:21 PM ET",
+  "updated": "12/30 07:00 PM ET",
   "games": 491,
   "learn": {
    "tip_first": 0.623,
@@ -187170,7 +187205,7 @@
     "stake": 1.66,
     "books_n": 5,
     "check": false,
-    "model": 7.0,
+    "model": 7.5,
     "label": "Charles Bassey Under 8.5 REB",
     "move": [
      [
@@ -187326,9 +187361,9 @@
   ],
   "found": 91,
   "kinds": {
-   "News": 0,
+   "News": 1,
    "Stale line": 2,
-   "Market value": 78,
+   "Market value": 77,
    "Alt value": 11
   },
   "tracked": {
@@ -193061,13 +193096,14 @@
     "day": 2,
     "stake": 16.45,
     "to_win": 9.14,
-    "picked_at": "2026-12-30 06:21 PM ET",
-    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 65.3% to win, +1.6% expected value (best price: ESPN BET -180, DraftKings -193) Replaced the earlier pick (OG Anunoby Under 2.5 AST), which is no longer playable.",
+    "picked_at": "2026-12-30 07:00 PM ET",
+    "why_ladder": "Highest win chance on the board at a ladder-friendly price: 65.3% to win, +1.6% expected value (best price: ESPN BET -180, DraftKings -193)",
     "open_line": 2.5,
     "open_price": -180,
+    "first_picked_at": "2026-12-30 06:21 PM ET",
     "close_line": 2.5,
     "close_price": -193,
-    "close_at": "2026-12-30 06:21 PM ET",
+    "close_at": "2026-12-30 07:00 PM ET",
     "clv": {
      "line": 0.0,
      "price": 1.6,
@@ -208060,7 +208096,7 @@
   "remaining": 3372,
   "allowed_now": 135,
   "skipped": [],
-  "slot": "pretip",
+  "slot": "tipcheck",
   "calls": [
    {
     "time": "10:01 AM",
@@ -208166,7 +208202,7 @@
   "history": [
    {
     "date": "2026-12-30",
-    "used": 64,
+    "used": 115,
     "limit": 250
    },
    {
@@ -208446,11 +208482,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 11931,
+     "bets": 11936,
      "won": 5667,
      "lost": 5942,
      "push": 104,
-     "pending": 218,
+     "pending": 223,
      "units": -1070.81
     },
     "Alt Ladder": {
@@ -208488,11 +208524,11 @@
      "units": 0.0
     },
     "Model bet": {
-     "bets": 5906,
+     "bets": 5911,
      "won": 2768,
      "lost": 2898,
      "push": 22,
-     "pending": 218,
+     "pending": 223,
      "units": -511.83
     },
     "Alt Ladder": {
@@ -208581,8 +208617,8 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Alt line 1+ AST at -222: 71.4% to hit (the market's main line across 4 books implies 72.2%, half trusted) | Confidence 71.4%: the market's fair chance is 72.2% (every book's price, cut removed, sharper books counted more), -0.8 points from what 14,028 graded bets have taught it. At -222 that's +3.6% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 1+ in 11 of his last 15 games | We project 1.2 AST | Replaced the earlier pick (Jabari Smith Jr 12+ PTS), which is no longer playable",
-    "picked_at": "2026-12-30 06:21 PM ET",
+    "why": "Alt line 1+ AST at -222: 71.4% to hit (the market's main line across 4 books implies 72.2%, half trusted) | Confidence 71.4%: the market's fair chance is 72.2% (every book's price, cut removed, sharper books counted more), -0.8 points from what 14,028 graded bets have taught it. At -222 that's +3.6% expected value | Highest win chance on today's board among bets that aren't losing bets at their best price | Cleared 1+ in 11 of his last 15 games | We project 1.2 AST",
+    "picked_at": "2026-12-30 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 1.0,
@@ -208629,8 +208665,8 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Highest win chance on the board at a ladder-friendly price: 65.3% to win, +1.6% expected value (best price: ESPN BET -180, DraftKings -193) Replaced the earlier pick (OG Anunoby Under 2.5 AST), which is no longer playable. | Model projects 1.8 3PM vs a line of 2.5 (-0.7, 28% edge) | Went under the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 1.2 over the last 5 and 1.8 over the last 15 | Minutes steady: 25 per game over the last 5 (30 over the last 15) | Matchup vs GSW: +3.6% to his 3PM projection from their defense and pace (works against the under) | GSW ranks among the middle-10 defenses for 3PM; he went under 2.5 in 4 of 9 games against that tier | Teammate injury boost: Fred VanVleet, Kevin Durant out, +20% to his 3PM projection (extra minutes and usage) | Game script / rest: back-to-back -3% (net -3%) | Best price: -180 at ESPN BET (DraftKings -193; the record is graded at DraftKings) | Not on the injury report at pick time",
-    "picked_at": "2026-12-30 06:21 PM ET",
+    "why": "Highest win chance on the board at a ladder-friendly price: 65.3% to win, +1.6% expected value (best price: ESPN BET -180, DraftKings -193) | Model projects 1.8 3PM vs a line of 2.5 (-0.7, 28% edge) | Went under the line in 8 of his last 10 games (4/5 in the last 5) | Averaging 1.2 over the last 5 and 1.8 over the last 15 | Minutes steady: 25 per game over the last 5 (30 over the last 15) | Matchup vs GSW: +3.6% to his 3PM projection from their defense and pace (works against the under) | GSW ranks among the middle-10 defenses for 3PM; he went under 2.5 in 4 of 9 games against that tier | Teammate injury boost: Fred VanVleet, Kevin Durant out, +20% to his 3PM projection (extra minutes and usage) | Game script / rest: back-to-back -3% (net -3%) | Best price: -180 at ESPN BET (DraftKings -193; the record is graded at DraftKings) | Not on the injury report at pick time",
+    "picked_at": "2026-12-30 07:00 PM ET",
     "graded_at": null,
     "clv": {
      "line": 0.0,
@@ -212459,8 +212495,8 @@
     "dir": "Over",
     "line": 16.5,
     "price": -118,
-    "model": 21.1,
-    "edge": 4.6,
+    "model": 21.4,
+    "edge": 4.9,
     "confidence": 67.9,
     "win_chance": 51.9,
     "price_book": "draftkings",
@@ -212475,7 +212511,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 21.1 vs DraftKings 16.5 (edge 4.6)"
+    "why": "Model 21.4 vs DraftKings 16.5 (edge 4.9)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Charles Bassey|PTS",
@@ -212492,8 +212528,8 @@
     "dir": "Under",
     "line": 11.5,
     "price": -111,
-    "model": 7.9,
-    "edge": -3.6,
+    "model": 8.4,
+    "edge": -3.1,
     "confidence": 76.2,
     "win_chance": 52.0,
     "price_book": "draftkings",
@@ -212508,7 +212544,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 7.9 vs DraftKings 11.5 (edge -3.6)"
+    "why": "Model 8.4 vs DraftKings 11.5 (edge -3.1)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Tari Eason|PTS",
@@ -212591,9 +212627,9 @@
     "dir": "Under",
     "line": 6.5,
     "price": -118,
-    "model": 4.7,
-    "edge": -1.8,
-    "confidence": 89.9,
+    "model": 4.9,
+    "edge": -1.6,
+    "confidence": 89.2,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.5091,
@@ -212607,7 +212643,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 4.7 vs DraftKings 6.5 (edge -1.8)"
+    "why": "Model 4.9 vs DraftKings 6.5 (edge -1.6)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Alperen Sengun|PA",
@@ -212657,9 +212693,9 @@
     "dir": "Over",
     "line": 21.5,
     "price": -112,
-    "model": 25.3,
-    "edge": 3.8,
-    "confidence": 54.7,
+    "model": 25.7,
+    "edge": 4.2,
+    "confidence": 58.1,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "fair": 0.486,
@@ -212673,7 +212709,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 25.3 vs DraftKings 21.5 (edge 3.8)"
+    "why": "Model 25.7 vs DraftKings 21.5 (edge 4.2)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Brandon Williams|PA",
@@ -212690,9 +212726,9 @@
     "dir": "Over",
     "line": 17.5,
     "price": -112,
-    "model": 20.7,
-    "edge": 3.2,
-    "confidence": 49.4,
+    "model": 20.9,
+    "edge": 3.4,
+    "confidence": 51.5,
     "win_chance": 51.3,
     "price_book": "draftkings",
     "fair": 0.4885,
@@ -212706,7 +212742,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 20.7 vs DraftKings 17.5 (edge 3.2)"
+    "why": "Model 20.9 vs DraftKings 17.5 (edge 3.4)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Marcus Smart|PA",
@@ -212789,9 +212825,9 @@
     "dir": "Under",
     "line": 7.5,
     "price": -102,
-    "model": 6.4,
-    "edge": -1.1,
-    "confidence": 71.3,
+    "model": 6.6,
+    "edge": -0.9,
+    "confidence": 66.5,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4649,
@@ -212805,7 +212841,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.4 vs DraftKings 7.5 (edge -1.1)"
+    "why": "Model 6.6 vs DraftKings 7.5 (edge -0.9)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Alperen Sengun|PR",
@@ -212855,9 +212891,9 @@
     "dir": "Over",
     "line": 21.5,
     "price": -109,
-    "model": 25.5,
-    "edge": 4.0,
-    "confidence": 56.4,
+    "model": 25.9,
+    "edge": 4.4,
+    "confidence": 59.8,
     "win_chance": 51.7,
     "price_book": "draftkings",
     "fair": 0.4884,
@@ -212871,7 +212907,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 25.5 vs DraftKings 21.5 (edge 4.0)"
+    "why": "Model 25.9 vs DraftKings 21.5 (edge 4.4)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Charles Bassey|PR",
@@ -212888,9 +212924,9 @@
     "dir": "Under",
     "line": 20.5,
     "price": -113,
-    "model": 14.9,
-    "edge": -5.6,
-    "confidence": 87.2,
+    "model": 15.8,
+    "edge": -4.7,
+    "confidence": 83.4,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4957,
@@ -212904,7 +212940,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 14.9 vs DraftKings 20.5 (edge -5.6)"
+    "why": "Model 15.8 vs DraftKings 20.5 (edge -4.7)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Tari Eason|PR",
@@ -212954,8 +212990,8 @@
     "dir": "Over",
     "line": 16.5,
     "price": -117,
-    "model": 20.8,
-    "edge": 4.3,
+    "model": 21.0,
+    "edge": 4.5,
     "confidence": 62.4,
     "win_chance": 48.2,
     "price_book": "draftkings",
@@ -212970,7 +213006,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 20.8 vs DraftKings 16.5 (edge 4.3)"
+    "why": "Model 21.0 vs DraftKings 16.5 (edge 4.5)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Marcus Smart|PR",
@@ -213053,9 +213089,9 @@
     "dir": "Under",
     "line": 8.5,
     "price": -107,
-    "model": 6.9,
-    "edge": -1.6,
-    "confidence": 75.1,
+    "model": 7.2,
+    "edge": -1.3,
+    "confidence": 68.8,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.4801,
@@ -213069,7 +213105,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 6.9 vs DraftKings 8.5 (edge -1.6)"
+    "why": "Model 7.2 vs DraftKings 8.5 (edge -1.3)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Alperen Sengun|PRA",
@@ -213119,9 +213155,9 @@
     "dir": "Over",
     "line": 25.5,
     "price": -127,
-    "model": 29.7,
-    "edge": 4.2,
-    "confidence": 52.6,
+    "model": 30.2,
+    "edge": 4.7,
+    "confidence": 56.1,
     "win_chance": 51.5,
     "price_book": "draftkings",
     "fair": 0.5156,
@@ -213135,7 +213171,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 29.7 vs DraftKings 25.5 (edge 4.2)"
+    "why": "Model 30.2 vs DraftKings 25.5 (edge 4.7)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Brandon Williams|PRA",
@@ -213152,9 +213188,9 @@
     "dir": "Over",
     "line": 19.5,
     "price": -124,
-    "model": 23.5,
-    "edge": 4.0,
-    "confidence": 54.3,
+    "model": 23.8,
+    "edge": 4.3,
+    "confidence": 57.1,
     "win_chance": 48.7,
     "price_book": "draftkings",
     "fair": 0.5175,
@@ -213168,7 +213204,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 23.5 vs DraftKings 19.5 (edge 4.0)"
+    "why": "Model 23.8 vs DraftKings 19.5 (edge 4.3)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Marcus Smart|PRA",
@@ -213251,9 +213287,9 @@
     "dir": "Under",
     "line": 10.5,
     "price": -123,
-    "model": 8.6,
-    "edge": -1.9,
-    "confidence": 77.5,
+    "model": 8.9,
+    "edge": -1.6,
+    "confidence": 72.3,
     "win_chance": 52.2,
     "price_book": "draftkings",
     "fair": 0.5122,
@@ -213267,40 +213303,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 8.6 vs DraftKings 10.5 (edge -1.9)"
-   },
-   {
-    "id": "model|2026-12-30|HOU @ GSW|Charles Bassey|REB",
-    "source": "Model bet",
-    "date": "2026-12-30",
-    "game": "HOU @ GSW",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Charles Bassey Under 8.5 REB",
-    "player": "Charles Bassey",
-    "team": "GSW",
-    "opp": "HOU",
-    "stat": "REB",
-    "dir": "Under",
-    "line": 8.5,
-    "price": -101,
-    "model": 7.0,
-    "edge": -1.5,
-    "confidence": 67.5,
-    "win_chance": 52.2,
-    "price_book": "draftkings",
-    "fair": 0.4622,
-    "sig": {
-     "usg_tr": -0.344,
-     "role": 0,
-     "ch_tr": 0.002,
-     "mt": -0.293
-    },
-    "result": null,
-    "status": "Pending",
-    "actual": null,
-    "units": null,
-    "why": "Model 7.0 vs DraftKings 8.5 (edge -1.5)"
+    "why": "Model 8.9 vs DraftKings 10.5 (edge -1.6)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Yaxel Lendeborg|RA",
@@ -213317,9 +213320,9 @@
     "dir": "Over",
     "line": 11.5,
     "price": -136,
-    "model": 13.0,
-    "edge": 1.5,
-    "confidence": 49.1,
+    "model": 13.9,
+    "edge": 2.4,
+    "confidence": 63.2,
     "win_chance": 51.4,
     "price_book": "draftkings",
     "fair": 0.5225,
@@ -213333,7 +213336,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 13.0 vs DraftKings 11.5 (edge 1.5)"
+    "why": "Model 13.9 vs DraftKings 11.5 (edge 2.4)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Reed Sheppard|RA",
@@ -215800,9 +215803,9 @@
     "dir": "Over",
     "line": 14.5,
     "price": -101,
-    "model": 17.9,
-    "edge": 3.4,
-    "confidence": 59.6,
+    "model": 18.0,
+    "edge": 3.5,
+    "confidence": 60.9,
     "win_chance": 48.8,
     "price_book": "draftkings",
     "fair": 0.4763,
@@ -215816,7 +215819,7 @@
     "status": "Pending",
     "actual": null,
     "units": null,
-    "why": "Model 17.9 vs DraftKings 14.5 (edge 3.4)"
+    "why": "Model 18.0 vs DraftKings 14.5 (edge 3.5)"
    },
    {
     "id": "model|2026-12-30|HOU @ GSW|Tari Eason|REB",
@@ -215916,6 +215919,204 @@
     "actual": null,
     "units": null,
     "why": "Model 18.4 vs DraftKings 16.5 (edge 1.9)"
+   },
+   {
+    "id": "model|2026-12-30|HOU @ GSW|Gui Santos|PTS",
+    "source": "Model bet",
+    "date": "2026-12-30",
+    "game": "HOU @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Gui Santos Over 10.5 PTS",
+    "player": "Gui Santos",
+    "team": "GSW",
+    "opp": "HOU",
+    "stat": "PTS",
+    "dir": "Over",
+    "line": 10.5,
+    "price": -113,
+    "model": 11.5,
+    "edge": 1.0,
+    "confidence": 45.6,
+    "win_chance": 49.5,
+    "price_book": "draftkings",
+    "fair": 0.4977,
+    "sig": {
+     "usg_tr": -0.069,
+     "role": 0,
+     "ch_tr": 0.0,
+     "mt": 0.38
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 11.5 vs DraftKings 10.5 (edge 1.0)"
+   },
+   {
+    "id": "model|2026-12-30|HOU @ GSW|Gui Santos|PA",
+    "source": "Model bet",
+    "date": "2026-12-30",
+    "game": "HOU @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Gui Santos Over 13.5 PA",
+    "player": "Gui Santos",
+    "team": "GSW",
+    "opp": "HOU",
+    "stat": "PA",
+    "dir": "Over",
+    "line": 13.5,
+    "price": -122,
+    "model": 15.3,
+    "edge": 1.8,
+    "confidence": 52.4,
+    "win_chance": 48.4,
+    "price_book": "draftkings",
+    "fair": 0.4952,
+    "sig": {
+     "usg_tr": -0.069,
+     "role": 0,
+     "ch_tr": 0.194,
+     "mt": 0.38
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 15.3 vs DraftKings 13.5 (edge 1.8)"
+   },
+   {
+    "id": "model|2026-12-30|HOU @ GSW|Yaxel Lendeborg|PR",
+    "source": "Model bet",
+    "date": "2026-12-30",
+    "game": "HOU @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Yaxel Lendeborg Over 25.5 PR",
+    "player": "Yaxel Lendeborg",
+    "team": "GSW",
+    "opp": "HOU",
+    "stat": "PR",
+    "dir": "Over",
+    "line": 25.5,
+    "price": -122,
+    "model": 27.6,
+    "edge": 2.1,
+    "confidence": 31.3,
+    "win_chance": 51.6,
+    "price_book": "draftkings",
+    "fair": 0.4947,
+    "sig": {
+     "usg_tr": -0.064,
+     "role": 0,
+     "ch_tr": 0.01,
+     "mt": 0.107
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 27.6 vs DraftKings 25.5 (edge 2.1)"
+   },
+   {
+    "id": "model|2026-12-30|HOU @ GSW|Gui Santos|PRA",
+    "source": "Model bet",
+    "date": "2026-12-30",
+    "game": "HOU @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Gui Santos Over 18.5 PRA",
+    "player": "Gui Santos",
+    "team": "GSW",
+    "opp": "HOU",
+    "stat": "PRA",
+    "dir": "Over",
+    "line": 18.5,
+    "price": -110,
+    "model": 20.1,
+    "edge": 1.6,
+    "confidence": 40.3,
+    "win_chance": 51.7,
+    "price_book": "draftkings",
+    "fair": 0.4916,
+    "sig": {
+     "usg_tr": -0.069,
+     "role": 0,
+     "ch_tr": 0.389,
+     "mt": 0.38
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 20.1 vs DraftKings 18.5 (edge 1.6)"
+   },
+   {
+    "id": "model|2026-12-30|HOU @ GSW|Yaxel Lendeborg|REB",
+    "source": "Model bet",
+    "date": "2026-12-30",
+    "game": "HOU @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Yaxel Lendeborg Over 6.5 REB",
+    "player": "Yaxel Lendeborg",
+    "team": "GSW",
+    "opp": "HOU",
+    "stat": "REB",
+    "dir": "Over",
+    "line": 6.5,
+    "price": -126,
+    "model": 7.8,
+    "edge": 1.3,
+    "confidence": 67.2,
+    "win_chance": 51.7,
+    "price_book": "draftkings",
+    "fair": 0.5071,
+    "sig": {
+     "usg_tr": -0.064,
+     "role": 0,
+     "ch_tr": 0.01,
+     "mt": 0.107
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 7.8 vs DraftKings 6.5 (edge 1.3)"
+   },
+   {
+    "id": "model|2026-12-30|HOU @ GSW|Gui Santos|RA",
+    "source": "Model bet",
+    "date": "2026-12-30",
+    "game": "HOU @ GSW",
+    "market": "Player Prop",
+    "type": "Prop",
+    "pick": "Gui Santos Over 7.5 RA",
+    "player": "Gui Santos",
+    "team": "GSW",
+    "opp": "HOU",
+    "stat": "RA",
+    "dir": "Over",
+    "line": 7.5,
+    "price": -109,
+    "model": 8.5,
+    "edge": 1.0,
+    "confidence": 48.8,
+    "win_chance": 50.2,
+    "price_book": "draftkings",
+    "fair": 0.4833,
+    "sig": {
+     "usg_tr": -0.069,
+     "role": 0,
+     "ch_tr": 0.389,
+     "mt": 0.38
+    },
+    "result": null,
+    "status": "Pending",
+    "actual": null,
+    "units": null,
+    "why": "Model 8.5 vs DraftKings 7.5 (edge 1.0)"
    },
    {
     "id": "potd|2026-12-29",
@@ -218729,171 +218930,6 @@
     "actual": "11 RA",
     "units": 0.73,
     "why": "Model 10.9 vs DraftKings 8.5 (edge 2.4)"
-   },
-   {
-    "id": "model|2026-12-29|ORL @ CHA|Desmond Bane|3PM",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "ORL @ CHA",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Desmond Bane Over 3.5 3PM",
-    "player": "Desmond Bane",
-    "team": "ORL",
-    "opp": "CHA",
-    "stat": "3PM",
-    "dir": "Over",
-    "line": 3.5,
-    "price": -108,
-    "model": 4.6,
-    "edge": 1.1,
-    "confidence": 81.7,
-    "win_chance": 52.2,
-    "price_book": "draftkings",
-    "fair": 0.4638,
-    "sig": {
-     "usg_tr": 0.118,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.013
-    },
-    "result": "L",
-    "status": "Lost",
-    "actual": "0 3PM",
-    "units": -1.0,
-    "why": "Model 4.6 vs DraftKings 3.5 (edge 1.1)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Brandon Ingram|PTS",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Brandon Ingram Under 18.5 PTS",
-    "player": "Brandon Ingram",
-    "team": "LAC",
-    "opp": "IND",
-    "stat": "PTS",
-    "dir": "Under",
-    "line": 18.5,
-    "price": -112,
-    "model": 16.1,
-    "edge": -2.4,
-    "confidence": 57.9,
-    "win_chance": 52.1,
-    "price_book": "draftkings",
-    "fair": 0.4887,
-    "sig": {
-     "usg_tr": -0.404,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": -0.411
-    },
-    "result": "W",
-    "status": "Won",
-    "actual": "18 PTS",
-    "units": 0.89,
-    "why": "Model 16.1 vs DraftKings 18.5 (edge -2.4)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Aaron Nesmith|PTS",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Aaron Nesmith Over 16.5 PTS",
-    "player": "Aaron Nesmith",
-    "team": "IND",
-    "opp": "LAC",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 16.5,
-    "price": -108,
-    "model": 20.7,
-    "edge": 4.2,
-    "confidence": 78.9,
-    "win_chance": 51.6,
-    "price_book": "draftkings",
-    "fair": 0.4835,
-    "sig": {
-     "usg_tr": 0.219,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": 0.053
-    },
-    "result": "L",
-    "status": "Lost",
-    "actual": "14 PTS",
-    "units": -1.0,
-    "why": "Model 20.7 vs DraftKings 16.5 (edge 4.2)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Kelly Oubre Jr.|PTS",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Kelly Oubre Jr. Over 13.5 PTS",
-    "player": "Kelly Oubre Jr.",
-    "team": "IND",
-    "opp": "LAC",
-    "stat": "PTS",
-    "dir": "Over",
-    "line": 13.5,
-    "price": -122,
-    "model": 14.8,
-    "edge": 1.3,
-    "confidence": 44.8,
-    "win_chance": 51.5,
-    "price_book": "draftkings",
-    "fair": 0.5194,
-    "sig": {
-     "usg_tr": -0.085,
-     "role": 1,
-     "ch_tr": 0.0,
-     "mt": -0.047
-    },
-    "result": "W",
-    "status": "Won",
-    "actual": "19 PTS",
-    "units": 0.82,
-    "why": "Model 14.8 vs DraftKings 13.5 (edge 1.3)"
-   },
-   {
-    "id": "model|2026-12-29|LAC @ IND|Andrew Nembhard|PTS",
-    "source": "Model bet",
-    "date": "2026-12-29",
-    "game": "LAC @ IND",
-    "market": "Player Prop",
-    "type": "Prop",
-    "pick": "Andrew Nembhard Under 13.5 PTS",
-    "player": "Andrew Nembhard",
-    "team": "IND",
-    "opp": "LAC",
-    "stat": "PTS",
-    "dir": "Under",
-    "line": 13.5,
-    "price": -110,
-    "model": 9.4,
-    "edge": -4.1,
-    "confidence": 91.8,
-    "win_chance": 52.2,
-    "price_book": "draftkings",
-    "fair": 0.4907,
-    "sig": {
-     "usg_tr": 0.426,
-     "role": 0,
-     "ch_tr": 0.0,
-     "mt": -0.1
-    },
-    "result": "W",
-    "status": "Won",
-    "actual": "10 PTS",
-    "units": 0.91,
-    "why": "Model 9.4 vs DraftKings 13.5 (edge -4.1)"
    },
    {
     "id": "potd|2026-12-28",
