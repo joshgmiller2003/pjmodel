@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "used_today": 64,
+ "used_today": 127,
  "calls": [
   {
    "time": "10:00 AM",
@@ -71,13 +71,78 @@
    "time": "10:01 AM",
    "call": "alt lines BOS@UTA",
    "cost": 4
+  },
+  {
+   "time": "02:01 PM",
+   "call": "balance check",
+   "cost": 0
+  },
+  {
+   "time": "02:01 PM",
+   "call": "game lines",
+   "cost": 3
+  },
+  {
+   "time": "02:01 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "02:01 PM",
+   "call": "props SAS@WAS",
+   "cost": 8
+  },
+  {
+   "time": "02:01 PM",
+   "call": "props ORL@DET",
+   "cost": 8
+  },
+  {
+   "time": "02:01 PM",
+   "call": "props LAC@TOR",
+   "cost": 8
+  },
+  {
+   "time": "02:01 PM",
+   "call": "props PHI@MIL",
+   "cost": 8
+  },
+  {
+   "time": "02:01 PM",
+   "call": "props DAL@HOU",
+   "cost": 8
+  },
+  {
+   "time": "02:01 PM",
+   "call": "props BOS@UTA",
+   "cost": 8
+  },
+  {
+   "time": "02:01 PM",
+   "call": "event list",
+   "cost": 0
+  },
+  {
+   "time": "02:01 PM",
+   "call": "alt lines SAS@WAS",
+   "cost": 4
+  },
+  {
+   "time": "02:01 PM",
+   "call": "alt lines DAL@HOU",
+   "cost": 4
+  },
+  {
+   "time": "02:01 PM",
+   "call": "alt lines ORL@DET",
+   "cost": 4
   }
  ],
- "remaining": 19708,
+ "remaining": 19597,
  "history": [
   {
    "date": "2027-01-01",
-   "used": 64,
+   "used": 127,
    "limit": 250
   },
   {
@@ -374,6 +439,6 @@
  "adjust": null,
  "limit": 250,
  "days_to_reset": 3,
- "month_used": 4252,
+ "month_used": 4315,
  "month_limit": 5500
 }

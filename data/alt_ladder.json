@@ -6,24 +6,78 @@
  "steps": [
   {
    "type": "Parlay",
-   "label": "Kevin Huerter 6+ PTS + Mitchell Robinson 5+ REB",
-   "game": "ORL@DET / BOS@UTA",
-   "eid": "401910236",
-   "time": "7:30 PM ET",
-   "home": "DET",
-   "away": "ORL",
+   "label": "Victor Wembanyama 9+ REB + Kevin Huerter 6+ PTS",
+   "game": "SAS@WAS / ORL@DET",
+   "eid": "401910235",
+   "time": "5:00 PM ET",
+   "home": "WAS",
+   "away": "SAS",
    "side": null,
    "line": null,
-   "price": -141,
+   "price": -193,
    "reasons": [
-    "Leg 1: Kevin Huerter 6+ PTS (-376): 89.5% to win. Alt line 6+ PTS at -376: our chance 89.5% vs the book's 79% (+13.3% expected value)",
-    "Leg 2: Mitchell Robinson 5+ REB (-285): 84.3% to win. Alt line 5+ REB at -285: our chance 84.3% vs the book's 74% (+13.9% expected value)"
+    "Leg 1: Victor Wembanyama 9+ REB (-464): 83.3% to win. Alt line 9+ REB at -464: our chance 83.3% vs the book's 82.3% (+1.3% expected value)",
+    "Leg 2: Kevin Huerter 6+ PTS (-403): 89.5% to win. Alt line 6+ PTS at -403: our chance 89.5% vs the book's 80.1% (+11.7% expected value)"
    ],
-   "p_win": 75.4,
-   "p_model": 75.4,
-   "ev": 29.0,
-   "score": 84.3,
+   "p_win": 74.6,
+   "p_model": 74.6,
+   "ev": 13.1,
+   "score": 83.3,
    "legs": [
+    {
+     "type": "Prop",
+     "label": "Victor Wembanyama 9+ REB",
+     "game": "SAS@WAS",
+     "eid": "401910235",
+     "time": "5:00 PM ET",
+     "home": "WAS",
+     "away": "SAS",
+     "side": "Over",
+     "line": 8.5,
+     "price": -464,
+     "model": 12.8,
+     "chart": {
+      "vals": [
+       14.0,
+       15.0,
+       12.0,
+       16.0,
+       13.0,
+       12.0,
+       16.0,
+       13.0,
+       9.0,
+       13.0
+      ],
+      "line": 8.5,
+      "side": "Over",
+      "label": "REB",
+      "opps": [
+       "BOS",
+       "LAC",
+       "CLE",
+       "TOR",
+       "CHI",
+       "NOP",
+       "BKN",
+       "NYK",
+       "MEM",
+       "CHA"
+      ]
+     },
+     "reasons": [
+      "Alt line 9+ REB at -464: our chance 83.3% vs the book's 82.3% (+1.3% expected value)",
+      "Cleared 9+ in 14 of his last 15 games",
+      "We project 12.8 REB (DraftKings main line 11.5)"
+     ],
+     "p_win": 83.3,
+     "p_model": 83.3,
+     "ev": 1.3,
+     "score": 83.3,
+     "player": "Victor Wembanyama",
+     "team": "SAS",
+     "stat": "REB"
+    },
     {
      "type": "Prop",
      "label": "Kevin Huerter 6+ PTS",
@@ -34,7 +88,7 @@
      "away": "ORL",
      "side": "Over",
      "line": 5.5,
-     "price": -376,
+     "price": -403,
      "model": 10.8,
      "chart": {
       "vals": [
@@ -66,80 +120,26 @@
       ]
      },
      "reasons": [
-      "Alt line 6+ PTS at -376: our chance 89.5% vs the book's 79% (+13.3% expected value)",
+      "Alt line 6+ PTS at -403: our chance 89.5% vs the book's 80.1% (+11.7% expected value)",
       "Cleared 6+ in 15 of his last 15 games",
       "We project 10.8 PTS (DraftKings main line 9.5)"
      ],
      "p_win": 89.5,
      "p_model": 89.5,
-     "ev": 13.3,
+     "ev": 11.7,
      "score": 89.5,
      "player": "Kevin Huerter",
      "team": "DET",
      "stat": "PTS"
-    },
-    {
-     "type": "Prop",
-     "label": "Mitchell Robinson 5+ REB",
-     "game": "BOS@UTA",
-     "eid": "401910240",
-     "time": "9:30 PM ET",
-     "home": "UTA",
-     "away": "BOS",
-     "side": "Over",
-     "line": 4.5,
-     "price": -285,
-     "model": 8.0,
-     "chart": {
-      "vals": [
-       14.0,
-       6.0,
-       7.0,
-       5.0,
-       7.0,
-       11.0,
-       11.0,
-       6.0,
-       6.0,
-       7.0
-      ],
-      "line": 4.5,
-      "side": "Over",
-      "label": "REB",
-      "opps": [
-       "ATL",
-       "SAS",
-       "BKN",
-       "WAS",
-       "UTA",
-       "DET",
-       "POR",
-       "MIA",
-       "CLE",
-       "CHI"
-      ]
-     },
-     "reasons": [
-      "Alt line 5+ REB at -285: our chance 84.3% vs the book's 74% (+13.9% expected value)",
-      "Cleared 5+ in 14 of his last 15 games",
-      "We project 8.0 REB"
-     ],
-     "p_win": 84.3,
-     "p_model": 84.3,
-     "ev": 13.9,
-     "score": 84.3,
-     "player": "Mitchell Robinson",
-     "team": "BOS",
-     "stat": "REB"
     }
    ],
    "date": "2027-01-01",
    "attempt": 13,
    "day": 3,
    "stake": 20.53,
-   "to_win": 14.56,
-   "picked_at": "2027-01-01 10:00 AM ET",
-   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 75% to hit by our numbers (75% trusting only half our edge) at -141. The most likely winner on today's alt lines at a ladder price"
+   "to_win": 10.64,
+   "picked_at": "2027-01-01 02:00 PM ET",
+   "why_ladder": "2-leg alt-line parlay, every leg from a different game: 75% to hit by our numbers (75% trusting only half our edge) at -193. The most likely winner on today's alt lines at a ladder price Replaced the earlier pick (Kevin Huerter 6+ PTS + Mitchell Robinson 5+ REB), which is no longer playable."
   },
   {
    "type": "Prop",
