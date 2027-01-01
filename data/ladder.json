@@ -6,6 +6,101 @@
  "steps": [
   {
    "type": "Prop",
+   "label": "Darius Garland Under 2.5 3PM",
+   "game": "LAC@TOR",
+   "eid": "401910237",
+   "time": "7:30 PM ET",
+   "home": "TOR",
+   "away": "LAC",
+   "side": "Under",
+   "line": 2.5,
+   "price": -177,
+   "model": 1.5,
+   "edge": -1.0,
+   "edge_pct": 40.0,
+   "hits": {
+    "l5": [
+     4,
+     5
+    ],
+    "l10": [
+     7,
+     10
+    ],
+    "l15": [
+     10,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     5.0,
+     1.0,
+     1.0,
+     3.0,
+     1.0,
+     2.0,
+     2.0,
+     1.0,
+     0.0,
+     3.0
+    ],
+    "line": 2.5,
+    "side": "Under",
+    "label": "3PM",
+    "opps": [
+     "PHX",
+     "MIN",
+     "MIN",
+     "HOU",
+     "SAS",
+     "CHA",
+     "MIA",
+     "IND",
+     "GSW",
+     "CLE"
+    ]
+   },
+   "reasons": [
+    "Model projects 1.5 3PM vs a line of 2.5 (-1, 40% edge)",
+    "Went under the line in 7 of his last 10 games (4/5 in the last 5)",
+    "Averaging 1.6 over the last 5 and 2.1 over the last 15",
+    "Minutes steady: 25 per game over the last 5 (29 over the last 15)",
+    "Matchup vs TOR: -6.6% to his 3PM projection from their defense and pace (helps the under)",
+    "TOR ranks among the top-10 defenses for 3PM; he went under 2.5 in 5 of 7 games against that tier",
+    "Game script / rest: back-to-back -3% (net -3%)",
+    "Not on the injury report at pick time"
+   ],
+   "p_win": 65.1,
+   "p_model": 80.9,
+   "ev": 1.9,
+   "score": 65.1,
+   "best": null,
+   "p_fair": 60.4,
+   "player": "Darius Garland",
+   "team": "LAC",
+   "stat": "3PM",
+   "date": "2027-01-01",
+   "attempt": 26,
+   "day": 1,
+   "stake": 10,
+   "to_win": 5.65,
+   "picked_at": "2027-01-01 10:00 AM ET",
+   "why_ladder": "Highest win chance on the board at a ladder-friendly price: 65.1% to win, +1.9% expected value",
+   "open_line": 2.5,
+   "open_price": -177,
+   "close_line": 2.5,
+   "close_price": -177,
+   "close_at": "2027-01-01 10:00 AM ET",
+   "clv": {
+    "line": 0.0,
+    "price": 0.0,
+    "beat": false,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
    "label": "Tyler Herro Over 2.5 3PM",
    "game": "MIL@ATL",
    "eid": "401910227",
@@ -5691,5 +5786,5 @@
    "result": "Busted"
   }
  ],
- "attempt_started": null
+ "attempt_started": "2027-01-01"
 }

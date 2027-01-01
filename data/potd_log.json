@@ -4,6 +4,93 @@
   {
    "type": "Prop",
    "kind": "alt",
+   "date": "2027-01-01",
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "stat": "PTS",
+   "side": "Over",
+   "line": 11.5,
+   "price": -175,
+   "p_model": 64.4,
+   "alt_hit": [
+    8,
+    15
+   ],
+   "edge_pct": null,
+   "usg_tr": 0.006,
+   "role": 0,
+   "eid": "401910236",
+   "game": "ORL@DET",
+   "time": "7:30 PM ET",
+   "home": "DET",
+   "away": "ORL",
+   "model": 14.6,
+   "edge": 3.1,
+   "label": "Duncan Robinson 12+ PTS",
+   "hits": {
+    "l15": [
+     8,
+     15
+    ]
+   },
+   "chart": {
+    "vals": [
+     18.0,
+     10.0,
+     17.0,
+     11.0,
+     15.0,
+     22.0,
+     8.0,
+     16.0,
+     12.0,
+     11.0
+    ],
+    "line": 11.5,
+    "side": "Over",
+    "label": "PTS",
+    "opps": [
+     "IND",
+     "BKN",
+     "PHX",
+     "CLE",
+     "BOS",
+     "OKC",
+     "ATL",
+     "CHI",
+     "POR",
+     "NOP"
+    ]
+   },
+   "p_fair": 64.9,
+   "p_adj": 0.3,
+   "learned": true,
+   "p_win": 65.2,
+   "ev": 2.5,
+   "score": 65.2,
+   "reasons": [
+    "Alt line 12+ PTS at -175: 65.2% to hit (the market's main line across 7 books implies 64.9%, half trusted)",
+    "Confidence 65.2%: the market's fair chance is 64.9% (every book's price, cut removed, sharper books counted more), +0.3 points from what 14,466 graded bets have taught it. At -175 that's +2.5% expected value",
+    "Highest win chance on today's board among bets that aren't losing bets at their best price",
+    "Cleared 12+ in 8 of his last 15 games",
+    "We project 14.6 PTS (DraftKings main line 13.5)"
+   ],
+   "picked_at": "2027-01-01 10:00 AM ET",
+   "open_line": 11.5,
+   "open_price": -175,
+   "close_line": 13.5,
+   "close_price": -104,
+   "close_at": "2027-01-01 10:00 AM ET",
+   "clv": {
+    "line": 2.0,
+    "price": -12.7,
+    "beat": true,
+    "final": false
+   }
+  },
+  {
+   "type": "Prop",
+   "kind": "alt",
    "date": "2026-12-31",
    "player": "Pascal Siakam",
    "team": "IND",
